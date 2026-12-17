@@ -144,6 +144,14 @@ a.browse:hover .bt{text-decoration:underline}
 .quickbrowse{display:block;margin:12px 0 2px}
 .quickbrowse a{font-size:.92rem;text-decoration:none;color:var(--link);padding:2px 0;margin-right:14px;white-space:nowrap}
 .quickbrowse a:hover{text-decoration:underline}
+/* aesthetic guide: palette strips and designer notes */
+.swatches{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}
+.swatch{flex:1 1 86px;border:1px solid var(--line);padding:22px 7px 6px;font-family:"IBM Plex Mono",monospace;font-size:.68rem;line-height:1.3;color:var(--ink)}
+.swatch span{display:block;font-size:.72rem;font-weight:600}
+.design-note{margin-top:14px;border-top:1px solid var(--line);padding-top:10px;font-size:.94rem}
+.design-note strong{font-family:"IBM Plex Mono",monospace;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:3px;color:var(--muted)}
+.specimen{border:1px solid var(--line);background:var(--surface2);padding:10px 12px;margin:10px 0;font-size:.92rem;line-height:1.5}
+.specimen .big{font-size:1.35rem;font-weight:700;letter-spacing:.02em;line-height:1.2}
 @media(max-width:760px){.screen-grid{grid-template-columns:1fr}}
 footer{padding:24px 0 38px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);margin-top:34px}
 .hidden{display:none!important}
@@ -191,6 +199,9 @@ body.encyc:not(.view-entry):not(.full-text) .card h3::after{content:":";color:va
 body.encyc:not(.view-entry):not(.full-text) .card .def{display:inline;color:var(--ink);font-size:.97rem;margin:0}
 body.encyc:not(.view-entry):not(.full-text) .card .apps,
 body.encyc:not(.view-entry):not(.full-text) .card .change,
+body.encyc:not(.view-entry):not(.full-text) .card .design-note,
+body.encyc:not(.view-entry):not(.full-text) .card .swatches,
+body.encyc:not(.view-entry):not(.full-text) .card .specimen,
 body.encyc:not(.view-entry):not(.full-text) .card .pic,
 body.encyc:not(.view-entry):not(.full-text) .card .figrow,
 body.encyc:not(.view-entry):not(.full-text) .card .video,
@@ -250,13 +261,13 @@ body.view-entry .card .read-link{display:none}
       <p class="lede">This window is not defined by one invention. It is defined by a <b>change of trust</b>. Inherited devices from 1950s SF, rogue computers, generation ships, mutants, videophones, get re-lit by Vietnam, the assassinations, the Moon landings, <i>The Population Bomb</i> (1968) and Earth Day (1970). After Watergate and the Church Committee, conspiracy becomes the organising grammar. By 1980–84 the agency has become a company, and psi and memory have become products.</p>
       <p class="lede" style="margin-top:10px">This is the site's TV Tropes for the Long Seventies: a complete, browsable guide to the tropes <i>and</i> the grammar that combines them, built to get lost in. Every family below is searchable. Illustrated entries carry real period images only (posters, stills and public-domain photographs, never generated stand-ins); where no honest real image could be sourced, the entry stays text-only and says so, rather than faking one. The Screening Room at the foot of the catalogue plays the trailers and title sequences themselves. Every trope below is an entry with its own page: browse the index by family or A–Z, open an entry to read it whole, with its pictures and clips, then step to the next or previous entry, or come back to the index and pick another door. Start anywhere. There is no wrong door.</p>
       <nav class="quickbrowse" aria-label="Browse by family">
-        <a href="#encyclopedia">Encyclopedia index ↓</a><a href="#az-index">A–Z</a><a href="#grammar">The Grammar ↓</a><a href="#conspiracy">Conspiracy</a><a href="#psi">Psychic / Psi</a><a href="#machines">Machines &amp; Bodies</a><a href="#worlds">Worlds &amp; Societies</a><a href="#spaceflight">Space Travel &amp; Colonization</a><a href="#aliens">Aliens &amp; Dolphins</a><a href="#screening">Screening Room ▶</a>
+        <a href="#encyclopedia">Encyclopedia index ↓</a><a href="#az-index">A–Z</a><a href="#grammar">The Grammar ↓</a><a href="#design">Aesthetic Guide for Designers ↓</a><a href="#conspiracy">Conspiracy</a><a href="#psi">Psychic / Psi</a><a href="#machines">Machines &amp; Bodies</a><a href="#worlds">Worlds &amp; Societies</a><a href="#spaceflight">Space Travel &amp; Colonization</a><a href="#aliens">Aliens &amp; Dolphins</a><a href="#screening">Screening Room ▶</a>
       </nav>
     </div>
   </div>
   <div class="stats" aria-label="Archive counts">
-    <div class="stat"><strong>52</strong><span>trope entries</span></div>
-    <div class="stat"><strong>8</strong><span>families, incl. Grammar, Spaceflight &amp; Aliens</span></div>
+    <div class="stat"><strong>58</strong><span>trope entries</span></div>
+    <div class="stat"><strong>9</strong><span>families, incl. Grammar, Visual &amp; Design, Spaceflight &amp; Aliens</span></div>
     <div class="stat"><strong>8</strong><span>playable trailers &amp; title sequences</span></div>
     <div class="stat"><strong>1967–84</strong><span>window, with templates flagged ‡</span></div>
   </div>
@@ -273,9 +284,9 @@ body.view-entry .card .read-link{display:none}
 </header>
 
 <nav class="browsebar" aria-label="Browse the whole site in reading order">
-  <a class="browse prev" href="/a-history-of-the-future-according-to-1970s-sci-fi/" rel="prev"><span class="dir">← Previous · Stop 5</span><span class="bt">A History of the Future According to 1970s Sci-Fi</span></a>
-  <div class="browse mid"><span class="stop">Stop 6 of 44</span><span class="grp">The era and its frame</span><a href="#site-index">Complete index ↓</a><span class="keys">← → arrow keys browse too</span></div>
-  <a class="browse next" href="/sci-fi-genre-collapse-1985-to-2005/" rel="next"><span class="dir">Next · Stop 7 →</span><span class="bt">Sci-Fi Genre Collapse, 1985 to 2005</span></a>
+  <a class="browse prev" href="/a-history-of-the-future-according-to-1970s-sci-fi/" rel="prev"><span class="dir">← Previous · Stop 6</span><span class="bt">A History of the Future According to 1970s Sci-Fi</span></a>
+  <div class="browse mid"><span class="stop">Stop 7 of 48</span><span class="grp">The era and its frame</span><a href="#site-index">Complete index ↓</a><span class="keys">← → arrow keys browse too</span></div>
+  <a class="browse next" href="/a-grammar-of-70s-futurism/" rel="next"><span class="dir">Next · Stop 8 →</span><span class="bt">A Grammar of 70s Futurism</span></a>
 </nav>
 </div>
 
@@ -295,22 +306,24 @@ body.view-entry .card .read-link{display:none}
       <button class="chip" data-filter="world" aria-pressed="false">Worlds &amp; Societies</button>
       <button class="chip" data-filter="archive" aria-pressed="false">Books &amp; Archives</button>
       <button class="chip" data-filter="grammar" aria-pressed="false">Grammar</button>
+      <button class="chip" data-filter="design" aria-pressed="false">Visual &amp; Design</button>
       <button class="chip" data-filter="space" aria-pressed="false">Space Travel &amp; Colonies</button>
       <button class="chip" data-filter="alien" aria-pressed="false">Aliens &amp; Dolphins</button>
     </div>
-    <a class="chip" href="#site-index">Site index · Stop 6 of 44</a>
+    <a class="chip" href="#site-index">Site index · Stop 7 of 48</a>
     <button class="chip" id="toggle-full" aria-pressed="false">Read as one long page</button>
   </div>
-  <div class="resultline" id="resultline" aria-live="polite">Showing all 52 entries.</div>
+  <div class="resultline" id="resultline" aria-live="polite">Showing all 58 entries.</div>
 </div></div>
 
 <main class="wrap" id="main">
 
 <!-- ENCYCLOPEDIA INDEX -->
 <section id="encyclopedia" aria-label="Encyclopedia index">
-<div class="section-head" style="margin-top:26px"><div><h2>The Encyclopedia Index</h2><p>All 52 tropes, browsable two ways: by family, in the sections below, or alphabetically in the A–Z. Search and the family filters above narrow both lists at once. Open any entry to read it on its own page.</p></div><span class="badge teal">52 entries · 8 families</span></div>
+<div class="section-head" style="margin-top:26px"><div><h2>The Encyclopedia Index</h2><p>All 58 tropes, browsable two ways: by family, in the sections below, or alphabetically in the A–Z. Search and the family filters above narrow both lists at once. Open any entry to read it on its own page.</p></div><span class="badge teal">58 entries · 9 families</span></div>
 <div class="fam-tiles">
   <a class="fam-tile" href="#grammar" data-fam="grammar"><strong>The Grammar</strong><span class="blurb">How the tropes combine: syntax, look, sound, combination rules.</span><span class="cnt">G1–G4 · 4 entries</span></a>
+  <a class="fam-tile" href="#design" data-fam="design"><strong>Visual &amp; Design — Aesthetic Guide for Designers</strong><span class="blurb">The look itself as a working system: used future, palette, type and signage, interiors, costume, kitbash. Written to be used at the drawing board.</span><span class="cnt">D1–D6 · 6 entries</span></a>
   <a class="fam-tile" href="#conspiracy" data-fam="conspiracy"><strong>Conspiracy</strong><span class="blurb">Faked missions, cover-ups, harvesting, replacement, surveillance.</span><span class="cnt">§§1a–1g · 7 entries</span></a>
   <a class="fam-tile" href="#psi" data-fam="psi"><strong>Psychic / Psi</strong><span class="blurb">Telepathy, psychokinetic children, precognition, state psi programmes.</span><span class="cnt">§§2a–2e · 5 entries</span></a>
   <a class="fam-tile" href="#machines" data-fam="device"><strong>Machines &amp; Bodies</strong><span class="blurb">Rogue mainframes, androids, generation ships, memory, the goo tube.</span><span class="cnt">§§3–7, 17, 18, 20 · 8 entries</span></a>
@@ -319,7 +332,7 @@ body.view-entry .card .read-link{display:none}
   <a class="fam-tile" href="#spaceflight" data-fam="space"><strong>Space Travel &amp; Colonization</strong><span class="blurb">O'Neill colonies, working passage, charters, slow boats, failure modes.</span><span class="cnt">§§24a–24e · 5 entries</span></a>
   <a class="fam-tile" href="#aliens" data-fam="alien"><strong>Aliens &amp; Dolphins</strong><span class="blurb">Aliens before, during and after the window, and Earth's own aliens.</span><span class="cnt">§§25a–25e · 5 entries</span></a>
 </div>
-<div class="section-head" id="az-index"><div><h2>A–Z</h2><p>Every entry, alphabetically by title, with its section number. The search and family filters above narrow this list too.</p></div><span class="badge teal">A–Z · 52</span></div>
+<div class="section-head" id="az-index"><div><h2>A–Z</h2><p>Every entry, alphabetically by title, with its section number. The search and family filters above narrow this list too.</p></div><span class="badge teal">A–Z · 58</span></div>
 <ol class="az-list" id="az-list"></ol>
 </section>
 
@@ -363,6 +376,92 @@ body.view-entry .card .read-link{display:none}
 <li><span class="work">SF as a remix sandbox</span><span class="meta">Field rule</span><span class="note">The genre's open secret, running through the whole window: writers borrowed each other's devices constantly, generation ships, psi systems, generation-spanning arks, while major authors periodically sued or accused each other over the borrowing. The trope pool was communal in practice and litigated in public. This page treats that as the grammar working as intended: a shared kit, endlessly recombined, with the arguments part of the record.</span></li>
 <li><span class="work">How to cite a trope</span><span class="meta">Method</span><span class="note">Give the trope number (§1b, §2d, §23c), the earliest in-window instance you can verify, and the phase. Flag templates and sequels outside 1967–84 with ‡, and contested dates with †, exactly as this page does.</span></li>
 </ul>
+</article>
+</div>
+
+<!-- VISUAL & DESIGN: AESTHETIC GUIDE FOR DESIGNERS -->
+<div class="section-head" id="design"><div><h2>Visual &amp; Design Tropes: An Aesthetic Guide for Designers</h2><p>This subsection is the look itself, broken down as a working system. The Grammar (§§G1–G4) explains how stories combine. This guide explains how the period <i>looks</i> combine, and how to use them now without falling into pastiche. Each entry names the trope, shows where it comes from in the window, and ends with a direct note for designers: what to take, what to vary, and what gives the game away as costume rather than design. Read it as a bench manual, not a mood board.</p><p style="margin-top:.5rem">The through-line: 1967–84 sci-fi design is not “retro.” It is industrial design, graphic design and architecture photographed as if it had to work on Monday morning. When a modern project looks wrong, it is usually because it copied the silhouette and skipped the system underneath: the labelling, the wear, the maintenance logic, the restricted palette, the uniform code.</p></div><span class="badge teal">For designers · D1–D6</span></div>
+<div class="grid">
+
+<article class="card wide" data-family="design" data-search="used future lived in hardware wear grime alien star wars nostromo production design designer guide aesthetic">
+<div class="tagrow"><span class="tag teal">D1 · The Used Future</span><span class="tag">Production design · The master trope</span></div>
+<h3>The used future: a world that has already been worked in</h3>
+<p class="def">Nothing is showroom-new. Ships, stations and cities show repair, patching, hand annotation and uneven replacement. Wear is not decoration added at the end. It is evidence that people live and work here, under a budget, with the parts they could get.</p>
+<ul class="apps">
+<li><span class="work"><i>Star Wars</i> (1977) · <i>Alien</i> (1979) · <i>Outland</i> (1981)</span><span class="meta">Film</span><span class="note">The break from the pristine white future of earlier SF. The <i>Millennium Falcon</i> is a freighter with missing panels and a smuggler's modifications. The <i>Nostromo</i> is a commercial towing vehicle: shared bunks, a canteen, oil and condensation, crew arguing about shares before they argue about the creature. <i>Outland</i>'s Io is a mining concession, not a wonder.</span></li>
+<li><span class="work"><i>Dark Star</i> (1974) · <i>Silent Running</i> (1971/72) · <i>Mad Max 2</i> (1981)</span><span class="meta">Film</span><span class="note">The low-budget and ecological versions of the same rule. Boredom, clutter and improvised fixes in <i>Dark Star</i>; a freighter re-purposed as an ark in <i>Silent Running</i>; vehicles in <i>Mad Max 2</i> assembled from what survived, where every modification tells you what its owner could scavenge and what they feared.</span></li>
+<li><span class="work">Before it: <i>2001: A Space Odyssey</i> (1968)</span><span class="meta">Counterpoint</span><span class="note">Kubrick's future is immaculate, corporate and procedural: white surfaces, red accents, airline logic. The used future is a deliberate reaction against that cleanliness, not an accident of budget. Knowing both poles lets a designer choose: institutional control reads clean, lived labour reads worn.</span></li>
+</ul>
+<div class="design-note"><strong>For designers</strong>Design the object's life before its launch photo. Specify: what has been repaired, what was replaced with a non-matching part, where hands touch it most, where labels have been added by the crew rather than the factory. Limit wear to contact points, edges, hatches and controls. Random grime everywhere reads as a filter. Wear with a reason reads as history. If everything is equally distressed, nothing is.</div>
+</article>
+
+<article class="card wide" data-family="design" data-search="colour palette materials harvest orange avocado beige brown wood panel plastic chrome production design aesthetic guide">
+<div class="tagrow"><span class="tag teal">D2 · Palette &amp; Materials</span><span class="tag">Colour · Materials · Surface</span></div>
+<h3>Palette and materials: harvest, institutional and industrial</h3>
+<p class="def">The period palette is domestic and industrial at once: the colours of 1970s offices, kitchens, factories and transit systems, carried into space. Shiny futurism is rationed. Most surfaces are matte, textured or warm, and colour does a job: it codes function, zone or rank.</p>
+<div class="swatches" aria-label="Period palette">
+<div class="swatch" style="background:#e8e0d0"><span>Institutional cream</span>walls, hulls</div>
+<div class="swatch" style="background:#c96a1e;color:#fff"><span>Harvest orange</span>seats, warnings</div>
+<div class="swatch" style="background:#6b7c3f;color:#fff"><span>Avocado / olive</span>domestic, uniforms</div>
+<div class="swatch" style="background:#5a3d2b;color:#fff"><span>Walnut brown</span>panelling, furniture</div>
+<div class="swatch" style="background:#8a8d8f"><span>Brushed metal</span>hardware, galley</div>
+<div class="swatch" style="background:#1e3a2f;color:#fff"><span>CRT green</span>screens, scopes</div>
+</div>
+<ul class="apps">
+<li><span class="work">Domestic futurism</span><span class="meta">Interiors</span><span class="note">Wood panelling beside brushed metal, moulded plastic in orange, cream and brown, patterned textiles, smoked glass. The future is furnished from the same catalogues as the present, only rearranged. See the station lounge in <i>2001</i>, the domestic domes of <i>Silent Running</i>, the mall-city of <i>Logan's Run</i> (1976).</span></li>
+<li><span class="work">Industrial futurism</span><span class="meta">Workplaces</span><span class="note">Painted steel, hazard striping, exposed conduit, stencilled numbers, canvas, rubber and patched insulation. Colour narrows to greys, off-whites and safety accents. <i>Alien</i>, <i>Outland</i> and <i>Blade Runner</i> (1982) push this pole furthest: the city and the ship as plant room.</span></li>
+<li><span class="work">The white exception</span><span class="meta">Control / Medicine / Ritual</span><span class="note">White is not the default future. It is a special condition: the operating theatre, the ritual chamber, the corporate boardroom, the sterile lab in <i>THX 1138</i> (1971) and <i>Coma</i> (1978). Used everywhere, it loses its meaning. Used sparingly, it signals that someone with power is keeping this room clean on purpose.</span></li>
+</ul>
+<div class="design-note"><strong>For designers</strong>Build a palette of 5–7 colours maximum and assign each a job before you assign it a mood. One base (cream, grey or off-white), one warm domestic material (wood, tan, brown), one industrial accent (orange, yellow or red, for function only), one screen colour (green or amber), one uniform colour. Do not use orange as “the 70s colour” across everything. In the period it marks the seat, the switch, the warning, the thing you are meant to touch.</div>
+</article>
+
+<article class="card" data-family="design" data-search="typography signage semiotic standard ron cobb eurostile microgramma graphic design wayfinding pictogram typeset in the future">
+<div class="tagrow"><span class="tag teal">D3 · Type &amp; Signage</span><span class="tag">Graphic design · Wayfinding</span></div>
+<h3>Typography, signage and graphic systems: everything is labelled</h3>
+<div class="specimen"><div class="big">AIRLOCK 03 — AUTHORISED CREW ONLY</div><div>Set the system, not just the headline: extended grotesques and technical sans faces, all-caps setting, tight leading, numbered zones.</div></div>
+<p class="def">The period's most transferable lesson for graphic designers. The future is readable at a glance by a tired person in bad light. Ships, stations and cities run on complete graphic systems: pictograms, stencils, colour-coded zones and repeated numbering.</p>
+<ul class="apps">
+<li><span class="work">Ron Cobb, Semiotic Standard for <i>Alien</i> (1978)</span><span class="meta">Graphic system</span><span class="note">A complete pictogram set for the <i>Nostromo</i>: hatch, hazard, radiation, refrigeration, direction, function. Designed before the set was dressed, so signage and set agree. The standard to study first, and the one Dave Addey's <i>Typeset in the Future</i> treats as a key case.</span></li>
+<li><span class="work">Eurostile / Microgramma and the technical sans</span><span class="meta">Type</span><span class="note">Extended, squared-off sans faces signal “technical” throughout the window, on covers, control panels, vehicle livery and film titles. They work because they were already the faces of real equipment, computing and aerospace graphics, not because they look “sci-fi” in isolation.</span></li>
+<li><span class="work">Stencils, decals and hand correction</span><span class="meta">Surface graphics</span><span class="note">Factory stencil plus crew handwriting. A printed label that has been corrected in marker, a number repainted over an old number, a warning added after an accident. Two layers of graphics, maker's and user's, is what makes a system feel lived in (see D1).</span></li>
+</ul>
+<div class="design-note"><strong>For designers</strong>Design the signage system before the logo. Decide: typeface, cap height, pictogram grid, colour code, numbering logic, and how a sign is made (stencil, decal, engraved plate, screen print). Then apply it ruthlessly, including to boring things: storage, waste, water, exits. A single hero wordmark on an otherwise unlabelled world is the fastest way to break the period.</div>
+</article>
+
+<article class="card" data-family="design" data-search="interiors architecture control room corridor dome brutalist modernist set design spaceship interior aesthetic guide">
+<div class="tagrow"><span class="tag teal">D4 · Interiors &amp; Architecture</span><span class="tag">Sets · Architecture · Space planning</span></div>
+<h3>Interiors and architecture: the control room, the corridor, the dome</h3>
+<p class="def">Three spaces recur so often they become a floor plan a designer can learn: a control room organised around watching, a corridor organised around maintenance, and an enclosed habitat, dome, arcology or station ring, organised around keeping an outside out.</p>
+<ul class="apps">
+<li><span class="work">The control room</span><span class="meta">Space type</span><span class="note">Tiered consoles, wall-sized situation displays, a raised overseer's position. From NASA Mission Control (the real room, see the photograph at the head of this page) through <i>2001</i>, <i>Star Trek</i> and <i>Alien</i>'s Mother chamber. Sightlines are the design: who can see the big board, who can only see their own screen, is who has power.</span></li>
+<li><span class="work">The corridor and the service space</span><span class="meta">Space type</span><span class="note">Low ceilings, exposed services, hatches with wheels, ladders, crawl spaces. The period spends as much design effort on the spaces between rooms as on the rooms themselves. <i>Alien</i> and <i>Outland</i> are corridor films. If your future has no back-of-house, it has no labour in it.</span></li>
+<li><span class="work">Real buildings as the future</span><span class="meta">Location logic</span><span class="note">Modernist and Brutalist civic architecture, airports, power stations, water-treatment plants and new-town centres stand in for the future throughout the window, in <i>A Clockwork Orange</i> (1971), <i>THX 1138</i>, <i>Logan's Run</i> and British TV especially. The lesson is material honesty: concrete, aggregate, repetition and scale photograph as “future” when the graphics and dressing are controlled.</span></li>
+</ul>
+<div class="design-note"><strong>For designers</strong>Plan the section, not just the render. Show ceiling height changes, service runs, and where people queue, eat, sleep and store things. Give every grand space a mundane neighbour: a locker row, a galley hatch, a noticeboard. Avoid the single endless white corridor with a glowing strip. The period corridor has doors that differ, because different crews fitted them at different times.</div>
+</article>
+
+<article class="card" data-family="design" data-search="costume fashion uniform jumpsuit rank insignia wardrobe sci-fi fashion what the future wore aesthetic guide designer">
+<div class="tagrow"><span class="tag teal">D5 · Costume &amp; Uniform Systems</span><span class="tag">Costume · Uniform · Soft goods</span></div>
+<h3>Costume and uniforms: clothing as an org chart</h3>
+<p class="def">What people wear tells you who employs them, what job they do, and how much individuality the system allows them. The period's costumes are systems first and outfits second: base garment, rank or function marking, and one permitted personal variation.</p>
+<ul class="apps">
+<li><span class="work">The working jumpsuit and flight suit</span><span class="meta">Workwear</span><span class="note">One-piece or matching two-piece workwear in muted colours, with patches, name tapes and company marks. The <i>Nostromo</i> crew's jackets and shirts in <i>Alien</i>, the marshals and miners of <i>Outland</i>, the flight suits of <i>Star Wars</i>. Personalisation lives in layering, wear and a single non-issue item.</span></li>
+<li><span class="work">Colour-coded uniform systems</span><span class="meta">Rank &amp; function</span><span class="note"><i>Star Trek</i>'s division colours, <i>Logan's Run</i>'s life-clock and age-coded clothing, <i>Rollerball</i>'s (1975) corporate team livery. Colour is information, repeated at a distance. When the system breaks, a character in the wrong colour in the wrong zone, the audience reads danger without dialogue.</span></li>
+<li><span class="work">Civilian contrast: glamour, street and ritual</span><span class="meta">Contrast</span><span class="note">Against the uniforms, the period sets heightened civilian dress: <i>Barbarella</i> (1968), <i>A Clockwork Orange</i>'s stylised street costume, <i>Logan's Run</i>'s pleasure-city dressing, <i>Blade Runner</i>'s layered, rain-soaked street clothes drawing on 1940s silhouettes as much as futurism. Contrast only works if the uniform system underneath is strict.</span></li>
+</ul>
+<div class="design-note"><strong>For designers</strong>Design the dress code as a table before designing a hero costume: rows for rank or role, columns for base garment, colour, insignia, footwear, permitted variation. Then design the person who breaks it, and make the break specific: wrong patch, private jacket over issue shirt, insignia removed. One rule broken well tells more story than a wardrobe of one-off outfits.</div>
+</article>
+
+<article class="card" data-family="design" data-search="kitbash model shop props vehicles greebles syd mead ron cobb moebius ralph mcquarrie concept art industrial design aesthetic">
+<div class="tagrow"><span class="tag teal">D6 · Kitbash, Props &amp; Vehicles</span><span class="tag">Models · Props · Concept design</span></div>
+<h3>Kitbash, props and vehicles: detail that implies a larger machine</h3>
+<p class="def">Ships, vehicles and hand props in the window are built, often literally, from kits of existing parts. The aesthetic that results, dense surface detail, repeated mechanical motifs, a silhouette readable at a distance and a surface busy up close, becomes the period's industrial-design language, and is carried into concept art by the designers who defined it.</p>
+<ul class="apps">
+<li><span class="work">The bench: Syd Mead, Ron Cobb, Ralph McQuarrie, Moebius</span><span class="meta">Designers</span><span class="note">Mead's vehicle and environment logic (<i>Blade Runner</i>, <i>Alien</i>), Cobb's functional hardware and graphic systems (<i>Alien</i>, <i>Star Wars</i> cantina and vehicles), McQuarrie's production paintings that sold <i>Star Wars</i>' world before it was built, Moebius's line and costume influence across European and American production. Four different jobs, illustrator, engineer-cartoonist, production painter, comics artist, and the window uses all four.</span></li>
+<li><span class="work">Greeble and repetition with variation</span><span class="meta">Surface logic</span><span class="note">Small mechanical detail, model-kit parts, piping, panel breaks, vents, applied across a large hull so scale reads instantly. The rule underneath the density: repeat a motif at two or three scales, keep the silhouette clean, and let detail cluster around function, engines, hatches, sensors, rather than spreading evenly.</span></li>
+<li><span class="work">The hand prop as a product</span><span class="meta">Props</span><span class="note">A communicator, a blaster, a detector, a medical scanner: designed as a manufactured object with grips, switches, wear points and a case it lives in. The best period props look like they were ordered from a catalogue that also sells the ship. Avoid the single sculptural “hero object” with no controls, no fasteners and no way to be repaired.</span></li>
+</ul>
+<div class="design-note"><strong>For designers</strong>Start vehicles and props from silhouette and use-case, not surface. One sentence for what it does, one for who maintains it, one for what it was converted from. Then add detail in clusters at the working ends. If a detail could not be manufactured, bolted, wiped clean or replaced, cut it or redesign it until it could. That test, applied consistently, is most of what people mean by “it looks like 70s sci-fi.”</div>
 </article>
 </div>
 
@@ -1121,90 +1220,94 @@ body.view-entry .card .read-link{display:none}
 <li>Pulitzer Prizes, “Ray Bradbury” (Bal-Hi expurgation 1967–1979): <a href="https://www.pulitzer.org/winners/ray-bradbury">pulitzer.org/winners/ray-bradbury</a> · US Holocaust Memorial Museum, “Nazi Book Burnings”: <a href="https://encyclopedia.ushmm.org/content/en/article/book-burning">encyclopedia.ushmm.org/content/en/article/book-burning</a> · Encyclopedia.com, “Beach, Sylvia”: <a href="https://www.encyclopedia.com/arts/news-wires-white-papers-and-books/beach-sylvia">encyclopedia.com/arts</a> · Oglethorpe University, “Crypt of Civilization”: <a href="https://oglethorpe.edu/about/history/crypt/">oglethorpe.edu/about/history/crypt</a></li>
 <li>ALA SRRT Newsletter 172 (Sep 2010), review of <i>She Was a Booklegger</i>: <a href="https://www.ala.org/rt/srrt-newsletter-issue-172-september-2010">ala.org/rt/srrt-newsletter-issue-172-september-2010</a> · Strange Horizons, review of the Strugatskys' <i>The Doomed City</i> (samizdat afterword): <a href="https://strangehorizons.com/non-fiction/reviews/the-doomed-city-by-arkady-and-boris-strugatsky/">strangehorizons.com</a> · Reactor, Star Trek rewatches, “The Lights of Zetar”: <a href="https://reactormag.com/star-trek-the-original-series-rewatch-the-lights-of-zetar//">reactormag.com</a> · “All Our Yesterdays”: <a href="https://reactormag.com/star-trek-the-original-series-rewatch-all-our-yesterdays/">reactormag.com</a> · Gene Wolfe reread, <i>The Shadow of the Torturer</i> Part 1: <a href="https://reactormag.com/gene-wolfes-the-shadow-of-the-torturer-part-1//">reactormag.com</a> · AV Club, <i>Doctor Who</i>: “The Ark in Space”: <a href="https://www.avclub.com/doctor-who-classic-the-ark-in-space-1798177242">avclub.com</a></li>
 <li><strong>Grammar, Spaceflight &amp; Aliens expansion (Dec 2026):</strong> O'Neill, <i>The High Frontier</i> (1976) and NASA Ames / Stanford, <i>Space Settlements: A Design Study</i> (1977, from the 1975 summer study), for §24a; Merle, <i>Un animal doué de raison</i> (1967) and Nichols, <i>The Day of the Dolphin</i> (1973), with John C. Lilly's dolphin research as the documented root, for §25a. Trailers embedded from YouTube (studios' rights reserved): <i>The Prisoner</i> titles, <i>Logan's Run</i>, <i>Capricorn One</i>, <i>Alien</i>, <i>Scanners</i>, <i>Blade Runner</i>, <i>Silent Running</i>, <i>The Day of the Dolphin</i>.</li>
+<li><strong>Visual &amp; Design expansion (§§D1–D6):</strong> Ron Cobb's Semiotic Standard for <i>Alien</i> (1978) for §D3; Dave Addey, <i>Typeset in the Future</i> (2018) on period typography and the Semiotic Standard; production design of <i>Star Wars</i> (1977), <i>Alien</i> (1979), <i>Outland</i> (1981) and <i>Blade Runner</i> (1982), and the concept and production work of Syd Mead, Ron Cobb, Ralph McQuarrie and Moebius, for §§D1, D4–D6.</li>
 <li><strong>Imagery:</strong> Public-domain photographs are credited, with their rights wording, in their captions, and were sourced first from the public-domain catalogues Common Clip searches: Wikimedia Commons, the NASA Image and Video Library, and Openverse (EPA Documerica / NARA records). Period posters and film stills are credited to their studios in their captions and are reproduced for reference and criticism. Entries for which no real period or public-domain image could be sourced are left unillustrated rather than illustrated with a generated image.</li>
 </ul></section>
 
 <!-- COMPLETE SITE INDEX -->
 <section class="site-index" id="site-index" aria-label="Complete index of The Other Future">
 <h2>Complete Index</h2>
-<p class="idx-lede">Every public piece on The Other Future, in reading order: the home page plus 43 dossiers, 44 stops in all. This page is stop 6. Follow the arrows at the top or foot of any page, or the arrow keys, to read the site from beginning to end.</p>
+<p class="idx-lede">Every public piece on The Other Future, in reading order: the home page plus 47 dossiers, 48 stops in all. This page is stop 7. Follow the arrows at the top or foot of any page, or the arrow keys, to read the site from beginning to end.</p>
 <div class="idx-groups">
 
 <div class="idx-group"><h3>The era and its frame</h3><ol>
-<li><a href="/"><span class="n">1</span><span class="t">The Other Future, home</span></a></li>
-<li><a href="/long-seventies-futurism-what-makes-it-specific/"><span class="n">2</span><span class="t">Long Seventies Futurism: What Makes It Specific</span></a></li>
-<li><a href="/the-long-seventies-underpinnings/"><span class="n">3</span><span class="t">The Long Seventies: Underpinnings</span></a></li>
+<li><a href="/"><span class="n">1</span><span class="t">Home</span></a></li>
+<li><a href="/long-seventies-futurism-what-makes-it-specific/"><span class="n">2</span><span class="t">What Makes It Specific</span></a></li>
+<li><a href="/the-long-seventies-underpinnings/"><span class="n">3</span><span class="t">The Long Seventies Underpinnings</span></a></li>
 <li><a href="/the-60s-and-psychedelia/"><span class="n">4</span><span class="t">The 60s and Psychedelia</span></a></li>
-<li><a href="/a-history-of-the-future-according-to-1970s-sci-fi/"><span class="n">5</span><span class="t">A History of the Future According to 1970s Sci-Fi</span></a></li>
-<li class="here"><a href="#top" aria-current="page"><span class="n">6</span><span class="t">Repeating Tropes of 1967–84 Sci-Fi</span><span class="here-tag">You are here</span></a></li>
-<li><a href="/sci-fi-genre-collapse-1985-to-2005/"><span class="n">7</span><span class="t">Sci-Fi Genre Collapse, 1985 to 2005</span></a></li>
-<li><a href="/science-fiction-as-a-remix-genre/"><span class="n">8</span><span class="t">Science Fiction as a Remix Genre</span></a></li>
+<li><a href="/the-curdling-of-optimism/"><span class="n">5</span><span class="t">The Curdling of Optimism</span></a></li>
+<li><a href="/a-history-of-the-future-according-to-1970s-sci-fi/"><span class="n">6</span><span class="t">A History of the Future According to 1970s Sci-Fi</span></a></li>
+<li class="here"><a href="#top" aria-current="page"><span class="n">7</span><span class="t">Repeating Tropes of 1967–84 Sci-Fi</span><span class="here-tag">You are here</span></a></li>
+<li><a href="/a-grammar-of-70s-futurism/"><span class="n">8</span><span class="t">A Grammar of 70s Futurism</span></a></li>
+<li><a href="/sci-fi-genre-collapse-1985-to-2005/"><span class="n">9</span><span class="t">Sci-Fi Genre Collapse, 1985 to 2005</span></a></li>
+<li><a href="/science-fiction-as-a-remix-genre/"><span class="n">10</span><span class="t">Science Fiction as a Remix Genre</span></a></li>
 </ol></div>
 
 <div class="idx-group"><h3>Politics and the field</h3><ol>
-<li><a href="/politics-in-science-fiction-counterculture-left-and-right-libertarians-and-anarchists/"><span class="n">9</span><span class="t">Politics in Science Fiction: Counterculture, Left and Right, Libertarians and Anarchists</span></a></li>
-<li><a href="/politics-in-sf-fandom-1968-to-the-90s/"><span class="n">10</span><span class="t">Politics in SF Fandom, 1968 to the 90s</span></a></li>
-<li><a href="/new-hollywood-and-the-end-of-the-campbell-room/"><span class="n">11</span><span class="t">New Hollywood and the End of the Campbell Room</span></a></li>
-<li><a href="/the-hidden-bench-who-was-really-writing-science-fiction/"><span class="n">12</span><span class="t">The Hidden Bench: Who Was Really Writing Science Fiction</span></a></li>
-<li><a href="/history-of-sci-fi-conventions/"><span class="n">13</span><span class="t">History of Sci-Fi Conventions</span></a></li>
-<li><a href="/role-playing-before-d-d/"><span class="n">14</span><span class="t">Role Playing Before D&amp;D</span></a></li>
+<li><a href="/politics-in-science-fiction-counterculture-left-and-right-libertarians-and-anarchists/"><span class="n">11</span><span class="t">Politics in Science Fiction</span></a></li>
+<li><a href="/politics-in-sf-fandom-1968-to-the-90s/"><span class="n">12</span><span class="t">Politics in SF Fandom, 1968 to the 90s</span></a></li>
+<li><a href="/new-hollywood-and-the-end-of-the-campbell-room/"><span class="n">13</span><span class="t">New Hollywood and the End of the Campbell Room</span></a></li>
+<li><a href="/the-hidden-bench-who-was-really-writing-science-fiction/"><span class="n">14</span><span class="t">The Hidden Bench</span></a></li>
+<li><a href="/history-of-sci-fi-conventions/"><span class="n">15</span><span class="t">History of Sci-Fi Conventions</span></a></li>
+<li><a href="/role-playing-before-d-d/"><span class="n">16</span><span class="t">Role-Playing Before D&amp;D</span></a></li>
 </ol></div>
 
 <div class="idx-group"><h3>People and cultures</h3><ol>
-<li><a href="/afrofuturism-and-black-sf-in-the-long-seventies/"><span class="n">15</span><span class="t">Afrofuturism and Black SF in the Long Seventies</span></a></li>
-<li><a href="/mormons-and-science-fiction/"><span class="n">16</span><span class="t">Mormons and Science Fiction</span></a></li>
-<li><a href="/christians-in-science-fiction/"><span class="n">17</span><span class="t">Christians in Science Fiction</span></a></li>
-<li><a href="/neo-paganism-and-science-fiction-in-the-long-seventies/"><span class="n">18</span><span class="t">Neo Paganism and Science Fiction in the Long Seventies</span></a></li>
-<li><a href="/pagan-and-psychedelic-influences-in-sf-art/"><span class="n">19</span><span class="t">Pagan and Psychedelic Influences in SF Art</span></a></li>
-<li><a href="/cults-fandom-and-the-underground/"><span class="n">20</span><span class="t">Cults, Fandom and the Underground</span></a></li>
-<li><a href="/the-hidden-dna-scientology-and-science-fiction-publishing/"><span class="n">21</span><span class="t">The Hidden DNA: Scientology and Science Fiction Publishing</span></a></li>
-<li><a href="/meters-for-invisible-things-e-meters-psionics-and-fringe-devices/"><span class="n">22</span><span class="t">Meters for Invisible Things: E-Meters, Psionics and Fringe Devices</span></a></li>
-<li><a href="/the-psychic-space-program/"><span class="n">23</span><span class="t">The Psychic Space Program</span></a></li>
-<li><a href="/the-real-futurists-and-the-future-of-the-end-of-the-world/"><span class="n">24</span><span class="t">The Real Futurists, and the Future of the End of the World</span></a></li>
+<li><a href="/afrofuturism-and-black-sf-in-the-long-seventies/"><span class="n">17</span><span class="t">Afrofuturism and Black SF in the Long Seventies</span></a></li>
+<li><a href="/mormons-and-science-fiction/"><span class="n">18</span><span class="t">Mormons and Science Fiction</span></a></li>
+<li><a href="/christians-in-science-fiction/"><span class="n">19</span><span class="t">Christians in Science Fiction</span></a></li>
+<li><a href="/neo-paganism-and-science-fiction-in-the-long-seventies/"><span class="n">20</span><span class="t">Neo-Paganism and Science Fiction</span></a></li>
+<li><a href="/pagan-and-psychedelic-influences-in-sf-art/"><span class="n">21</span><span class="t">Pagan and Psychedelic Influences in SF Art</span></a></li>
+<li><a href="/cults-fandom-and-the-underground/"><span class="n">22</span><span class="t">Cults, Fandom and the Underground</span></a></li>
+<li><a href="/the-hidden-dna-scientology-and-science-fiction-publishing/"><span class="n">23</span><span class="t">The Hidden DNA: Scientology and Science Fiction Publishing</span></a></li>
+<li><a href="/meters-for-invisible-things-e-meters-psionics-and-fringe-devices/"><span class="n">24</span><span class="t">Meters for Invisible Things</span></a></li>
+<li><a href="/the-psychic-space-program/"><span class="n">25</span><span class="t">The Psychic Space Program</span></a></li>
+<li><a href="/the-real-futurists-and-the-future-of-the-end-of-the-world/"><span class="n">26</span><span class="t">The Real Futurists</span></a></li>
 </ol></div>
 
 <div class="idx-group"><h3>Directories and print culture</h3><ol>
-<li><a href="/science-fiction-by-country-1967-1985/"><span class="n">25</span><span class="t">Science Fiction by Country, 1967–1985</span></a></li>
-<li><a href="/directory-of-sci-fi-posters-1967-1984/"><span class="n">26</span><span class="t">Directory of Sci-Fi Posters, 1967–1984</span></a></li>
-<li><a href="/directory-of-sci-fi-novel-covers-1967-1984/"><span class="n">27</span><span class="t">Directory of Sci-Fi Novel Covers, 1967–1984</span></a></li>
-<li><a href="/directory-of-sci-fi-magazines-and-zines-1967-1984/"><span class="n">28</span><span class="t">Directory of Sci-Fi Magazines and Zines, 1967–1984</span></a></li>
-<li><a href="/novelizations-and-70s-pulp/"><span class="n">29</span><span class="t">Novelizations and 70s Pulp</span></a></li>
+<li><a href="/science-fiction-by-country-1967-1985/"><span class="n">27</span><span class="t">Science Fiction by Country, 1967–1985</span></a></li>
+<li><a href="/directory-of-sci-fi-books-1967-1984/"><span class="n">28</span><span class="t">Directory of Sci-Fi Books, 1967–1984</span></a></li>
+<li><a href="/directory-of-sci-fi-films-and-tv-1967-1984/"><span class="n">29</span><span class="t">Directory of Sci-Fi Films and TV, 1967–1984</span></a></li>
+<li><a href="/directory-of-sci-fi-posters-1967-1984/"><span class="n">30</span><span class="t">Directory of Sci-Fi Posters, 1967–1984</span></a></li>
+<li><a href="/directory-of-sci-fi-novel-covers-1967-1984/"><span class="n">31</span><span class="t">Directory of Sci-Fi Novel Covers, 1967–1984</span></a></li>
+<li><a href="/directory-of-sci-fi-magazines-and-zines-1967-1984/"><span class="n">32</span><span class="t">Directory of Sci-Fi Magazines and Zines, 1967–1984</span></a></li>
+<li><a href="/novelizations-and-70s-pulp/"><span class="n">33</span><span class="t">Novelizations and 70s Pulp</span></a></li>
 </ol></div>
 
 <div class="idx-group"><h3>Sound</h3><ol>
-<li><a href="/sci-fi-music-of-the-era/"><span class="n">30</span><span class="t">Sci-Fi Music of the Era</span></a></li>
-<li><a href="/glam-rock-and-disco-the-future-you-could-dance-to/"><span class="n">31</span><span class="t">Glam Rock and Disco: The Future You Could Dance To</span></a></li>
-<li><a href="/hard-rock-and-heavy-metal-the-blue-collar-future/"><span class="n">32</span><span class="t">Hard Rock and Heavy Metal: The Blue Collar Future</span></a></li>
+<li><a href="/sci-fi-music-of-the-era/"><span class="n">34</span><span class="t">Sci-Fi Music of the Era</span></a></li>
+<li><a href="/glam-rock-and-disco-the-future-you-could-dance-to/"><span class="n">35</span><span class="t">Glam Rock and Disco</span></a></li>
+<li><a href="/hard-rock-and-heavy-metal-the-blue-collar-future/"><span class="n">36</span><span class="t">Hard Rock and Heavy Metal</span></a></li>
 </ol></div>
 
 <div class="idx-group"><h3>Design and the built future</h3><ol>
-<li><a href="/the-designers-baseline-and-bench/"><span class="n">33</span><span class="t">The Designers: Baseline and Bench</span></a></li>
-<li><a href="/the-architecture-of-sci-fi-real-buildings-as-the-future/"><span class="n">34</span><span class="t">The Architecture of Sci-Fi: Real Buildings as the Future</span></a></li>
-<li><a href="/sci-fi-fashion-what-the-future-wore/"><span class="n">35</span><span class="t">Sci-Fi Fashion: What the Future Wore</span></a></li>
-<li><a href="/the-kitbash-aesthetic-ships-and-stations/"><span class="n">36</span><span class="t">The Kitbash Aesthetic: Ships and Stations</span></a></li>
-<li><a href="/the-spaceship-interior-the-control-room/"><span class="n">37</span><span class="t">The Spaceship Interior: The Control Room</span></a></li>
-<li><a href="/the-goo-tube-and-cryo-a-history/"><span class="n">38</span><span class="t">The Goo Tube and Cryo: A History</span></a></li>
+<li><a href="/the-designers-baseline-and-bench/"><span class="n">37</span><span class="t">The Designers: Baseline and Bench</span></a></li>
+<li><a href="/the-architecture-of-sci-fi-real-buildings-as-the-future/"><span class="n">38</span><span class="t">The Architecture of Sci-Fi</span></a></li>
+<li><a href="/sci-fi-fashion-what-the-future-wore/"><span class="n">39</span><span class="t">Sci-Fi Fashion</span></a></li>
+<li><a href="/the-kitbash-aesthetic-ships-and-stations/"><span class="n">40</span><span class="t">The Kitbash Aesthetic</span></a></li>
+<li><a href="/the-spaceship-interior-the-control-room/"><span class="n">41</span><span class="t">The Spaceship Interior: The Control Room</span></a></li>
+<li><a href="/the-goo-tube-and-cryo-a-history/"><span class="n">42</span><span class="t">The Goo Tube and Cryo</span></a></li>
 </ol></div>
 
 <div class="idx-group"><h3>Machines and access to tools</h3><ol>
-<li><a href="/from-big-iron-to-the-pc/"><span class="n">39</span><span class="t">From Big Iron to the PC</span></a></li>
-<li><a href="/bbs-culture-and-early-computing/"><span class="n">40</span><span class="t">BBS Culture and Early Computing</span></a></li>
-<li><a href="/a-whole-earth-catalog-for-retro-and-analog-computing/"><span class="n">41</span><span class="t">A Whole Earth Catalog for Retro and Analog Computing</span></a></li>
+<li><a href="/from-big-iron-to-the-pc/"><span class="n">43</span><span class="t">From Big Iron to the PC</span></a></li>
+<li><a href="/bbs-culture-and-early-computing/"><span class="n">44</span><span class="t">BBS Culture and Early Computing</span></a></li>
+<li><a href="/a-whole-earth-catalog-for-retro-and-analog-computing/"><span class="n">45</span><span class="t">A Whole Earth Catalog for Retro and Analog Computing</span></a></li>
 </ol></div>
 
 <div class="idx-group"><h3>The field now, and acknowledgments</h3><ol>
-<li><a href="/the-gentrification-of-modern-science-fiction/"><span class="n">42</span><span class="t">The Gentrification of Modern Science Fiction</span></a></li>
-<li><a href="/ai-as-a-new-medium-for-science-fiction/"><span class="n">43</span><span class="t">AI as a New Medium for Science Fiction</span></a></li>
-<li><a href="/fellow-archivists-acknowledgments/"><span class="n">44</span><span class="t">Fellow Archivists: Acknowledgments</span></a></li>
+<li><a href="/the-gentrification-of-modern-science-fiction/"><span class="n">46</span><span class="t">The Gentrification of Modern Science Fiction</span></a></li>
+<li><a href="/ai-as-a-new-medium-for-science-fiction/"><span class="n">47</span><span class="t">AI as a New Medium for Science Fiction</span></a></li>
+<li><a href="/fellow-archivists-acknowledgments/"><span class="n">48</span><span class="t">Fellow Archivists: Acknowledgments</span></a></li>
 </ol></div>
-
 </div>
 </section>
 
 <nav class="browsebar" aria-label="Browse the whole site in reading order, foot of page">
-  <a class="browse prev" href="/a-history-of-the-future-according-to-1970s-sci-fi/" rel="prev"><span class="dir">← Previous · Stop 5</span><span class="bt">A History of the Future According to 1970s Sci-Fi</span></a>
-  <div class="browse mid"><span class="stop">Stop 6 of 44</span><span class="grp">The era and its frame</span><a href="#site-index">Complete index ↑</a><span class="keys">← → arrow keys browse too</span></div>
-  <a class="browse next" href="/sci-fi-genre-collapse-1985-to-2005/" rel="next"><span class="dir">Next · Stop 7 →</span><span class="bt">Sci-Fi Genre Collapse, 1985 to 2005</span></a>
+  <a class="browse prev" href="/a-history-of-the-future-according-to-1970s-sci-fi/" rel="prev"><span class="dir">← Previous · Stop 6</span><span class="bt">A History of the Future According to 1970s Sci-Fi</span></a>
+  <div class="browse mid"><span class="stop">Stop 7 of 48</span><span class="grp">The era and its frame</span><a href="#site-index">Complete index ↑</a><span class="keys">← → arrow keys browse too</span></div>
+  <a class="browse next" href="/a-grammar-of-70s-futurism/" rel="next"><span class="dir">Next · Stop 8 →</span><span class="bt">A Grammar of 70s Futurism</span></a>
 </nav>
 
 <footer>Reference archive for The Other Future. Owned by D the Designer. Maintained by D and Larry. Works dated ‡ fall outside 1967–84 and are included only as templates or sequels the window itself was answering.</footer>
@@ -1213,7 +1316,7 @@ body.view-entry .card .read-link{display:none}
   <div class="entry-related" id="entry-related"></div>
   <nav class="browsebar entry-nav" aria-label="Previous and next entries">
     <a class="browse prev" id="entry-prev" href="#/"><span class="dir">← Previous entry</span><span class="bt"></span></a>
-    <a class="browse mid" href="#/"><span class="dir">Index</span><span class="bt">All 52 tropes</span></a>
+    <a class="browse mid" href="#/"><span class="dir">Index</span><span class="bt">All 58 tropes</span></a>
     <a class="browse next" id="entry-next" href="#/"><span class="dir">Next entry →</span><span class="bt"></span></a>
   </nav>
   <p style="color:var(--muted);font-size:.84rem;margin:4px 0 26px">← → arrow keys step through entries here; Esc returns to the index.</p>
@@ -1221,9 +1324,9 @@ body.view-entry .card .read-link{display:none}
 <div class="visually-hidden" id="view-live" aria-live="polite"></div>
 <script>
 (function(){
-  var FAMILIES={grammar:'The Grammar',conspiracy:'Conspiracy',psi:'Psychic / Psi',device:'Machines & Bodies',world:'Worlds & Societies',archive:'Books & Archives',space:'Space Travel & Colonization',alien:'Aliens & Dolphins'};
+  var FAMILIES={grammar:'The Grammar',design:'Visual & Design',conspiracy:'Conspiracy',psi:'Psychic / Psi',device:'Machines & Bodies',world:'Worlds & Societies',archive:'Books & Archives',space:'Space Travel & Colonization',alien:'Aliens & Dolphins'};
   var SITE_PREV='/a-history-of-the-future-according-to-1970s-sci-fi/';
-  var SITE_NEXT='/sci-fi-genre-collapse-1985-to-2005/';
+  var SITE_NEXT='/a-grammar-of-70s-futurism/';
   var q=document.getElementById('q');
   var line=document.getElementById('resultline');
   var main=document.getElementById('main');
@@ -1242,7 +1345,7 @@ body.view-entry .card .read-link{display:none}
   cards.forEach(function(c,i){
     var tag=c.querySelector('.tag');
     var tagText=tag?tag.textContent.trim():'';
-    var m=tagText.match(/G\d+|\d+[a-z]?/);
+    var m=tagText.match(/[GD]\d+|\d+[a-z]?/);
     var code=m?m[0]:String(i+1);
     var h=c.querySelector('h3');
     var title=h?h.textContent.trim():'Entry '+(i+1);
