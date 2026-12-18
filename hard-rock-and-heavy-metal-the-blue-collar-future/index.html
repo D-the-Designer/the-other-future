@@ -190,13 +190,6 @@
       footer { margin-top: 3.5rem; border-top: 3px solid var(--ink); padding-top: 1rem; font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .8rem; color: var(--ink-soft); }
       button, [role="button"], select, summary { min-height: 2.25rem; }
 
-      /* Site sequence strip (stop 36 of 48) */
-      .seq-strip { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; justify-content: space-between; background: var(--ink); color: var(--bg); padding: .65rem .9rem; margin-top: 1rem; }
-      .seq-strip .where { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
-      .seq-strip nav { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; align-items: center; }
-      .seq-strip nav a { color: inherit; font-size: .9rem; font-weight: 600; text-decoration: none; }
-      .seq-strip nav a:hover { text-decoration: underline; text-underline-offset: 3px; }
-
       /* Complete index */
       .idx-tools { margin: 0 0 6px; }
       .idx-tools input { width: 100%; max-width: 560px; font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .92rem; padding: 10px 12px; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 3px; }
@@ -217,35 +210,34 @@
       .idx-empty { display: none; font-size: .94rem; color: var(--ink-soft); border: 1px dashed var(--line); background: var(--panel-2); padding: 14px 18px; }
       .idx-empty.show { display: block; }
 
-      /* Previous / next bar */
-      .seqfoot { margin-top: 3.2rem; border-top: 2px solid var(--ink); padding-top: 18px; }
-      .seqfoot .stencil { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--rust); }
-      .seqfoot-grid { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: stretch; margin-top: 12px; }
-      .seq-card { display: block; background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow); padding: 16px 18px; text-decoration: none; color: var(--ink); }
-      .seq-card:hover { border-color: var(--rust); }
-      .seq-card .dir { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .68rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--rust); display: block; margin-bottom: 6px; }
-      .seq-card .ttl { font-size: 1.02rem; font-weight: 600; line-height: 1.35; display: block; }
-      .seq-card.next { text-align: right; }
-      .seq-mid-card { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 12px 16px; text-align: center; }
-      .seq-mid-card .pos { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .78rem; font-weight: 600; }
-      .seq-mid-card a { font-size: .86rem; font-weight: 600; }
-      .seq-keys { font-size: .82rem; color: var(--ink-soft); margin-top: 10px; text-align: center; }
-      @media (max-width: 44rem) {
-        .seqfoot-grid { grid-template-columns: 1fr; }
-        .seq-card.next { text-align: left; }
-      }
+/* ===== The Other Future: canonical sequence chrome, identical on all 48 pages ===== */
+.sq-strip{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;margin:18px 0}
+.sq-strip a,.sq-strip .sq-off{display:block;background:var(--panel,#ffffff);border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--ink,#191919)}
+.sq-strip a:hover{border-color:var(--accent,#c7502b)}
+.sq-strip .dir{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
+.sq-strip .ttl{font-weight:700;font-size:1.02rem;display:block;margin-top:4px;line-height:1.35}
+.sq-strip .mid{text-align:center}
+.sq-strip .next{text-align:right}
+.sq-strip .sq-off{opacity:.55}
+@media (max-width:640px){.sq-strip{grid-template-columns:1fr}.sq-strip .next{text-align:left}}
+.sqnav{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(10,14,18,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#e8ecef;border-top:1px solid #2a3641;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}
+.sqnav-in{max-width:1180px;margin:0 auto;padding:0 18px;display:flex;align-items:center;gap:10px}
+.sq-btn{min-height:48px;display:inline-flex;align-items:center;gap:8px;border:1px solid #3a4a58;background:#131a21;color:#fff;font:inherit;font-size:14.5px;font-weight:700;padding:10px 16px;border-radius:10px;cursor:pointer;text-decoration:none;max-width:38%}
+.sq-btn:hover{border-color:#c7502b;color:#ffb59d}
+.sq-btn[disabled]{opacity:.38;cursor:default;pointer-events:none}
+.sq-btn .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;color:#c3ced4}
+.sq-mid{flex:1;text-align:center;min-width:0}
+.sq-mid .pos{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;color:#9fb0ba;text-transform:uppercase;display:block}
+.sq-mid .cur{font-weight:700;font-size:15px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.sq-mid a{color:#ffb59d;font-size:13px;font-weight:600;text-decoration:none}
+.sq-mid a:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.sq-btn{max-width:34%;padding:10px 12px}.sq-btn .t{display:none}.sq-mid .cur{font-size:13.5px}}
+body{padding-bottom:88px}
     </style>
   </head>
   <body>
     <div class="wrap">
-      <div class="seq-strip">
-        <span class="where">The Other Future · Reading order · Stop 36 of 48</span>
-        <nav aria-label="Browse the whole site in order">
-          <a href="/glam-rock-and-disco-the-future-you-could-dance-to/" data-space-slug="glam-rock-and-disco-the-future-you-could-dance-to"><span aria-hidden="true">&larr;</span> Prev: Glam Rock and Disco</a>
-          <a href="#index">Complete index</a>
-          <a href="/the-designers-baseline-and-bench/" data-space-slug="the-designers-baseline-and-bench">Next: The Designers: Baseline and Bench <span aria-hidden="true">&rarr;</span></a>
-        </nav>
-      </div>
+      <nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/glam-rock-and-disco-the-future-you-could-dance-to/"><span class="dir">&larr; Previous &middot; Stop 35 of 48</span><span class="ttl">Glam Rock and Disco: The Future You Could Dance To</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 36 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/the-designers-baseline-and-bench/"><span class="dir">Next &middot; Stop 37 of 48 &rarr;</span><span class="ttl">The Designers: Baseline and Bench</span></a></nav>
       <div class="series-line">
         <span><strong>The Other Future</strong> · a reference guide to the Long Seventies</span>
         <span>Window: c.1967–1984 · Researched 17 December 2026</span>
@@ -943,29 +935,14 @@
         <p class="idx-empty" id="idx-empty">No stop on the site matches that filter. Clear the filter to see all 48 stops.</p>
       </section>
 
-      <nav class="seqfoot" aria-label="Previous and next in the reading order">
-        <span class="stencil">Continue through the site</span>
-        <div class="seqfoot-grid">
-          <a class="seq-card prev" href="/glam-rock-and-disco-the-future-you-could-dance-to/" data-space-slug="glam-rock-and-disco-the-future-you-could-dance-to">
-            <span class="dir"><span aria-hidden="true">&larr;</span> Previous · Stop 35</span>
-            <span class="ttl">Glam Rock and Disco</span>
-          </a>
-          <div class="seq-mid-card">
-            <span class="pos">Stop 36 of 48</span>
-            <a href="#index">Complete index</a>
-          </div>
-          <a class="seq-card next" href="/the-designers-baseline-and-bench/" data-space-slug="the-designers-baseline-and-bench">
-            <span class="dir">Next · Stop 37 <span aria-hidden="true">&rarr;</span></span>
-            <span class="ttl">The Designers: Baseline and Bench</span>
-          </a>
-        </div>
-        <p class="seq-keys">Keyboard: <span class="mono">&larr;</span> previous stop · <span class="mono">&rarr;</span> next stop</p>
-      </nav>
+      <nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/glam-rock-and-disco-the-future-you-could-dance-to/"><span class="dir">&larr; Previous &middot; Stop 35 of 48</span><span class="ttl">Glam Rock and Disco: The Future You Could Dance To</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 36 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/the-designers-baseline-and-bench/"><span class="dir">Next &middot; Stop 37 of 48 &rarr;</span><span class="ttl">The Designers: Baseline and Bench</span></a></nav>
 
       <footer>
         <p>Part of The Other Future, a reference guide to the Long Seventies. Every claim on this page is carried with its source; disagreements between sources are printed, not resolved in private; where the record runs out, the page says so. Every image on this page is a real photograph or a real sleeve, and the film is real period footage or testimony: nothing here is AI generated.</p>
       </footer>
     </div>
+
+    <nav class="sqnav" aria-label="Browse the whole site in order"><div class="sqnav-in"><a class="sq-btn" id="sq-prev" href="/glam-rock-and-disco-the-future-you-could-dance-to/" aria-label="Previous: 35, Glam Rock and Disco: The Future You Could Dance To"><span aria-hidden="true">&larr;</span><span class="t">35 &middot; Glam Rock and Disco</span></a><div class="sq-mid"><span class="pos">Stop 36 of 48 &middot; The whole site, in index order</span><span class="cur">36 &middot; Hard Rock and Heavy Metal</span><a href="#index">Complete index</a></div><a class="sq-btn" id="sq-next" href="/the-designers-baseline-and-bench/" aria-label="Next: 37, The Designers: Baseline and Bench"><span class="t">37 &middot; The Designers: Baseline and Bench</span><span aria-hidden="true">&rarr;</span></a></div></nav>
 
     <script>
       (function () {

@@ -117,14 +117,6 @@ footer p{margin:0 0 8px;max-width:760px}
 .mem-card figure img{width:100%;height:170px;object-fit:cover;border-radius:8px;display:block}
 .mem-card figcaption{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);margin-top:6px;line-height:1.5}
 
-/* ---------- site sequence strip (stop 48 of 48) ---------- */
-.seq-strip{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;border:1px solid var(--ink);background:var(--ink);color:var(--bg);padding:10px 14px;margin-top:18px;border-radius:10px}
-.seq-strip .where{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
-.seq-strip nav{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
-.seq-strip nav a{color:var(--bg);font-family:"Libre Franklin",sans-serif;font-size:14px;font-weight:600;text-decoration:none}
-.seq-strip nav a:hover{text-decoration:underline;text-underline-offset:3px}
-.seq-strip nav span.off{color:var(--muted);font-family:"Libre Franklin",sans-serif;font-size:14px}
-
 /* ---------- complete index ---------- */
 .idx-tools{margin:0 0 6px}
 .idx-tools input{width:100%;max-width:560px;font-family:"IBM Plex Mono",monospace;font-size:15px;padding:10px 12px;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px;min-height:44px}
@@ -145,37 +137,35 @@ footer p{margin:0 0 8px;max-width:760px}
 .idx-empty{display:none;font-size:15px;color:var(--muted);border:1px dashed var(--line);border-radius:10px;background:var(--panel);padding:14px 18px;font-family:"Libre Franklin",sans-serif}
 .idx-empty.show{display:block}
 
-/* ---------- previous / next bar ---------- */
-.seqfoot{margin-top:52px;border-top:2px solid var(--ink);padding-top:18px}
-.seqfoot .stencil{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-.seqfoot-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch;margin-top:12px}
-@media(max-width:760px){.seqfoot-grid{grid-template-columns:1fr}}
-.seq-card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;text-decoration:none;color:var(--ink)}
-a.seq-card:hover{border-color:var(--accent)}
-.seq-card .dir{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:6px}
-.seq-card .ttl{font-family:"Libre Franklin",sans-serif;font-size:16px;font-weight:600;line-height:1.35;display:block}
-.seq-card.next{text-align:right}
-@media(max-width:760px){.seq-card.next{text-align:left}}
-.seq-card.off{color:var(--muted);background:var(--panel2)}
-.seq-card.off .dir{color:var(--muted)}
-.seq-mid-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:12px 16px;text-align:center}
-.seq-mid-card .pos{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600}
-.seq-mid-card a{font-family:"Libre Franklin",sans-serif;font-size:14px;font-weight:600}
-.seq-keys{font-size:14px;color:var(--muted);margin-top:10px;text-align:center}
-.seq-keys .mono{font-size:13px}
+/* ===== The Other Future: canonical sequence chrome, identical on all 48 pages ===== */
+.sq-strip{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;margin:18px 0}
+.sq-strip a,.sq-strip .sq-off{display:block;background:var(--panel,#ffffff);border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--ink,#191919)}
+.sq-strip a:hover{border-color:var(--accent,#c7502b)}
+.sq-strip .dir{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
+.sq-strip .ttl{font-weight:700;font-size:1.02rem;display:block;margin-top:4px;line-height:1.35}
+.sq-strip .mid{text-align:center}
+.sq-strip .next{text-align:right}
+.sq-strip .sq-off{opacity:.55}
+@media (max-width:640px){.sq-strip{grid-template-columns:1fr}.sq-strip .next{text-align:left}}
+.sqnav{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(10,14,18,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#e8ecef;border-top:1px solid #2a3641;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}
+.sqnav-in{max-width:1180px;margin:0 auto;padding:0 18px;display:flex;align-items:center;gap:10px}
+.sq-btn{min-height:48px;display:inline-flex;align-items:center;gap:8px;border:1px solid #3a4a58;background:#131a21;color:#fff;font:inherit;font-size:14.5px;font-weight:700;padding:10px 16px;border-radius:10px;cursor:pointer;text-decoration:none;max-width:38%}
+.sq-btn:hover{border-color:#c7502b;color:#ffb59d}
+.sq-btn[disabled]{opacity:.38;cursor:default;pointer-events:none}
+.sq-btn .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;color:#c3ced4}
+.sq-mid{flex:1;text-align:center;min-width:0}
+.sq-mid .pos{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;color:#9fb0ba;text-transform:uppercase;display:block}
+.sq-mid .cur{font-weight:700;font-size:15px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.sq-mid a{color:#ffb59d;font-size:13px;font-weight:600;text-decoration:none}
+.sq-mid a:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.sq-btn{max-width:34%;padding:10px 12px}.sq-btn .t{display:none}.sq-mid .cur{font-size:13.5px}}
+body{padding-bottom:88px}
 </style>
 </head>
 <body>
 <div class="wrap" id="top">
 
-<div class="seq-strip">
-  <span class="where">The Other Future · Reading order · Stop 48 of 48</span>
-  <nav aria-label="Browse the whole site in order">
-    <a href="/ai-as-a-new-medium-for-science-fiction/" data-space-slug="ai-as-a-new-medium-for-science-fiction"><span aria-hidden="true">&larr;</span> Prev: AI as a New Medium for Science Fiction</a>
-    <a href="#index">Complete index</a>
-    <span class="off">Next: end of the sequence</span>
-  </nav>
-</div>
+<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/ai-as-a-new-medium-for-science-fiction/"><span class="dir">&larr; Previous &middot; Stop 47 of 48</span><span class="ttl">AI as a New Medium for Science Fiction</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 48 of 48</span><span class="ttl">Complete index</span></a><span class="sq-card next sq-off"><span class="dir">Stop 48 of 48 &rarr;</span><span class="ttl">End of the sequence</span></span></nav>
 
 <header>
   <div class="kicker">Acknowledgments &nbsp;·&nbsp; A directory, not a silo</div>
@@ -549,30 +539,14 @@ a.seq-card:hover{border-color:var(--accent)}
 </section>
 </main>
 
-<nav class="seqfoot" aria-label="Previous and next in the reading order">
-  <span class="stencil">Continue through the site</span>
-  <div class="seqfoot-grid">
-    <a class="seq-card prev" href="/ai-as-a-new-medium-for-science-fiction/" data-space-slug="ai-as-a-new-medium-for-science-fiction">
-      <span class="dir"><span aria-hidden="true">&larr;</span> Previous · Stop 47</span>
-      <span class="ttl">AI as a New Medium for Science Fiction</span>
-    </a>
-    <div class="seq-mid-card">
-      <span class="pos">Stop 48 of 48</span>
-      <a href="#index">Complete index</a>
-    </div>
-    <div class="seq-card next off" aria-disabled="true">
-      <span class="dir">Next <span aria-hidden="true">&rarr;</span></span>
-      <span class="ttl">No next stop: this is the end of the sequence.</span>
-    </div>
-  </div>
-  <p class="seq-keys">Keyboard: <span class="mono">&larr;</span> previous stop · <span class="mono">&rarr;</span> does nothing at the end of the sequence</p>
-</nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/ai-as-a-new-medium-for-science-fiction/"><span class="dir">&larr; Previous &middot; Stop 47 of 48</span><span class="ttl">AI as a New Medium for Science Fiction</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 48 of 48</span><span class="ttl">Complete index</span></a><span class="sq-card next sq-off"><span class="dir">Stop 48 of 48 &rarr;</span><span class="ttl">End of the sequence</span></span></nav>
 
 <footer>
   <p><b class="sans" style="color:var(--ink)">About this verification.</b> Every name, date, handle and status on this page was checked against its source on 16 to 17 December 2026. Four pages were read live in that check: 70s Sci-Fi Art, the Typeset in the Future About page, the Concept Ships artists index, and the Public Domain Review About page. All other entries rest on search index evidence from the same check, and the hedges that came with that evidence are carried in the entries themselves, not removed for tidiness.</p>
   <p><b class="sans" style="color:var(--ink)">About the pictures.</b> Every plate on this page is a real image, no generated illustration. NASA photographs are public domain and are credited by mission and, where known, by NASA image number. The remaining plates are period covers, artwork and photographs reproduced to identify the work each entry describes, credited in their captions. Sourcing followed the Common Clip route: public domain and openly licensed libraries first (Wikimedia Commons, the Library of Congress, the NASA Image and Video Library, Openverse).</p>
   <p>If you run one of these archives and a credit here is wrong, the correction belongs on this page, in place, where the error stood.</p>
 </footer>
+<nav class="sqnav" aria-label="Browse the whole site in order"><div class="sqnav-in"><a class="sq-btn" id="sq-prev" href="/ai-as-a-new-medium-for-science-fiction/" aria-label="Previous: 47, AI as a New Medium for Science Fiction"><span aria-hidden="true">&larr;</span><span class="t">47 &middot; AI as a New Medium for Science Fiction</span></a><div class="sq-mid"><span class="pos">Stop 48 of 48 &middot; The whole site, in index order</span><span class="cur">48 &middot; Fellow Archivists: Acknowledgments</span><a href="#index">Complete index</a></div><button class="sq-btn" id="sq-next" type="button" disabled aria-label="Next: at the end of the site"><span class="t">End</span><span aria-hidden="true">&rarr;</span></button></div></nav>
 </div>
 
 <script>

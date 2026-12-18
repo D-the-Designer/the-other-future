@@ -250,10 +250,34 @@ body.view-entry .card .read-link{display:none}
 }
 @media print{.controls,.browsebar,.entry-top,.entry-related{display:none}}
 @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+/* ===== The Other Future: canonical sequence chrome, identical on all 48 pages ===== */
+.sq-strip{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;margin:18px 0}
+.sq-strip a,.sq-strip .sq-off{display:block;background:var(--panel,#ffffff);border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--ink,#191919)}
+.sq-strip a:hover{border-color:var(--accent,#c7502b)}
+.sq-strip .dir{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
+.sq-strip .ttl{font-weight:700;font-size:1.02rem;display:block;margin-top:4px;line-height:1.35}
+.sq-strip .mid{text-align:center}
+.sq-strip .next{text-align:right}
+.sq-strip .sq-off{opacity:.55}
+@media (max-width:640px){.sq-strip{grid-template-columns:1fr}.sq-strip .next{text-align:left}}
+.sqnav{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(10,14,18,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#e8ecef;border-top:1px solid #2a3641;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}
+.sqnav-in{max-width:1180px;margin:0 auto;padding:0 18px;display:flex;align-items:center;gap:10px}
+.sq-btn{min-height:48px;display:inline-flex;align-items:center;gap:8px;border:1px solid #3a4a58;background:#131a21;color:#fff;font:inherit;font-size:14.5px;font-weight:700;padding:10px 16px;border-radius:10px;cursor:pointer;text-decoration:none;max-width:38%}
+.sq-btn:hover{border-color:#c7502b;color:#ffb59d}
+.sq-btn[disabled]{opacity:.38;cursor:default;pointer-events:none}
+.sq-btn .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;color:#c3ced4}
+.sq-mid{flex:1;text-align:center;min-width:0}
+.sq-mid .pos{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;color:#9fb0ba;text-transform:uppercase;display:block}
+.sq-mid .cur{font-weight:700;font-size:15px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.sq-mid a{color:#ffb59d;font-size:13px;font-weight:600;text-decoration:none}
+.sq-mid a:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.sq-btn{max-width:34%;padding:10px 12px}.sq-btn .t{display:none}.sq-mid .cur{font-size:13.5px}}
+body{padding-bottom:88px}
 </style>
 </head>
 <body>
 <div class="wrap">
+<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/a-history-of-the-future-according-to-1970s-sci-fi/"><span class="dir">&larr; Previous &middot; Stop 6 of 48</span><span class="ttl">A History of the Future According to 1970s Sci-Fi</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 7 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/a-grammar-of-70s-futurism/"><span class="dir">Next &middot; Stop 8 of 48 &rarr;</span><span class="ttl">A Grammar of 70s Futurism</span></a></nav>
 <header class="hero" id="top">
   <div class="hero-top">
     <div>
@@ -284,11 +308,6 @@ body.view-entry .card .read-link{display:none}
   <p style="margin-top:16px;color:var(--muted);font-size:.92rem"><span class="mono"><strong>†</strong></span> date or attribution contested between reliable sources &nbsp;·&nbsp; <span class="mono"><strong>‡</strong></span> work is pre- or post-window but is the necessary template or sequel. Key contested dates: <i>Capricorn One</i> 1977/78, <i>Scanners</i> 1980/81, <i>Silent Running</i> 1971/72.</p>
 </header>
 
-<nav class="browsebar" aria-label="Browse the whole site in reading order">
-  <a class="browse prev" href="/a-history-of-the-future-according-to-1970s-sci-fi/" rel="prev"><span class="dir">← Previous · Stop 6</span><span class="bt">A History of the Future According to 1970s Sci-Fi</span></a>
-  <div class="browse mid"><span class="stop">Stop 7 of 48</span><span class="grp">The era and its frame</span><a href="#site-index">Complete index ↓</a><span class="keys">← → arrow keys browse too</span></div>
-  <a class="browse next" href="/a-grammar-of-70s-futurism/" rel="next"><span class="dir">Next · Stop 8 →</span><span class="bt">A Grammar of 70s Futurism</span></a>
-</nav>
 </div>
 
 <div class="wrap"><nav class="entry-top" id="entry-top" hidden aria-label="Entry navigation">
@@ -1390,14 +1409,11 @@ body.view-entry .card .read-link{display:none}
 </div>
 </section>
 
-<nav class="browsebar" aria-label="Browse the whole site in reading order, foot of page">
-  <a class="browse prev" href="/a-history-of-the-future-according-to-1970s-sci-fi/" rel="prev"><span class="dir">← Previous · Stop 6</span><span class="bt">A History of the Future According to 1970s Sci-Fi</span></a>
-  <div class="browse mid"><span class="stop">Stop 7 of 48</span><span class="grp">The era and its frame</span><a href="#site-index">Complete index ↑</a><span class="keys">← → arrow keys browse too</span></div>
-  <a class="browse next" href="/a-grammar-of-70s-futurism/" rel="next"><span class="dir">Next · Stop 8 →</span><span class="bt">A Grammar of 70s Futurism</span></a>
-</nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/a-history-of-the-future-according-to-1970s-sci-fi/"><span class="dir">&larr; Previous &middot; Stop 6 of 48</span><span class="ttl">A History of the Future According to 1970s Sci-Fi</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 7 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/a-grammar-of-70s-futurism/"><span class="dir">Next &middot; Stop 8 of 48 &rarr;</span><span class="ttl">A Grammar of 70s Futurism</span></a></nav>
 
 <footer>Reference archive for The Other Future. Owned by D the Designer. Maintained by D and Larry. Works dated ‡ fall outside 1967–84 and are included only as templates or sequels the window itself was answering.</footer>
 </main>
+<nav class="sqnav" aria-label="Browse the whole site in order"><div class="sqnav-in"><a class="sq-btn" id="sq-prev" href="/a-history-of-the-future-according-to-1970s-sci-fi/" aria-label="Previous: 6, A History of the Future According to 1970s Sci-Fi"><span aria-hidden="true">&larr;</span><span class="t">06 &middot; A History of the Future According to 1970s Sci-Fi</span></a><div class="sq-mid"><span class="pos">Stop 7 of 48 &middot; The whole site, in index order</span><span class="cur">07 &middot; Repeating Tropes of 1967-84 Sci-Fi</span><a href="#site-index">Complete index</a></div><a class="sq-btn" id="sq-next" href="/a-grammar-of-70s-futurism/" aria-label="Next: 8, A Grammar of 70s Futurism"><span class="t">08 &middot; A Grammar of 70s Futurism</span><span aria-hidden="true">&rarr;</span></a></div></nav>
 <div class="wrap"><div class="entry-bottom" id="entry-bottom" hidden>
   <div class="entry-related" id="entry-related"></div>
   <nav class="browsebar entry-nav" aria-label="Previous and next entries">

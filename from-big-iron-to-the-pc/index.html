@@ -238,41 +238,7 @@
       @media (max-width: 700px) { .sources-list { columns: 1; } }
       .sources-list li { font-size: 14px; margin-bottom: 7px; break-inside: avoid; }
 
-      /* ---------- Site sequence: stop strip, browse bar, complete index ---------- */
-      .seq-strip {
-        display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; justify-content: space-between;
-        border: 1px solid var(--line); background: var(--panel); border-radius: 8px; box-shadow: var(--shadow);
-        padding: 10px 14px; margin: 18px 0 0;
-        font-family: "IBM Plex Mono", monospace; font-size: 12.5px;
-      }
-      .seq-strip .where { letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
-      .seq-strip .where b { color: var(--accent); }
-      .seq-strip nav { display: flex; flex-wrap: wrap; gap: 6px 16px; }
-      .seq-strip nav a { color: var(--ink); text-decoration: none; font-weight: 600; }
-      .seq-strip nav a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
-
-      .browsebar { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: stretch; margin: 22px 0 4px; }
-      .browse {
-        display: flex; flex-direction: column; justify-content: center; gap: 2px;
-        background: var(--panel); border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--shadow);
-        padding: 12px 16px; text-decoration: none; color: var(--ink); min-height: 3.6rem;
-      }
-      .browse .dir { font-family: "IBM Plex Mono", monospace; font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-      .browse .bt { font-weight: 700; line-height: 1.25; }
-      .browse.next { text-align: right; }
-      a.browse:hover { border-color: var(--accent); }
-      a.browse:hover .bt { color: var(--accent); }
-      .browse.mid { align-items: center; text-align: center; background: transparent; box-shadow: none; border-style: dashed; }
-      .browse.mid .stop { font-weight: 800; font-size: 17px; line-height: 1.1; }
-      .browse.mid .grp { font-size: 13px; color: var(--muted); }
-      .browse.mid a { font-family: "IBM Plex Mono", monospace; font-size: 12.5px; font-weight: 600; }
-      .browse.mid .keys { font-family: "IBM Plex Mono", monospace; font-size: 11.5px; color: var(--faint); }
-      @media (max-width: 760px) {
-        .browsebar { grid-template-columns: 1fr 1fr; }
-        .browse.mid { grid-column: 1 / -1; order: -1; }
-        .browse.next { text-align: right; }
-      }
-
+      /* ---------- Complete index ---------- */
       .site-index { margin-top: 46px; border-top: 3px solid var(--ink); padding-top: 16px; }
       .site-index .kicker { font-family: "IBM Plex Mono", monospace; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin: 0 0 6px; }
       .site-index h2 { font-size: clamp(28px, 4.6vw, 40px); margin: 0 0 8px; letter-spacing: -.015em; line-height: 1.05; }
@@ -303,18 +269,35 @@
       footer.colophon { border-top: 3px solid var(--ink); margin-top: 54px; padding: 22px 0 40px; }
       footer.colophon p { font-size: 14px; color: var(--muted); max-width: 62em; margin: 0 0 8px; }
       footer.colophon .fine { font-size: 12.5px; color: var(--faint); }
+/* ===== The Other Future: canonical sequence chrome, identical on all 48 pages ===== */
+.sq-strip{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;margin:18px 0}
+.sq-strip a,.sq-strip .sq-off{display:block;background:var(--panel,#ffffff);border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--ink,#191919)}
+.sq-strip a:hover{border-color:var(--accent,#c7502b)}
+.sq-strip .dir{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
+.sq-strip .ttl{font-weight:700;font-size:1.02rem;display:block;margin-top:4px;line-height:1.35}
+.sq-strip .mid{text-align:center}
+.sq-strip .next{text-align:right}
+.sq-strip .sq-off{opacity:.55}
+@media (max-width:640px){.sq-strip{grid-template-columns:1fr}.sq-strip .next{text-align:left}}
+.sqnav{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(10,14,18,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#e8ecef;border-top:1px solid #2a3641;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}
+.sqnav-in{max-width:1180px;margin:0 auto;padding:0 18px;display:flex;align-items:center;gap:10px}
+.sq-btn{min-height:48px;display:inline-flex;align-items:center;gap:8px;border:1px solid #3a4a58;background:#131a21;color:#fff;font:inherit;font-size:14.5px;font-weight:700;padding:10px 16px;border-radius:10px;cursor:pointer;text-decoration:none;max-width:38%}
+.sq-btn:hover{border-color:#c7502b;color:#ffb59d}
+.sq-btn[disabled]{opacity:.38;cursor:default;pointer-events:none}
+.sq-btn .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;color:#c3ced4}
+.sq-mid{flex:1;text-align:center;min-width:0}
+.sq-mid .pos{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;color:#9fb0ba;text-transform:uppercase;display:block}
+.sq-mid .cur{font-weight:700;font-size:15px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.sq-mid a{color:#ffb59d;font-size:13px;font-weight:600;text-decoration:none}
+.sq-mid a:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.sq-btn{max-width:34%;padding:10px 12px}.sq-btn .t{display:none}.sq-mid .cur{font-size:13.5px}}
+body{padding-bottom:88px}
     </style>
   </head>
   <body>
     <div class="wrap">
-      <div class="seq-strip">
-        <span class="where">The Other Future · Reading order · <b>Stop 43 of 48</b></span>
-        <nav aria-label="Browse the whole site in order">
-          <a href="/the-goo-tube-and-cryo-a-history/" data-space-slug="the-goo-tube-and-cryo-a-history" rel="prev"><span aria-hidden="true">&larr;</span> Prev: The Goo Tube and Cryo</a>
-          <a href="#site-index">Complete index</a>
-          <a href="/bbs-culture-and-early-computing/" data-space-slug="bbs-culture-and-early-computing" rel="next">Next: BBS Culture and Early Computing <span aria-hidden="true">&rarr;</span></a>
-        </nav>
-      </div>
+      <nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/the-goo-tube-and-cryo-a-history/"><span class="dir">&larr; Previous &middot; Stop 42 of 48</span><span class="ttl">The Goo Tube and Cryo: A History</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 43 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/bbs-culture-and-early-computing/"><span class="dir">Next &middot; Stop 44 of 48 &rarr;</span><span class="ttl">BBS Culture and Early Computing</span></a></nav>
+    
       <header class="hero" id="top">
         <p class="series-line">The Other Future · A Long Seventies reference guide · <b>Computing</b></p>
         <h1>From Big Iron <span class="thin">to the</span> PC</h1>
@@ -1358,28 +1341,14 @@
         </div>
       </section>
 
-      <nav class="browsebar" aria-label="Browse the whole site in order">
-        <a class="browse prev" href="/the-goo-tube-and-cryo-a-history/" data-space-slug="the-goo-tube-and-cryo-a-history" rel="prev">
-          <span class="dir"><span aria-hidden="true">&larr;</span> Previous · Stop 42</span>
-          <span class="bt">The Goo Tube and Cryo: A History</span>
-        </a>
-        <div class="browse mid">
-          <span class="stop">Stop 43 of 48</span>
-          <span class="grp">Machines and access to tools</span>
-          <a href="#site-index">Complete index</a>
-          <span class="keys">&larr; &rarr; arrow keys browse too</span>
-        </div>
-        <a class="browse next" href="/bbs-culture-and-early-computing/" data-space-slug="bbs-culture-and-early-computing" rel="next">
-          <span class="dir">Next · Stop 44 <span aria-hidden="true">&rarr;</span></span>
-          <span class="bt">BBS Culture and Early Computing</span>
-        </a>
-      </nav>
+      <nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/the-goo-tube-and-cryo-a-history/"><span class="dir">&larr; Previous &middot; Stop 42 of 48</span><span class="ttl">The Goo Tube and Cryo: A History</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 43 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/bbs-culture-and-early-computing/"><span class="dir">Next &middot; Stop 44 of 48 &rarr;</span><span class="ttl">BBS Culture and Early Computing</span></a></nav>
 
       <footer class="colophon">
         <p><b>From Big Iron to the PC</b> is a section of <i>The Other Future</i>, a reference guide to the Long Seventies. Owned by <a href="https://d-the-designer.com">D the Designer</a>. Maintained by D and Miss Friday (bot).</p>
         <p>Companion sections in the same guide cover the BBS era, where Community Memory's descendants live, and the period's science fiction, where HAL and Colossus get their full treatment.</p>
         <p class="fine">Research checked 16 December 2026 against the Computer History Museum, the Smithsonian National Museum of American History, the Centre for Computing History, the IEEE Computer Society and the Internet Archive. Disputed claims are flagged in place, in amber, wherever they occur. Photographs: every image on this page is a real photograph, period document or software screenshot; no AI-generated imagery is used. Films: 26 real films, period commercials, company films, trailers, documentaries and oral histories, are embedded from YouTube via youtube-nocookie, one screening room per section, each captioned in place with what it is. Sourcing ran public-domain-first through Common Clip's routes (Wikimedia Commons, Openverse, the Library of Congress and NASA catalogues, and US federal sources), and each caption carries its image's source and rights wording in place. Public domain images include the System/360 room at the US Department of Agriculture (Warren K. Leffler, Library of Congress item 2019636785, via Wikimedia Commons), the UNIVAC 1108 (US Office of the Comptroller of the Currency), the Cray-1, PDP-8, VAX-11/780, BBC Micro, Altair 8800 (Michael Holley), Commodore 64 (Evan-Amos) and VisiCalc screenshot (via Wikimedia Commons) and Intel's May 1974 8080 launch advertisement (Intel Corporation / Regis McKenna, via Wikimedia Commons). CC0 images: the Data General Nova 3 and the Sol-20 (Wolfgang Stief, via Wikimedia Commons). Remaining credits, in page order: punched card program deck, Arnold Reinhold (CC BY-SA 3.0); PDP-11, Loz Pycock (CC BY-SA 2.0); Intel 4004, Thomas Nguyen (CC BY-SA 4.0); MOS 6502, Dirk Oppelt (CC BY-SA 3.0); Z80, htomari (CC BY-SA 2.0); <i>Popular Electronics</i> cover, January 1975, scan via The Digital Antiquarian; Homebrew newsletter first issue, Computer History Museum; Cromemco S-100 backplane (CC BY-SA 3.0); IMSAI 8080, Don DeBold (CC BY 2.0); Jobs and Wozniak at the 1977 Faire, via Fast Company; the 1977 Trinity group photograph, Tim Colegrove / Pittigrilli (CC BY-SA 4.0); PET 2001 and TRS-80 Model I, via Flickr / Openverse (CC BY 2.0); Apple II, Rama / Musée Bolo (CC BY-SA 2.0 fr); ZX Spectrum, Bill Bertram (CC BY-SA 2.5); WordStar screenshot, via VirtualHub; Osborne 1, Marcin Wichary (CC BY 2.0); IBM PC 5150, Ruben de Rijcke (CC BY-SA 3.0); Compaq Portable, Science Museum Group; Xerox Alto II, via Wikimedia Commons (CC BY-SA 2.5); Apple Lisa, Timothy Colegrove (CC BY-SA 4.0); Macintosh 128K, Sailko (CC BY 3.0); Community Memory terminal, Computer History Museum; <i>Creative Computing</i> cover, via RetroMags; <i>Byte</i> No. 1 cover, via Cover Browser. Where no public domain or open licence is recorded for an image (the magazine covers, the Homebrew newsletter scan, the Faire photograph, the WordStar screenshot, and the Compaq Portable and Community Memory photographs), the caption says so in place; those images remain the copyright of their original makers and are reproduced here for identification and commentary.</p>
       </footer>
+    <nav class="sqnav" aria-label="Browse the whole site in order"><div class="sqnav-in"><a class="sq-btn" id="sq-prev" href="/the-goo-tube-and-cryo-a-history/" aria-label="Previous: 42, The Goo Tube and Cryo: A History"><span aria-hidden="true">&larr;</span><span class="t">42 &middot; The Goo Tube and Cryo</span></a><div class="sq-mid"><span class="pos">Stop 43 of 48 &middot; The whole site, in index order</span><span class="cur">43 &middot; From Big Iron to the PC</span><a href="#site-index">Complete index</a></div><a class="sq-btn" id="sq-next" href="/bbs-culture-and-early-computing/" aria-label="Next: 44, BBS Culture and Early Computing"><span class="t">44 &middot; BBS Culture and Early Computing</span><span aria-hidden="true">&rarr;</span></a></div></nav>
     </div>
     <script>
       (function () {

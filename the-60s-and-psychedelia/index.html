@@ -254,51 +254,6 @@
   .sec-nav .sec-nav-index:hover{color:var(--magenta); text-decoration:underline}
   .sec-nav .sec-nav-next{text-align:right}
 
-  /* ---------- bottom browse bar (the arrows) ---------- */
-  .browsebar{
-    position:fixed; z-index:20; left:50%; transform:translateX(-50%);
-    width:min(1060px, calc(100% - 20px));
-    bottom:calc(10px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
-    display:flex; align-items:stretch; gap:10px;
-    background:var(--surface); border:2px solid var(--ink); border-radius:16px;
-    box-shadow:5px 5px 0 var(--magenta), var(--shadow);
-    padding:10px 12px;
-  }
-  .browsebar button{
-    font-family:ui-sans-system, system-ui, sans-serif; font-weight:800; font-size:.92rem;
-    cursor:pointer; border-radius:11px; border:1.5px solid var(--violet);
-    background:var(--violet); color:#fff; padding:8px 14px; min-height:48px;
-    flex:0 1 auto; max-width:34%; text-align:left; line-height:1.25;
-  }
-  .browsebar button .bb-target{display:block; font-weight:600; font-size:.8rem; opacity:.85; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:22ch}
-  .browsebar button#bbNext{background:var(--magenta); border-color:var(--magenta); text-align:right}
-  .browsebar button:disabled{background:var(--surface); color:var(--ink-soft); border-color:var(--line); cursor:default}
-  @media (prefers-color-scheme: dark){ .browsebar button{color:#140826} .browsebar button:disabled{color:var(--ink-soft)} }
-  .bb-mid{
-    flex:1 1 auto; min-width:0; display:flex; flex-direction:column; justify-content:center; align-items:center;
-    text-align:center; font-family:ui-sans-system, system-ui, sans-serif;
-  }
-  .bb-pos{font-size:.72rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--teal)}
-  .bb-title{font-weight:700; font-size:.95rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%}
-  .bb-mid a{font-size:.8rem; font-weight:600}
-  footer{padding-bottom:130px}
-  @media (max-width:560px){
-    .browsebar button .bb-target{display:none}
-    .browsebar button{max-width:25%}
-    .bb-title{font-size:.85rem}
-  }
-
-  /* ---------- site strip (this page in the whole-site order) ---------- */
-  .site-strip{
-    display:flex; align-items:center; justify-content:space-between; gap:10px 18px; flex-wrap:wrap;
-    margin:26px 0 0; padding:12px 16px;
-    background:var(--surface); border:1.5px solid var(--line); border-radius:14px; box-shadow:var(--shadow);
-    font-family:ui-sans-system, system-ui, sans-serif; font-size:.88rem;
-  }
-  .site-strip a{font-weight:700; text-decoration:none}
-  .site-strip a:hover{text-decoration:underline}
-  .site-strip .ss-pos{font-weight:800; letter-spacing:.1em; text-transform:uppercase; font-size:.74rem; color:var(--teal); text-align:center}
-
   /* ---------- complete site index (48 stops) ---------- */
   .site-index{margin:34px 0 6px}
   .site-index h2{
@@ -319,56 +274,6 @@
     letter-spacing:.1em; text-transform:uppercase; color:var(--magenta); margin-left:.45rem; white-space:nowrap;
   }
 
-  /* ---------- end-of-page browse cards (site order) ---------- */
-  .browse-end{display:grid; grid-template-columns:1fr; gap:12px; margin:30px 0 4px}
-  @media (min-width:720px){ .browse-end{grid-template-columns:1fr auto 1fr} }
-  .browse-end a{
-    display:block; background:var(--surface); border:1.5px solid var(--line); border-radius:14px;
-    box-shadow:var(--shadow); padding:14px 18px; text-decoration:none; color:var(--ink);
-  }
-  .browse-end a:hover{border-color:var(--magenta)}
-  .browse-end .dir{
-    font-family:ui-sans-system, system-ui, sans-serif; font-size:.72rem; font-weight:800;
-    letter-spacing:.12em; text-transform:uppercase; color:var(--teal); display:block;
-  }
-  .browse-end .ttl{font-weight:700; font-size:1.05rem; display:block; margin-top:4px; line-height:1.35}
-  .browse-end a.mid{text-align:center}
-  @media (min-width:720px){ .browse-end a.next{text-align:right} }
-
-  /* ---------- fixed site sequence bar (the site arrows) ---------- */
-  .seqnav{
-    position:fixed; z-index:20; left:50%; transform:translateX(-50%);
-    width:min(1060px, calc(100% - 20px));
-    bottom:calc(10px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
-    display:flex; align-items:stretch; gap:10px;
-    background:var(--surface); border:2px solid var(--ink); border-radius:16px;
-    box-shadow:5px 5px 0 var(--magenta), var(--shadow);
-    padding:10px 12px;
-  }
-  .seq-btn{
-    font-family:ui-sans-system, system-ui, sans-serif; font-weight:800; font-size:.92rem;
-    border-radius:11px; border:1.5px solid var(--violet);
-    background:var(--violet); color:#fff; padding:8px 14px; min-height:48px;
-    flex:0 1 auto; max-width:34%; text-align:left; line-height:1.25; text-decoration:none;
-    display:flex; align-items:center; gap:8px;
-  }
-  .seq-btn .t{display:block; font-weight:600; font-size:.8rem; opacity:.85; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:22ch}
-  .seq-btn#seq-next{background:var(--magenta); border-color:var(--magenta); text-align:right; justify-content:flex-end}
-  @media (prefers-color-scheme: dark){ .seq-btn{color:#140826} }
-  .seq-mid{
-    flex:1 1 auto; min-width:0; display:flex; flex-direction:column; justify-content:center; align-items:center;
-    text-align:center; font-family:ui-sans-system, system-ui, sans-serif;
-  }
-  .seq-mid .pos{font-size:.72rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--teal)}
-  .seq-mid .cur{font-weight:700; font-size:.95rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%}
-  .seq-mid a{font-size:.8rem; font-weight:600}
-  @media (max-width:560px){
-    .seq-btn .t{display:none}
-    .seq-btn{max-width:25%}
-    .seq-mid .cur{font-size:.85rem}
-  }
-  @media print{ .seqnav{display:none} }
-
   @media (max-width:760px){
     .hero-grid{grid-template-columns:1fr}
     .hero-art{max-width:420px}
@@ -379,10 +284,35 @@
     .entry .year{padding-top:0}
     .hinge{padding:20px 18px}
   }
+/* ===== The Other Future: canonical sequence chrome, identical on all 48 pages ===== */
+.sq-strip{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;margin:18px 0}
+.sq-strip a,.sq-strip .sq-off{display:block;background:var(--panel,#ffffff);border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--ink,#191919)}
+.sq-strip a:hover{border-color:var(--accent,#c7502b)}
+.sq-strip .dir{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
+.sq-strip .ttl{font-weight:700;font-size:1.02rem;display:block;margin-top:4px;line-height:1.35}
+.sq-strip .mid{text-align:center}
+.sq-strip .next{text-align:right}
+.sq-strip .sq-off{opacity:.55}
+@media (max-width:640px){.sq-strip{grid-template-columns:1fr}.sq-strip .next{text-align:left}}
+.sqnav{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(10,14,18,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#e8ecef;border-top:1px solid #2a3641;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}
+.sqnav-in{max-width:1180px;margin:0 auto;padding:0 18px;display:flex;align-items:center;gap:10px}
+.sq-btn{min-height:48px;display:inline-flex;align-items:center;gap:8px;border:1px solid #3a4a58;background:#131a21;color:#fff;font:inherit;font-size:14.5px;font-weight:700;padding:10px 16px;border-radius:10px;cursor:pointer;text-decoration:none;max-width:38%}
+.sq-btn:hover{border-color:#c7502b;color:#ffb59d}
+.sq-btn[disabled]{opacity:.38;cursor:default;pointer-events:none}
+.sq-btn .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;color:#c3ced4}
+.sq-mid{flex:1;text-align:center;min-width:0}
+.sq-mid .pos{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;color:#9fb0ba;text-transform:uppercase;display:block}
+.sq-mid .cur{font-weight:700;font-size:15px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.sq-mid a{color:#ffb59d;font-size:13px;font-weight:600;text-decoration:none}
+.sq-mid a:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.sq-btn{max-width:34%;padding:10px 12px}.sq-btn .t{display:none}.sq-mid .cur{font-size:13.5px}}
+body{padding-bottom:88px}
 </style>
 </head>
 <body>
 <div class="wrap">
+
+  <nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/the-long-seventies-underpinnings/"><span class="dir">&larr; Previous &middot; Stop 3 of 48</span><span class="ttl">The Long Seventies Underpinnings</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 4 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/the-curdling-of-optimism/"><span class="dir">Next &middot; Stop 5 of 48 &rarr;</span><span class="ttl">The Curdling of Optimism</span></a></nav>
 
   <header class="hero" id="top">
     <div class="hero-grid">
@@ -418,12 +348,6 @@
     </div>
   </div>
 
-  <div class="site-strip" aria-label="Where this page sits in The Other Future">
-    <a href="/the-long-seventies-underpinnings/" rel="prev">&larr; Stop 3 · The Long Seventies Underpinnings</a>
-    <span class="ss-pos">Stop 4 of 48 · The era and its frame</span>
-    <a href="#site-index">Complete index &darr;</a>
-    <a href="/the-curdling-of-optimism/" rel="next">Stop 5 · The Curdling of Optimism &rarr;</a>
-  </div>
 
   <nav class="toc index" id="contents" aria-label="Contents of this page">
     <h2>On this page: its fourteen sections, in order</h2>
@@ -1160,12 +1084,9 @@
         <li><span class="si-num">48</span><a href="/fellow-archivists-acknowledgments/">Fellow Archivists: Acknowledgments</a> <span class="si-desc">: the people and sites keeping this material alive, credited</span></li>
       </ul>
     </div>
-    <nav class="browse-end" aria-label="Browse the whole site in order">
-      <a class="prev" href="/the-long-seventies-underpinnings/"><span class="dir">&larr; Previous · Stop 3 of 48</span><span class="ttl">The Long Seventies Underpinnings</span></a>
-      <a class="mid" href="#site-index"><span class="dir">Stop 4 of 48</span><span class="ttl">Complete index</span></a>
-      <a class="next" href="/the-curdling-of-optimism/"><span class="dir">Next · Stop 5 of 48 &rarr;</span><span class="ttl">The Curdling of Optimism</span></a>
-    </nav>
   </section>
+
+  <nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/the-long-seventies-underpinnings/"><span class="dir">&larr; Previous &middot; Stop 3 of 48</span><span class="ttl">The Long Seventies Underpinnings</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 4 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/the-curdling-of-optimism/"><span class="dir">Next &middot; Stop 5 of 48 &rarr;</span><span class="ttl">The Curdling of Optimism</span></a></nav>
 
   <footer>
     <p><strong>About this page.</strong> A reference guide to the psychedelic culture the Long Seventies SF grew out of, built from museum, university and official sources where possible. The period attracts mythology, so memoir-based and romanticised claims are flagged where they stand, and drug-effect claims are carried as period rhetoric, not fact. Research read via web index, 16 December 2026; figures the sources leave unaudited are marked as such rather than repeated clean.</p>
@@ -1174,15 +1095,7 @@
 
 </div>
 
-<nav class="seqnav" aria-label="Browse the whole site in order">
-  <a class="seq-btn" id="seq-prev" href="/the-long-seventies-underpinnings/" rel="prev"><span class="arr" aria-hidden="true">&larr;</span><span><span class="s">Prev</span><span class="t">03 · The Long Seventies Underpinnings</span></span></a>
-  <div class="seq-mid">
-    <span class="pos">Stop 4 of 48</span>
-    <span class="cur">The 60s and Psychedelia</span>
-    <a href="#site-index">Complete index</a>
-  </div>
-  <a class="seq-btn" id="seq-next" href="/the-curdling-of-optimism/" rel="next"><span><span class="s">Next</span><span class="t">05 · The Curdling of Optimism</span></span><span class="arr" aria-hidden="true">&rarr;</span></a>
-</nav>
+<nav class="sqnav" aria-label="Browse the whole site in order"><div class="sqnav-in"><a class="sq-btn" id="sq-prev" href="/the-long-seventies-underpinnings/" aria-label="Previous: 3, The Long Seventies Underpinnings"><span aria-hidden="true">&larr;</span><span class="t">03 &middot; The Long Seventies Underpinnings</span></a><div class="sq-mid"><span class="pos">Stop 4 of 48 &middot; The whole site, in index order</span><span class="cur">04 &middot; The 60s and Psychedelia</span><a href="#site-index">Complete index</a></div><a class="sq-btn" id="sq-next" href="/the-curdling-of-optimism/" aria-label="Next: 5, The Curdling of Optimism"><span class="t">05 &middot; The Curdling of Optimism</span><span aria-hidden="true">&rarr;</span></a></div></nav>
 
 <script>
 (function(){

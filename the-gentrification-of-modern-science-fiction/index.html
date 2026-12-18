@@ -204,18 +204,7 @@
   .screening{border-top:2px solid var(--accent); margin-top:2rem; padding-top:.4rem}
   .screening .sc-label{font-family:"IBM Plex Mono",monospace; font-size:.74rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--accent-ink); margin:.6rem 0 0}
 
-  /* ---------- site index + sequence browse ---------- */
-  .browse{display:grid; grid-template-columns:1fr; gap:.7rem; margin:1.6rem 0 0}
-  @media (min-width:720px){ .browse{grid-template-columns:1fr auto 1fr} }
-  .browse a{display:block; background:var(--panel); border:1px solid var(--line2); box-shadow:var(--shadow); padding:.85rem 1rem; text-decoration:none; color:var(--ink)}
-  .browse a:hover{border-color:var(--accent)}
-  .browse .dir{font-family:"IBM Plex Mono",monospace; font-size:.7rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--accent-ink); display:block}
-  .browse .ttl{font-family:"Libre Franklin",sans-serif; font-weight:700; font-size:1.02rem; display:block; margin-top:.25rem; line-height:1.35}
-  .browse .mid{text-align:center}
-  .browse .mid .ttl{font-size:.95rem}
-  @media (min-width:720px){ .browse a.next{text-align:right} }
-  .browse-top{margin:2rem 0 0}
-
+  /* ---------- site index ---------- */
   .site-index .idx-groups{display:grid; grid-template-columns:1fr; gap:0}
   @media (min-width:920px){ .site-index .idx-groups{grid-template-columns:1fr 1fr; column-gap:3rem} }
   .idx-group{margin-top:1.5rem; break-inside:avoid}
@@ -229,19 +218,30 @@
   .idx-list li.here{background:var(--panel2); border:1px solid var(--line2); padding-left:.6rem; padding-right:.6rem}
   .here-tag{font-family:"IBM Plex Mono",monospace; font-size:.66rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--accent-ink); margin-left:.45rem; white-space:nowrap}
 
-  .seqnav{position:fixed; left:0; right:0; bottom:0; z-index:40; background:var(--panel); color:var(--ink); border-top:2px solid var(--accent); box-shadow:0 -4px 18px rgba(20,22,16,.12); padding:.55rem 1rem calc(.55rem + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)))}
-  .seqnav-in{max-width:1120px; margin:0 auto; display:flex; align-items:center; gap:.8rem; justify-content:space-between}
-  .seq-btn{display:inline-flex; align-items:center; gap:.5rem; border:1px solid var(--line2); background:var(--panel); color:var(--ink); text-decoration:none; padding:.55rem .85rem; min-height:2.75rem; font-family:"Libre Franklin",sans-serif; font-size:.92rem; line-height:1.3; max-width:38%}
-  .seq-btn:hover{border-color:var(--accent); color:var(--accent-ink)}
-  .seq-btn .arr{font-size:1.1rem; line-height:1}
-  .seq-btn .s{font-family:"IBM Plex Mono",monospace; font-size:.68rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
-  .seq-mid{text-align:center; font-size:.9rem; line-height:1.4; min-width:0}
-  .seq-mid .pos{font-family:"IBM Plex Mono",monospace; font-size:.72rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--accent-ink); display:block}
-  .seq-mid .cur{display:block; font-family:"Libre Franklin",sans-serif; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
-  .seq-mid a{font-size:.85rem}
-  @media (max-width:640px){ .seq-btn .t{display:none} .seq-mid .cur{display:none} }
-  footer{padding-bottom:7rem}
-  @media print{ .seqnav{display:none} footer{padding-bottom:2rem} }
+  @media print{ footer{padding-bottom:2rem} }
+/* ===== The Other Future: canonical sequence chrome, identical on all 48 pages ===== */
+.sq-strip{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;margin:18px 0}
+.sq-strip a,.sq-strip .sq-off{display:block;background:var(--panel,#ffffff);border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--ink,#191919)}
+.sq-strip a:hover{border-color:var(--accent,#c7502b)}
+.sq-strip .dir{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
+.sq-strip .ttl{font-weight:700;font-size:1.02rem;display:block;margin-top:4px;line-height:1.35}
+.sq-strip .mid{text-align:center}
+.sq-strip .next{text-align:right}
+.sq-strip .sq-off{opacity:.55}
+@media (max-width:640px){.sq-strip{grid-template-columns:1fr}.sq-strip .next{text-align:left}}
+.sqnav{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(10,14,18,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#e8ecef;border-top:1px solid #2a3641;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}
+.sqnav-in{max-width:1180px;margin:0 auto;padding:0 18px;display:flex;align-items:center;gap:10px}
+.sq-btn{min-height:48px;display:inline-flex;align-items:center;gap:8px;border:1px solid #3a4a58;background:#131a21;color:#fff;font:inherit;font-size:14.5px;font-weight:700;padding:10px 16px;border-radius:10px;cursor:pointer;text-decoration:none;max-width:38%}
+.sq-btn:hover{border-color:#c7502b;color:#ffb59d}
+.sq-btn[disabled]{opacity:.38;cursor:default;pointer-events:none}
+.sq-btn .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;color:#c3ced4}
+.sq-mid{flex:1;text-align:center;min-width:0}
+.sq-mid .pos{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;color:#9fb0ba;text-transform:uppercase;display:block}
+.sq-mid .cur{font-weight:700;font-size:15px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.sq-mid a{color:#ffb59d;font-size:13px;font-weight:600;text-decoration:none}
+.sq-mid a:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.sq-btn{max-width:34%;padding:10px 12px}.sq-btn .t{display:none}.sq-mid .cur{font-size:13.5px}}
+body{padding-bottom:88px}
 </style>
 </head>
 <body>
@@ -354,11 +354,7 @@
 
 <main class="page">
 
-<nav class="browse browse-top" aria-label="Browse the whole site in order">
-  <a class="prev" href="/a-whole-earth-catalog-for-retro-and-analog-computing/" rel="prev"><span class="dir">← Previous · Stop 45 of 48</span><span class="ttl">A Whole Earth Catalog for Retro and Analog Computing</span></a>
-  <a class="mid" href="#site-index"><span class="dir">Stop 46 of 48</span><span class="ttl">Complete index</span></a>
-  <a class="next" href="/ai-as-a-new-medium-for-science-fiction/" rel="next"><span class="dir">Next · Stop 47 of 48 →</span><span class="ttl">AI as a New Medium for Science Fiction</span></a>
-</nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/a-whole-earth-catalog-for-retro-and-analog-computing/"><span class="dir">&larr; Previous &middot; Stop 45 of 48</span><span class="ttl">A Whole Earth Catalog for Retro and Analog Computing</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 46 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/ai-as-a-new-medium-for-science-fiction/"><span class="dir">Next &middot; Stop 47 of 48 &rarr;</span><span class="ttl">AI as a New Medium for Science Fiction</span></a></nav>
 
 <!-- ============================ 1 ============================ -->
 <section id="old-route">
@@ -1108,11 +1104,7 @@
   </div>
 </section>
 
-<nav class="browse" aria-label="Browse the whole site in order">
-  <a class="prev" href="/a-whole-earth-catalog-for-retro-and-analog-computing/" rel="prev"><span class="dir">← Previous · Stop 45 of 48</span><span class="ttl">A Whole Earth Catalog for Retro and Analog Computing</span></a>
-  <a class="mid" href="#site-index"><span class="dir">Stop 46 of 48</span><span class="ttl">Complete index</span></a>
-  <a class="next" href="/ai-as-a-new-medium-for-science-fiction/" rel="next"><span class="dir">Next · Stop 47 of 48 →</span><span class="ttl">AI as a New Medium for Science Fiction</span></a>
-</nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/a-whole-earth-catalog-for-retro-and-analog-computing/"><span class="dir">&larr; Previous &middot; Stop 45 of 48</span><span class="ttl">A Whole Earth Catalog for Retro and Analog Computing</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 46 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/ai-as-a-new-medium-for-science-fiction/"><span class="dir">Next &middot; Stop 47 of 48 &rarr;</span><span class="ttl">AI as a New Medium for Science Fiction</span></a></nav>
 
 </main>
 
@@ -1123,17 +1115,7 @@
   </div>
 </footer>
 
-<nav class="seqnav" aria-label="Browse the whole site in order">
-  <div class="seqnav-in">
-    <a class="seq-btn" id="seq-prev" href="/a-whole-earth-catalog-for-retro-and-analog-computing/" rel="prev" aria-label="Previous: 45, A Whole Earth Catalog for Retro and Analog Computing"><span class="arr" aria-hidden="true">←</span><span class="t">45 · Whole Earth Catalog</span><span class="s">Prev</span></a>
-    <div class="seq-mid">
-      <span class="pos">Stop 46 of 48</span>
-      <span class="cur">The Gentrification of Modern Science Fiction</span>
-      <a href="#site-index">Complete index</a>
-    </div>
-    <a class="seq-btn" id="seq-next" href="/ai-as-a-new-medium-for-science-fiction/" rel="next" aria-label="Next: 47, AI as a New Medium for Science Fiction"><span class="s">Next</span><span class="t">47 · AI as a New Medium</span><span class="arr" aria-hidden="true">→</span></a>
-  </div>
-</nav>
+<nav class="sqnav" aria-label="Browse the whole site in order"><div class="sqnav-in"><a class="sq-btn" id="sq-prev" href="/a-whole-earth-catalog-for-retro-and-analog-computing/" aria-label="Previous: 45, A Whole Earth Catalog for Retro and Analog Computing"><span aria-hidden="true">&larr;</span><span class="t">45 &middot; A Whole Earth Catalog</span></a><div class="sq-mid"><span class="pos">Stop 46 of 48 &middot; The whole site, in index order</span><span class="cur">46 &middot; The Gentrification of Modern Science Fiction</span><a href="#site-index">Complete index</a></div><a class="sq-btn" id="sq-next" href="/ai-as-a-new-medium-for-science-fiction/" aria-label="Next: 47, AI as a New Medium for Science Fiction"><span class="t">47 &middot; AI as a New Medium for Science Fiction</span><span aria-hidden="true">&rarr;</span></a></div></nav>
 
 <script>
 (function(){

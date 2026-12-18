@@ -94,15 +94,6 @@
   .siteindex .si-group a{ color:var(--ink); text-decoration:none; }
   .siteindex .si-group a:hover{ color:var(--purple); text-decoration:underline; }
 
-  /* ---------- sequence bar ---------- */
-  .seqbar{ display:flex; flex-wrap:wrap; gap:.6rem 1rem; align-items:center; justify-content:space-between; border-bottom:2px solid var(--ink); background:var(--card); padding:.7rem 1.1rem; font-family:"IBM Plex Mono",monospace; font-size:.82rem; }
-  .seqbar a{ color:var(--purple); text-decoration:none; font-weight:600; display:inline-flex; align-items:center; min-height:2.25rem; padding:.3rem .2rem; overflow-wrap:break-word; }
-  .seqbar a:hover{ text-decoration:underline; color:var(--purple-bright); }
-  .seqbar .seq-pos{ color:var(--ink-soft); text-align:center; flex:1 1 auto; }
-  .seqbar .seq-prev{ text-align:left; }
-  .seqbar .seq-next{ text-align:right; margin-left:auto; }
-  @media (max-width:56rem){ .seqbar{ justify-content:flex-start; } .seqbar .seq-pos{ order:3; flex-basis:100%; text-align:left; } .seqbar .seq-next{ margin-left:0; } }
-
   /* ---------- hero ---------- */
   .hero{ border-bottom:2px solid var(--ink); padding:2.4rem 0 2rem; background:
     repeating-linear-gradient(0deg, transparent, transparent 27px, color-mix(in srgb, var(--rule) 35%, transparent) 28px); }
@@ -246,6 +237,29 @@
     .topnav,.filterbar{ position:static; }
     .entry,.kind,.arg,.voice{ break-inside:avoid; }
   }
+/* ===== The Other Future: canonical sequence chrome, identical on all 48 pages ===== */
+.sq-strip{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;margin:18px 0}
+.sq-strip a,.sq-strip .sq-off{display:block;background:var(--panel,#ffffff);border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--ink,#191919)}
+.sq-strip a:hover{border-color:var(--accent,#c7502b)}
+.sq-strip .dir{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
+.sq-strip .ttl{font-weight:700;font-size:1.02rem;display:block;margin-top:4px;line-height:1.35}
+.sq-strip .mid{text-align:center}
+.sq-strip .next{text-align:right}
+.sq-strip .sq-off{opacity:.55}
+@media (max-width:640px){.sq-strip{grid-template-columns:1fr}.sq-strip .next{text-align:left}}
+.sqnav{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(10,14,18,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#e8ecef;border-top:1px solid #2a3641;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}
+.sqnav-in{max-width:1180px;margin:0 auto;padding:0 18px;display:flex;align-items:center;gap:10px}
+.sq-btn{min-height:48px;display:inline-flex;align-items:center;gap:8px;border:1px solid #3a4a58;background:#131a21;color:#fff;font:inherit;font-size:14.5px;font-weight:700;padding:10px 16px;border-radius:10px;cursor:pointer;text-decoration:none;max-width:38%}
+.sq-btn:hover{border-color:#c7502b;color:#ffb59d}
+.sq-btn[disabled]{opacity:.38;cursor:default;pointer-events:none}
+.sq-btn .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;color:#c3ced4}
+.sq-mid{flex:1;text-align:center;min-width:0}
+.sq-mid .pos{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;color:#9fb0ba;text-transform:uppercase;display:block}
+.sq-mid .cur{font-weight:700;font-size:15px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.sq-mid a{color:#ffb59d;font-size:13px;font-weight:600;text-decoration:none}
+.sq-mid a:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.sq-btn{max-width:34%;padding:10px 12px}.sq-btn .t{display:none}.sq-mid .cur{font-size:13.5px}}
+body{padding-bottom:88px}
 </style>
 </head>
 <body>
@@ -253,7 +267,7 @@
 <nav class="topnav" aria-label="Page sections">
   <div class="wrap">
     <span class="brand">The Other Future · Reference File</span>
-    <a class="indexpill" href="/#site-index">Index</a>
+    <a class="indexpill" href="/index.html#site-index">Index</a>
     <a href="#offshoots">Offshoots</a>
     <a href="#ufo">UFO Culture</a>
     <a href="#panic">Gaming &amp; the Panic</a>
@@ -271,99 +285,95 @@
     <div class="si-group">
       <h3>The Era and Its Frame</h3>
       <ol start="1">
-        <li><a href="/">The Other Future · Home</a></li>
-        <li><a href="/long-seventies-futurism-what-makes-it-specific/">Long Seventies Futurism: What Makes It Specific</a></li>
-        <li><a href="/the-long-seventies-underpinnings/">The Long Seventies: Underpinnings</a></li>
-        <li><a href="/the-60s-and-psychedelia/">The 60s and Psychedelia</a></li>
-        <li><a href="/the-curdling-of-optimism/">The Curdling of Optimism</a></li>
-        <li><a href="/a-history-of-the-future-according-to-1970s-sci-fi/">A History of the Future According to 1970s Sci-Fi</a></li>
-        <li><a href="/repeating-tropes-of-1967-84-sci-fi/">Repeating Tropes of 1967-84 Sci-Fi</a></li>
-        <li><a href="/a-grammar-of-70s-futurism/">A Grammar of 70s Futurism</a></li>
-        <li><a href="/sci-fi-genre-collapse-1985-to-2005/">Sci-Fi Genre Collapse, 1985 to 2005</a></li>
-        <li><a href="/science-fiction-as-a-remix-genre/">Science Fiction as a Remix Genre</a></li>
+        <li><a href="/index.html">The Other Future · Home</a></li>
+        <li><a href="/long-seventies-futurism-what-makes-it-specific/index.html">Long Seventies Futurism: What Makes It Specific</a></li>
+        <li><a href="/the-long-seventies-underpinnings/index.html">The Long Seventies: Underpinnings</a></li>
+        <li><a href="/the-60s-and-psychedelia/index.html">The 60s and Psychedelia</a></li>
+        <li><a href="/the-curdling-of-optimism/index.html">The Curdling of Optimism</a></li>
+        <li><a href="/a-history-of-the-future-according-to-1970s-sci-fi/index.html">A History of the Future According to 1970s Sci-Fi</a></li>
+        <li><a href="/repeating-tropes-of-1967-84-sci-fi/index.html">Repeating Tropes of 1967-84 Sci-Fi</a></li>
+        <li><a href="/a-grammar-of-70s-futurism/index.html">A Grammar of 70s Futurism</a></li>
+        <li><a href="/sci-fi-genre-collapse-1985-to-2005/index.html">Sci-Fi Genre Collapse, 1985 to 2005</a></li>
+        <li><a href="/science-fiction-as-a-remix-genre/index.html">Science Fiction as a Remix Genre</a></li>
       </ol>
     </div>
     <div class="si-group">
       <h3>Politics and the Field</h3>
       <ol start="11">
-        <li><a href="/politics-in-science-fiction-counterculture-left-and-right-libertarians-and-anarchists/">Politics in Science Fiction: Counterculture, Left and Right, Libertarians and Anarchists</a></li>
-        <li><a href="/politics-in-sf-fandom-1968-to-the-90s/">Politics in SF Fandom, 1968 to the 90s</a></li>
-        <li><a href="/new-hollywood-and-the-end-of-the-campbell-room/">New Hollywood and the End of the Campbell Room</a></li>
-        <li><a href="/the-hidden-bench-who-was-really-writing-science-fiction/">The Hidden Bench: Who Was Really Writing Science Fiction</a></li>
-        <li><a href="/history-of-sci-fi-conventions/">History of Sci-Fi Conventions</a></li>
-        <li><a href="/role-playing-before-d-d/">Role Playing Before D&amp;D</a></li>
+        <li><a href="/politics-in-science-fiction-counterculture-left-and-right-libertarians-and-anarchists/index.html">Politics in Science Fiction: Counterculture, Left and Right, Libertarians and Anarchists</a></li>
+        <li><a href="/politics-in-sf-fandom-1968-to-the-90s/index.html">Politics in SF Fandom, 1968 to the 90s</a></li>
+        <li><a href="/new-hollywood-and-the-end-of-the-campbell-room/index.html">New Hollywood and the End of the Campbell Room</a></li>
+        <li><a href="/the-hidden-bench-who-was-really-writing-science-fiction/index.html">The Hidden Bench: Who Was Really Writing Science Fiction</a></li>
+        <li><a href="/history-of-sci-fi-conventions/index.html">History of Sci-Fi Conventions</a></li>
+        <li><a href="/role-playing-before-d-d/index.html">Role Playing Before D&amp;D</a></li>
       </ol>
     </div>
     <div class="si-group">
       <h3>People and Cultures</h3>
       <ol start="17">
-        <li><a href="/afrofuturism-and-black-sf-in-the-long-seventies/">Afrofuturism and Black SF in the Long Seventies</a></li>
-        <li><a href="/mormons-and-science-fiction/">Mormons and Science Fiction</a></li>
-        <li><a href="/christians-in-science-fiction/">Christians in Science Fiction</a></li>
-        <li><a href="/neo-paganism-and-science-fiction-in-the-long-seventies/">Neo Paganism and Science Fiction in the Long Seventies</a></li>
-        <li><a href="/pagan-and-psychedelic-influences-in-sf-art/">Pagan and Psychedelic Influences in SF Art</a></li>
+        <li><a href="/afrofuturism-and-black-sf-in-the-long-seventies/index.html">Afrofuturism and Black SF in the Long Seventies</a></li>
+        <li><a href="/mormons-and-science-fiction/index.html">Mormons and Science Fiction</a></li>
+        <li><a href="/christians-in-science-fiction/index.html">Christians in Science Fiction</a></li>
+        <li><a href="/neo-paganism-and-science-fiction-in-the-long-seventies/index.html">Neo Paganism and Science Fiction in the Long Seventies</a></li>
+        <li><a href="/pagan-and-psychedelic-influences-in-sf-art/index.html">Pagan and Psychedelic Influences in SF Art</a></li>
         <li><strong aria-current="page">Cults, Fandom and the Underground</strong></li>
-        <li><a href="/the-hidden-dna-scientology-and-science-fiction-publishing/">The Hidden DNA: Scientology and Science Fiction Publishing</a></li>
-        <li><a href="/meters-for-invisible-things-e-meters-psionics-and-fringe-devices/">Meters for Invisible Things: E-Meters, Psionics and Fringe Devices</a></li>
-        <li><a href="/the-psychic-space-program/">The Psychic Space Program</a></li>
-        <li><a href="/the-real-futurists-and-the-future-of-the-end-of-the-world/">The Real Futurists, and the Future of the End of the World</a></li>
+        <li><a href="/the-hidden-dna-scientology-and-science-fiction-publishing/index.html">The Hidden DNA: Scientology and Science Fiction Publishing</a></li>
+        <li><a href="/meters-for-invisible-things-e-meters-psionics-and-fringe-devices/index.html">Meters for Invisible Things: E-Meters, Psionics and Fringe Devices</a></li>
+        <li><a href="/the-psychic-space-program/index.html">The Psychic Space Program</a></li>
+        <li><a href="/the-real-futurists-and-the-future-of-the-end-of-the-world/index.html">The Real Futurists, and the Future of the End of the World</a></li>
       </ol>
     </div>
     <div class="si-group">
       <h3>Directories and Print Culture</h3>
       <ol start="27">
-        <li><a href="/science-fiction-by-country-1967-1985/">Science Fiction by Country, 1967-1985</a></li>
-        <li><a href="/directory-of-sci-fi-books-1967-1984/">Directory of Sci-Fi Books, 1967-1984</a></li>
-        <li><a href="/directory-of-sci-fi-films-and-tv-1967-1984/">Directory of Sci-Fi Films and TV, 1967-1984</a></li>
-        <li><a href="/directory-of-sci-fi-posters-1967-1984/">Directory of Sci-Fi Posters, 1967-1984</a></li>
-        <li><a href="/directory-of-sci-fi-novel-covers-1967-1984/">Directory of Sci-Fi Novel Covers, 1967-1984</a></li>
-        <li><a href="/directory-of-sci-fi-magazines-and-zines-1967-1984/">Directory of Sci-Fi Magazines and Zines, 1967-1984</a></li>
-        <li><a href="/novelizations-and-70s-pulp/">Novelizations and 70s Pulp</a></li>
+        <li><a href="/science-fiction-by-country-1967-1985/index.html">Science Fiction by Country, 1967-1985</a></li>
+        <li><a href="/directory-of-sci-fi-books-1967-1984/index.html">Directory of Sci-Fi Books, 1967-1984</a></li>
+        <li><a href="/directory-of-sci-fi-films-and-tv-1967-1984/index.html">Directory of Sci-Fi Films and TV, 1967-1984</a></li>
+        <li><a href="/directory-of-sci-fi-posters-1967-1984/index.html">Directory of Sci-Fi Posters, 1967-1984</a></li>
+        <li><a href="/directory-of-sci-fi-novel-covers-1967-1984/index.html">Directory of Sci-Fi Novel Covers, 1967-1984</a></li>
+        <li><a href="/directory-of-sci-fi-magazines-and-zines-1967-1984/index.html">Directory of Sci-Fi Magazines and Zines, 1967-1984</a></li>
+        <li><a href="/novelizations-and-70s-pulp/index.html">Novelizations and 70s Pulp</a></li>
       </ol>
     </div>
     <div class="si-group">
       <h3>Sound</h3>
       <ol start="34">
-        <li><a href="/sci-fi-music-of-the-era/">Sci-Fi Music of the Era</a></li>
-        <li><a href="/glam-rock-and-disco-the-future-you-could-dance-to/">Glam Rock and Disco: The Future You Could Dance To</a></li>
-        <li><a href="/hard-rock-and-heavy-metal-the-blue-collar-future/">Hard Rock and Heavy Metal: The Blue Collar Future</a></li>
+        <li><a href="/sci-fi-music-of-the-era/index.html">Sci-Fi Music of the Era</a></li>
+        <li><a href="/glam-rock-and-disco-the-future-you-could-dance-to/index.html">Glam Rock and Disco: The Future You Could Dance To</a></li>
+        <li><a href="/hard-rock-and-heavy-metal-the-blue-collar-future/index.html">Hard Rock and Heavy Metal: The Blue Collar Future</a></li>
       </ol>
     </div>
     <div class="si-group">
       <h3>Design and the Built Future</h3>
       <ol start="37">
-        <li><a href="/the-designers-baseline-and-bench/">The Designers: Baseline and Bench</a></li>
-        <li><a href="/the-architecture-of-sci-fi-real-buildings-as-the-future/">The Architecture of Sci-Fi: Real Buildings as the Future</a></li>
-        <li><a href="/sci-fi-fashion-what-the-future-wore/">Sci-Fi Fashion: What the Future Wore</a></li>
-        <li><a href="/the-kitbash-aesthetic-ships-and-stations/">The Kitbash Aesthetic: Ships and Stations</a></li>
-        <li><a href="/the-spaceship-interior-the-control-room/">The Spaceship Interior: The Control Room</a></li>
-        <li><a href="/the-goo-tube-and-cryo-a-history/">The Goo Tube and Cryo: A History</a></li>
+        <li><a href="/the-designers-baseline-and-bench/index.html">The Designers: Baseline and Bench</a></li>
+        <li><a href="/the-architecture-of-sci-fi-real-buildings-as-the-future/index.html">The Architecture of Sci-Fi: Real Buildings as the Future</a></li>
+        <li><a href="/sci-fi-fashion-what-the-future-wore/index.html">Sci-Fi Fashion: What the Future Wore</a></li>
+        <li><a href="/the-kitbash-aesthetic-ships-and-stations/index.html">The Kitbash Aesthetic: Ships and Stations</a></li>
+        <li><a href="/the-spaceship-interior-the-control-room/index.html">The Spaceship Interior: The Control Room</a></li>
+        <li><a href="/the-goo-tube-and-cryo-a-history/index.html">The Goo Tube and Cryo: A History</a></li>
       </ol>
     </div>
     <div class="si-group">
       <h3>Machines and Access to Tools</h3>
       <ol start="43">
-        <li><a href="/from-big-iron-to-the-pc/">From Big Iron to the PC</a></li>
-        <li><a href="/bbs-culture-and-early-computing/">BBS Culture and Early Computing</a></li>
-        <li><a href="/a-whole-earth-catalog-for-retro-and-analog-computing/">A Whole Earth Catalog for Retro and Analog Computing</a></li>
+        <li><a href="/from-big-iron-to-the-pc/index.html">From Big Iron to the PC</a></li>
+        <li><a href="/bbs-culture-and-early-computing/index.html">BBS Culture and Early Computing</a></li>
+        <li><a href="/a-whole-earth-catalog-for-retro-and-analog-computing/index.html">A Whole Earth Catalog for Retro and Analog Computing</a></li>
       </ol>
     </div>
     <div class="si-group">
       <h3>The Field Now, and Acknowledgments</h3>
       <ol start="46">
-        <li><a href="/the-gentrification-of-modern-science-fiction/">The Gentrification of Modern Science Fiction</a></li>
-        <li><a href="/ai-as-a-new-medium-for-science-fiction/">AI as a New Medium for Science Fiction</a></li>
-        <li><a href="/fellow-archivists-acknowledgments/">Fellow Archivists: Acknowledgments</a></li>
+        <li><a href="/the-gentrification-of-modern-science-fiction/index.html">The Gentrification of Modern Science Fiction</a></li>
+        <li><a href="/ai-as-a-new-medium-for-science-fiction/index.html">AI as a New Medium for Science Fiction</a></li>
+        <li><a href="/fellow-archivists-acknowledgments/index.html">Fellow Archivists: Acknowledgments</a></li>
       </ol>
     </div>
   </div>
 </details>
 
-<nav class="seqbar" aria-label="Reading sequence">
-  <a class="seq-prev" href="/pagan-and-psychedelic-influences-in-sf-art/" rel="prev">← Previous: Pagan and Psychedelic Influences in SF Art</a>
-  <span class="seq-pos">Stop 22 of 48 · People and Cultures</span>
-  <a class="seq-next" href="/the-hidden-dna-scientology-and-science-fiction-publishing/" rel="next">Next: The Hidden DNA: Scientology and Science Fiction Publishing →</a>
-</nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/pagan-and-psychedelic-influences-in-sf-art/"><span class="dir">&larr; Previous &middot; Stop 21 of 48</span><span class="ttl">Pagan and Psychedelic Influences in SF Art</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 22 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/the-hidden-dna-scientology-and-science-fiction-publishing/"><span class="dir">Next &middot; Stop 23 of 48 &rarr;</span><span class="ttl">The Hidden DNA: Scientology and Science Fiction Publishing</span></a></nav>
 
 <header class="hero">
   <div class="wrap">
@@ -1022,11 +1032,13 @@
     </div>
   </section>
 
+  <nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/pagan-and-psychedelic-influences-in-sf-art/"><span class="dir">&larr; Previous &middot; Stop 21 of 48</span><span class="ttl">Pagan and Psychedelic Influences in SF Art</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 22 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/the-hidden-dna-scientology-and-science-fiction-publishing/"><span class="dir">Next &middot; Stop 23 of 48 &rarr;</span><span class="ttl">The Hidden DNA: Scientology and Science Fiction Publishing</span></a></nav>
   <footer>
     <div class="standard"><strong>The standard for this page</strong>Every claim checked against its sources. High protein, low bullshit, no contemporary conspiracy theories entertained.</div>
     <p>Cults, Fandom and the Underground · a reference file in The Other Future guide to the period, c.1967–1985 with roots and afterlives. Researched 16 December 2026. Panic claims are labelled as claims throughout; allegations are never stated as fact; memberships are never invented. Where the record runs out, the Open Questions section says so.</p>
   </footer>
 </main>
+<nav class="sqnav" aria-label="Browse the whole site in order"><div class="sqnav-in"><a class="sq-btn" id="sq-prev" href="/pagan-and-psychedelic-influences-in-sf-art/" aria-label="Previous: 21, Pagan and Psychedelic Influences in SF Art"><span aria-hidden="true">&larr;</span><span class="t">21 &middot; Pagan and Psychedelic Influences in SF Art</span></a><div class="sq-mid"><span class="pos">Stop 22 of 48 &middot; The whole site, in index order</span><span class="cur">22 &middot; Cults, Fandom and the Underground</span><a href="#site-index">Complete index</a></div><a class="sq-btn" id="sq-next" href="/the-hidden-dna-scientology-and-science-fiction-publishing/" aria-label="Next: 23, The Hidden DNA: Scientology and Science Fiction Publishing"><span class="t">23 &middot; The Hidden DNA: Scientology and SF Publishing</span><span aria-hidden="true">&rarr;</span></a></div></nav>
 
 <script>
 (function(){
@@ -1069,15 +1081,10 @@
   apply();
 })();
 </script>
-<nav class="seqbar" aria-label="Reading sequence">
-  <a class="seq-prev" href="/pagan-and-psychedelic-influences-in-sf-art/" rel="prev">← Previous: Pagan and Psychedelic Influences in SF Art</a>
-  <span class="seq-pos">Stop 22 of 48 · People and Cultures</span>
-  <a class="seq-next" href="/the-hidden-dna-scientology-and-science-fiction-publishing/" rel="next">Next: The Hidden DNA: Scientology and Science Fiction Publishing →</a>
-</nav>
 <script>
 (function(){
-  var prevUrl = '/pagan-and-psychedelic-influences-in-sf-art/';
-  var nextUrl = '/the-hidden-dna-scientology-and-science-fiction-publishing/';
+  var prevUrl = '/pagan-and-psychedelic-influences-in-sf-art/index.html';
+  var nextUrl = '/the-hidden-dna-scientology-and-science-fiction-publishing/index.html';
   document.addEventListener('keydown', function(e){
     if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
     var t = e.target;

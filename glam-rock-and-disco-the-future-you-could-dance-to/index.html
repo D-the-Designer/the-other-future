@@ -138,12 +138,6 @@
   .vid figcaption{font-size:.82rem;color:var(--muted);padding:7px 2px 0;line-height:1.45;margin:0}
   .vid figcaption b{color:var(--ink)}
   @media (max-width:640px){ .sr-grid{grid-template-columns:1fr} }
-  /* Site sequence: stop 35 of 48 */
-  .seq-strip{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 16px;box-shadow:var(--shadow);margin-top:20px}
-  .seq-strip .where{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--violet)}
-  .seq-strip nav{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
-  .seq-strip nav a{color:var(--ink);font-size:.9rem;font-weight:600;text-decoration:none}
-  .seq-strip nav a:hover{color:var(--magenta);text-decoration:underline;text-underline-offset:3px}
   /* Complete index */
   .idx-tools input{width:100%;max-width:560px;font-family:"IBM Plex Mono",monospace;font-size:.92rem;padding:10px 12px;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px}
   .idx-count{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.06em;color:var(--muted);margin:8px 0 4px;text-transform:uppercase}
@@ -161,33 +155,36 @@
   .idx-list .here-tag{display:inline-block;vertical-align:1px;margin-left:7px;font-family:"IBM Plex Mono",monospace;font-size:.62rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:var(--magenta);color:#fff;padding:2px 7px;border-radius:4px}
   .idx-empty{display:none;font-size:.94rem;color:var(--muted);border:1px dashed var(--line);background:var(--panel2);border-radius:8px;padding:14px 18px;margin-top:14px}
   .idx-empty.show{display:block}
-  /* Previous / next bar */
-  .seqfoot{margin-top:44px;border-top:2px solid var(--line);padding-top:18px}
-  .seqfoot .seqfoot-label{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--violet)}
-  .seqfoot-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch;margin-top:12px}
-  .seq-card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}
-  .seq-card:hover{border-color:var(--magenta)}
-  .seq-card .dir{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--magenta);display:block;margin-bottom:6px}
-  .seq-card .ttl{font-family:"Bodoni Moda",Georgia,serif;font-size:1.05rem;font-weight:700;line-height:1.3;display:block}
-  .seq-card.next{text-align:right}
-  .seq-mid-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:12px 16px;text-align:center}
-  .seq-mid-card .pos{font-family:"IBM Plex Mono",monospace;font-size:.78rem;font-weight:600}
-  .seq-mid-card a{font-size:.86rem;font-weight:600}
-  .seq-keys{font-size:.82rem;color:var(--muted);margin-top:10px;text-align:center}
-  @media (max-width:860px){ .idx-grid{grid-template-columns:1fr} .seqfoot-grid{grid-template-columns:1fr} .seq-card.next{text-align:left} }
+  @media (max-width:860px){ .idx-grid{grid-template-columns:1fr} }
+  /* ===== The Other Future: canonical sequence chrome, identical on all 48 pages ===== */
+.sq-strip{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;margin:18px 0}
+.sq-strip a,.sq-strip .sq-off{display:block;background:var(--panel,#ffffff);border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--ink,#191919)}
+.sq-strip a:hover{border-color:var(--accent,#c7502b)}
+.sq-strip .dir{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
+.sq-strip .ttl{font-weight:700;font-size:1.02rem;display:block;margin-top:4px;line-height:1.35}
+.sq-strip .mid{text-align:center}
+.sq-strip .next{text-align:right}
+.sq-strip .sq-off{opacity:.55}
+@media (max-width:640px){.sq-strip{grid-template-columns:1fr}.sq-strip .next{text-align:left}}
+.sqnav{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(10,14,18,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#e8ecef;border-top:1px solid #2a3641;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}
+.sqnav-in{max-width:1180px;margin:0 auto;padding:0 18px;display:flex;align-items:center;gap:10px}
+.sq-btn{min-height:48px;display:inline-flex;align-items:center;gap:8px;border:1px solid #3a4a58;background:#131a21;color:#fff;font:inherit;font-size:14.5px;font-weight:700;padding:10px 16px;border-radius:10px;cursor:pointer;text-decoration:none;max-width:38%}
+.sq-btn:hover{border-color:#c7502b;color:#ffb59d}
+.sq-btn[disabled]{opacity:.38;cursor:default;pointer-events:none}
+.sq-btn .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;color:#c3ced4}
+.sq-mid{flex:1;text-align:center;min-width:0}
+.sq-mid .pos{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;color:#9fb0ba;text-transform:uppercase;display:block}
+.sq-mid .cur{font-weight:700;font-size:15px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.sq-mid a{color:#ffb59d;font-size:13px;font-weight:600;text-decoration:none}
+.sq-mid a:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.sq-btn{max-width:34%;padding:10px 12px}.sq-btn .t{display:none}.sq-mid .cur{font-size:13.5px}}
+body{padding-bottom:88px}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-<div class="seq-strip">
-  <span class="where">The Other Future · Reading order · Stop 35 of 48</span>
-  <nav aria-label="Browse the whole site in order">
-    <a href="/sci-fi-music-of-the-era/" data-space-slug="sci-fi-music-of-the-era"><span aria-hidden="true">&larr;</span> Prev: Sci-Fi Music of the Era</a>
-    <a href="#index">Complete index</a>
-    <a href="/hard-rock-and-heavy-metal-the-blue-collar-future/" data-space-slug="hard-rock-and-heavy-metal-the-blue-collar-future">Next: Hard Rock and Heavy Metal <span aria-hidden="true">&rarr;</span></a>
-  </nav>
-</div>
+<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/sci-fi-music-of-the-era/"><span class="dir">&larr; Previous &middot; Stop 34 of 48</span><span class="ttl">Sci-Fi Music of the Era</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 35 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/hard-rock-and-heavy-metal-the-blue-collar-future/"><span class="dir">Next &middot; Stop 36 of 48 &rarr;</span><span class="ttl">Hard Rock and Heavy Metal: The Blue Collar Future</span></a></nav>
 
 <header class="hero" id="top">
   <div>
@@ -710,29 +707,13 @@
   <p class="idx-empty" id="idx-empty">No stop on the site matches that filter. Clear the filter to see all 48 stops.</p>
 </section>
 
-<nav class="seqfoot" aria-label="Previous and next in the reading order">
-  <span class="seqfoot-label">Continue through the site</span>
-  <div class="seqfoot-grid">
-    <a class="seq-card prev" href="/sci-fi-music-of-the-era/" data-space-slug="sci-fi-music-of-the-era">
-      <span class="dir"><span aria-hidden="true">&larr;</span> Previous · Stop 34</span>
-      <span class="ttl">Sci-Fi Music of the Era</span>
-    </a>
-    <div class="seq-mid-card">
-      <span class="pos">Stop 35 of 48</span>
-      <a href="#index">Complete index</a>
-    </div>
-    <a class="seq-card next" href="/hard-rock-and-heavy-metal-the-blue-collar-future/" data-space-slug="hard-rock-and-heavy-metal-the-blue-collar-future">
-      <span class="dir">Next · Stop 36 <span aria-hidden="true">&rarr;</span></span>
-      <span class="ttl">Hard Rock and Heavy Metal</span>
-    </a>
-  </div>
-  <p class="seq-keys">Keyboard: <span class="mono">&larr;</span> previous stop · <span class="mono">&rarr;</span> next stop</p>
-</nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/sci-fi-music-of-the-era/"><span class="dir">&larr; Previous &middot; Stop 34 of 48</span><span class="ttl">Sci-Fi Music of the Era</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 35 of 48</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/hard-rock-and-heavy-metal-the-blue-collar-future/"><span class="dir">Next &middot; Stop 36 of 48 &rarr;</span><span class="ttl">Hard Rock and Heavy Metal: The Blue Collar Future</span></a></nav>
 
 <footer>
   <p>Part of a guide to the long 1970s, roughly 1968 to 1984: the period's whole culture, prose, film, covers, music, conventions and arguments, treated as one universe and checked against its sources. Disagreements between sources are printed, not smoothed over. Where the record runs out, the page says so.</p>
 </footer>
 
+<nav class="sqnav" aria-label="Browse the whole site in order"><div class="sqnav-in"><a class="sq-btn" id="sq-prev" href="/sci-fi-music-of-the-era/" aria-label="Previous: 34, Sci-Fi Music of the Era"><span aria-hidden="true">&larr;</span><span class="t">34 &middot; Sci-Fi Music of the Era</span></a><div class="sq-mid"><span class="pos">Stop 35 of 48 &middot; The whole site, in index order</span><span class="cur">35 &middot; Glam Rock and Disco</span><a href="#index">Complete index</a></div><a class="sq-btn" id="sq-next" href="/hard-rock-and-heavy-metal-the-blue-collar-future/" aria-label="Next: 36, Hard Rock and Heavy Metal: The Blue Collar Future"><span class="t">36 &middot; Hard Rock and Heavy Metal</span><span aria-hidden="true">&rarr;</span></a></div></nav>
 </div>
 <script>
 (function(){
