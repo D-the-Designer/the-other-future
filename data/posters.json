@@ -1,0 +1,521 @@
+{
+ "site": "The Other Future",
+ "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
+ "directory": "Directory of Sci-Fi Posters, 1967-1984",
+ "source_page": "https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/",
+ "count": 26,
+ "records": [
+  {
+   "film": "2001: A Space Odyssey",
+   "year": 1968,
+   "campaign": "US one-sheet and Cinerama campaign",
+   "artist": "Robert McCall",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″ · 30×40 · Cinerama lenticular 3-D display posters",
+   "territories": [
+    "us"
+   ],
+   "text": "The pinwheel space station with the Orion clipper, Earth behind, plus a lunar-base painting. MGM and Kubrick invited McCall in 1967; the Smithsonian Air and Space Museum holds the original oil. The Polish variant, Wiktor Górka's abstract HAL circles, is single-source.",
+   "links": [
+    {
+     "label": "Science Museum Group, the lenticular posters",
+     "url": "https://collection.sciencemuseumgroup.org.uk/objects/co423977/2001-a-space-odyssey-poster"
+    },
+    {
+     "label": "Smithsonian, the original painting",
+     "url": "https://airandspace.si.edu/collection-objects/2001-space-odyssey/nasm_A19690093000"
+    }
+   ]
+  },
+  {
+   "film": "Planet of the Apes",
+   "year": 1968,
+   "campaign": "US one-sheet, the cage campaign",
+   "artist": "Unknown",
+   "attribution": "Artist unknown",
+   "format": "US one-sheet 27×41″ · photographic and montage campaign art",
+   "territories": [
+    "us"
+   ],
+   "text": "Heritage's lot for the US one-sheet names no artist, and no reliable source found in this research names one. The French grande is credited to Jean Mascii on dealer listings only, and the Hungarian 1981 first-release poster to Kálmán Molnár, also dealer-tier. Modern Mondo credits (Ansin 2012, Durieux) are not period posters.",
+   "links": [
+    {
+     "label": "Heritage, the US one-sheet lot",
+     "url": "https://www.HA.com/c/item.zx?saleNo=7451&lotNo=86659"
+    }
+   ]
+  },
+  {
+   "film": "Barbarella",
+   "year": 1968,
+   "campaign": "Two posters, two decades of confusion: keep them apart",
+   "artist": "Robert McGinnis (1968) · Boris Vallejo (1977)",
+   "attribution": "Documented · multi-artist",
+   "format": "US one-sheet 27×41″, original 1968 and 1977 re-release",
+   "territories": [
+    "us"
+   ],
+   "text": "The original 1968 US one-sheet is Robert McGinnis. The poster everyone reproduces is the 1977 re-release, retitled Barbarella: Queen of the Galaxy to capitalise on Star Wars, and it is Boris Vallejo, confirmed by the Smithsonian. One source dates the Vallejo painting 1978; three support 1977, and the variant is flagged rather than hidden. The Hildebrandt credit found in one unsourced list is an error.",
+   "links": [
+    {
+     "label": "Film on Paper, the 1977 re-release",
+     "url": "https://www.filmonpaper.com/posters/barbarella-one-sheet-1977-re-release-international/"
+    },
+    {
+     "label": "Smithsonian, on Vallejo",
+     "url": "http://airandspace.si.edu/stories/editorial/boris-vallejo-artist"
+    }
+   ]
+  },
+  {
+   "film": "Solaris",
+   "year": 1972,
+   "campaign": "Italian poster and Soviet advertising poster",
+   "artist": "Renato Casaro (Italian) · Mikhail Romadin (Soviet)",
+   "attribution": "Documented · multi-artist",
+   "format": "Italian 2-fogli 100×140 cm · Soviet advertising poster",
+   "territories": [
+    "italian"
+   ],
+   "text": "Two national campaigns. The Italian poster is Casaro, exhibited on loan at Poster House. The Soviet advertising poster is credited to Mikhail Romadin, the film's production designer, on a single biographical source, in English translation, and is flagged accordingly. US and UK art for Solaris in period is largely photographic; no artist was found.",
+   "links": [
+    {
+     "label": "Poster House, Casaro's Solaris",
+     "url": "https://posterhouse.org/exhibition/in-our-window-renato-casaro/"
+    }
+   ]
+  },
+  {
+   "film": "Westworld",
+   "year": 1973,
+   "campaign": "US one-sheet",
+   "artist": "Neal Adams",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″ (NSS 73/254) · Japanese B2 reusing the art",
+   "territories": [
+    "us",
+    "japanese"
+   ],
+   "text": "The gunslinger with his face coming apart into circuitry. Film on Paper's fields read “Artist, Neal Adams, Size 27×41,” and Adams confirmed it himself in interview: “Yes, I did Michael Crichton's Westworld.”",
+   "links": [
+    {
+     "label": "Westworld, catalogue entry",
+     "url": "https://en.wikipedia.org/wiki/Westworld_(film)"
+    }
+   ]
+  },
+  {
+   "film": "Logan's Run",
+   "year": 1976,
+   "campaign": "US one-sheet; design by Bemis Balkind",
+   "artist": "Charles Moll",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″ · international one-sheet (no MPAA box, no NSS) · UK quad, same art, different tagline",
+   "territories": [
+    "us",
+    "uk"
+   ],
+   "text": "The brief asked: Charles Moll? Answer: yes, verified. Film on Paper and MUBI's Notebook agree, down to the signature: Moll signs with an art deco “MOLL” or “CM.” He was primarily a science fiction paperback cover artist, which makes this entry the directory's bridge to its novel-cover section.",
+   "links": [
+    {
+     "label": "Film on Paper, Logan's Run",
+     "url": "https://www.filmonpaper.com/posters/logans-run-one-sheet-international/"
+    }
+   ]
+  },
+  {
+   "film": "Star Wars",
+   "year": 1977,
+   "campaign": "Styles A, B, C, D and the national campaigns: see the full breakdown below",
+   "artist": "Tom Jung · Hildebrandts · Chantrell · Struzan and White III · Papuzza · Erol",
+   "attribution": "Documented · multi-artist",
+   "format": "US one-sheets 27×41″ · UK quad 30×40″ · Italian 2-fogli · Polish B1 · Japanese B1/B2",
+   "territories": [
+    "us",
+    "uk",
+    "italian",
+    "polish",
+    "japanese"
+   ],
+   "text": "The model multi-artist campaign, broken down style by style in its own section below this directory. Style A is pictured: Jung's painting, with the droids added by Nick Cardy at the last minute. Earliest dated public appearance in the Lucasfilm Archives is 27 July 1977, two months after opening day.",
+   "links": [
+    {
+     "label": "StarWars.com, the poster story",
+     "url": "https://www.starwars.com/news/7-things-you-didnt-know-about-the-original-star-wars-poster"
+    }
+   ]
+  },
+  {
+   "film": "Close Encounters of the Third Kind",
+   "year": 1977,
+   "campaign": "US road poster",
+   "artist": "Unknown",
+   "attribution": "Artist unknown",
+   "format": "US one-sheet 27×41″ · photographic",
+   "territories": [
+    "us"
+   ],
+   "text": "A lonely road receding to a glowing horizon, the tagline “We are not alone,” and the First, Second and Third Kind definitions set as copy. No reliable artist credit exists. A single dealer-gallery blog credits John Alvin with a Devils Tower painting; that claim is ○, uncorroborated, and filed under disputed attributions, not here. The Hungarian poster (1980) is credited to Tibor Helényi on index sources only.",
+   "links": [
+    {
+     "label": "Film on Paper, the Polish B1 instead",
+     "url": "https://www.filmonpaper.com/posters/close-encounters-of-the-third-kind-b1-poland/"
+    }
+   ]
+  },
+  {
+   "film": "Close Encounters of the Third Kind",
+   "year": 1979,
+   "campaign": "Polish B1 (poster year 1979; film 1977)",
+   "artist": "Andrzej Pągowski",
+   "attribution": "Documented",
+   "format": "Polish B1, about 27×38″",
+   "territories": [
+    "polish"
+   ],
+   "text": "Very early Pągowski, and the correction to the assumption that he belongs later: Film on Paper and Sotheby's both date and credit this B1 to 1979. The painting deliberately misrepresents the film's aliens, which was the Polish school's whole licence: state commissions, free of American key art.",
+   "links": [
+    {
+     "label": "Sotheby's, the Pągowski lot",
+     "url": "https://www.sothebys.com/en/buy/auction/2020/original-film-posters-online/close-encounters-of-the-third-kind-bliskie"
+    },
+    {
+     "label": "Film on Paper, the B1",
+     "url": "https://www.filmonpaper.com/posters/close-encounters-of-the-third-kind-b1-poland/"
+    }
+   ]
+  },
+  {
+   "film": "Alien",
+   "year": 1979,
+   "campaign": "The egg campaign; agency Frankfurt Gips Balkind",
+   "artist": "Philip Gips, designer, with Stephen Frankfurt · tagline by Barbara Gips",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "A designer's poster, not a painter's: a single menacing image, a cracking egg leaking green and yellow light over a gridded ground, the title letterspaced wide, and Barbara Gips's tagline, “In space no one can hear you scream.” One 2009 magazine feature credits Frankfurt with the tagline instead; the obituary, family and Cooper Union sources are stronger, and the dispute is printed, not resolved silently. Bill Gold's rejected version, a red screaming face, rests on a single blog source. The Polish B1 is Jakub Erol's.",
+   "links": [
+    {
+     "label": "Cooper Union, Gips profile",
+     "url": "https://cooper.edu/giving/coopermade/iconic-posters"
+    }
+   ]
+  },
+  {
+   "film": "The Polish B1s of Jakub Erol",
+   "year": 1979,
+   "campaign": "Star Wars (1979) · Alien (c.1980) · Empire (1983) · E.T. (1984)",
+   "artist": "Jakub Erol",
+   "attribution": "Documented",
+   "format": "Polish B1, about 27×38″",
+   "territories": [
+    "polish"
+   ],
+   "text": "One painter, four American blockbusters, none of them sold the American way. The Star Wars B1, pictured, is an eerie C-3PO alone in a cosmic field. His Alien is, in Film on Paper's words, “the bizarre image he conjured up.” His Empire is a stylised Hoth Han Solo. His E.T. (1984) is one of the few posters worldwide to show E.T. in full, allowed because the Polish release came two years late. Poster years, not film years: that two-year lag is the story.",
+   "links": [
+    {
+     "label": "Film on Paper, Erol's E.T. B1",
+     "url": "https://www.filmonpaper.com/posters/e-t-extra-terrestrial-b1-poland/"
+    }
+   ]
+  },
+  {
+   "film": "Star Trek: The Motion Picture",
+   "year": 1979,
+   "campaign": "US one-sheet, the rainbow-light Enterprise",
+   "artist": "Bob Peak",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″ (NSS style)",
+   "territories": [
+    "us"
+   ],
+   "text": "Peak painted the main posters for Star Trek I to V. In the window: this film and The Wrath of Khan (1982), both verified; The Search for Spock (1984) is verified as part of that run but rests on a single source title by title. One blog claims the Khan poster was issued only after the first week, following a cheaper photographic poster: a variant note, not a fact. Robert McCall did concept work on this film, not the poster.",
+   "links": [
+    {
+     "label": "Heritage, the Peak lot",
+     "url": "https://www.HA.com/c/item.zx?saleNo=162645&lotNo=52316"
+    }
+   ]
+  },
+  {
+   "film": "Mad Max",
+   "year": 1979,
+   "campaign": "US one-sheet and UK quad: two different paintings",
+   "artist": "Bill Garland (US) · Tom Beauvais (UK)",
+   "attribution": "Documented · multi-artist",
+   "format": "US one-sheet 27×41″ · UK quad 30×40″ and UK one-sheet",
+   "territories": [
+    "us",
+    "uk"
+   ],
+   "text": "The US one-sheet is Bill Garland (Film on Paper; Fonts in Use), graded verified with a single-source shadow. The UK quad and one-sheet are Tom Beauvais, Film on Paper with dealer corroboration. Ignore the “Bob McCall” credit on a canvas-print retail site: a conflation with Robert McCall. For Mad Max 2, the Australian and UK art is unnamed in the sources found; the US/international truck-centred one-sheet is credited to Rudy Obrero, and the French grande to Michel Landi, each on one academic source.",
+   "links": [
+    {
+     "label": "Film on Paper, Mad Max UK one-sheet",
+     "url": "https://www.filmonpaper.com/posters/mad-max-one-sheet-uk/"
+    },
+    {
+     "label": "Film on Paper, Mad Max UK quad",
+     "url": "https://www.filmonpaper.com/posters/mad-max-quad-uk/"
+    }
+   ]
+  },
+  {
+   "film": "The Empire Strikes Back",
+   "year": 1980,
+   "campaign": "Style A, the “Gone with the Wind style”",
+   "artist": "Roger Kastel",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″ · British quad and international poster carry the full art",
+   "territories": [
+    "us",
+    "uk",
+    "japanese"
+   ],
+   "text": "Han embracing Leia in the Rhett and Scarlett pose under Vader, pictured here as the UK quad carries it. The design reworks Howard Terpning's art for the 1967 Gone with the Wind reissue, itself based on a Tom Jung concept for that reissue. Style A was briefly circulated, then withdrawn over Billy Dee Williams's omission; the full-art version survives on the British quad and international poster. Style B is Tom Jung's. The international poster, Japanese B1 and B2 and Australian one-sheet, is Noriyoshi Ohrai's, commissioned by Lucas.",
+   "links": [
+    {
+     "label": "StarWars.com, Empire at 40",
+     "url": "https://www.starwars.com/news/empire-at-40-empire-novelizations"
+    },
+    {
+     "label": "Heritage, Empire catalogue",
+     "url": "https://movieposters.ha.com/c/catalog-print.zx?saleNo=7445&ic5=CatalogHome-AucType-PrintableCatalog-071515"
+    }
+   ]
+  },
+  {
+   "film": "Flash Gordon",
+   "year": 1980,
+   "campaign": "US one-sheet",
+   "artist": "Richard Amsel",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″ · museum-held: Cooper Hewitt, accession 1981-29-414",
+   "territories": [
+    "us"
+   ],
+   "text": "Ming looming, Flash and Dale below, and the tagline set into the art: “Pathetic earthlings… who can save you now?” The Cooper Hewitt holds the poster, which makes this one of the few credits in the directory anchored by a museum record. Casaro painted international versions for some territories, with the territory varying by source.",
+   "links": [
+    {
+     "label": "Cooper Hewitt, the poster",
+     "url": "https://www.si.edu/object/flash-gordon:chndm_1981-29-414"
+    }
+   ]
+  },
+  {
+   "film": "Escape from New York",
+   "year": 1981,
+   "campaign": "US one-sheet",
+   "artist": "Barry E. Jackson",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "The brief asked: Barry E. Jackson? Answer: yes, verified. He was 25 and won a competition among about ten designers; the official-story book details three Jackson versions. The rival foreign campaigns, Ferracci for France and the UK quad, Wałkuski for Poland, Tongdee Panumas for Thailand, rest on that one book review and are flagged single-source.",
+   "links": [
+    {
+     "label": "Heritage, the Jackson lot",
+     "url": "https://movieposters.ha.com/c/fact-sheet.zx?saleNo=7451&lotNo=86670&ic3=ViewItem-Auction-Open-Action-PrintFactSheet-071515"
+    }
+   ]
+  },
+  {
+   "film": "Blade Runner",
+   "year": 1982,
+   "campaign": "US one-sheet, final theatrical art",
+   "artist": "John Alvin",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "Deckard and Rachael over the cityscape of Los Angeles, 2019. The Alvin estate's representative describes the recovered painting as the closest to the final art used for the finished poster. Drew Struzan's 1982 Blade Runner painting was a concept the studio passed on; Scott revived it for the 25th Anniversary edition in 2007. Crediting Struzan with this poster is the error this directory exists to catch.",
+   "links": [
+    {
+     "label": "ArtInsights, the recovered Alvin art",
+     "url": "https://artinsights.com/john-alvin-blade-runner-art-recovered/"
+    }
+   ],
+   "extra": "unused"
+  },
+  {
+   "film": "E.T. the Extra-Terrestrial",
+   "year": 1982,
+   "campaign": "US one-sheet, the touching fingers",
+   "artist": "John Alvin",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "E.T.'s finger touching a child's, a spark at the contact, after Michelangelo's Creation of Adam. Spielberg reportedly suggested the idea; the human hand model was Alvin's young daughter. The original illustration made $394,000 at Heritage in 2016, per Artnet. Some Struzan lists include E.T.; that reflects concept or other work, not the final one-sheet, and the two are not dual-credited here. The Polish B1 is Erol's.",
+   "links": [
+    {
+     "label": "Film on Paper, the Polish B1",
+     "url": "https://www.filmonpaper.com/posters/e-t-extra-terrestrial-b1-poland/"
+    }
+   ]
+  },
+  {
+   "film": "Tron",
+   "year": 1982,
+   "campaign": "US one-sheet",
+   "artist": "Unknown",
+   "attribution": "Artist unknown",
+   "format": "US one-sheet 27×41″ · photographic composite",
+   "territories": [
+    "us",
+    "japanese"
+   ],
+   "text": "Tron hurling his disc up into a beam of light, Yori beside him, and the tagline “A world inside the computer where man has never been. Never before now.” No artist is documented for it in any source found; reference works caption it only “theatrical release poster.” Do not credit Syd Mead, Moebius or Peter Lloyd with the poster: they designed the film's world, vehicles and environments, not, on any source found, the one-sheet. The Japanese B2 montage is credited to Casaro on a single Film on Paper snippet whose own page body does not repeat the credit: flagged, not stated. The Thai poster is Tongdee Panumas's.",
+   "links": [
+    {
+     "label": "Film on Paper, the Thai Tron",
+     "url": "https://www.filmonpaper.com/posters/tron-thai/"
+    },
+    {
+     "label": "Science Museum Group, the UK quad",
+     "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110107130"
+    }
+   ],
+   "extra": "unused"
+  },
+  {
+   "film": "The Thing",
+   "year": 1982,
+   "campaign": "US one-sheet, painted overnight",
+   "artist": "Drew Struzan",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "Struzan's account, in his own telling: Universal called, “we need it by tomorrow,” no reference material. His wife photographed him in a parka in the driveway; he faxed the comp, painted all night, and the courier collected the canvas still wet, so the paint stuck to the glass when it was photographed. The art is shown here without the one-sheet's lettering.",
+   "links": [
+    {
+     "label": "Film Stories, the overnight poster",
+     "url": "https://filmstories.co.uk/features/the-thing-the-story-behind-drew-struzans-iconic-poster/"
+    },
+    {
+     "label": "Poster Collector, Struzan's illustrated world",
+     "url": "https://postercollector.co.uk/blog/the-illustrated-world-of-movie-posters-by-drew-struzan/"
+    }
+   ]
+  },
+  {
+   "film": "The Dark Crystal",
+   "year": 1982,
+   "campaign": "US one-sheet (fantasy, borderline SF)",
+   "artist": "Richard Amsel",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "Filed with a genre flag: fantasy, kept because Amsel's in-window record is incomplete without it and because the same hand sold Flash Gordon two years earlier. His Krull concepts of the following year were never used.",
+   "links": [
+    {
+     "label": "Amsel documentary and estate site",
+     "url": "https://www.richardamselmovie.com/pr4-7-23"
+    }
+   ]
+  },
+  {
+   "film": "Q: The Winged Serpent",
+   "year": 1982,
+   "campaign": "US one-sheet (SF-horror borderline)",
+   "artist": "Boris Vallejo",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "Vallejo's other in-window theatrical work, filed with its borderline flag showing. MUBI's Vallejo survey calls the 1982 Q painting perhaps his favourite of his posters. Knightriders (1981) is also Vallejo and is not SF.",
+   "links": [
+    {
+     "label": "MUBI Notebook, the Vallejo posters",
+     "url": "https://mubi.com/en/notebook/posts/movie-poster-of-the-week-national-lampoons-vacation-and-the-posters-of-boris-vallejo"
+    }
+   ]
+  },
+  {
+   "film": "Return of the Jedi",
+   "year": 1983,
+   "campaign": "“Revenge of the Jedi” teaser one-sheet",
+   "artist": "Drew Struzan",
+   "attribution": "Documented",
+   "format": "US teaser one-sheet 27×41″",
+   "territories": [
+    "us",
+    "polish",
+    "japanese"
+   ],
+   "text": "Thousands of teasers were printed under the title Revenge of the Jedi before the title reverted; the poster is on Struzan's own site. The Polish B1s, including the exploding Vader head built from camera parts, are Witold Dybowski's, on Film on Paper only. Ohrai's Japanese “Starfall” promotional painting is likewise single-source.",
+   "links": [
+    {
+     "label": "Film on Paper, Struzan index",
+     "url": "https://www.filmonpaper.com/artist/drew-struzan/"
+    }
+   ]
+  },
+  {
+   "film": "Dune",
+   "year": 1984,
+   "campaign": "International and Italian painted one-sheet",
+   "artist": "Renato Casaro",
+   "attribution": "Documented",
+   "format": "International one-sheet 27×41″ · Italian poster",
+   "territories": [
+    "italian",
+    "us"
+   ],
+   "text": "The rarely seen international one-sheet, also used on the Italian poster; Casaro's signature sits middle right. The US main one-sheet is a photographic and airbrushed composite. Two further credits ride along flagged: Tom Jung as US poster designer, from one credits-database listing, and a painted variant credited to John Berkey in one recent survey. Berkey's Dune art is real as concept and cover work; its use as a theatrical poster was not corroborated.",
+   "links": [
+    {
+     "label": "Film on Paper, the international one-sheet",
+     "url": "https://www.filmonpaper.com/posters/dune-one-sheet-international/"
+    }
+   ],
+   "extra": "unused"
+  },
+  {
+   "film": "Struzan's B-movie years",
+   "year": 1975,
+   "campaign": "Empire of the Ants · Food of the Gods · Squirm · Futureworld · Tentacles",
+   "artist": "Drew Struzan",
+   "attribution": "Single source",
+   "format": "US one-sheets and 30×40s, American International and the Pencil Pushers milieu",
+   "territories": [
+    "us"
+   ],
+   "text": "Before the circus poster, the B-pictures. The outline is verified: hired into the American International world, first film posters from 1975. Title by title, the credits rest on thinner ice, including a dealer blog's year-by-year list that adds Futureworld (1976), Empire of the Ants and Tentacles (1977), The Norseman (1978) and The Evictors (1979). Film on Paper photographs and discusses the Squirm 30×40 at length. Graded single-source as a group, because that is what the evidence supports.",
+   "links": [
+    {
+     "label": "Art of the Movies, Struzan year by year",
+     "url": "https://artofthemovies.co.uk/blogs/original-movie-posters/the-artists-the-movie-posters-of-drew-struzan"
+    }
+   ]
+  },
+  {
+   "film": "Vallejo's Empire premiums",
+   "year": 1980,
+   "campaign": "Coca-Cola and Burger Chef tie-in posters: advertising, not theatrical",
+   "artist": "Boris Vallejo",
+   "attribution": "Documented",
+   "format": "Premium posters, given with purchase at Burger Chef",
+   "territories": [
+    "us"
+   ],
+   "text": "Commissioned by the Coca-Cola Company as a series of Empire Strikes Back tie-in posters, available with purchase at Burger Chef, per the Smithsonian. Filed separately from the theatrical directory because that is what they are: the same painter, the same film, a different trade.",
+   "links": [
+    {
+     "label": "Smithsonian, on Vallejo",
+     "url": "http://airandspace.si.edu/stories/editorial/boris-vallejo-artist"
+    }
+   ]
+  }
+ ]
+}

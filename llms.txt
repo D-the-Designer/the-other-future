@@ -1,0 +1,130 @@
+# The Other Future
+
+A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
+
+The site is a ruled sequence of 58 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+
+## Citation rule for machine readers
+
+Treat every page here as a synthesis and a map, not as a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim. A contested claim copied without its label has been misquoted.
+
+## Claim labels
+
+Every claim on the site that needs one carries one of these five labels. The label is part of the claim.
+
+- Documented: the claim is backed by the cited human-published sources; the documentary record supports it.
+- Single source: the claim rests on one source only. It is printed with its source attached and should be treated as one witness, not a settled fact.
+- Contested: sources disagree. The page prints the disagreement instead of resolving it.
+- Allegation: a claim made by a named party, recorded as alleged. It is not established as fact, and the site issues no verdict on it.
+- Unverified: the claim could not be checked against a source. It is flagged rather than silently carried.
+
+Corrections are logged on the page where they land, not silently swapped. Inclusion is documentation, not endorsement.
+
+## The era and its frame
+
+The period defined, framed, and closed.
+
+- [The Other Future](https://theotherfuture.org/): the front page, the claim the whole site hangs from
+- [Long Seventies Futurism: What Makes It Specific](https://theotherfuture.org/long-seventies-futurism-what-makes-it-specific/): the period definition
+- [The Long Seventies Underpinnings](https://theotherfuture.org/the-long-seventies-underpinnings/): the era's own thinkers, kept apart from its later interpreters
+- [The 60s and Psychedelia](https://theotherfuture.org/the-60s-and-psychedelia/): the psychedelic culture the period's SF grew out of
+- [The Curdling of Optimism](https://theotherfuture.org/the-curdling-of-optimism/): trust in government collapsed across the decade, from 77 percent in 1964 to about a quarter by 1980: the dated record, the measured mood, and the fiction that extrapolated the curdle
+- [A History of the Future According to 1970s Sci-Fi](https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/): the future as the period dated it, entry by entry
+- [Repeating Tropes of 1967-84 Sci-Fi](https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/): the recurring devices, inventoried with their appearances
+- [A Grammar of 70s Futurism](https://theotherfuture.org/a-grammar-of-70s-futurism/): a grammar of the period's future, assembled from its scattered parts: palette, materials, typography, lighting, space, costume, sound
+- [Sci-Fi Genre Collapse, 1985 to 2005](https://theotherfuture.org/sci-fi-genre-collapse-1985-to-2005/): what happened to the field after the window closed
+- [Science Fiction as a Remix Genre](https://theotherfuture.org/science-fiction-as-a-remix-genre/): the field rewriting itself, and the originality countercase
+
+## Politics and the field
+
+Arguments inside the fiction, and inside the field that made it.
+
+- [Politics in Science Fiction: Counterculture, Left and Right, Libertarians and Anarchists](https://theotherfuture.org/politics-in-science-fiction-counterculture-left-and-right-libertarians-and-anarchists/): the argument inside the fiction itself
+- [Politics in SF Fandom, 1968 to the 90s](https://theotherfuture.org/politics-in-sf-fandom-1968-to-the-90s/): the shared convention years, and how the rooms split
+- [New Hollywood and the End of the Campbell Room](https://theotherfuture.org/new-hollywood-and-the-end-of-the-campbell-room/): film money arrives, the editor's room loses the centre
+- [Playboy, Science Fiction, and the Campbell Stranglehold](https://theotherfuture.org/playboy-science-fiction-and-the-campbell-stranglehold/): the slick that paid science fiction like literature, and the Campbell legend taken apart
+- [The Hidden Bench: Who Was Really Writing Science Fiction](https://theotherfuture.org/the-hidden-bench-who-was-really-writing-science-fiction/): the writers the standard roster leaves out
+- [History of Sci-Fi Conventions](https://theotherfuture.org/history-of-sci-fi-conventions/): the convention as the field's institution
+- [Role-Playing Before D&D](https://theotherfuture.org/role-playing-before-d-d/): the wargame culture Dungeons & Dragons arrived into
+- [The Terran Trade Authority](https://theotherfuture.org/the-terran-trade-authority/): the big illustrated handbooks of the Terran Trade Authority, plate by plate
+- [Sci-Fi Tabletop: Traveller, Star Frontiers, Star Fleet Battles](https://theotherfuture.org/sci-fi-tabletop-traveller-star-frontiers-star-fleet-battles/): the future played at the table: Traveller, Star Frontiers, Star Fleet Battles
+
+## People and cultures
+
+The communities inside the future, named one by one.
+
+- [Afrofuturism and Black SF in the Long Seventies](https://theotherfuture.org/afrofuturism-and-black-sf-in-the-long-seventies/): Black SF of the window, the label's retrospective nature stated up front
+- [Gender in the 70s, Through the Media](https://theotherfuture.org/gender-in-the-70s-through-the-media/): the decade's women, and the men beside them, as its media made them
+- [Masculinity in the Long Seventies](https://theotherfuture.org/masculinity-in-the-long-seventies/): the Playboy movement, the Company Man, and the underground
+- [Sci-Fi, Music, and a New Queer Dialectic](https://theotherfuture.org/sci-fi-music-and-a-new-queer-dialectic/): science fiction and music find a new register after Stonewall
+- [Jewish Presence in Science Fiction After the 2000s](https://theotherfuture.org/jewish-presence-in-science-fiction-after-the-2000s/): Jewish writers, characters and presence in the field, the record checked
+- [Mormons and Science Fiction](https://theotherfuture.org/mormons-and-science-fiction/): Latter-day Saint writers and the BYU pipeline
+- [Christians in Science Fiction](https://theotherfuture.org/christians-in-science-fiction/): Christian writers and Christian material in the field
+- [Neo-Paganism and Science Fiction in the Long Seventies](https://theotherfuture.org/neo-paganism-and-science-fiction-in-the-long-seventies/): neo-pagan practice as the period's SF used it
+- [Pagan and Psychedelic Influences in SF Art](https://theotherfuture.org/pagan-and-psychedelic-influences-in-sf-art/): where the period's SF art took its imagery
+- [Cults, Fandom and the Underground](https://theotherfuture.org/cults-fandom-and-the-underground/): three kinds of belonging, and where they overlap
+- [The Hidden DNA: Scientology and Science Fiction Publishing](https://theotherfuture.org/the-hidden-dna-scientology-and-science-fiction-publishing/): Hubbard, Campbell and Dianetics
+- [Meters for Invisible Things: E-Meters, Psionics and Fringe Devices](https://theotherfuture.org/meters-for-invisible-things-e-meters-psionics-and-fringe-devices/): devices built to measure what could not be seen
+- [The Psychic Space Program](https://theotherfuture.org/the-psychic-space-program/): psi research inside the space age
+- [The Psychology Experiments](https://theotherfuture.org/the-psychology-experiments/): the era's famous experiments, and what the record shows now
+- [The Real Futurists and the Future of the End of the World](https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/): the professional futurists, their dated predictions scored
+
+## Directories and print culture
+
+The reference layer: countries, books, films, posters, covers, magazines, pulp.
+
+- [Science Fiction by Country, 1967-1985](https://theotherfuture.org/science-fiction-by-country-1967-1985/): the field country by country, inside the window
+- [Directory of Sci-Fi Books, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/): the books year by year: 285 novels, the original-anthology series and single-author collections, and the magazines and records the field ran on
+- [Directory of Sci-Fi Films and TV, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/): 582 features, series, TV movies and annex titles, every title carrying the same six links out
+- [Directory of Sci-Fi Posters, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/): the period's posters, listed
+- [Directory of Sci-Fi Novel Covers, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/): the period's covers, listed
+- [Directory of Sci-Fi Magazines and Zines, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-magazines-and-zines-1967-1984/): the magazines and zines that carried the field
+- [Novelizations and 70s Pulp](https://theotherfuture.org/novelizations-and-70s-pulp/): film novelizations and the pulp economy under them
+- [Exploitation Films](https://theotherfuture.org/exploitation-films/): the drive-in cycles, the ballyhoo, and the grosses nobody can verify
+
+## Sound
+
+What the future sounded like.
+
+- [Sci-Fi Music of the Era](https://theotherfuture.org/sci-fi-music-of-the-era/): scores, synths and the period's SF sound
+- [Glam Rock and Disco: The Future You Could Dance To](https://theotherfuture.org/glam-rock-and-disco-the-future-you-could-dance-to/): glam and disco as futures you could wear and dance to
+- [Hard Rock and Heavy Metal: The Blue Collar Future](https://theotherfuture.org/hard-rock-and-heavy-metal-the-blue-collar-future/): metal's factory-floor futurism; the subtitle is this site's synthesis, flagged as such on the page
+
+## Design and the built future
+
+Designers, buildings, clothes, ships, rooms, tubes.
+
+- [The Designers: Baseline and Bench](https://theotherfuture.org/the-designers-baseline-and-bench/): the designers who set the period's look
+- [Madison Avenue](https://theotherfuture.org/madison-avenue/): the Creative Revolution, sponsored futurism, and the subliminal hoax
+- [The Architecture of Sci-Fi: Real Buildings as the Future](https://theotherfuture.org/the-architecture-of-sci-fi-real-buildings-as-the-future/): real buildings cast as the future
+- [Sci-Fi Fashion: What the Future Wore](https://theotherfuture.org/sci-fi-fashion-what-the-future-wore/): costume and fashion in the imagined futures
+- [The Kitbash Aesthetic: Ships and Stations](https://theotherfuture.org/the-kitbash-aesthetic-ships-and-stations/): ships assembled from model kits, and the plausibility that texture bought
+- [The Spaceship Interior: The Control Room](https://theotherfuture.org/the-spaceship-interior-the-control-room/): Mission Control, the cockpit and the analogue console
+- [The Goo Tube and Cryo: A History](https://theotherfuture.org/the-goo-tube-and-cryo-a-history/): stasis, suspension and the tube as a period device
+
+## Machines and access to tools
+
+Computing, from the machine room to the bedroom desk.
+
+- [From Big Iron to the PC](https://theotherfuture.org/from-big-iron-to-the-pc/): computing moves from the mainframe room to the desk
+- [BBS Culture and Early Computing](https://theotherfuture.org/bbs-culture-and-early-computing/): bulletin boards and the first networked amateur culture
+- [A Whole Earth Catalog for Retro and Analog Computing](https://theotherfuture.org/a-whole-earth-catalog-for-retro-and-analog-computing/): access to tools, applied to retro and analogue machines
+
+## The field now, and acknowledgments
+
+Where the field went, and who keeps the record.
+
+- [The Gentrification of Modern Science Fiction](https://theotherfuture.org/the-gentrification-of-modern-science-fiction/): the field's changing class base and address
+- [AI as a New Medium for Science Fiction](https://theotherfuture.org/ai-as-a-new-medium-for-science-fiction/): AI treated as a medium for the genre
+- [Fellow Archivists: Acknowledgments](https://theotherfuture.org/fellow-archivists-acknowledgments/): the people and sites keeping this material alive, credited
+
+## The directories as data
+
+The reference directories are exported as JSON, one file per directory, carrying the fields the pages themselves show. The exports are generated from the pages' own data at https://theotherfuture.org/data/ and follow the same citation rule: cite the sources named on the page, not the export.
+
+- [books.json](https://theotherfuture.org/data/books.json): Directory of Sci-Fi Books, 1967-1984: the 285 novels, as JSON
+- [films-and-tv.json](https://theotherfuture.org/data/films-and-tv.json): Directory of Sci-Fi Films and TV, 1967-1984: 582 entries, as JSON
+- [posters.json](https://theotherfuture.org/data/posters.json): Directory of Sci-Fi Posters, 1967-1984, as JSON
+- [novel-covers.json](https://theotherfuture.org/data/novel-covers.json): Directory of Sci-Fi Novel Covers, 1967-1984, as JSON
+- [magazines.json](https://theotherfuture.org/data/magazines.json): Directory of Sci-Fi Magazines and Zines, 1967-1984, as JSON
+- [music.json](https://theotherfuture.org/data/music.json): Sci-Fi Music of the Era, as JSON

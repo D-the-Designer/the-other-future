@@ -1,0 +1,916 @@
+{
+ "site": "The Other Future",
+ "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
+ "directory": "Directory of Sci-Fi Magazines and Zines, 1967-1984",
+ "source_page": "https://theotherfuture.org/directory-of-sci-fi-magazines-and-zines-1967-1984/",
+ "count": 33,
+ "records": [
+  {
+   "title": "Analog",
+   "also_known_as": "Astounding, 1930–1960",
+   "category": "Professional magazines",
+   "start_year": 1930,
+   "end_year": null,
+   "run": "1930 to present",
+   "frequency": "Monthly throughout the window",
+   "publisher": "Street & Smith (to 1960/61), Condé Nast, Davis Publications (from 1980, in window), Dell (1992, post window), Crosstown/Penny, Must Read Books (from Feb 2025)",
+   "editors": "John W. Campbell Jr., Dec 1937 to Dec 1971 (died July 1971); Ben Bova, Jan 1972 to Nov 1978; Stanley Schmidt, Dec 1978 to 2012/13",
+   "body": "The hard-SF centre of the field. Bova, who won five consecutive Best Editor Hugos, opened the magazine to sex, profanity and literary experiment, Frederik Pohl’s “The Gold at the Starbow’s End” among it. Schmidt kept the Campbell-era roster and the circulation.",
+   "flags": [
+    {
+     "tag": "Correction",
+     "text": "The title reached the form Analog Science Fiction and Fact by 1965. The often-repeated claim of a 1992 name change is wrong: 1992 is the sale to Dell Magazines."
+    },
+    {
+     "tag": "Criticism, not fact",
+     "text": "Schmidt’s later reputation for stasis is contemporary criticism, recorded by both the SFE and Wikipedia, and is presented as such."
+    }
+   ],
+   "links": [
+    {
+     "label": "SFE entry: Analog",
+     "url": "https://sf-encyclopedia.com/entry/analog"
+    },
+    {
+     "label": "Internet Archive pulp magazine archive",
+     "url": "https://archive.org/details/pulpmagazinearchive"
+    },
+    {
+     "label": "Cornell SF holdings guide",
+     "url": "https://guides.library.cornell.edu/scifi/primary"
+    }
+   ]
+  },
+  {
+   "title": "The Magazine of Fantasy and Science Fiction",
+   "also_known_as": "F&SF",
+   "category": "Professional magazines",
+   "start_year": 1949,
+   "end_year": null,
+   "run": "Fall 1949 to present",
+   "frequency": "Monthly at its in-window peak (later bimonthly)",
+   "publisher": "Mercury Press / Fantasy House; Edward L. Ferman publisher Nov 1970 to Jan 2001; Spilogale (Van Gelder) 2001–2025; Must Read Books from Feb 2025",
+   "editors": "Edward L. Ferman, formally Jan 1966 to June 1991, in practice doing the work from Nov 1964 and fully in control from May 1965, after a managing editorship from Apr 1962 under Avram Davidson and his father Joseph (nominal editor Dec 1964 to Dec 1965)",
+   "body": "The literary digest: Leiber’s “Ill Met in Lankhmar”, Silverberg’s “Born with the Dead”, Stephen King’s Dark Tower instalments, Asimov’s science column, and (later) Ellison’s film column, which migrated from Cosmos. Best Editor Hugo 1981, 1982, 1983. There were no story illustrations inside for much of its life, so the covers were the art showcase: George Salter (art director, logo and layout), Chesley Bonestell, Kelly Freas, Ed Emshwiller (“Emsh”), Mel Hunter and Alex Schomburg, with Bonestell, Emshwiller and Schomburg still contributing into the late 1970s.",
+   "flags": [
+    {
+     "tag": "Open detail",
+     "text": "A per-year cover-artist checklist for the 1970s specifically still needs the ISFDB cover index; the roster above is the documented formative and late-1970s one."
+    }
+   ],
+   "links": [
+    {
+     "label": "SFE entry: F&SF",
+     "url": "https://sf-encyclopedia.com/entry/fsf"
+    },
+    {
+     "label": "SFE entry: Edward L. Ferman",
+     "url": "https://sf-encyclopedia.com/entry/ferman_edward_l"
+    },
+    {
+     "label": "ISFDB: Ferman editor bibliography",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1090"
+    }
+   ]
+  },
+  {
+   "title": "Asimov’s Science Fiction",
+   "also_known_as": "Isaac Asimov’s Science Fiction Magazine to Nov 1992",
+   "category": "Professional magazines",
+   "start_year": 1977,
+   "end_year": null,
+   "run": "Spring 1977 to present",
+   "frequency": "Quarterly 1977, bimonthly 1978, monthly from Jan 1979",
+   "publisher": "Davis Publications 1977–1992; Dell/Penny thereafter; Must Read Books from Feb 2025",
+   "editors": "George H. Scithers, Spring 1977 to 15 Feb 1982; Kathleen Moloney, Mar to mid-Dec 1982; Shawna McCarthy, Jan 1983 to mid-Dec 1985; Gardner Dozois, Jan 1986 to 2004",
+   "body": "A new-writer engine under Scithers, with Gardner Dozois as associate editor and circulation over 100,000 within a year. McCarthy relaxed the strictures: edgier, more literary fiction, and the Best Editor Hugo in 1984. Early work by Butler, Cadigan, Martin and Card.",
+   "flags": [
+    {
+     "tag": "Correction",
+     "text": "McCarthy did not succeed Scithers directly in 1982: Kathleen Moloney held the chair from March to December 1982. The publisher’s own history page spells the name “Maloney” and gives no months; the SFE spelling and dates (Moloney) are preferred here."
+    }
+   ],
+   "links": [
+    {
+     "label": "SFE entry: Asimov’s",
+     "url": "https://sf-encyclopedia.com/entry/asimovs"
+    },
+    {
+     "label": "Publisher’s history of Asimov’s",
+     "url": "https://asimovs.com/about-asimovs/history/"
+    },
+    {
+     "label": "WVU archive record",
+     "url": "https://archives.lib.wvu.edu/repositories/2/resources/6869"
+    }
+   ]
+  },
+  {
+   "title": "Isaac Asimov’s SF Adventure Magazine",
+   "category": "Professional magazines",
+   "start_year": 1978,
+   "end_year": 1979,
+   "run": "Fall 1978 to 1979, 4 quarterly issues (a 5th was planned and never appeared)",
+   "frequency": "Quarterly",
+   "publisher": "Davis Publications",
+   "editors": "George H. Scithers",
+   "body": "The Asimov’s stablemate for lighter, space-opera adventure, aimed at a younger audience: quarto slick format at $1.75, with a centre-fold poster. Companions in the same Davis model (the Ellery Queen / Alfred Hitchcock stablemate pattern) were the reprint magazine-format Asimov’s Science Fiction Anthology, from 1978, and the five Asimov’s Choice anthologies drawn from 1977–78 issues.",
+   "flags": [
+    {
+     "tag": "Single source",
+     "text": "Georgia Tech’s finding aid reports that after four issues the magazine “had lost Davis Publications some half a million dollars”. A university finding-aid claim, reported here, not audited."
+    }
+   ],
+   "links": [
+    {
+     "label": "Georgia Tech collection record",
+     "url": "https://finding-aids.library.gatech.edu/repositories/2/resources/1787"
+    }
+   ]
+  },
+  {
+   "title": "Galaxy",
+   "also_known_as": "Galaxy Science Fiction",
+   "category": "Professional magazines",
+   "start_year": 1950,
+   "end_year": 1980,
+   "run": "Oct 1950 to a single undated letter-size issue, July 1980; 254 issues",
+   "frequency": "Monthly to 1958, bimonthly 1959 to Apr 1968, monthly (shakily) June 1968 to June 1978, then sparse: 7 issues in 1978, 3 in 1979, 1 in 1980",
+   "publisher": "World Editions 1950–51, Galaxy Publishing Corp. to May 1969, Universal Publishing & Distributing (UPD) July 1969 to Sep/Oct 1979, Avenue Victor Hugo (Vincent McCaffrey) 1980",
+   "editors": "H. L. Gold to Oct 1961; Frederik Pohl, Dec 1961 to May 1969; Ejler Jakobsson, July 1969 to May 1974; James Baen, June 1974 to Oct 1977; John J. Pierce, Nov 1977 to Mar/Apr 1979; Hank (Jean Marie) Stine, June/July to Sep/Oct 1979; Floyd Kemske, Summer 1980 (one issue)",
+   "body": "Pohl’s Galaxy was the home of social and satirical SF: Cordwainer Smith, Vance, Ellison, Silverberg. Decline under Jakobsson, then a Baen recovery crowned by the serialisation of Pohl’s Gateway (Nov 1976 to Mar 1977, Hugo and Nebula winner), then collapse under Pierce as payment rates dropped and authors went unpaid or were paid late. The SFE’s emblem of the decline: Frederik Pohl’s Jem took two years and three editors to serialise, finishing after the book was already out.",
+   "flags": [
+    {
+     "tag": "Correction",
+     "text": "Baen’s editorship is often dated 1973–77. He joined UPD in 1973 and managed If from January 1974; the Galaxy chair was June 1974 to October 1977."
+    },
+    {
+     "tag": "Memoir source",
+     "text": "John Varley’s refusal to contribute a memoir to the 1980 retrospective, over money still owed, rests on memoir and is flagged as such."
+    }
+   ],
+   "links": [
+    {
+     "label": "Internet Archive: Galaxy collection",
+     "url": "https://archive.org/details/galaxymagazine"
+    },
+    {
+     "label": "Galaxy editor list, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Galaxy_Magazine"
+    }
+   ]
+  },
+  {
+   "title": "If",
+   "also_known_as": "Worlds of If from Jan/Feb 1972",
+   "category": "Professional magazines",
+   "start_year": 1952,
+   "end_year": 1974,
+   "run": "175 issues, Mar 1952 to Nov/Dec 1974; merged into Galaxy from Jan 1975",
+   "frequency": "Bimonthly in the Galaxy years, alternating months with Galaxy",
+   "publisher": "Quinn 1952–59, Galaxy Publishing / Digest Productions, UPD from 1969",
+   "editors": "In window: Frederik Pohl, Nov 1961 to May 1969; Ejler Jakobsson, July 1969 to Jan/Feb 1974; James Baen, Mar/Apr to Nov/Dec 1974",
+   "body": "Pohl’s adventurous, lower-rate sibling to Galaxy (1¢ a word against Galaxy’s 3¢) that outshone its senior: Best Professional Magazine Hugo in 1966, 1967 and 1968.",
+   "flags": [
+    {
+     "tag": "Count conflict",
+     "text": "Georgia Tech’s finding aid says 176 issues. The SFE and Wikipedia say 175 for the original run; the 176th was the 1986 revival issue. This entry uses 175, with the conflict noted."
+    }
+   ],
+   "links": [
+    {
+     "label": "SFE entry: If",
+     "url": "https://sf-encyclopedia.com/entry/if"
+    },
+    {
+     "label": "Internet Archive: If collection",
+     "url": "https://archive.org/details/ifmagazine"
+    },
+    {
+     "label": "Georgia Tech finding aid",
+     "url": "https://finding-aids.library.gatech.edu/repositories/2/resources/1757"
+    }
+   ]
+  },
+  {
+   "title": "Amazing Stories",
+   "category": "Professional magazines",
+   "start_year": 1926,
+   "end_year": null,
+   "run": "Apr 1926 onward, with hiatuses and revivals; in window to the TSR years and beyond",
+   "frequency": "Bimonthly under Ultimate and TSR in this period",
+   "publisher": "Experimenter Publishing from 1926; Ultimate Publishing (Sol Cohen / Arthur Bernhard) 1965–82; TSR, Inc. from 27 May 1982; Wizards of the Coast 1997",
+   "editors": "In window: Harry Harrison, Dec 1967 onward; Barry N. Malzberg, Nov 1968 onward; Ted White, May 1969 to Feb 1979; Elinor Mavor, May 1979 to Sep 1982; George H. Scithers, Nov 1982 to July 1986 (TSR)",
+   "body": "Ted White ended Sol Cohen’s reprint-only policy, the policy that had provoked an SFWA boycott (settled August 1967 with graduated reprint payments), restored original fiction and won the magazine three Hugo nominations. White’s Club House fanzine column recruited neofans into fandom. Combined with Fantastic from Nov 1980 and retitled Amazing Science Fiction Stories in Mar 1982; the SFE records circulation at an all-time low in 1984.",
+   "links": [
+    {
+     "label": "SFE entry: Amazing",
+     "url": "https://sf-encyclopedia.com/entry/amazing"
+    },
+    {
+     "label": "PulpFest: the Scithers years",
+     "url": "https://pulpfest.com/2026/05/15/amazing-stories-the-scithers-years/"
+    },
+    {
+     "label": "Internet Archive pulp magazine archive",
+     "url": "https://archive.org/details/pulpmagazinearchive"
+    }
+   ]
+  },
+  {
+   "title": "Fantastic",
+   "category": "Professional magazines",
+   "start_year": 1952,
+   "end_year": 1980,
+   "run": "Summer 1952 to Oct 1980, then merged into Amazing from Nov 1980",
+   "frequency": "Bimonthly; quarterly from 1976",
+   "publisher": "Ziff-Davis to June 1965; Ultimate Publishing Sep 1965 to Oct 1980",
+   "editors": "Joseph Ross (as Joseph Wrzos), Sep 1965 to Nov 1967; Harry Harrison, Jan to Oct 1968; Barry Malzberg, Dec 1968 to Apr 1969; Ted White, June 1969 to Jan 1979; Elinor Mavor (pseudonym Omar Gohagen), Apr 1979 to Oct 1980",
+   "body": "Amazing’s fantasy companion. Under White it ran original sword-and-sorcery and heroic fantasy (Martin, Sheffield; Fabian and Beekman covers and art) and produced The Best from Fantastic (1973, edited by White). In the SFE’s judgement, “its deterioration after White quit was rapid”.",
+   "flags": [
+    {
+     "tag": "Link not verified",
+     "text": "An ISFDB publication record for Fantastic is cited in secondary literature, but its exact address was not verified live during research, so it is not linked here rather than guessed."
+    }
+   ],
+   "links": [
+    {
+     "label": "SFE entry: Fantastic",
+     "url": "https://sf-encyclopedia.com/entry/fantastic"
+    },
+    {
+     "label": "Internet Archive pulp magazine archive",
+     "url": "https://archive.org/details/pulpmagazinearchive"
+    }
+   ]
+  },
+  {
+   "title": "Omni",
+   "category": "Professional magazines",
+   "start_year": 1978,
+   "end_year": 1995,
+   "run": "Oct 1978 to Winter 1995, 200 issues; print suspended early 1996, online to Apr 1998",
+   "frequency": "Monthly",
+   "publisher": "Omni Publications International, New York (General Media / Penthouse group). Founders Kathy Keeton and Bob Guccione: the concept was Keeton’s, the proposal by Dick Teresi; pre-launch title Nova",
+   "editors": "Frank Kendig, Oct 1978 to Dec 1979; Ben Bova, Jan 1980 to Sep 1981; Dick Teresi, Oct 1981 to June 1984; Gurney Williams III, 1984–86; Patrice Adcroft, 1986–90; Keith Ferrell, 1991 to Winter 1995. Fiction editors: Ben Bova, Oct 1978 to Dec 1979; Robert Sheckley, Jan 1980 to Sep 1981; Ellen Datlow, Oct 1981 to Winter 1995",
+   "body": "The period artifact par excellence: a glossy, letter-size slick mixing science fact, futurism, the paranormal and fiction at rates the digests could not match, bought with Guccione’s money. Gibson’s “Johnny Mnemonic” and “Burning Chrome”, Martin’s “Sandkings”, Card’s “Unaccompanied Sonata”, plus Burroughs, Oates, Carroll and Cortázar.",
+   "flags": [
+    {
+     "tag": "Accounts differ",
+     "text": "Secondary accounts differ on Bova’s exact exit title and date as editor: editor to Sep 1981, executive editor thereafter to about 1982 in some accounts."
+    },
+    {
+     "tag": "No archive run",
+     "text": "No complete official Internet Archive run was located in this research. Browse via ISFDB contents; unauthorised scan sites are not linked without a rights check."
+    }
+   ],
+   "links": [
+    {
+     "label": "SFE entry: Omni",
+     "url": "https://sf-encyclopedia.com/entry/omni"
+    }
+   ]
+  },
+  {
+   "title": "Cosmos",
+   "also_known_as": "Cosmos Science Fiction and Fantasy Magazine",
+   "category": "Professional magazines",
+   "start_year": 1977,
+   "end_year": 1977,
+   "run": "4 issues, May to Nov 1977, large format",
+   "frequency": "Four issues in seven months",
+   "publisher": "Baronet Publishing",
+   "editors": "David G. Hartwell",
+   "body": "A prestige failure: a Silverberg book column, a Charles N. Brown media column, Delany’s Star Wars review, and Ellison’s “Watching” column in the last issue.",
+   "flags": [
+    {
+     "tag": "Single tradition",
+     "text": "The cancellation reason usually given, that the rest of Baronet’s line sold poorly, derives largely from Hartwell biographies. The SFE’s Hartwell entry dates his editorship “1977–1978”; all four issues are 1977, and this entry uses 1977."
+    },
+    {
+     "tag": "Holdings caution",
+     "text": "Georgia Tech’s finding-aid text confusingly conflates this title with the 1953–54 Cosmos; check the physical listing."
+    }
+   ],
+   "links": [
+    {
+     "label": "SFE entry: David G. Hartwell",
+     "url": "https://sf-encyclopedia.com/entry/hartwell_david_g"
+    },
+    {
+     "label": "Black Gate: the big little SF magazines of the 1970s",
+     "url": "https://www.blackgate.com/2018/08/05/the-big-little-sf-magazines-of-the-1970s/"
+    },
+    {
+     "label": "Luminist archive listing",
+     "url": "https://readitfree.org/FZ/SP.htm#AL"
+    }
+   ]
+  },
+  {
+   "title": "Galileo",
+   "also_known_as": "Galileo Magazine of Science & Fiction",
+   "category": "Professional magazines",
+   "start_year": 1976,
+   "end_year": 1980,
+   "run": "Sep 1976 to Jan 1980, 16 issues (issue 17 was planned; only covers were printed)",
+   "frequency": "Quarterly for issues 1–5, bimonthly for 6–16",
+   "publisher": "Avenue Victor Hugo / Galileo Magazine, Boston. Founder and publisher Vincent McCaffrey",
+   "editors": "Charles C. Ryan",
+   "body": "A science-plus-SF mix that serialised Niven’s The Ringworld Engineers in 1979. McCaffrey bought Galaxy in 1980; both titles sank in the same financial collapse.",
+   "flags": [
+    {
+     "tag": "Correction",
+     "text": "Often dated 1977–80. The run began in September 1976."
+    },
+    {
+     "tag": "Secondary claim",
+     "text": "Peak circulation of about 50,000 is a secondary claim, not an audited figure."
+    }
+   ],
+   "links": [
+    {
+     "label": "Galileo, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Galileo_(magazine)"
+    },
+    {
+     "label": "Luminist archive listing",
+     "url": "https://readitfree.org/FZ/SP.htm#AL"
+    }
+   ]
+  },
+  {
+   "title": "Vertex",
+   "also_known_as": "Vertex: The Magazine of Science Fiction",
+   "category": "Professional magazines",
+   "start_year": 1973,
+   "end_year": 1975,
+   "run": "Apr 1973 to Aug 1975, 16 issues; the first 13 quarto (8½ × 11 in), the last issues in newspaper format as distribution failed",
+   "frequency": "Roughly bimonthly",
+   "publisher": "Mankind Publishing, Los Angeles",
+   "editors": "Donald J. Pfeil (see flag)",
+   "body": "A large-format Los Angeles attempt at the slick end of the field: Ellison’s “In Fear of K” and Varley’s “A Choice of Enemies” (June 1975).",
+   "flags": [
+    {
+     "tag": "Credit conflict",
+     "text": "Black Gate’s listing credits Donald J. Pfeil and Lawrence Neal in the early issues; other listings credit Pfeil alone."
+    }
+   ],
+   "links": [
+    {
+     "label": "Black Gate: the big little SF magazines of the 1970s",
+     "url": "https://www.blackgate.com/2018/08/05/the-big-little-sf-magazines-of-the-1970s/"
+    },
+    {
+     "label": "Galactic Central index, Phil Stephensen-Payne",
+     "url": "http://philsp.com/homeville/sfi/i01112.htm"
+    },
+    {
+     "label": "Luminist archive listing",
+     "url": "https://readitfree.org/FZ/SP.htm#AL"
+    }
+   ]
+  },
+  {
+   "title": "Destinies",
+   "also_known_as": "Destinies: The Paperback Magazine of Science Fiction and Speculative Fact",
+   "category": "Professional magazines",
+   "start_year": 1978,
+   "end_year": 1981,
+   "run": "Nov/Dec 1978 to Fall 1981, 11 issues",
+   "frequency": "Roughly quarterly, in mass-market paperback “bookazine” format: numbered and dated like a magazine, sold like a book",
+   "publisher": "Ace Books",
+   "editors": "James Baen (whole run); assistant editor Susan Allison",
+   "body": "Original fiction and speculative-fact columns from Card, Niven, Robinson, Zelazny, Herbert and Anderson; Georgia Tech notes several Hugo-recognised stories (check story by story in ISFDB). Baen later revived the format as Far Frontiers (1985–86, post window) and New Destinies.",
+   "flags": [
+    {
+     "tag": "Finding-aid error",
+     "text": "Georgia Tech’s Destinies page says Baen edited it “for its entire lifetime, 1978 through 1990”. That conflates Destinies with New Destinies (1987–90); the archive’s own holdings run Nov/Dec 1978 to Summer 1980."
+    }
+   ],
+   "links": [
+    {
+     "label": "Cambridge: directory of magazine editors and publishers",
+     "url": "https://www.cambridge.org/core/books/abs/science-fiction-rebels-the-story-of-the-sciencefiction-magazines-from-1981-to-1990/directory-of-magazine-editors-and-publishers/F13DCB8A4C367BF1EB62BD95CCA85A61"
+    },
+    {
+     "label": "Internet Archive: a full Destinies issue text",
+     "url": "https://archive.org/stream/Destinies_v02n02_1980-Spring_Gorgon776/Destinies_v02n02_1980-Spring_Gorgon776_djvu.txt"
+    },
+    {
+     "label": "Georgia Tech finding aid",
+     "url": "https://finding-aids.library.gatech.edu/repositories/2/resources/1892"
+    }
+   ]
+  },
+  {
+   "title": "New Worlds",
+   "category": "Professional magazines",
+   "start_year": 1946,
+   "end_year": 1997,
+   "run": "1946–1997 in all incarnations, 222 issues including hiatuses. Magazine form in window: to issue 200, Apr 1970; issue 201 was mailed to subscribers only (1971); paperback anthology form as New Worlds Quarterly, 1971–76",
+   "frequency": "Monthly at its 1967–68 peak",
+   "publisher": "Nova Publications to issue 141 (1964); Roberts & Vinter / Compact Books, issues 142–172; Moorcock independently (Magnelist Publications) from issue 173, July 1967, with an Arts Council grant; then Sphere (1971–73) and Corgi (1974–76) for the Quarterly paperbacks",
+   "editors": "John Carnell to Apr 1964; Michael Moorcock, issue 142 (May/June 1964) to issue 200 (Apr 1970), with Langdon Jones, Graham Charnock, Graham Hall, James Sallis and Charles Platt in 1969–70 (Platt editor of issues 197–200, Aug 1969 to Apr 1970). Quarterly volumes edited by Moorcock; Moorcock and Platt (no. 6, 1973); Hilary Bailey and Platt (no. 7, 1974); Bailey; and David Britton in later revivals",
+   "body": "The New Wave’s home: Ballard, Aldiss, Disch, Moorcock’s Jerry Cornelius, the beginnings of M. John Harrison, in large-format, design-led issues from issue 172 (Mar 1967, stapled quarto, rising to A4 with issue 179). The Arts Council fight is on the parliamentary record: Hansard, 9 May 1968, records MPs questioning the grants after W. H. Smith refused the March edition, grants totalling £1,200, and the literary panel, disappointed at “fluctuating literary standard”, offering £600 for four further issues conditional on the money being used for fees for new contributors.",
+   "flags": [
+    {
+     "tag": "Memoir-sourced figure",
+     "text": "Moorcock ending about £3,000 personally in debt when the grant was not renewed comes from the Wikipedia / Mike Ashley tradition of magazine history, not from an audited source."
+    },
+    {
+     "tag": "No archive run",
+     "text": "No complete authorised scan run was located. The SFE entry and ISFDB are the working references; Michael Moorcock’s New Worlds is the title’s online revival, noted by the SFE."
+    }
+   ],
+   "links": [
+    {
+     "label": "SFE entry: New Worlds",
+     "url": "https://sf-encyclopedia.com/entry/new_worlds"
+    },
+    {
+     "label": "Hansard, 9 May 1968: Magazine New Worlds (Grants)",
+     "url": "https://hansard.parliament.uk/Commons/1968-05-09/debates/76dfceef-bcaa-4950-83d6-5f13578ddd58/MagazineNewWorlds(Grants)"
+    }
+   ]
+  },
+  {
+   "title": "Interzone",
+   "category": "Professional magazines",
+   "start_year": 1982,
+   "end_year": null,
+   "run": "Spring 1982 to present, with publisher changes in 2004 and 2022",
+   "frequency": "Quarterly at launch, later bimonthly and monthly; A4 format",
+   "publisher": "Interzone; TTA Press later",
+   "editors": "Founded Spring 1982 by an unpaid eight-person collective: John Clute, Alan Dorey, Malcolm Edwards, Colin Greenland, Graham James, Roz Kaveney, Simon Ounsley and David Pringle. Pringle sole editor and publisher from 1988 to 2004",
+   "body": "Founded at the window’s edge, explicitly “a New Worlds for the 1980s” in Alan Dorey’s phrase. The first issue carried a Moorcock extract, Angela Carter, M. John Harrison, Sladek and Keith Roberts, with Ballard’s “News from the Sun” as a subscriber booklet. The launch was helped by a £1,300 Eastercon profit, an Arts Council grant and donations from Clive Sinclair and Arthur C. Clarke. The SFE’s verdict, quoted in its history: it “invigorated science fiction writing in the UK”.",
+   "flags": [
+    {
+     "tag": "Accounts vary",
+     "text": "Donation amounts and dates vary by account; the Sinclair donation is dated 1984 in one profile."
+    }
+   ],
+   "links": [
+    {
+     "label": "Interzone, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Interzone_(magazine)"
+    },
+    {
+     "label": "David Langford: a history of Interzone",
+     "url": "https://ansible.uk/sfx/sfx121.html"
+    }
+   ]
+  },
+  {
+   "title": "Algol",
+   "also_known_as": "Starship from 1979",
+   "category": "Semipro and small press",
+   "start_year": 1963,
+   "end_year": 1984,
+   "run": "1963–1984, 44 issues; renamed Starship in 1979; final issue 44, Winter/Spring 1984, the 20th-anniversary issue",
+   "frequency": "Irregular, roughly two to three issues a year at its peak; it grew from a two-page spirit-duplicated fanzine to a printed semiprozine by issue 16",
+   "publisher": "Andrew I. Porter, New York (publisher and editor)",
+   "editors": "Andrew I. Porter",
+   "body": "Serious criticism and interviews, with columnists including Lupoff, Di Fate, Silverberg and Pohl. Best Fanzine Hugo 1974, in a tie with Science Fiction Review, with five further nominations. Porter simultaneously ran the newszine S.F. Weekly (1966–68) and then Science Fiction Chronicle (1979/80 to 2002).",
+   "flags": [
+    {
+     "tag": "Date conflict",
+     "text": "File 770 gives the run as 1963–83 in one birthday item and 1963–84 in another; issue 44 dated Winter/Spring 1984 supports 1984."
+    }
+   ],
+   "links": [
+    {
+     "label": "Algol, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Algol_(fanzine)"
+    },
+    {
+     "label": "ISFDB: Porter awards record",
+     "url": "https://www.isfdb.org/cgi-bin/eaw.cgi?1111"
+    },
+    {
+     "label": "FANAC classic fanzines index",
+     "url": "https://fanac.org/fanzines/Classic_Fanzines.html"
+    }
+   ]
+  },
+  {
+   "title": "Locus",
+   "category": "Semipro and small press",
+   "start_year": 1968,
+   "end_year": null,
+   "run": "1968 to present",
+   "frequency": "Monthly, as a trade paper: a monthly 8½ × 11 in magazine",
+   "publisher": "Locus Publications (New York, then Oakland, California)",
+   "editors": "Founders and editors Charles N. Brown, Ed Meskys and Dave Vanderwerf, 1968; Brown alone after the first year (with Marsha, then Dena Brown as co-editor in the 1970s); Brown editor and publisher to issue 582, July 2009",
+   "body": "Founded as a one-sheet mimeographed newszine to promote the Boston-in-’71 Worldcon bid. Brown kept it going after the 1969 site vote, went full-time in 1976, and made it the field’s paper of record: news, 20 to 25 reviews an issue, interviews, forthcoming-book listings, obituaries, the Locus Awards (from 1971/72) and the annual Recommended Reading list. Its papers are held by Duke: the Locus Science Fiction Foundation archives, 1942–2012, at the Rubenstein Library, with the roughly 16,000-volume Locus collection.",
+   "flags": [
+    {
+     "tag": "Count varies",
+     "text": "Locus won the fanzine and semiprozine Hugo repeatedly, 29 to 30 wins by Brown’s death; counts differ by whether special awards are included. Cite the Hugo Awards site year by year."
+    }
+   ],
+   "links": [
+    {
+     "label": "About Locus magazine",
+     "url": "https://locusmag.com/Magazine/AboutLocusMagazine.html"
+    },
+    {
+     "label": "Locus: our history",
+     "url": "https://wptest.locusmag.com/our-history/"
+    },
+    {
+     "label": "SFE entry: Locus",
+     "url": "https://sf-encyclopedia.com/entry/locus"
+    },
+    {
+     "label": "Duke University: Locus archives",
+     "url": "https://archives.lib.duke.edu/catalog/locussciencefictionfoundation"
+    }
+   ]
+  },
+  {
+   "title": "Science Fiction Review",
+   "also_known_as": "The Alien Critic, 1973–74",
+   "category": "Semipro and small press",
+   "start_year": 1953,
+   "end_year": 1986,
+   "run": "One continuous, title-changing run: Psychotic (1953–55, revived 1967–69 as issues 21–27), Science Fiction Review issues 28–43 (1969–71), Richard E. Geis issues 1–3 (1971–72), The Alien Critic issues 4–11 (Jan 1973 to Nov 1974), Science Fiction Review (TAC) issues 12–13 (1975), then Science Fiction Review vol. 4 to vol. 15 no. 61 (Feb 1975 to Winter 1986); revived under Elton Elliott 1990–92",
+   "frequency": "Roughly quarterly at its 1970s peak",
+   "publisher": "Richard E. Geis, Portland / Santa Monica (publisher and editor)",
+   "editors": "Richard E. Geis",
+   "body": "The sercon focal point of the period: pro-facing reviews and interviews and Geis’s “Alter Ego” columns. Best Fanzine Hugo 1969 and 1970 (as Science Fiction Review), 1974 and 1975 (as The Alien Critic), 1977 and 1979. FANAC holds the complete Geis run scanned, listed as “Alien Critic / Psychotic / Richard E. Geis / Science Fiction Review, 1953–1988, 114 issues”.",
+   "flags": [
+    {
+     "tag": "Self-reported",
+     "text": "Circulation pushing 2,000 in 1971 is Geis’s own figure, from contemporary accounts."
+    },
+    {
+     "tag": "Single tradition",
+     "text": "The story that the Alien Critic title was dropped after a trademark challenge from The Critic is reported in Geis histories and rests on that tradition alone."
+    }
+   ],
+   "links": [
+    {
+     "label": "FANAC classic fanzines index (complete Geis run)",
+     "url": "https://fanac.org/fanzines/Classic_Fanzines.html"
+    },
+    {
+     "label": "Fancyclopedia: Science Fiction Review (Geis)",
+     "url": "https://fancyclopedia.org/index.php?title=Science_Fiction_Review_(Geis)&oldid=173183"
+    },
+    {
+     "label": "Strange Horizons: Reg and Alter leave the couch",
+     "url": "https://strangehorizons.com/non-fiction/columns/reg-and-alter-leave-the-couch/"
+    }
+   ]
+  },
+  {
+   "title": "Foundation",
+   "also_known_as": "Foundation: The Review of Science Fiction",
+   "category": "Semipro and small press",
+   "start_year": 1972,
+   "end_year": null,
+   "run": "March 1972 to present; the Science Fiction Foundation moved to the University of Liverpool in 1993",
+   "frequency": "Nominally three issues a year (triannual)",
+   "publisher": "Science Fiction Foundation, at North East London Polytechnic (now the University of East London) from Mar 1972",
+   "editors": "By issue: Charles Barren, issues 1–4 (1972–73); Peter Nicholls, issues 5–13; Malcolm Edwards, issues 14–19; David Pringle, issues 20–36; Edward James, issues 37–83, and successors",
+   "body": "The bridge between fandom and the academy: peer-reviewed criticism and reviews in the service of the Foundation’s research and teaching mission. Issues 1 to 8 were reprinted by Gregg Press in 1978, edited by Nicholls. Later issues are on JSTOR and Project MUSE; check holdings per issue.",
+   "flags": [
+    {
+     "tag": "Date conflict",
+     "text": "The SFE lists Foundation’s editors by issue number only. Nicholls biographies date his editorship 1974–1978; the journal list gives issues 5–13 as 1973–78. Issue numbers are solid; the years here are circa 1973/74–78."
+    }
+   ],
+   "links": [
+    {
+     "label": "SFE entry: Foundation",
+     "url": "https://sf-encyclopedia.com/entry/foundation_the_review_of_science_fiction"
+    },
+    {
+     "label": "Foundation journal, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Foundation_%E2%80%93_The_International_Review_of_Science_Fiction"
+    }
+   ]
+  },
+  {
+   "title": "Science Fiction Chronicle",
+   "category": "Semipro and small press",
+   "start_year": 1979,
+   "end_year": 2002,
+   "run": "1979/80 to 2002 (see flag)",
+   "frequency": "Monthly newszine and semiprozine",
+   "publisher": "Andrew I. Porter",
+   "editors": "Andrew I. Porter",
+   "body": "Porter’s news title and Locus’s chief rival in the trade-paper tier, from the same editor as Algol / Starship.",
+   "flags": [
+    {
+     "tag": "Start year unverified",
+     "text": "Porter biographies give the start as 1979 in some and 1980 in others. To be verified against issue 1 on FANAC or ISFDB."
+    }
+   ],
+   "links": [
+    {
+     "label": "FANAC classic fanzines index",
+     "url": "https://fanac.org/fanzines/Classic_Fanzines.html"
+    }
+   ],
+   "brief": true
+  },
+  {
+   "title": "Shayol",
+   "category": "Semipro and small press",
+   "start_year": 1977,
+   "end_year": null,
+   "run": "1977 onward",
+   "frequency": "Small-press fiction magazine",
+   "publisher": "Small press",
+   "editors": "Pat Cadigan",
+   "body": "Listed among the 1970s “big little” magazines in Black Gate’s survey of the decade’s large-format and small-press titles.",
+   "links": [
+    {
+     "label": "Black Gate: the big little SF magazines of the 1970s",
+     "url": "https://www.blackgate.com/2018/08/05/the-big-little-sf-magazines-of-the-1970s/"
+    }
+   ],
+   "brief": true
+  },
+  {
+   "title": "Odyssey",
+   "category": "Semipro and small press",
+   "start_year": 1976,
+   "end_year": 1976,
+   "run": "1976, short-lived",
+   "frequency": "Large-format magazine",
+   "publisher": "Small press",
+   "editors": "Roger Elwood",
+   "body": "A short-lived large-format title of 1976, listed in Black Gate’s survey of the 1970s “big little” magazines.",
+   "links": [
+    {
+     "label": "Black Gate: the big little SF magazines of the 1970s",
+     "url": "https://www.blackgate.com/2018/08/05/the-big-little-sf-magazines-of-the-1970s/"
+    }
+   ],
+   "brief": true
+  },
+  {
+   "title": "Energumen",
+   "category": "Fanzines and the fan press",
+   "start_year": 1970,
+   "end_year": 1981,
+   "run": "1970–1981",
+   "frequency": "Described in its own pages as a “quarterly genzine”",
+   "publisher": "Toronto / Ottawa, Canada",
+   "editors": "Michael Glicksohn and Susan Wood (Glicksohn)",
+   "body": "Best Fanzine Hugo 1973, and the exemplary early-1970s genzine: fanwriting, art portfolios (Barr, Austin, Gaughan), and a serious/fannish split-issue experiment in issues 6 and 7 (1971).",
+   "links": [
+    {
+     "label": "University of Pennsylvania serial record",
+     "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp40647"
+    },
+    {
+     "label": "FANAC scan: Energumen issue 5 (PDF)",
+     "url": "https://www.fanac.org/fanzines/Energumen/Energumen05.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Granfalloon",
+   "category": "Fanzines and the fan press",
+   "start_year": 1968,
+   "end_year": 1976,
+   "run": "1968–1976, 20 issues",
+   "frequency": "Irregular",
+   "publisher": "United States",
+   "editors": "Linda Bushyager (as Linda Eyster) with Suzanne Tompkins, issues 1–6; with Ron Bushyager, issues 7–20",
+   "body": "A big genzine mixing fandom commentary, Worldcon and Hugo coverage, reviews and art portfolios; Hugo nominee in 1972 and 1973. Contributors included Silverberg, Zelazny, Knight, Ted White and Susan Wood.",
+   "links": [
+    {
+     "label": "Fanlore: Granfalloon",
+     "url": "https://fanlore.org/wiki/Granfalloon"
+    },
+    {
+     "label": "FANAC classic fanzines index",
+     "url": "https://fanac.org/fanzines/Classic_Fanzines.html"
+    }
+   ]
+  },
+  {
+   "title": "SF Commentary",
+   "category": "Fanzines and the fan press",
+   "start_year": 1969,
+   "end_year": null,
+   "run": "Jan 1969 to present, in phases: very regular to 1981, revived 1989–93 and 2000–04, and one to two issues a year since 2011",
+   "frequency": "Regular to 1981, then intermittent (a lapsed and revived title)",
+   "publisher": "Melbourne, Australia",
+   "editors": "Bruce Gillespie (John Foyster and Barry Gillam occasional co-editors early on; sole editor from 1975)",
+   "body": "Australia’s critical zine: long reviews and essays and huge letter columns. Hugo nominee in 1972, 1973 and 1975. Scans at FANAC; eFanzines carries it from issue 76 (Oct 2000).",
+   "flags": [
+    {
+     "tag": "Award count conflict",
+     "text": "Ditmar wins for Best Australian Fanzine: Fancyclopedia lists five (1972, 1973, 1977, 1980, 2002); Black Gate adds 2018, making six. Cite per award year."
+    }
+   ],
+   "links": [
+    {
+     "label": "Fancyclopedia: SF Commentary",
+     "url": "https://fancyclopedia.org/wiki/SF_Commentary"
+    },
+    {
+     "label": "FANAC scan: SF Commentary issue 6 (PDF)",
+     "url": "https://fanac.org/fanzines/SF_Commentary/sfc06.pdf"
+    },
+    {
+     "label": "eFanzines.com (from issue 76)",
+     "url": "https://efanzines.com"
+    }
+   ]
+  },
+  {
+   "title": "Amra",
+   "category": "Fanzines and the fan press",
+   "start_year": 1959,
+   "end_year": 1982,
+   "run": "Vol. 2, 1959 to July 1982, issues 1–71 (a 1955 George Heap one-sheet vol. 1 precedes it)",
+   "frequency": "Irregular; about 20 pages, digest size",
+   "publisher": "Hyborian Legion",
+   "editors": "George H. Scithers, publisher and editor, with L. Sprague de Camp closely involved",
+   "body": "The sword-and-sorcery zine: Robert E. Howard and Conan scholarship, and the source of the Mirage Press anthologies The Conan Reader (1968), The Conan Swordbook (1969) and The Conan Grimoire (1972).",
+   "flags": [
+    {
+     "tag": "Fan-history tradition",
+     "text": "The term “sword and sorcery” is standardly said to have been coined in Amra’s pages, from Fritz Leiber’s 1961 proposal, made by correspondence. A fan-history tradition, not a documented first use."
+    },
+    {
+     "tag": "Award years conflict",
+     "text": "Best Fanzine Hugo wins: the SFE’s Scithers entry gives 1964 and 1968; Fancyclopedia’s Amra page gives 1964 and 1967. Unresolved here; resolve against thehugoawards.org before citing either pair as fact."
+    }
+   ],
+   "links": [
+    {
+     "label": "Fancyclopedia: Amra",
+     "url": "https://fancyclopedia.org/wiki/Amra#Amra_Fanthologies"
+    },
+    {
+     "label": "SFE entry: George H. Scithers",
+     "url": "https://sf-encyclopedia.com/entry/scithers_george_h"
+    },
+    {
+     "label": "FANAC classic fanzines index",
+     "url": "https://fanac.org/fanzines/Classic_Fanzines.html"
+    }
+   ]
+  },
+  {
+   "title": "Niekas",
+   "category": "Fanzines and the fan press",
+   "start_year": 1962,
+   "end_year": 1995,
+   "run": "Began in the early 1960s, continuing, with gaps, into the 1980s and 90s (end year approximate: see flag)",
+   "frequency": "Irregular genzine",
+   "publisher": "United States",
+   "editors": "Ed (Edmund R.) Meskys and Felice Rolfe; later Meskys alone",
+   "body": "Best Fanzine Hugo 1967. A wide-ranging genzine notable for Tolkien, Lewis and Narnia material alongside SF. Meskys co-founded Locus the following year: a direct fanzine-to-trade-paper lineage.",
+   "flags": [
+    {
+     "tag": "Dates not verified",
+     "text": "The start is commonly dated 1962, but that was not verified from a primary checklist in this research, and the end of the run is likewise approximate. The timeline bar uses 1962 as the conventional start."
+    }
+   ],
+   "links": [
+    {
+     "label": "Fancyclopedia: Best Fanzine Hugo list",
+     "url": "https://fancyclopedia.org/wiki/Best_Fanzine_Hugo"
+    },
+    {
+     "label": "FANAC classic fanzines index",
+     "url": "https://fanac.org/fanzines/Classic_Fanzines.html"
+    }
+   ]
+  },
+  {
+   "title": "Worldcon programme books and progress reports",
+   "category": "Fanzines and the fan press",
+   "start_year": null,
+   "end_year": null,
+   "run": "A continuing convention tradition, not a single title",
+   "frequency": "Per convention: progress reports before, a programme book at, daily newszines during",
+   "publisher": "Worldcon (and Eastercon and national convention) committees",
+   "editors": "Convention committees and their publications staff",
+   "body": "Organised fandom’s official print culture. Progress reports were mailed before the con, carrying membership lists, hotel and rules information and Hugo ballot material. The programme (souvenir) book carried guest-of-honour appreciations, the programme grid and restaurant guides, and often major fanwriting; daily newszines reported the con as it happened. They are primary sources for the period’s fandom, archived as a class by FANAC’s convention-publications project: over 4,000 convention publications totalling almost 75,000 pages, the earliest the programme book of the 1936 convention (FANAC Newsletter 22, Dec 2023). One collective entry here, rather than an entry per convention.",
+   "links": [
+    {
+     "label": "FANAC Newsletter 22, Dec 2023 (convention publications project)",
+     "url": "https://fanac.org/FANAC_Inc/fanac-newsletter-december2023.pdf"
+    }
+   ]
+  },
+  {
+   "title": "APA culture",
+   "also_known_as": "the amateur press associations",
+   "category": "Fanzines and the fan press",
+   "start_year": null,
+   "end_year": null,
+   "run": "A distribution system, not a title: SF’s first APA, FAPA (the Fantasy Amateur Press Association), was founded in 1937",
+   "frequency": "Periodic mailings, collated by a central mailer",
+   "publisher": "APA members, each printing their own apazine",
+   "editors": "Founded by Donald A. Wollheim and John B. Michel (FAPA, 1937); each APA has its own official editor or central mailer",
+   "body": "How an APA works: each member prints an apazine in as many copies as there are members, sends them to a central mailer, and receives back a collated bundle, a “mailing”. Comment on the previous mailing (“mailing comments”) drives the conversation, and minimum-activity rules keep membership. Regional and special-interest APAs proliferated in the window (ANZAPA, in which Bruce Gillespie published brg, among them). FANAC now reconstructs historic mailings digitally. Note for directory use: many titles in FANAC’s archive are apazines, distributed APA-only rather than to general readers; the contemporary definition is in Franson’s Fandbook (N3F, 1962).",
+   "links": [
+    {
+     "label": "Franson’s Fandbook (N3F, 1962), at FANAC",
+     "url": "https://fanac.org/Fannish_Reference_Works/FandBook/FandBook.html"
+    },
+    {
+     "label": "FANAC Newsletter, Dec 2023 (mailings reconstruction)",
+     "url": "https://fanac.org/FANAC_Inc/fanac-newsletter-december2023.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Heavy Metal",
+   "category": "Comics magazines",
+   "start_year": 1977,
+   "end_year": 2023,
+   "run": "Apr 1977 to 2023 (original series)",
+   "frequency": "Monthly 1977–1985, quarterly from 1986; glossy full-colour magazine format",
+   "publisher": "HM Communications (National Lampoon / Twenty First Century Communications group), New York",
+   "editors": "Early editors included Sean Kelly; Ted White was editor circa 1979 to Aug 1980, arriving directly from Amazing and Fantastic",
+   "body": "The licensed English edition of France’s Métal Hurlant (Les Humanoïdes Associés, Jan 1975 to 1987; founded by Jean-Pierre Dionnet, Philippe Druillet, Jean Giraud / Moebius and Bernard Farkas): Bilal, Caza, Crepax, Druillet, Forest, Moebius and Manara for US readers, plus American work from Corben and Chaykin. Ties were severed when Métal Hurlant hit bankruptcy in 1980 and reconciled in 1981; the animated film followed in 1981. No authorised full-run archive was located; the Grand Comics Database holds the issue checklists.",
+   "links": [
+    {
+     "label": "Heavy Metal magazine, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Heavy_Metal_magazine"
+    }
+   ]
+  },
+  {
+   "title": "Epic Illustrated",
+   "category": "Comics magazines",
+   "start_year": 1980,
+   "end_year": 1986,
+   "run": "Spring 1980 to Feb 1986, 34 issues",
+   "frequency": "Bimonthly for most of the run; magazine format, painted colour",
+   "publisher": "Marvel Comics / Epic Comics",
+   "editors": "Archie Goodwin. The project was initiated in 1979 as Odyssey under Rick Marschall; Goodwin replaced him in Sep 1979, before launch",
+   "body": "Marvel’s deliberate Heavy Metal answer: published outside the Comics Code, with creator-owned work and royalties. Veitch, Bissette, Jon J. Muth and Kent Williams; a Lee and Buscema Silver Surfer; and Byrne’s Last Galactus Story, left unfinished at nine of ten chapters when issue 34 closed the title. It spawned the Epic Comics imprint in 1982. No authorised scan run; checklists are in the Grand Comics Database and Marvel databases.",
+   "links": [
+    {
+     "label": "Epic Illustrated, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Epic_Illustrated"
+    },
+    {
+     "label": "Epic Illustrated retrospective",
+     "url": "https://rip.so/epic-illustrated.html"
+    }
+   ]
+  },
+  {
+   "title": "2000 AD",
+   "category": "Comics magazines",
+   "start_year": 1977,
+   "end_year": null,
+   "run": "26 Feb 1977 to present",
+   "frequency": "Weekly, the only weekly in this directory",
+   "publisher": "IPC Magazines (Fleetway subsidiary later); Fleetway sold 1987 (Maxwell), Egmont 1991, Rebellion 2000",
+   "editors": "Issues are “progs”, and the editor is presented to readers as Tharg the Mighty, a fictional alien editor. Behind him: Pat Mills (creator and editor, progs 1–16, 1977), Kelvin Gosnell (to prog 85, 1978), Steve MacManus (from prog 86, 14 Oct 1978), who carried it through most of the window. Gosnell proposed the title; Mills developed it, with John Wagner as script adviser, at publisher John Sanders’s commission",
+   "body": "Judge Dredd from prog 2 (Wagner, Ezquerra, McMahon), Strontium Dog, Rogue Trooper, ABC Warriors, Nemesis the Warlock, Sláine and The Ballad of Halo Jones; the training ground for Moore, Gibbons, Bolland, Grant Morrison and Garth Ennis. It merged Starlord in 1978 and Tornado in 1979, absorbing their strips. Back issues and digital progs are sold by Rebellion; Barney and the Grand Comics Database hold checklists.",
+   "links": [
+    {
+     "label": "2000 AD (comics), Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2000_AD_(comics)"
+    }
+   ]
+  },
+  {
+   "title": "Warrior",
+   "category": "Comics magazines",
+   "start_year": 1982,
+   "end_year": 1985,
+   "run": "Mar 1982 to Jan 1985, 26 issues",
+   "frequency": "Monthly; black-and-white anthology magazine for older readers",
+   "publisher": "Quality Communications",
+   "editors": "Dez Skinn, founder and editor (formerly Marvel UK editorial director)",
+   "body": "A creator-ownership and shared-copyright model ahead of its market. Alan Moore and David Lloyd’s V for Vendetta and Moore’s Marvelman revival (Garry Leach, then Alan Davis) both began here, unfinished at the fold and completed in the US, as Eclipse’s Miracleman and DC’s V for Vendetta (1988–89). No authorised archive; the Grand Comics Database holds checklists, and the strips live on in reprint editions.",
+   "flags": [
+    {
+     "tag": "Publisher-side claim",
+     "text": "The often-repeated 17 Eagle Awards is a publisher-side claim repeated in Skinn biographies; verify against the Eagle Awards lists."
+    },
+    {
+     "tag": "Contested",
+     "text": "Marvelman ceased after issue 21 amid the Moore / Davis falling-out and Marvel trademark pressure; accounts differ on which cause was decisive, and both are live. One secondary listing also gives the last issue as Feb 1985, a cover-date against on-sale discrepancy; the main article gives Jan 1985, used here."
+    }
+   ],
+   "links": [
+    {
+     "label": "Warrior article (via TheFreeDictionary’s Wikipedia mirror)",
+     "url": "https://encyclopedia.thefreedictionary.com/Big+Ben+(comics)"
+    },
+    {
+     "label": "Interview with Dez Skinn, Studies in Comics (University of Dundee)",
+     "url": "https://discovery.dundee.ac.uk/en/publications/no-cricket-strips-here-an-interview-with-dez-skinn/"
+    }
+   ]
+  }
+ ]
+}
