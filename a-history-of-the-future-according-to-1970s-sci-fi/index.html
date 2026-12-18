@@ -193,6 +193,10 @@
   @media (max-width:720px){.pn.next{text-align:left}}
   .pn.mid{display:flex;flex-direction:column;justify-content:center;text-align:center;min-width:170px}
   .pn.mid .ttl{font-size:1.2rem}
+  /* Top browse strip (in-flow, same styling as footer prev/next) */
+  .topbrowse{margin-top:20px;margin-bottom:4px}
+  .topbrowse .pn{padding:12px 16px}
+  .topbrowse .pn .ttl{font-size:1.15rem;margin:3px 0 0}
   /* Fixed browse bar */
   .seqnav{--bottom-padding:0px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#171a17;color:#eef1ec;border-top:2px solid var(--orange);padding:10px 0 calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   .seqnav-in{max-width:1120px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:10px}
@@ -211,6 +215,12 @@
 <body>
 <div class="stripes" aria-hidden="true"></div>
 <div class="wrap">
+
+<nav class="prevnext topbrowse" aria-label="Browse The Other Future in index order">
+  <a class="pn prev" href="/the-curdling-of-optimism/" rel="prev"><span class="dir">← Previous · Stop 5</span><span class="ttl">The Curdling of Optimism</span></a>
+  <a class="pn mid" href="#site-index"><span class="dir">Stop 6 of 48</span><span class="ttl">Complete index</span><span class="d">All 48 stops, in reading order</span></a>
+  <a class="pn next" href="/repeating-tropes-of-1967-84-sci-fi/" rel="next"><span class="dir">Next · Stop 7 →</span><span class="ttl">Repeating Tropes of 1967-84 Sci-Fi</span></a>
+</nav>
 
 <header class="hero" id="top">
   <p class="kicker">Works released 1967–1984 · Ordered by the date inside the fiction</p>

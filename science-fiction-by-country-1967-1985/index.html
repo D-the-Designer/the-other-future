@@ -221,6 +221,7 @@
   .browse-end .ttl{font-family:"Spectral",Georgia,serif;font-weight:700;font-size:1.02rem;display:block;margin-top:.25rem;line-height:1.35}
   .browse-end a.mid{text-align:center}
   @media(min-width:720px){.browse-end a.next{text-align:right}}
+  .browse-top{margin-top:22px;margin-bottom:2px}
   .seqnav{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--ink);color:var(--bg);border-top:3px solid var(--accent);padding:.55rem 1rem calc(.55rem + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)))}
   .seqnav-in{max-width:1160px;margin:0 auto;display:flex;align-items:center;gap:.8rem;justify-content:space-between}
   .seq-btn{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--muted);color:var(--bg);text-decoration:none;padding:.55rem .85rem;min-height:2.75rem;font-size:.92rem;line-height:1.3;max-width:38%;border-radius:8px}
@@ -288,6 +289,12 @@
 
 <main class="wrap">
 
+  <nav class="browse-end browse-top" aria-label="Browse the whole site in order">
+    <a class="prev" href="/the-real-futurists-and-the-future-of-the-end-of-the-world/"><span class="dir">&larr; Previous &middot; Stop 26 of 48</span><span class="ttl">The Real Futurists</span></a>
+    <a class="mid" href="#site-index"><span class="dir">Stop 27 of 48</span><span class="ttl">Complete index</span></a>
+    <a class="next" href="/directory-of-sci-fi-books-1967-1984/"><span class="dir">Next &middot; Stop 28 of 48 &rarr;</span><span class="ttl">Directory of Sci-Fi Books, 1967-1984</span></a>
+  </nav>
+
   <nav class="jumpnav" aria-label="Jump to a country">
     <h2>Jump to a country</h2>
     <ul id="jumpnav-list"></ul>
@@ -300,7 +307,7 @@
     <div class="idx-group">
       <h3>The era and its frame</h3>
       <ul class="idx-list">
-        <li><span class="idx-num">01</span><a href="/">The Other Future · Home</a> <span class="idx-desc">: the front page, the claim the whole site hangs from</span></li>
+        <li><span class="idx-num">01</span><a href="/the-other-future/">The Other Future · Home</a> <span class="idx-desc">: the front page, the claim the whole site hangs from</span></li>
         <li><span class="idx-num">02</span><a href="/long-seventies-futurism-what-makes-it-specific/">Long Seventies Futurism: What Makes It Specific</a> <span class="idx-desc">: the period definition</span></li>
         <li><span class="idx-num">03</span><a href="/the-long-seventies-underpinnings/">The Long Seventies: Underpinnings</a> <span class="idx-desc">: the era&rsquo;s own thinkers, kept apart from its later interpreters</span></li>
         <li><span class="idx-num">04</span><a href="/the-60s-and-psychedelia/">The 60s and Psychedelia</a> <span class="idx-desc">: the psychedelic culture the period&rsquo;s SF grew out of</span></li>

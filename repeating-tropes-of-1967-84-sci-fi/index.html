@@ -86,6 +86,7 @@ details{margin-top:10px} summary{cursor:pointer;font-weight:600;padding:6px 0}
 .clusters p{margin:0 0 10px;font-size:.95rem;opacity:1} .clusters strong{color:var(--ink)}
 .sources,.openq{background:none;border:0;border-top:1px solid var(--line);padding:16px 0 4px;margin-top:14px}
 .sources ul,.openq ul{padding-left:1.25rem} .sources li,.openq li{margin:.4rem 0;font-size:.92rem}
+.sources li a,.openq li a{overflow-wrap:anywhere}
 /* imagery: the floated picture box on article pages */
 .pic{background:var(--surface);border:1px solid var(--line);padding:5px;margin:0 0 14px;text-align:center}
 .pic img{max-width:100%;width:auto;height:auto;max-height:430px;margin:0 auto;display:block}
@@ -141,7 +142,7 @@ a.browse:hover .bt{text-decoration:underline}
 @media(max-width:760px){.grammar-table,.grammar-table tbody,.grammar-table tr,.grammar-table td,.grammar-table th{display:block;width:100%}.grammar-table tr{margin-bottom:10px}.grammar-table th{background:var(--ink);color:var(--bg)}}
 .grammar-table th,.grammar-table td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 .grammar-table th{font-family:"IBM Plex Mono",monospace;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;background:var(--surface2)}
-.quickbrowse{display:block;margin:12px 0 2px}
+.quickbrowse{display:flex;flex-wrap:wrap;gap:2px 0;margin:12px 0 2px;max-width:100%}
 .quickbrowse a{font-size:.92rem;text-decoration:none;color:var(--link);padding:2px 0;margin-right:14px;white-space:nowrap}
 .quickbrowse a:hover{text-decoration:underline}
 /* aesthetic guide: palette strips and designer notes */
