@@ -305,6 +305,7 @@ h2{font-family:"Michroma",sans-serif}
 /* ===== The Other Future: canonical sequence chrome, identical on all 58 pages =====
    One navigation UI only (Dee's ruling, 2026-12-17): the in-flow sq-strip at the
    top of the main content and again at its foot. There is no fixed bottom bar. */
+.sq-strip,.tof-idx{--accent:#c7502b}
 .sq-strip{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;margin:18px 0}
 .sq-strip a,.sq-strip .sq-off{display:block;background:var(--panel,#ffffff);border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--ink,#191919)}
 .sq-strip a:hover{border-color:var(--accent,#c7502b)}
@@ -714,5 +715,5 @@ h2{font-family:"Michroma",sans-serif}
       })();
     </script>
   <script>(function(){function go(sel){var el=document.querySelector(sel);if(el){var h=el.getAttribute("href");if(h)window.location.href=h;}}document.addEventListener("keydown",function(e){if(e.metaKey||e.ctrlKey||e.altKey)return;var t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(e.key==="ArrowRight")go(".sq-strip .sq-card.next");else if(e.key==="ArrowLeft")go(".sq-strip .sq-card.prev");});})();</script>
-</body>
+<style>figcaption{font-family:"Archivo",sans-serif}</style></body>
 </html>
