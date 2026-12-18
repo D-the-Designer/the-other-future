@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Sci-Fi, Music, and a New Queer Dialectic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+      :root {
+        --bg: #f4f4f1;
+        --ink: #17150f;
+        --ink-soft: #4c483e;
+        --rule: #c9c4b4;
+        --accent: #c2480d;
+        --accent-ink: #a83e0a;
+        --panel: #eceae2;
+        --chip-bg: transparent;
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #100f0d;
+          --ink: #ece7db;
+          --ink-soft: #a79f8d;
+          --rule: #3a372e;
+          --accent: #ff6a26;
+          --accent-ink: #ff7d3d;
+          --panel: #1a1915;
+          color-scheme: dark;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "IBM Plex Sans", system-ui, sans-serif;
+        font-size: 17px;
+        line-height: 1.6;
+      }
+      .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px 64px; }
+      a { color: var(--accent-ink); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+      a:hover { text-decoration-thickness: 2px; }
+
+      /* ---------- hero ---------- */
+      .hero { padding: 56px 0 8px; }
+      .hero .orbit { display: block; margin-bottom: 28px; }
+      h1 {
+        font-family: "Michroma", sans-serif;
+        font-weight: 400;
+        font-size: clamp(26px, 5.4vw, 46px);
+        line-height: 1.28;
+        margin: 0 0 20px;
+        letter-spacing: 0.01em;
+      }
+      h1 .amp { color: var(--accent); }
+      .lede { font-size: clamp(17px, 2.4vw, 20px); line-height: 1.55; max-width: 44em; margin: 0 0 18px; }
+      .lede strong { font-weight: 600; }
+      .title-note {
+        border-left: 3px solid var(--accent);
+        padding: 4px 0 4px 16px;
+        margin: 26px 0 8px;
+        max-width: 44em;
+        color: var(--ink-soft);
+        font-size: 15.5px;
+      }
+      .title-note b { color: var(--ink); font-weight: 600; }
+
+      /* ---------- method / flags ---------- */
+      .method {
+        margin-top: 40px;
+        border-top: 2px solid var(--ink);
+        border-bottom: 1px solid var(--rule);
+        padding: 22px 0 26px;
+      }
+      .method h2, .sec-head {
+        font-family: "Michroma", sans-serif;
+        font-weight: 400;
+        font-size: clamp(17px, 2.8vw, 23px);
+        line-height: 1.4;
+        margin: 0 0 14px;
+      }
+      .method p { max-width: 46em; margin: 0 0 12px; color: var(--ink-soft); font-size: 15.5px; }
+      .method p b { color: var(--ink); }
+      .flag-legend { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+      .chip {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 11.5px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        border: 1px solid var(--accent);
+        color: var(--accent-ink);
+        border-radius: 999px;
+        padding: 3px 10px;
+        white-space: nowrap;
+      }
+      .chip.plain { border-color: var(--rule); color: var(--ink-soft); }
+
+      /* ---------- filter ---------- */
+      .filterbar {
+        position: sticky; top: 0; z-index: 5;
+        background: var(--bg);
+        border-bottom: 1px solid var(--rule);
+        padding: 12px 0;
+        margin-top: 34px;
+        display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+      }
+      .filterbar .flabel {
+        font-family: "IBM Plex Mono", monospace; font-size: 12px;
+        letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft);
+        margin-right: 4px;
+      }
+      .fbtn {
+        font-family: "IBM Plex Mono", monospace; font-size: 12.5px;
+        letter-spacing: 0.04em;
+        background: transparent; color: var(--ink);
+        border: 1px solid var(--rule); border-radius: 999px;
+        padding: 6px 14px; cursor: pointer; min-height: 36px;
+      }
+      .fbtn:hover { border-color: var(--accent); }
+      .fbtn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+      .fcount { font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--ink-soft); margin-left: auto; }
+
+      /* ---------- sections & entries ---------- */
+      section.dossier { margin-top: 54px; }
+      .sec-intro { color: var(--ink-soft); max-width: 46em; margin: 0 0 6px; font-size: 16px; }
+      .entry { border-top: 1px solid var(--rule); padding: 26px 0 8px; margin-top: 22px; }
+      .entry:first-of-type { margin-top: 14px; }
+      .entry h3 { font-size: 21px; font-weight: 600; margin: 0 0 4px; line-height: 1.3; }
+      .entry h3 .dates { font-family: "IBM Plex Mono", monospace; font-weight: 400; font-size: 13.5px; color: var(--accent-ink); letter-spacing: 0.03em; }
+      .entry .flags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 14px; }
+      .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 34px; }
+      @media (max-width: 680px) { .cols { grid-template-columns: 1fr; } }
+      .col h4 {
+        font-family: "IBM Plex Mono", monospace; font-weight: 500;
+        font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
+        color: var(--accent-ink); margin: 0 0 8px;
+      }
+      .col p { margin: 0 0 12px; font-size: 16px; }
+      .col ul { margin: 0 0 12px; padding-left: 20px; }
+      .col li { margin-bottom: 7px; font-size: 16px; }
+      .full { max-width: 46em; }
+      .full p { margin: 0 0 12px; font-size: 16px; }
+      .full ul { margin: 0 0 12px; padding-left: 20px; }
+      .full li { margin-bottom: 7px; font-size: 16px; }
+      blockquote {
+        margin: 14px 0; padding: 2px 0 2px 16px;
+        border-left: 3px solid var(--accent);
+        font-size: 16.5px; font-style: italic;
+      }
+      blockquote .attrib { display: block; font-style: normal; font-size: 13.5px; color: var(--ink-soft); margin-top: 6px; font-family: "IBM Plex Mono", monospace; }
+      .src { font-size: 13.5px; color: var(--ink-soft); font-family: "IBM Plex Mono", monospace; margin-top: 4px; }
+      .src a { color: var(--ink-soft); }
+      .src a:hover { color: var(--accent-ink); }
+      .hidden-entry { display: none; }
+
+      /* ---------- timeline ---------- */
+      .timeline { margin-top: 20px; border-top: 2px solid var(--ink); }
+      .trow {
+        display: grid; grid-template-columns: 74px 1fr 1fr; gap: 6px 26px;
+        padding: 15px 0; border-bottom: 1px solid var(--rule);
+      }
+      .trow .yr { font-family: "Michroma", sans-serif; font-size: 15px; color: var(--accent-ink); padding-top: 2px; }
+      .trow .cell { font-size: 15px; line-height: 1.5; }
+      .trow .cell .tag {
+        display: block; font-family: "IBM Plex Mono", monospace; font-size: 10.5px;
+        letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 3px;
+      }
+      .trow .cell.empty { color: var(--ink-soft); }
+      .thead { display: grid; grid-template-columns: 74px 1fr 1fr; gap: 6px 26px; padding: 10px 0 4px; }
+      .thead span { font-family: "IBM Plex Mono", monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); }
+      @media (max-width: 680px) {
+        .thead { display: none; }
+        .trow { grid-template-columns: 58px 1fr; }
+        .trow .cell { grid-column: 2; }
+      }
+
+      /* ---------- traffic table ---------- */
+      .traffic { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: 15.5px; }
+      .traffic th {
+        font-family: "IBM Plex Mono", monospace; font-weight: 500; font-size: 11.5px;
+        letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-soft);
+        text-align: left; padding: 8px 12px 8px 0; border-bottom: 2px solid var(--ink);
+      }
+      .traffic td { padding: 12px 12px 12px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+      .traffic td:first-child { font-weight: 600; white-space: nowrap; }
+      @media (max-width: 680px) {
+        .traffic thead { display: none; }
+        .traffic, .traffic tbody, .traffic tr, .traffic td { display: block; width: 100%; }
+        .traffic tr { border-bottom: 1px solid var(--rule); padding: 10px 0; }
+        .traffic td { border-bottom: none; padding: 3px 0; white-space: normal; }
+      }
+
+      /* ---------- open questions & sources ---------- */
+      .openq { background: var(--panel); padding: 26px 26px 14px; margin-top: 22px; }
+      .openq h3 { font-family: "Michroma", sans-serif; font-weight: 400; font-size: 16px; margin: 0 0 14px; line-height: 1.5; }
+      .openq ul { margin: 0; padding-left: 20px; }
+      .openq li { margin-bottom: 10px; font-size: 15.5px; }
+      .sources { margin-top: 54px; border-top: 2px solid var(--ink); padding-top: 22px; }
+      .sources h2 { font-family: "Michroma", sans-serif; font-weight: 400; font-size: 19px; margin: 0 0 8px; }
+      .sources h3 { font-size: 15px; font-weight: 600; margin: 22px 0 6px; }
+      .sources ul { margin: 0; padding-left: 20px; }
+      .sources li { font-size: 14.5px; margin-bottom: 6px; color: var(--ink-soft); }
+      .sources li a { word-break: break-word; }
+      footer { margin-top: 48px; border-top: 1px solid var(--rule); padding-top: 18px; color: var(--ink-soft); font-size: 14px; max-width: 46em; }
+    </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Lazenby Computer";src:url("data:application/octet-stream;base64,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") format("woff");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Lazenby Computer";src:url("data:application/octet-stream;base64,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") format("woff");font-weight:700;font-style:normal;font-display:swap}
+/* ===== The Other Future: design system type layer ===== */
+body{font-family:"Source Serif 4",Georgia,serif}
+h1,.hero h1,header h1{font-family:"Lazenby Computer","Michroma",sans-serif}
+h2{font-family:"Michroma",sans-serif}
+</style>
+<style>
+/* ===== The Other Future: canonical sequence chrome, identical on all 58 pages =====
+   One navigation UI only (Dee's ruling, 2026-12-17): the in-flow sq-strip at the
+   top of the main content and again at its foot. There is no fixed bottom bar. */
+.sq-strip{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;margin:18px 0}
+.sq-strip a,.sq-strip .sq-off{display:block;background:var(--panel,#ffffff);border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--ink,#191919)}
+.sq-strip a:hover{border-color:var(--accent,#c7502b)}
+.sq-strip .dir{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
+.sq-strip .ttl{font-weight:700;font-size:1.02rem;display:block;margin-top:4px;line-height:1.35}
+.sq-strip .mid{text-align:center}
+.sq-strip .next{text-align:right}
+.sq-strip .sq-off{opacity:.55}
+@media (max-width:640px){.sq-strip{grid-template-columns:1fr}.sq-strip .next{text-align:left}}
+
+/* ===== The Other Future: complete index (canonical dialect) ===== */
+.tof-idx{margin:48px 0 10px}
+.tof-idx h2{font-family:"Michroma",sans-serif;font-size:1.3rem;line-height:1.4;margin:0 0 10px}
+.tof-idx .si-note{max-width:700px;color:var(--muted,#5c5a52);margin:0 0 26px}
+.tof-idx .idx-cat{margin:0 0 24px}
+.tof-idx .idx-cat h3{font-family:"Archivo",sans-serif;font-size:1.02rem;margin:0 0 4px;letter-spacing:.01em}
+.tof-idx .idx-note{color:var(--muted,#5c5a52);font-size:.92rem;margin:0 0 8px}
+.tof-idx .idx-list{list-style:none;margin:0;padding:0}
+.tof-idx .idx-list li{padding:5px 0;border-top:1px solid var(--line,#d8d2c4);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.tof-idx .idx-list .no{font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;color:var(--accent,#c7502b)}
+.tof-idx .idx-list a{color:inherit;font-weight:600;text-decoration:none}
+.tof-idx .idx-list a:hover{text-decoration:underline;text-underline-offset:3px}
+.tof-idx .idx-list .d{color:var(--muted,#5c5a52);font-weight:400}
+.tof-idx .here-tag{font-family:"IBM Plex Mono",monospace;font-size:.66rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent,#c7502b);border:1px solid currentColor;border-radius:99px;padding:1px 7px}
+</style>
+</head>
+  <body id="top">
+    <div class="wrap">
+<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/masculinity-in-the-long-seventies/"><span class="dir">&larr; Previous &middot; Stop 22 of 58</span><span class="ttl">Masculinity in the Long Seventies</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 23 of 58</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/jewish-presence-in-science-fiction-after-the-2000s/"><span class="dir">Next &middot; Stop 24 of 58 &rarr;</span><span class="ttl">Jewish Presence in Science Fiction After the 2000s</span></a></nav>
+
+
+      <header class="hero">
+        <svg class="orbit" width="72" height="72" viewBox="0 0 72 72" aria-hidden="true">
+          <circle cx="36" cy="36" r="7" fill="none" stroke="var(--accent)" stroke-width="2"/>
+          <ellipse cx="36" cy="36" rx="32" ry="13" fill="none" stroke="var(--ink-soft)" stroke-width="1.5" transform="rotate(-24 36 36)"/>
+          <ellipse cx="36" cy="36" rx="32" ry="13" fill="none" stroke="var(--ink-soft)" stroke-width="1.5" transform="rotate(38 36 36)"/>
+          <circle cx="62" cy="24" r="3" fill="var(--accent)"/>
+        </svg>
+        <h1>Sci-Fi, Music, <span class="amp">and</span> a New Queer Dialectic</h1>
+        <p class="lede">Between the partial decriminalisation of male homosexual acts in England and Wales in 1967 and Bronski Beat's "Smalltown Boy" in 1984, queer material in science fiction and popular music moved from <strong>analogy and code</strong> (Delany's neutered "spacers" in 1967; glam's performed androgyny in 1972) to <strong>named, charting or award-winning statement</strong> (Russ's Whileaway stories, Nebula 1972; Tom Robinson at No. 18 in the UK in 1978; Sylvester at No. 1 on the US dance chart in 1978; Bronski Beat, all members openly gay, at No. 3 in 1984).</p>
+        <p class="lede">The two fields genuinely shared a vocabulary: the alien, the starman, the mothership, the synthesised future. But much of the familiar "dialogue" between them is a later critical construction. The key scholarly statements all post-date the period, and several canonical period claims, about Bowie's sexuality, the meaning of "Y.M.C.A.", Delany "on disco", do not survive source-checking in their popular form. This dossier prints the record and flags the rest.</p>
+        <div class="title-note">
+          <b>A note on the title.</b> "Queer" as a self-description, and "queer theory" as a term, are post-window usages (Queer Nation, 1990; Teresa de Lauretis's "queer theory," 1991). Period actors said <i>gay</i>, <i>gay liberation</i>, <i>homosexual</i>, <i>bisexual</i>, <i>camp</i>, and, reclaimed, <i>faggot</i>, as in Larry Mitchell's <i>The Faggots and Their Friends Between Revolutions</i> (1977). The title is a retrospective frame and is labelled as one.
+        </div>
+      </header>
+
+      <div class="method">
+        <h2>How to read this dossier</h2>
+        <p>Every entry separates <b>(A) period framing</b>, what was said, printed or playable at the time, from <b>(B) the documented record now</b>: later scholarship, reissue culture and retrospective labelling. Documented record only, no verdicts. Where the sources quarrel, the quarrel is printed, not resolved.</p>
+        <div class="flag-legend">
+          <span class="chip">Contested</span>
+          <span class="chip">Single-source</span>
+          <span class="chip">Retrospective label</span>
+          <span class="chip">Correction</span>
+          <span class="chip plain">Flagged claims carry their hedge in place</span>
+        </div>
+      </div>
+
+      <div class="filterbar" role="group" aria-label="Filter entries by flag">
+        <span class="flabel">Show</span>
+        <button class="fbtn" data-filter="all" aria-pressed="true">All entries</button>
+        <button class="fbtn" data-filter="contested" aria-pressed="false">Contested</button>
+        <button class="fbtn" data-filter="single-source" aria-pressed="false">Single-source</button>
+        <button class="fbtn" data-filter="correction" aria-pressed="false">Corrections</button>
+        <button class="fbtn" data-filter="retrospective" aria-pressed="false">Retrospective labels</button>
+        <span class="fcount" id="fcount" aria-live="polite"></span>
+      </div>
+
+      <section class="dossier" aria-labelledby="h-timeline">
+        <h2 class="sec-head" id="h-timeline">At a glance: the register shift, 1967–1984</h2>
+        <div class="timeline">
+          <div class="thead" aria-hidden="true"><span></span><span>Science fiction</span><span>Music &amp; the public frame</span></div>
+          <div class="trow"><div class="yr">1967</div>
+            <div class="cell"><span class="tag">SF</span>Delany, "Aye, and Gomorrah": homosexuality as <i>analogy</i> (spacers and frelks); Nebula winner</div>
+            <div class="cell"><span class="tag">Frame</span>Sexual Offences Act: partial decriminalisation, England &amp; Wales only</div></div>
+          <div class="trow"><div class="yr">1969</div>
+            <div class="cell"><span class="tag">SF</span>Le Guin, <i>The Left Hand of Darkness</i>: ambisexual Gethen (background context)</div>
+            <div class="cell"><span class="tag">Music</span>Stonewall; Bowie, "Space Oddity"</div></div>
+          <div class="trow"><div class="yr">1972</div>
+            <div class="cell"><span class="tag">SF</span>Russ, "When It Changed": lesbian Whileaway, Nebula; Disch, <i>334</i></div>
+            <div class="cell"><span class="tag">Music</span>Bowie, "I'm gay" (<i>Melody Maker</i>, Jan 1972); Ziggy, the alien rock star</div></div>
+          <div class="trow"><div class="yr">1974</div>
+            <div class="cell"><span class="tag">SF</span>First <i>published</i> K/S story, <i>Grup</i> #3</div>
+            <div class="cell"><span class="tag">Music</span>Jobriath's second album fails; Elektra drops him</div></div>
+          <div class="trow"><div class="yr">1975</div>
+            <div class="cell"><span class="tag">SF</span><i>Dhalgren</i>; <i>The Female Man</i> (written 1971)</div>
+            <div class="cell"><span class="tag">Music</span><i>Mothership Connection</i>: Clinton cites <i>Star Trek</i></div></div>
+          <div class="trow"><div class="yr">1976</div>
+            <div class="cell"><span class="tag">SF</span>Delany, <i>Triton</i>; Tiptree's identity unravels (exposed 1977)</div>
+            <div class="cell"><span class="tag">Music</span>First standalone K/S zine; Robinson writes "Glad to Be Gay" for Pride</div></div>
+          <div class="trow"><div class="yr">1977</div>
+            <div class="cell"><span class="tag">SF</span>Varley, <i>The Ophiuchi Hotline</i> / the Eight Worlds</div>
+            <div class="cell"><span class="tag">Music</span>"I Feel Love": the future as a Moog track; Village People debut aimed at gay discos; Paradise Garage founded</div></div>
+          <div class="trow"><div class="yr">1978</div>
+            <div class="cell"><span class="tag">SF</span>Lynn, <i>A Different Light</i></div>
+            <div class="cell"><span class="tag">Music</span>Sylvester, "Mighty Real" No. 1 dance; "Y.M.C.A." / "Macho Man"; Robinson No. 18 despite the Radio 1 chart-show refusal</div></div>
+          <div class="trow"><div class="yr">1979–80</div>
+            <div class="cell"><span class="tag">SF</span>Lynn, <i>Watchtower</i> (World Fantasy Award 1980); Varley, <i>Titan</i></div>
+            <div class="cell empty"><span class="tag">Music</span>—</div></div>
+          <div class="trow"><div class="yr">1981</div>
+            <div class="cell empty"><span class="tag">SF</span>—</div>
+            <div class="cell"><span class="tag">Music</span>Soft Cell, "Tainted Love"; Shelley, "Homosapien"</div></div>
+          <div class="trow"><div class="yr">1984</div>
+            <div class="cell"><span class="tag">SF</span>Delany, <i>Stars in My Pocket Like Grains of Sand</i>; Varley, <i>Demon</i>; Russ presents her K/S theory at Norwescon</div>
+            <div class="cell"><span class="tag">Music</span>Bronski Beat, "Smalltown Boy" No. 3: openly gay, explicit narrative</div></div>
+        </div>
+      </section>
+
+      <section class="dossier" aria-labelledby="h-frame">
+        <h2 class="sec-head" id="h-frame">1 · The frame: what changed, 1967–1969</h2>
+
+        <article class="entry" data-flags="">
+          <h3>The Sexual Offences Act <span class="dates">1967</span></h3>
+          <div class="cols">
+            <div class="col"><h4>A · Period framing</h4>
+              <p>The Act decriminalised sex between men only in England and Wales, only over 21, and only "in private" narrowly defined. It was not framed by its sponsors as liberation.</p>
+            </div>
+            <div class="col"><h4>B · Record now</h4>
+              <p>Histories of disco independently take the Stonewall Inn and 1967–69 as their starting point. That is a historiographical choice by a 2010 author (Alice Echols), not a period document, and this dossier treats Stonewall as the brief's hinge on those terms.</p>
+              <p>In the US, homosexuality was removed from the APA's diagnostic list in 1973, noted here as background from the disco-history literature; this dossier did not independently verify it from APA records.</p>
+            </div>
+          </div>
+          <p class="src">Source: HistoryExtra, "The Sexual Offences Act: a gay revolution?" · <a href="https://www.historyextra.com/membership/a-gay-revolution/">historyextra.com</a></p>
+        </article>
+      </section>
+
+      <section class="dossier" aria-labelledby="h-writers">
+        <h2 class="sec-head" id="h-writers">2 · The writers</h2>
+        <p class="sec-intro">Queer science fiction writing and its institutions: who was publishing what, under which labels, and which of those labels the record supports.</p>
+
+        <article class="entry" data-flags="contested">
+          <h3>Samuel R. Delany <span class="dates">the central figure</span></h3>
+          <div class="flags"><span class="chip">Contested · labels</span></div>
+          <div class="cols">
+            <div class="col"><h4>B · Documented record</h4>
+              <ul>
+                <li>The Science Fiction Encyclopedia calls Delany "one of the most influential and most discussed within the genre." "Aye, and Gomorrah …" (<i>Dangerous Visions</i>, 1967) won a Nebula; <i>Babel-17</i> (1966) and <i>The Einstein Intersection</i> (1967) also won Nebulas.</li>
+                <li><i>Dhalgren</i> (1975): the Kid in Bellona, a city where order has fled; SFE describes it as primarily about youth culture and being a writer, and as a bestseller despite hostile critics.</li>
+                <li><i>Triton</i> (1976; retitled <i>Trouble on Triton: An Ambiguous Heterotopia</i>, 1996): "a series of future societies differentiated mainly along sexual lines"; the male protagonist "ultimately chooses to become a woman … but remains alienated."</li>
+                <li><i>Stars in My Pocket Like Grains of Sand</i> (1984) closes the window; SFE calls it probably his most important work of the 1980s.</li>
+                <li>His memoir <i>The Motion of Light in Water</i> was published in 1988 (Hugo for Best Nonfiction): the frank first-person account of the pre-Stonewall years is an afterlife text, not a period one.</li>
+              </ul>
+            </div>
+            <div class="col"><h4>Labels · the caution</h4>
+              <p>SFE's period note says "it was in the mid-1970s that it became generally known that Delany was <b>bisexual</b>." Later reference sources state he "has identified as <b>gay</b> since adolescence," noting the complication of his 1961–1980 marriage to Marilyn Hacker. Both statements are in the sources; the dossier prints the discrepancy rather than resolving it.</p>
+              <p>Delany on his own early work, the single best period-vs-now anchor in this dossier: asked how a contemporary reader would take "Aye, and Gomorrah", he said they would:</p>
+              <blockquote>"probably respond to it as politically troglodytic… It cries out to be read as an analogue of homosexuality at a time when such analogues were few and far between. The story gives more insight into the sexual landscape of '66–'67 than it does into today."
+                <span class="attrib">Samuel R. Delany, LA Weekly interview</span>
+              </blockquote>
+              <p>The author himself instructs readers not to import today's categories. The story's premise, astronauts neutered before puberty and fetishised by "frelks", is documented in the same sources.</p>
+            </div>
+          </div>
+          <p class="src">Sources: SFE, "Delany, Samuel R" (verified live, 17 Dec 2026) · <a href="https://sf-encyclopedia.com/entry/delany_samuel_r">sf-encyclopedia.com</a> · LA Weekly, "Dangerous Visionary" · <a href="https://www.laweekly.com/dangerous-visionary/">laweekly.com</a></p>
+        </article>
+
+        <article class="entry" data-flags="correction">
+          <h3>Joanna Russ <span class="dates">The Female Man · "When It Changed"</span></h3>
+          <div class="flags"><span class="chip">Correction</span></div>
+          <div class="cols">
+            <div class="col"><h4>B · Documented record</h4>
+              <ul>
+                <li><i>The Female Man</i> was written in 1971 but not published until 1975 (Bantam). SFE: with it "programmatic Feminist fiction may be said to have come of age in American Genre SF." It braids versions of one protagonist (Joanna / Jeannine / Janet / Jael) across alternate worlds, including the all-female utopia Whileaway; Jael's violence undercuts Whileaway's achievability.</li>
+                <li>"When It Changed" (<i>Again, Dangerous Visions</i>, 1972): Whileaway again, its women-only culture (men killed by a plague centuries earlier) confronted by an intolerant male starship crew. It won the Nebula for Best Short Story.</li>
+                <li><b>Dating note:</b> SFE dates the award 1972 (year of publication); ISFDB lists the win under the 1973 Nebulas (year of presentation). Both conventions circulate; cite one and note the other.</li>
+                <li>Russ's <i>And Chaos Died</i> (1970) is told from a homosexual male viewpoint, a period data point often omitted from Russ summaries that begin in 1975.</li>
+              </ul>
+            </div>
+            <div class="col"><h4>Correction</h4>
+              <p>A circulating EBSCO biography states <i>The Female Man</i> "promptly won the prestigious Nebula Award." It did not. ISFDB records a 1976 Nebula <b>nomination</b> for the novel, and retrospective James Tiptree Jr. Award wins (1995) for both <i>The Female Man</i> and "When It Changed". The EBSCO claim should not be reproduced.</p>
+            </div>
+          </div>
+          <p class="src">Sources: SFE, "Russ, Joanna" · <a href="https://sf-encyclopedia.com/entry/russ_joanna">sf-encyclopedia.com</a> · ISFDB award bibliography · <a href="https://isfdb.org/cgi-bin/eaw.cgi?222">isfdb.org</a> · EBSCO biography (the error) · <a href="https://www.ebsco.com/research-starters/biography/joanna-russ">ebsco.com</a></p>
+        </article>
+
+        <article class="entry" data-flags="retrospective">
+          <h3>James Tiptree Jr. <span class="dates">a separate case, treated briefly</span></h3>
+          <div class="flags"><span class="chip">Retrospective label</span></div>
+          <div class="full">
+            <p>Pseudonym of Alice B. Sheldon (1915–1987), used from 1967 and widely assumed male. Her identity was exposed in 1977, after correspondents traced a 1976 obituary for her mother, Mary Hastings Bradley. Documented in Julie Phillips's biography (2006) and SFE.</p>
+            <p>Reading Sheldon / Tiptree through today's trans or queer-identity categories is a post-2006 biographical debate, not a period framing. Period readers debated whether "Tiptree" could be a woman at all: Robert Silverberg's 1975 introduction had asserted the writing was ineluctably masculine.</p>
+          </div>
+          <p class="src">Sources: Kirkus, on Phillips's biography · <a href="https://www.kirkusreviews.com/news-and-features/articles/slow-unveiling-james-tiptree-jr/">kirkusreviews.com</a> · Phillips excerpt · <a href="https://www.abebooks.com/9780312426941/James-Tiptree-Jr-Phillips-Julie-0312426941/plp">abebooks.com</a></p>
+        </article>
+
+        <article class="entry" data-flags="single-source">
+          <h3>Thomas M. Disch <span class="dates">334 · On Wings of Song</span></h3>
+          <div class="flags"><span class="chip">Single-source</span></div>
+          <div class="full">
+            <p><b>Flagged, single citation chain:</b> Disch was publicly gay from 1968; <i>334</i> (1972) refers to gay people in-world as "republicans" (against straight "democrats"); homosexuality is present in <i>On Wings of Song</i> (1979). His own stated position: "I'm gay myself, but I don't write 'gay' literature." All of this reaches the dossier through one secondary page citing Peter Nicholls, <i>Science Fiction at Large</i>. The quotation and the 1968 date are single-source; the novels' contents and dates are independently documented.</p>
+            <p>A documented instance of the period's queer writers reading each other in print: Delany's book-length critical study <i>The American Shore</i> (1978) is a reading of Disch's story "Angouleme," from <i>334</i>.</p>
+          </div>
+          <p class="src">Sources: "LGBTQ themes in speculative fiction" (single chain, via Nicholls) · <a href="https://en.wikipedia.org/wiki/LGBTQ_themes_in_speculative_fiction">wikipedia.org</a> · <i>334</i> (MacGibbon &amp; Kee, 1972) · <a href="https://en.wikipedia.org/wiki/334_(novel)">wikipedia.org</a> · SFE, Delany entry</p>
+        </article>
+
+        <article class="entry" data-flags="contested retrospective">
+          <h3>John Varley <span class="dates">the Eight Worlds · the Gaea trilogy</span></h3>
+          <div class="flags"><span class="chip">Contested</span><span class="chip">Retrospective label</span></div>
+          <div class="cols">
+            <div class="col"><h4>B · Documented record</h4>
+              <p>The Eight Worlds stories (from <i>The Ophiuchi Hotline</i>, 1977) and the story "Options" treat on-demand sex/gender change as a routine outpatient technology. A retrospective tribute quotes David Brin: a future where people "change their sex/gender as an outpatient procedure, many times in life." The Gaea trilogy, <i>Titan</i> (1979), <i>Wizard</i> (1980), <i>Demon</i> (1984), ends exactly at the window's edge.</p>
+            </div>
+            <div class="col"><h4>Later readings · flagged</h4>
+              <p>The same retrospective notes the Gaea books contain "many lesbians and bisexual women" but adds they "seem to have been crafted to please a male gaze," and that "not everything in Varley's fiction has aged well." Reading Eight Worlds sex-change as a <i>trans</i> allegory in the modern sense is a later reading: period presentation was technological and libertarian, and one scholarly summary (a weak source for this point) notes the fiction itself shows homophobia initially <i>inhibiting uptake</i> of the technology.</p>
+            </div>
+          </div>
+          <p class="src">Sources: Reactor retrospective · <a href="https://reactormag.com/looking-back-at-the-work-of-john-varley-1947-2025/">reactormag.com</a> · LFS tribute · <a href="https://www.lfs.org/blog/r-i-p-john-varley-a-cutting-edge-heinleinesque-sf-writer-and-prometheus-winner/">lfs.org</a></p>
+        </article>
+
+        <article class="entry" data-flags="">
+          <h3>Elizabeth A. Lynn <span class="dates">A Different Light · the Tornor chronicles</span></h3>
+          <div class="full">
+            <p>Openly lesbian writer. <i>A Different Light</i> (1978) featured a same-sex relationship between two men, and later gave its name to the A Different Light LGBT bookstore chain. The <i>Chronicles of Tornor</i>, <i>Watchtower</i> (1979), <i>The Dancers of Arun</i> (1979), <i>The Northern Girl</i> (1980), presented gay relationships "as an unremarkable part of the cultural background," with explicit, sympathetic same-sex love. <i>Watchtower</i> won the World Fantasy Award in 1980.</p>
+            <p>The normalisation, same-sex love as background rather than problem, is the period novelty the sources stress, and it is distinct from Delany's and Russ's confrontational modes.</p>
+          </div>
+          <p class="src">Sources: Elizabeth A. Lynn · <a href="https://en.wikipedia.org/wiki/Elizabeth_A._Lynn">wikipedia.org</a> · Black Gate, <i>Watchtower</i> award history · <a href="https://www.blackgate.com/2019/02/03/the-golden-age-of-science-fiction-watchtower-by-elizabeth-a-lynn/">blackgate.com</a></p>
+        </article>
+
+        <article class="entry" data-flags="correction contested">
+          <h3>Institutions <span class="dates">the Gaylaxians, as afterlife</span></h3>
+          <div class="flags"><span class="chip">Correction</span><span class="chip">Contested · minor</span></div>
+          <div class="full">
+            <p><b>Correction to the common "Gaylaxians founded 1987":</b> two different foundings are documented. (1) The Boston Gaylaxian Science Fiction Society, formed in February 1986 by Franklin Hummel and John Dumas, which "claimed to be the first [organisation] for gay fandom in the world." (2) The Gaylactic Network, the umbrella body, founded 1987. Both sit outside the 1967–84 window in any case, so they stand here as afterlife.</p>
+            <p>Brown University holds the Gaylactic Network records, 1986–2005. The first Gaylaxicon is dated 1988 in most listings; one Wikipedia passage giving 1998 conflicts with Henry Jenkins's documented Gaylaxicon 1992 panel and should not be used.</p>
+          </div>
+          <p class="src">Sources: The History Project (Boston), Gaylaxian Collection · <a href="http://historyproject.omeka.net/items/show/411">historyproject.omeka.net</a> · Gaylactic Network · <a href="https://en.wikipedia.org/wiki/Gaylactic_Network">wikipedia.org</a> · Brown University Library · <a href="https://library.brown.edu/collatoz/info.php?id=229">library.brown.edu</a> · Jenkins, Gaylaxicon 1992 · <a href="http://henryjenkins.org/2010/02/gaylaxicon.html">henryjenkins.org</a></p>
+        </article>
+      </section>
+
+      <section class="dossier" aria-labelledby="h-slash">
+        <h2 class="sec-head" id="h-slash">3 · Fandom: Kirk/Spock and the invention of slash</h2>
+        <p class="sec-intro">The one place the traffic between the fields runs through a single shared object: <i>Star Trek</i> itself, and the fiction its fans wrote about it.</p>
+
+        <article class="entry" data-flags="contested single-source">
+          <h3>"A Fragment Out of Time" <span class="dates">Grup #3 · September 1974</span></h3>
+          <div class="flags"><span class="chip">Contested · "first"</span><span class="chip">Single-chain · later counts</span></div>
+          <div class="cols">
+            <div class="col"><h4>B · Documented record</h4>
+              <p>The first <b>published</b> K/S story is Diane Marchant's "A Fragment Out of Time," <i>Grup</i> #3, September 1974. <i>Grup</i> was the first adult (R-rated) <i>Star Trek</i> zine. The story did not name its participants or make both sexes clear in the text; Marchant confirmed in the next issue that they were Kirk and Spock.</p>
+              <p>Chronology after 1974: second published K/S and first standalone K/S zine, Gerry Downes's <i>Alternative: Epilog to Orion</i>, June 1976; first all-K/S anthology zine <i>Thrust</i> (1978, per Fanlore). The term "slash" derives from the "/" in "Kirk/Spock" (K/S).</p>
+            </div>
+            <div class="col"><h4>Why "first" needs its qualifier</h4>
+              <p>The ONE Archives finding aid states: "The first K/S stories appear to have been written in England in the late 1960s and <b>privately circulated</b>." Fanlore identifies Jennifer Guttridge's <i>The Ring of Soshern</i> (written 1967/68, after "Amok Time" aired 19 September 1967 and established <i>pon farr</i>) as the likeliest earliest <i>written</i> K/S story, unpublished at the time. Any line saying "slash began in 1974" is wrong as stated: 1974 is the first <i>publication</i>.</p>
+              <p>By 1987 there were reportedly 30 K/S zines to 47 non-K/S, a count resting on a single citation chain via fan historians.</p>
+            </div>
+          </div>
+          <p class="src">Sources: ONE Archives finding aid, K/S Zine Collection 1978–1986 · <a href="https://oac.cdlib.org/findaid/ark:/13030/kt5k4026x2/">oac.cdlib.org</a> · Fanlore, "A Fragment Out of Time" · <a href="https://fanlore.org/w/index.php?title=A_Fragment_Out_of_Time&amp;mobileaction=toggle_view_mobile">fanlore.org</a> · Fanlore, Kirk/Spock (TOS) · <a href="https://fanlore.org/wiki/Kirk/Spock_(TOS)">fanlore.org</a> · Kirk/Spock · <a href="https://en.wikipedia.org/wiki/Kirk/Spock">wikipedia.org</a></p>
+        </article>
+
+        <article class="entry" data-flags="contested">
+          <h3>Russ theorises slash <span class="dates">Norwescon, March 1984 · published 1985</span></h3>
+          <div class="flags"><span class="chip">Contested · thesis</span></div>
+          <div class="full">
+            <p>Joanna Russ presented her K/S analysis at Norwescon 7 in March 1984, inside the window, and published it in 1985 as "Another Addict Raves About K/S" (<i>Nome</i> #8) and as "Pornography by Women, For Women, With Love" in <i>Magic Mommas, Trembling Sisters, Puritans and Perverts</i> (1985). Her thesis is itself contested: that K/S is <i>not</i> about male homosexuality, that Spock's alienness "codes" a female position, making K/S a literature of love between equals by and for women. Later fan studies (Henry Jenkins, <i>Textual Poachers</i>, 1992; Constance Penley) partly follow and partly dispute this.</p>
+            <p>The structural point: the first major published theorist of slash was a lesbian feminist SF novelist. The SF field was theorising its own fandom.</p>
+            <p>Creator response, documented and ambiguous: Roddenberry's novelisation of <i>Star Trek: The Motion Picture</i> (1979) glossed the Vulcan term <i>t'hy'la</i> as friend/brother/lover, and Roddenberry in interview compared Kirk/Spock to Alexander/Hephaestion while framing it as closeness, not sexuality. The sources support neither "Roddenberry endorsed slash" nor "Roddenberry condemned it" without qualification.</p>
+          </div>
+          <p class="src">Sources: Fanlore, "Pornography by Women, for Women, with Love" · <a href="https://www.fanlore.org/wiki/Pornography_by_Women_for_Women,_with_Love">fanlore.org</a> · Fanlore, "Another Addict Raves about K/S" · <a href="https://fanlore.org/wiki/Another_Addict_Raves_about_K/S">fanlore.org</a> · Jenkins (MIT) on <i>Textual Poachers</i> · <a href="https://web.mit.edu/~21fms/People/henry3/gender.html">web.mit.edu</a></p>
+        </article>
+      </section>
+
+      <section class="dossier" aria-labelledby="h-music">
+        <h2 class="sec-head" id="h-music">4 · The music</h2>
+        <p class="sec-intro">Glam's gender play, disco, punk and the first synth-pop: what was declared, what was coded, and what was only said later.</p>
+
+        <article class="entry" data-flags="correction">
+          <h3>Bowie, 1972 <span class="dates">Melody Maker · the declaration and its retractions</span></h3>
+          <div class="flags"><span class="chip">Correction</span></div>
+          <div class="cols">
+            <div class="col"><h4>A · Period document</h4>
+              <p><i>Melody Maker</i>, 22 January 1972, Michael Watts interviewing Bowie under the headline "Oh You Pretty Thing." Watts frames Bowie as coming on "like a swishy queen, a gorgeously effeminate boy… as camp as a row of tents," and quotes:</p>
+              <blockquote>"I'm gay, and always have been, even when I was David Jones."
+                <span class="attrib">David Bowie, Melody Maker, 22 Jan 1972</span>
+              </blockquote>
+              <p>Watts's copy also uses Polari ("varda"): period gay code inside a mainstream music weekly.</p>
+            </div>
+            <div class="col"><h4>B · The retraction chain</h4>
+              <p><b>Correction:</b> some secondary summaries state Bowie "declared himself bisexual" in the 1972 <i>Melody Maker</i> interview. The reproduced 1972 text says "gay." The bisexual affirmation belongs to the 1976 <i>Playboy</i> interview.</p>
+              <p>The documented sequence, printed without a verdict: 1972 "gay" (<i>Melody Maker</i>) → 1976 bisexual (<i>Playboy</i>) → 1983, <i>Rolling Stone</i> (Kurt Loder): the <i>Melody Maker</i> declaration was "the biggest mistake I ever made… I was experimenting." Re-interviewed by Watts in <i>Melody Maker</i> in 1978, Bowie gave a third framing: that it had been unpremeditated, part of building Ziggy, and damaging to his credibility as a composer. 1972, 1978 and 1983 stand here as three period statements; the dossier does not pick one as true.</p>
+            </div>
+          </div>
+          <p class="src">Sources: <i>Melody Maker</i> piece reproduced at Bowie's official site · <a href="https://www.davidbowie.com/2002/2002/01/22/the-outing-of-ziggy-30-years-ago-today">davidbowie.com</a> · Reynolds, <i>Shock and Awe</i> excerpt, Longreads · <a href="https://longreads.com/2017/02/22/how-david-bowie-came-out-as-gay-and-what-he-meant-by-it/">longreads.com</a> · LA Review of Books on Bullock, <i>David Bowie Made Me Gay</i> · <a href="https://lareviewofbooks.org/article/identifying-and-identifying-with-the-thin-white-duke-david-bullocks-david-bowie-made-me-gay-100-years-of-lgbt-music/">lareviewofbooks.org</a> · Bowie/Watts 1978 · <a href="http://moredarkthanshark.org/eno_int_mm-feb78.html">moredarkthanshark.org</a></p>
+        </article>
+
+        <article class="entry" data-flags="contested">
+          <h3>Jobriath <span class="dates">the openly gay glam experiment, 1973–74</span></h3>
+          <div class="flags"><span class="chip">Contested · money</span></div>
+          <div class="full">
+            <p>Jobriath (Bruce Wayne Campbell), signed to Elektra in 1973, was marketed explicitly, unlike Bowie, as genuinely, openly gay; period self-description reported as "rock's first true fairy." Elektra spent over $80,000 recording the debut (1973), and roughly half the total outlay again on promotion: full-page ads in <i>Vogue</i>, <i>Penthouse</i> and the <i>New York Times</i>, a ~50-ft Times Square billboard, London bus posters. The record "simply didn't sell"; the planned Paris Opera debut was cancelled; the second album <i>Creatures of the Street</i> (1974) received little promotion and near-zero sales; Elektra dropped him. Elektra head Jac Holzman is quoted by AllMusic calling the signing one of his two errors of judgment at the label.</p>
+            <p>The frequently repeated $500,000 Elektra signing figure is described even by sympathetic retellings as "unheard-of (and doubted)." Period framing, 1973–75: Jobriath evoked "as an example of the dangers of hype" (AllMusic). The "first openly gay rock star" framing and the reissue-era rehabilitation are retrospective. The commercial facts, two albums and dropped, are not in dispute.</p>
+          </div>
+          <p class="src">Sources: AllMusic biography · <a href="https://www.allmusic.com/artist/jobriath-mn0000228889">allmusic.com</a> · Amoeba biography · <a href="https://www.amoeba.com/jobriath/artist/142244/bio">amoeba.com</a> · the doubted $500k figure · <a href="https://kdat.com/ixp/295/p/jobriath-gay-rock-star/">kdat.com</a></p>
+        </article>
+
+        <article class="entry" data-flags="retrospective">
+          <h3>Sylvester <span class="dates">Step II · 1978</span></h3>
+          <div class="flags"><span class="chip">Retrospective framing</span></div>
+          <div class="cols">
+            <div class="col"><h4>B · Documented record</h4>
+              <p>Sylvester (b. Sylvester James Jr., 1947): San Francisco from 1970, member of the avant-garde drag troupe The Cockettes, then glam/R&amp;B with Sylvester and His Hot Band (two commercially unsuccessful Blue Thumb albums, 1973), then disco. <i>Step II</i> (1978, Fantasy) produced "Dance (Disco Heat)" and "You Make Me Feel (Mighty Real)": both No. 1 on Billboard's dance chart (six weeks, Aug–Sept 1978, per the song's reference entry), UK No. 8 for "Mighty Real," US Hot 100 No. 36. Producer and synthesiser player Patrick Cowley remixed "Mighty Real" after hearing it rehearsed as a gospel-paced song, a documented bridge from disco to electronic hi-NRG.</p>
+            </div>
+            <div class="col"><h4>Later framing</h4>
+              <p>The reading of "Mighty Real" as a coming-out / liberation anthem is principally biographer Joshua Gamson's (<i>The Fabulous Sylvester</i>, 2005), quoted by NPR: a song for people who had left home for "a more liberated place, like San Francisco." The period record is chart performance and club ubiquity; the anthem reading is 2000s scholarship, widely adopted since. The song entered the Library of Congress National Recording Registry in 2019.</p>
+            </div>
+          </div>
+          <p class="src">Sources: NPR, American Anthem · <a href="https://www.northcountrypublicradio.org/news/npr/651794925/bigger-than-disco-you-make-me-feel-mighty-real-is-a-celebration-of-self">northcountrypublicradio.org</a> · Concord/Craft reissue notes · <a href="https://concord.com/news/remastered-edition-of-sylvesters-iconic-album-step-ii-to-be-reissued-across-all-digital-and-streaming-platforms/">concord.com</a> · song entry · <a href="https://en.wikipedia.org/wiki/You_Make_Me_Feel_(Mighty_Real)">wikipedia.org</a></p>
+        </article>
+
+        <article class="entry" data-flags="contested">
+          <h3>The Village People <span class="dates">coded mainstream, 1977–78</span></h3>
+          <div class="flags"><span class="chip">Contested · meaning of "Y.M.C.A."</span></div>
+          <div class="cols">
+            <div class="col"><h4>B · Documented record</h4>
+              <p>Created 1977 by French producers Jacques Morali and Henri Belolo. The debut album's four tracks were aimed at gay discotheques and named gay geographies: "Fire Island," "San Francisco (You've Got Me)," "Village People" (Greenwich Village), "In Hollywood." The six costumes, cop, cowboy, construction worker, leather biker, Native American, GI/soldier, personified period gay-male archetypes; the recruitment ad read "Macho Types Wanted: Must Dance and Have a Mustache." Lead singer and co-writer Victor Willis was heterosexual. "Macho Man" and "Y.M.C.A." (both 1978) crossed to a mass audience.</p>
+            </div>
+            <div class="col"><h4>Three positions, printed together</h4>
+              <ul>
+                <li><b>Willis</b>, the song's lyricist, has insisted for decades that "Y.M.C.A." is not a gay anthem, describing it as about Black men socialising and playing sports.</li>
+                <li><b>The Library of Congress</b>, adding it to the National Recording Registry (2020, announced 2021), described it as an anthem "rooted in gay experience and outlook" that mainstream listeners took up completely.</li>
+                <li><b>Musicologist Nadine Hubbs</b>, as summarised in reference coverage: the gay meanings were <i>subcultural</i>, legible to those who knew, passing in polite society, like Cole Porter.</li>
+              </ul>
+              <p>The word "coded" in this entry's heading matches Hubbs and the Library of Congress, not Willis.</p>
+            </div>
+          </div>
+          <p class="src">Sources: Library of Congress, National Recording Registry essay by Josiah Howard · <a href="https://blogs.loc.gov/now-see-hear/2021/06/happy-pride-how-y-m-c-a-became-a-gay-anthem">blogs.loc.gov</a> · glbtq encyclopedia entry · <a href="http://www.glbtqarchive.com/arts/village_people_A.pdf">glbtqarchive.com</a> · positions summary (tertiary) · <a href="https://www.edgepedia.org/village-people">edgepedia.org</a></p>
+        </article>
+
+        <article class="entry" data-flags="single-source retrospective">
+          <h3>Punk's queer figures <span class="dates">Robinson · Shelley · County</span></h3>
+          <div class="flags"><span class="chip">Single-source · details</span><span class="chip">Retrospective label</span></div>
+          <div class="full">
+            <ul>
+              <li><b>Tom Robinson, the clearest period document in UK punk.</b> "(Sing If You're) Glad to Be Gay" was written for the 1976 London Gay Pride parade, in a confrontational style Robinson himself credits to seeing the Sex Pistols. Released February 1978 on the live EP <i>Rising Free</i>: No. 18 on the UK Singles Chart. BBC Radio 1's chart show refused to play it, playing another EP track instead; John Peel played it on his own show. Robinson also stresses the song was written sarcastically, a rebuke to gay-community apathy, and only later received as celebratory. <b>Single-source details:</b> the six weeks at No. 1 on Capital Radio's listener-voted Hitline, and the story of a BBC library sticker barring Robinson's records for five years, rest on Robinson's own later interviews.</li>
+              <li><b>Pete Shelley (Buzzcocks).</b> Bisexual; wrote love songs deliberately without gendered pronouns. A 1977 <i>Sounds</i> interview is quoted in later retellings: "There isn't any implied gender in our songs… Our songs are bisexual." His solo single "Homosapien" followed in 1981. The 1977 quotation reaches us through a 2023 retelling; some recent sources relabel Shelley "pansexual," a retrospective label he did not use. This dossier uses "bisexual," his period word.</li>
+              <li><b>Jayne County.</b> As Wayne County, she fronted Wayne County &amp; the Electric Chairs in the New York / London punk-glam borderland ("Man Enough to Be a Woman"); she moved to Berlin in 1979 and came out as a trans woman, respelling her name Jayne. <b>Not asserted:</b> claims that County took part in the Stonewall uprising appear in listicle-grade sources only and are not corroborated in the stronger sources consulted.</li>
+              <li><b>Boundary note:</b> "Queercore" as a named movement is a mid-1980s development, at or after the window's edge, however much it cites County, Shelley and Darby Crash (Germs) as precursors.</li>
+            </ul>
+          </div>
+          <p class="src">Sources: "Glad to Be Gay" · <a href="https://en.wikipedia.org/wiki/Glad_to_Be_Gay">wikipedia.org</a> · Historical Association teaching resource · <a href="https://www.history.org.uk/files/download/27629/1693484188/Glad_To_Be_Gay__suggested_responses.pdf">history.org.uk</a> · Robinson interview, 2018 · <a href="https://brightonsfinest.com/music/q-and-a/tom-robinson-interview-2018/2018/">brightonsfinest.com</a> · Shelley · <a href="https://www.intomore.com/entertainment/music/how-one-bisexual-punk-rocker-created-the-ultimate-queer-anthem/">intomore.com</a> · County and queercore · <a href="https://outfrontmagazine.com/smells-like-queer-spirit-the-lost-history-of-queercore-punk/">outfrontmagazine.com</a></p>
+        </article>
+
+        <article class="entry" data-flags="retrospective">
+          <h3>Synth-pop at the window's edge <span class="dates">Soft Cell · Bronski Beat</span></h3>
+          <div class="flags"><span class="chip">Retrospective label · caution</span></div>
+          <div class="cols">
+            <div class="col"><h4>Soft Cell</h4>
+              <p>"Tainted Love" (1981) was the UK's best-selling single of 1981; the debut album <i>Non-Stop Erotic Cabaret</i> (1981) was written around Soho's sex industry after the duo's move from Leeds. Marc Almond only publicly came out as gay in 1987, after Soft Cell split, so describing the 1981 records as the work of an "openly gay" act is anachronistic; the queer association strengthened retrospectively.</p>
+            </div>
+            <div class="col"><h4>Bronski Beat · the closing document</h4>
+              <p>All three members openly gay. "Smalltown Boy" (1984), No. 3 UK, narrates a young man leaving home after homophobic attacks and family incomprehension, video included. The album title, <i>The Age of Consent</i>, itself referenced the unequal UK age of consent. With Bronski Beat the register changes from code and persona to explicit autobiographical statement inside a chart synth-pop single: the dossier's natural end-point.</p>
+            </div>
+          </div>
+          <p class="src">Sources: Leeds Beckett rainbow-plaque research summary (citing Judith Peraino, "Synthesizing difference") · <a href="https://assets.zapnito.com/users/394556/documents/73770/4b308312-ff26-4530-ab73-628ad7c53fcb.pdf">assets.zapnito.com</a> · producer Mike Thorne's retrospective notes · <a href="https://stereosociety.com/thencyc/">stereosociety.com</a></p>
+        </article>
+      </section>
+
+      <section class="dossier" aria-labelledby="h-disco">
+        <h2 class="sec-head" id="h-disco">5 · Disco as a system</h2>
+        <p class="sec-intro">Background the music entries depend on, and a standing caution: the disco histories are scholarly consensus written after the period.</p>
+
+        <article class="entry" data-flags="contested">
+          <h3>Where disco formed <span class="dates">New York &amp; Philadelphia, early 1970s</span></h3>
+          <div class="flags"><span class="chip">Contested · periodisation</span></div>
+          <div class="full">
+            <p>Disco formed in early-1970s New York and Philadelphia clubs whose core audiences were Black, Latino and gay: David Mancuso's Loft (from 1970, invitation-only), the Sanctuary (Francis Grasso), the Gallery. The load-bearing histories are Tim Lawrence, <i>Love Saves the Day</i> (2003); Peter Shapiro, <i>Turn the Beat Around</i> (2005); and Alice Echols, <i>Hot Stuff</i> (2010). Echols controversially begins in 1967, with the Stonewall Inn as, in her argument, the first Manhattan venue letting gay clientele dance openly together; that periodisation is contested.</p>
+            <p>A widely quoted Loft demographic estimate, "about sixty percent black and seventy percent gay," is Mancuso's own retrospective estimate as relayed by these histories. Treat it as testimony, not census.</p>
+          </div>
+          <p class="src">Sources: Caribbean Review of Books, "Disco routes" · <a href="http://caribbeanreviewofbooks.com/crb-archive/25-january-2011/disco-routes/">caribbeanreviewofbooks.com</a> · Lawrence on Echols · <a href="https://www.timlawrence.info/articles2/tag/DJ">timlawrence.info</a> · "History of Disco" · <a href="https://en.wikipedia.org/wiki/History_of_Disco">wikipedia.org</a></p>
+        </article>
+      </section>
+
+      <section class="dossier" aria-labelledby="h-traffic">
+        <h2 class="sec-head" id="h-traffic">6 · The traffic between the fields</h2>
+        <p class="sec-intro">Documented instances where SF imagery entered the music, and an audit of the larger claim, that space and alienness functioned as queer metaphors, including whose claim it actually is, and when they made it.</p>
+
+        <article class="entry" data-flags="retrospective">
+          <h3>SF imagery inside glam, funk and disco <span class="dates">documented instances</span></h3>
+          <div class="flags"><span class="chip">Retrospective label · "Afrofuturism"</span></div>
+          <table class="traffic">
+            <thead><tr><th scope="col">Case</th><th scope="col">Documented link</th><th scope="col">Source</th></tr></thead>
+            <tbody>
+              <tr>
+                <td>Bowie, "Space Oddity" (1969)</td>
+                <td>A response to Kubrick's <i>2001: A Space Odyssey</i> (1968) and the Apollo programme; Major Tom.</td>
+                <td><a href="https://www.open.edu/openlearn/history-the-arts/culture/literature-and-creative-writing/david-bowie-and-science-fiction">Open University, Tony Keen</a></td>
+              </tr>
+              <tr>
+                <td>Bowie, <i>Ziggy Stardust</i> (1972)</td>
+                <td>Bowie's own explanation: a concept album about an alien who becomes a rock star. Keen links Bowie's SF aesthetic to <i>New Worlds</i>, Ballard and Moorcock via Barry Miles.</td>
+                <td><a href="https://www.open.edu/openlearn/history-the-arts/culture/literature-and-creative-writing/david-bowie-and-science-fiction">Open University</a></td>
+              </tr>
+              <tr>
+                <td>Bowie on screen (1976)</td>
+                <td>Cast as the alien Thomas Jerome Newton in Roeg's <i>The Man Who Fell to Earth</i>: the persona literalised in an SF film.</td>
+                <td><a href="https://bowie.wiki/en/life/bowie-and-space">bowie.wiki (fan wiki; the film fact itself is uncontested)</a></td>
+              </tr>
+              <tr>
+                <td>Parliament, <i>Mothership Connection</i> (1975)</td>
+                <td>Clinton, in his own words: "I was a big fan of <i>Star Trek</i>, so we did a thing with a pimp sitting in a spaceship shaped like a Cadillac… another place you wouldn't think black people would be was in outer space." A Mothership prop landed on stage on the P-Funk Earth Tour (1976).</td>
+                <td><a href="https://en.wikipedia.org/wiki/Mothership_Connection">Wikipedia</a> · <a href="https://www.wcmu.org/music/2025-07-30/50-years-after-mothership-connection-george-clinton-remains-an-artistic-force">NPR Fresh Air, 50th-anniversary segment</a></td>
+              </tr>
+              <tr>
+                <td>Donna Summer / Moroder, "I Feel Love" (1977)</td>
+                <td><i>I Remember Yesterday</i> assigned each track a decade; the closing track was to be the future, built almost entirely on a Moog synthesiser. Moroder: "With 'I Feel Love', I wanted to do a sound of the future… the only way to do it was to use only synthesisers."</td>
+                <td><a href="https://djmag.com/content/game-changers-giorgio-moroders-i-feel-love">DJ Mag</a></td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="full">
+            <p><b>Anecdote flag:</b> Brian Eno's reported 1977 remark to Bowie in Berlin, "This single is going to change the sound of club music for the next 15 years," is a much-retold anecdote (via DJ Mag), not a transcript. It is presented here as reported.</p>
+            <p><b>Retrospective label:</b> "Afrofuturism," routinely applied to Clinton and to Delany, was coined by Mark Dery in 1993, outside the window. BBC Music's description of <i>Mothership Connection</i> as "a pioneering work of Afrofuturism" is a later classification: accurate as classification, anachronistic as period language.</p>
+            <p>Glam's visual grammar is documented in the reference literature as a blend of nostalgia, old movies and science fiction, with Bowie and Marc Bolan / T. Rex as the standard central examples (a tertiary source, used for orientation only).</p>
+          </div>
+        </article>
+
+        <article class="entry" data-flags="retrospective">
+          <h3>Space and alienness as queer metaphors <span class="dates">whose claim, and when?</span></h3>
+          <div class="flags"><span class="chip">Retrospective · the claim is 2003</span></div>
+          <div class="full">
+            <p>The systematic version of this claim is Ken McLeod, "Space Oddities: Aliens, Futurism and Meaning in Popular Music," <i>Popular Music</i> 22/3 (2003), pp. 337–355: space, alien and future imagery in pop is used by artists including Bowie and Clinton "to promote various nonconformist ideologies and identities ranging from African-American empowerment to Gay and Lesbian agendas," uniting marginalised listeners in a common "other."</p>
+            <p><b>The critical caution:</b> McLeod (2003), Reynolds (2016), Echols (2010) and Jenkins (1992) are the load-bearing "dialogue" texts, and all are retrospective. In-period, the alien-as-queer reading exists in <i>practice</i> (Ziggy's bisexual alien messiah as performed and as reported in 1972; Jobriath's "space clown" material, e.g. "Space Clown" on the 1973 debut) rather than in a developed period criticism. No period critical essay making McLeod's argument was found; see Open questions.</p>
+            <p>The one in-period critical bridge the research did document runs the other way: SF writers theorising popular culture, Russ on K/S (1984/85) and Delany's <i>The Jewel-Hinged Jaw</i> (1977) on how SF language constructs otherness.</p>
+          </div>
+          <p class="src">Source: McLeod, "Space Oddities" (2003), full text · <a href="https://citeseerx.ist.psu.edu/document?doi=7c4bf4232d20ca857c70b2f1ed5c0356e7a0d696&amp;repid=rep1&amp;type=pdf">citeseerx.ist.psu.edu</a></p>
+        </article>
+
+        <article class="entry" data-flags="correction">
+          <h3>Delany, disco and the city <span class="dates">a premise that needs correcting</span></h3>
+          <div class="flags"><span class="chip">Correction</span></div>
+          <div class="full">
+            <p>No published Delany essay <i>on disco</i> was found in the sources consulted. What is documented as afterlife is Delany on the city as a sexual system: <i>The Motion of Light in Water</i> (1988, covering 1957–65) and <i>Times Square Red, Times Square Blue</i> (NYU Press, 1999), two essays on the Times Square porn theatres and on "contact" (cross-class, cross-race encounter between strangers) against "networking," written against the theatres' closure in October 1995.</p>
+            <p>The disco connection is second-hand, and documented as such: dance-music historian Tim Lawrence explicitly borrows Delany's "inter-class contact" from <i>Times Square Red, Times Square Blue</i> to describe the downtown dancefloor's ethos. The accurate wording is therefore "Delany's later city writing, <i>applied by disco historians</i> to club culture," not "Delany on disco."</p>
+          </div>
+          <p class="src">Sources: SFE, Delany checklist · <a href="https://sf-encyclopedia.com/entry/delany_samuel_r">sf-encyclopedia.com</a> · NYU Press · <a href="https://nyupress.org/blog/2025/12/16/in-praise-of-samuel-r-delany-by-jordy-rosenberg/">nyupress.org</a> · Lawrence, "Disco: Liberation of the Body" (2006) · <a href="https://www.timlawrence.info/articles2/tag/the+Loft">timlawrence.info</a> · Delany interview · <a href="https://www.novembermag.com/content/samuel-r-delany">novembermag.com</a></p>
+        </article>
+
+        <article class="entry" data-flags="">
+          <h3>The Paradise Garage <span class="dates">club culture as worldbuilding, 1977–87</span></h3>
+          <div class="full">
+            <p><b>Documented facts:</b> Paradise Garage, 84 King Street, Manhattan. Proprietor Michael Brody took the lease in 1977; construction parties ran 1977–78; the official opening was 1978. A converted parking garage whose main room held roughly 2,000 dancers; resident DJ Larry Levan; a sound system designed by Levan with engineer Richard Long; a membership and private-party model inherited from the Loft; an audience described as "primarily gay, black and Hispanic" (CityLore / NYU) and "mostly Black and Latino and largely gay." Its roots were in the Loft and the Sanctuary. The NYC LGBT Historic Sites Project has called the Garage "the birthplace of the modern nightclub."</p>
+            <p><b>Interpretive framing, labelled as this dossier's own:</b> "club as worldbuilding" is an analogy, not a period term; no period source consulted describes the Garage in SF language. What the record does support is the structural parallel, stated as parallel and not as influence: a membership-gated, sound-engineered, DJ-governed alternative social order with its own canon of records (Levan's Garage classics, e.g. Taana Gardner, "Heartbeat," 1981; Peech Boys, "Don't Make Me Wait," 1982), operating 1977–87, spanning the window's second half and closing with the AIDS deaths of its principals (Long 1986, Brody 1987). No documented direct link, by personnel, citation or attendance, between Delany, Russ, Varley or Lynn and the Garage was found.</p>
+          </div>
+          <p class="src">Sources: CityLore / Place Matters (NYU) · <a href="https://citylore.org/places/paradise-garage/">citylore.org</a> · Tidal Magazine · <a href="https://tidal.com/magazine/article/a-place-to-dance/1-73321">tidal.com</a></p>
+        </article>
+      </section>
+
+      <section class="dossier" aria-labelledby="h-open">
+        <h2 class="sec-head" id="h-open">7 · Open questions</h2>
+        <p class="sec-intro">What the research could not verify, stated plainly. These are gaps in the record as consulted, not findings.</p>
+        <div class="openq">
+          <h3>Could not verify</h3>
+          <ul>
+            <li><b>A period (1967–84) critical text</b> explicitly arguing that alien/space imagery in pop <i>is</i> a queer metaphor. The argument is documented from McLeod (2003) onward. It may exist in period gay-press or fanzine criticism (e.g. <i>Gay News</i>, <i>The Advocate</i>, <i>Vector</i>) that the web index does not surface; a period critical discourse should not be claimed without that primary find.</li>
+            <li><b>Any direct Delany–disco link</b> (essay, interview, attendance) beyond Lawrence's later application of Delany's "contact" concept.</li>
+            <li><b>Any documented contact</b> between the named SF writers and the Paradise Garage / Loft scenes, in either direction.</li>
+            <li><b>Disch's "publicly gay from 1968" date and his "I don't write 'gay' literature" quotation</b> rest on a single citation chain (Nicholls, via a Wikipedia survey page). The novels are documented; the biographical specifics need a primary interview before they are stated unqualified.</li>
+            <li><b>Jayne County at Stonewall</b>: asserted only in weak sources; not corroborated.</li>
+            <li><b>The Capital Radio Hitline six-week No. 1 for "Glad to Be Gay"</b> and the BBC library-sticker story: Robinson's own recollection only.</li>
+            <li><b>K/S zine counts for 1987</b> (30 K/S vs. 47 non-K/S): single citation chain via fan historians.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sources" aria-labelledby="h-sources">
+        <h2 id="h-sources">Sources</h2>
+        <p class="sec-intro">All read 17 December 2026 (PST) for the underlying research. "Verified live" means opened in the research window; all others were read through the web index.</p>
+
+        <h3>Science fiction · primary reference</h3>
+        <ul>
+          <li>SFE, "Delany, Samuel R" (verified live; entry updated 27 Apr 2026) · <a href="https://sf-encyclopedia.com/entry/delany_samuel_r">sf-encyclopedia.com/entry/delany_samuel_r</a></li>
+          <li>SFE, "Russ, Joanna" (updated 13 Jul 2026) · <a href="https://sf-encyclopedia.com/entry/russ_joanna">sf-encyclopedia.com/entry/russ_joanna</a></li>
+          <li>ISFDB, Russ award bibliography · <a href="https://isfdb.org/cgi-bin/eaw.cgi?222">isfdb.org/cgi-bin/eaw.cgi?222</a></li>
+          <li>EBSCO, Joanna Russ biography (cited only as the source of the corrected Nebula error) · <a href="https://www.ebsco.com/research-starters/biography/joanna-russ">ebsco.com</a></li>
+          <li>LA Weekly, "Dangerous Visionary" (Delany interview) · <a href="https://www.laweekly.com/dangerous-visionary/">laweekly.com/dangerous-visionary</a></li>
+          <li>Liverpool University, "Stranger Loves: a Brief History of LGBTQ+ Science Fiction" · <a href="https://www.liverpool.ac.uk/victoria-gallery-and-museum/blog/2021/stranger_loves_science_fiction/">liverpool.ac.uk</a></li>
+          <li>Kirkus / Phillips, the Tiptree unveiling · <a href="https://www.kirkusreviews.com/news-and-features/articles/slow-unveiling-james-tiptree-jr/">kirkusreviews.com</a></li>
+          <li>"LGBTQ themes in speculative fiction" (Disch, Lynn summaries; single-chain for Disch) · <a href="https://en.wikipedia.org/wiki/LGBTQ_themes_in_speculative_fiction">wikipedia.org</a></li>
+          <li>Elizabeth A. Lynn · <a href="https://en.wikipedia.org/wiki/Elizabeth_A._Lynn">wikipedia.org</a> · Black Gate, <i>Watchtower</i> award history · <a href="https://www.blackgate.com/2019/02/03/the-golden-age-of-science-fiction-watchtower-by-elizabeth-a-lynn/">blackgate.com</a></li>
+          <li>Reactor, Varley retrospective · <a href="https://reactormag.com/looking-back-at-the-work-of-john-varley-1947-2025/">reactormag.com</a> · LFS tribute · <a href="https://www.lfs.org/blog/r-i-p-john-varley-a-cutting-edge-heinleinesque-sf-writer-and-prometheus-winner/">lfs.org</a></li>
+          <li>Gaylaxians: The History Project, Boston · <a href="http://historyproject.omeka.net/items/show/411">historyproject.omeka.net</a> · Gaylactic Network · <a href="https://en.wikipedia.org/wiki/Gaylactic_Network">wikipedia.org</a> · Brown University records · <a href="https://library.brown.edu/collatoz/info.php?id=229">library.brown.edu</a></li>
+        </ul>
+
+        <h3>Fandom / slash</h3>
+        <ul>
+          <li>ONE Archives finding aid, K/S Zine Collection 1978–1986 · <a href="https://oac.cdlib.org/findaid/ark:/13030/kt5k4026x2/">oac.cdlib.org</a></li>
+          <li>Fanlore, "A Fragment Out of Time" · <a href="https://fanlore.org/w/index.php?title=A_Fragment_Out_of_Time&amp;mobileaction=toggle_view_mobile">fanlore.org</a> · Fanlore, Kirk/Spock (TOS) · <a href="https://fanlore.org/wiki/Kirk/Spock_(TOS)">fanlore.org</a> · Kirk/Spock · <a href="https://en.wikipedia.org/wiki/Kirk/Spock">wikipedia.org</a></li>
+          <li>Fanlore, Russ on K/S · <a href="https://www.fanlore.org/wiki/Pornography_by_Women_for_Women,_with_Love">fanlore.org</a> · <a href="https://fanlore.org/wiki/Another_Addict_Raves_about_K/S">fanlore.org</a></li>
+          <li>Henry Jenkins (MIT) on <i>Textual Poachers</i> / slash · <a href="https://web.mit.edu/~21fms/People/henry3/gender.html">web.mit.edu</a> · PopMatters on fan studies · <a href="https://www.popmatters.com/to-seek-out-new-star-trek-fans-and-form-new-star-trek-civilizations-2495416177.html">popmatters.com</a></li>
+        </ul>
+
+        <h3>Music</h3>
+        <ul>
+          <li>Bowie / <i>Melody Maker</i> 1972, official site reproduction · <a href="https://www.davidbowie.com/2002/2002/01/22/the-outing-of-ziggy-30-years-ago-today">davidbowie.com</a> · Reynolds excerpt, Longreads · <a href="https://longreads.com/2017/02/22/how-david-bowie-came-out-as-gay-and-what-he-meant-by-it/">longreads.com</a> · retraction chain, LA Review of Books · <a href="https://lareviewofbooks.org/article/identifying-and-identifying-with-the-thin-white-duke-david-bullocks-david-bowie-made-me-gay-100-years-of-lgbt-music/">lareviewofbooks.org</a> · Bowie/Watts 1978 · <a href="http://moredarkthanshark.org/eno_int_mm-feb78.html">moredarkthanshark.org</a></li>
+          <li>Jobriath: AllMusic · <a href="https://www.allmusic.com/artist/jobriath-mn0000228889">allmusic.com</a> · Amoeba · <a href="https://www.amoeba.com/jobriath/artist/142244/bio">amoeba.com</a> · the doubted $500k · <a href="https://kdat.com/ixp/295/p/jobriath-gay-rock-star/">kdat.com</a></li>
+          <li>Sylvester: NPR · <a href="https://www.northcountrypublicradio.org/news/npr/651794925/bigger-than-disco-you-make-me-feel-mighty-real-is-a-celebration-of-self">northcountrypublicradio.org</a> · Concord · <a href="https://concord.com/news/remastered-edition-of-sylvesters-iconic-album-step-ii-to-be-reissued-across-all-digital-and-streaming-platforms/">concord.com</a> · song entry · <a href="https://en.wikipedia.org/wiki/You_Make_Me_Feel_(Mighty_Real)">wikipedia.org</a></li>
+          <li>Village People: Library of Congress · <a href="https://blogs.loc.gov/now-see-hear/2021/06/happy-pride-how-y-m-c-a-became-a-gay-anthem">blogs.loc.gov</a> · glbtq · <a href="http://www.glbtqarchive.com/arts/village_people_A.pdf">glbtqarchive.com</a></li>
+          <li>Tom Robinson · <a href="https://en.wikipedia.org/wiki/Glad_to_Be_Gay">wikipedia.org</a> · Historical Association · <a href="https://www.history.org.uk/files/download/27629/1693484188/Glad_To_Be_Gay__suggested_responses.pdf">history.org.uk</a> · Robinson interview 2018 · <a href="https://brightonsfinest.com/music/q-and-a/tom-robinson-interview-2018/2018/">brightonsfinest.com</a></li>
+          <li>Punk: Shelley, Into · <a href="https://www.intomore.com/entertainment/music/how-one-bisexual-punk-rocker-created-the-ultimate-queer-anthem/">intomore.com</a> · County / queercore, OutFront · <a href="https://outfrontmagazine.com/smells-like-queer-spirit-the-lost-history-of-queercore-punk/">outfrontmagazine.com</a></li>
+          <li>Synth-pop: Leeds Beckett rainbow-plaque summary · <a href="https://assets.zapnito.com/users/394556/documents/73770/4b308312-ff26-4530-ab73-628ad7c53fcb.pdf">assets.zapnito.com</a> · Thorne notes · <a href="https://stereosociety.com/thencyc/">stereosociety.com</a></li>
+        </ul>
+
+        <h3>Traffic / disco / clubs</h3>
+        <ul>
+          <li>Ken McLeod, "Space Oddities," <i>Popular Music</i> 22/3 (2003) · <a href="https://citeseerx.ist.psu.edu/document?doi=7c4bf4232d20ca857c70b2f1ed5c0356e7a0d696&amp;repid=rep1&amp;type=pdf">citeseerx.ist.psu.edu</a></li>
+          <li>Open University, "David Bowie and science fiction" · <a href="https://www.open.edu/openlearn/history-the-arts/culture/literature-and-creative-writing/david-bowie-and-science-fiction">open.edu</a></li>
+          <li><i>Mothership Connection</i> · <a href="https://en.wikipedia.org/wiki/Mothership_Connection">wikipedia.org</a> · Fresh Air segment · <a href="https://www.wcmu.org/music/2025-07-30/50-years-after-mothership-connection-george-clinton-remains-an-artistic-force">wcmu.org</a></li>
+          <li>"I Feel Love": DJ Mag (Moroder) · <a href="https://djmag.com/content/game-changers-giorgio-moroders-i-feel-love">djmag.com</a></li>
+          <li>Disco historiography: Caribbean Review of Books · <a href="http://caribbeanreviewofbooks.com/crb-archive/25-january-2011/disco-routes/">caribbeanreviewofbooks.com</a> · Tim Lawrence · <a href="https://www.timlawrence.info/articles2/tag/DJ">timlawrence.info</a> · <a href="https://www.timlawrence.info/articles2/tag/the+Loft">timlawrence.info (the Loft)</a></li>
+          <li>Paradise Garage: CityLore · <a href="https://citylore.org/places/paradise-garage/">citylore.org</a> · Tidal · <a href="https://tidal.com/magazine/article/a-place-to-dance/1-73321">tidal.com</a></li>
+          <li>Delany afterlife: NYU Press · <a href="https://nyupress.org/blog/2025/12/16/in-praise-of-samuel-r-delany-by-jordy-rosenberg/">nyupress.org</a> · Mitchell (1977), The Kitchen · <a href="https://thekitchen.org/press/the-kitchen-presents-re-group-works-a-night-of-readings-and-artistic/">thekitchen.org</a></li>
+          <li>Legal frame: HistoryExtra, Sexual Offences Act 1967 · <a href="https://www.historyextra.com/membership/a-gay-revolution/">historyextra.com</a></li>
+        </ul>
+      </section>
+
+      <section class="site-index tof-idx" id="site-index" aria-labelledby="site-index-h">
+<h2 id="site-index-h">The complete index: The Other Future in reading order</h2>
+<p class="si-note">Every public page of The Other Future, home page first and Fellow Archivists last, listed plain in the order the site is meant to be read. This page is stop 23 of 58. The browse strips at the top and foot of the page walk the same sequence, and so do the left and right arrow keys.</p>
+<div class="idx-cat">
+            <h3>The era and its frame</h3>
+            <p class="idx-note">Stops 1 to 10. The period defined, framed, and closed.</p>
+            <ul class="idx-list">
+              <li><span class="no">01</span><a href="/" data-space-slug="the-other-future">The Other Future, home</a> <span class="d">: the cover, the claim, the way in</span></li>
+              <li><span class="no">02</span><a href="/long-seventies-futurism-what-makes-it-specific/" data-space-slug="long-seventies-futurism-what-makes-it-specific">Long Seventies Futurism: What Makes It Specific</a> <span class="d">: the period definition, the future as a workplace</span></li>
+              <li><span class="no">03</span><a href="/the-long-seventies-underpinnings/" data-space-slug="the-long-seventies-underpinnings">The Long Seventies: Underpinnings</a> <span class="d">: the material base beneath the period's futures</span></li>
+              <li><span class="no">04</span><a href="/the-60s-and-psychedelia/" data-space-slug="the-60s-and-psychedelia">The 60s and Psychedelia</a> <span class="d">: the decade before the window, and what it handed over</span></li>
+              <li><span class="no">05</span><a href="/the-curdling-of-optimism/" data-space-slug="the-curdling-of-optimism">The Curdling of Optimism</a></li>
+              <li><span class="no">06</span><a href="/a-history-of-the-future-according-to-1970s-sci-fi/" data-space-slug="a-history-of-the-future-according-to-1970s-sci-fi">A History of the Future According to 1970s Sci-Fi</a> <span class="d">: the in-fiction timeline, 66 dated entries</span></li>
+              <li><span class="no">07</span><a href="/repeating-tropes-of-1967-84-sci-fi/" data-space-slug="repeating-tropes-of-1967-84-sci-fi">Repeating Tropes of 1967-84 Sci-Fi</a> <span class="d">: the inventory, 64 tropes with appearances</span></li>
+              <li><span class="no">08</span><a href="/a-grammar-of-70s-futurism/" data-space-slug="a-grammar-of-70s-futurism">A Grammar of 70s Futurism</a></li>
+              <li><span class="no">09</span><a href="/sci-fi-genre-collapse-1985-to-2005/" data-space-slug="sci-fi-genre-collapse-1985-to-2005">Sci-Fi Genre Collapse, 1985 to 2005</a> <span class="d">: the middle died, not the genres</span></li>
+              <li><span class="no">10</span><a href="/science-fiction-as-a-remix-genre/" data-space-slug="science-fiction-as-a-remix-genre">Science Fiction as a Remix Genre</a> <span class="d">: the megatext, the borrowings, the court cases</span></li>
+            </ul>
+          </div>
+<div class="idx-cat">
+            <h3>Politics and the field</h3>
+            <p class="idx-note">Stops 11 to 19. Arguments inside the fiction, and inside the field that made it.</p>
+            <ul class="idx-list">
+              <li><span class="no">11</span><a href="/politics-in-science-fiction-counterculture-left-and-right-libertarians-and-anarchists/" data-space-slug="politics-in-science-fiction-counterculture-left-and-right-libertarians-and-anarchists">Politics in Science Fiction: Counterculture, Left and Right, Libertarians and Anarchists</a> <span class="d">: counterculture against square, the two axes, the paired utopias</span></li>
+              <li><span class="no">12</span><a href="/politics-in-sf-fandom-1968-to-the-90s/" data-space-slug="politics-in-sf-fandom-1968-to-the-90s">Politics in SF Fandom, 1968 to the 90s</a> <span class="d">: when everyone was still at the same cons</span></li>
+              <li><span class="no">13</span><a href="/new-hollywood-and-the-end-of-the-campbell-room/" data-space-slug="new-hollywood-and-the-end-of-the-campbell-room">New Hollywood and the End of the Campbell Room</a> <span class="d">: the old editorial order gives way to the directors</span></li>
+              <li><span class="no">14</span><a href="/playboy-science-fiction-and-the-campbell-stranglehold/" data-space-slug="playboy-science-fiction-and-the-campbell-stranglehold">Playboy, Science Fiction, and the Campbell Stranglehold</a> <span class="d">: the slick that paid science fiction like literature, and the Campbell legend taken apart</span></li>
+              <li><span class="no">15</span><a href="/the-hidden-bench-who-was-really-writing-science-fiction/" data-space-slug="the-hidden-bench-who-was-really-writing-science-fiction">The Hidden Bench: Who Was Really Writing Science Fiction</a> <span class="d">: the writers behind the familiar names</span></li>
+              <li><span class="no">16</span><a href="/history-of-sci-fi-conventions/" data-space-slug="history-of-sci-fi-conventions">History of Sci-Fi Conventions</a> <span class="d">: the con as the field's institution</span></li>
+              <li><span class="no">17</span><a href="/role-playing-before-d-d/" data-space-slug="role-playing-before-d-d">Role Playing Before D&amp;amp;D</a> <span class="d">: the wargame and fandom roots of role playing</span></li>
+              <li><span class="no">18</span><a href="/the-terran-trade-authority/" data-space-slug="the-terran-trade-authority">The Terran Trade Authority</a> <span class="d">: the big illustrated handbooks of the Terran Trade Authority, plate by plate</span></li>
+              <li><span class="no">19</span><a href="/sci-fi-tabletop-traveller-star-frontiers-star-fleet-battles/" data-space-slug="sci-fi-tabletop-traveller-star-frontiers-star-fleet-battles">Sci-Fi Tabletop: Traveller, Star Frontiers, Star Fleet Battles</a> <span class="d">: the future played at the table: Traveller, Star Frontiers, Star Fleet Battles</span></li>
+            </ul>
+          </div>
+<div class="idx-cat">
+            <h3>People and cultures</h3>
+            <p class="idx-note">Stops 20 to 34. The communities inside the future, named one by one.</p>
+            <ul class="idx-list">
+              <li><span class="no">20</span><a href="/afrofuturism-and-black-sf-in-the-long-seventies/" data-space-slug="afrofuturism-and-black-sf-in-the-long-seventies">Afrofuturism and Black SF in the Long Seventies</a> <span class="d">: the label, the music, the fiction</span></li>
+              <li><span class="no">21</span><a href="/gender-in-the-70s-through-the-media/" data-space-slug="gender-in-the-70s-through-the-media">Gender in the 70s, Through the Media</a> <span class="d">: the decade's women, and the men beside them, as its media made them</span></li>
+              <li><span class="no">22</span><a href="/masculinity-in-the-long-seventies/" data-space-slug="masculinity-in-the-long-seventies">Masculinity in the Long Seventies</a> <span class="d">: the Playboy movement, the Company Man, and the underground</span></li>
+              <li class="here"><span class="no">23</span><a href="#top">Sci-Fi, Music, and a New Queer Dialectic</a><span class="here-tag">This page</span> <span class="d">: science fiction and music find a new register after Stonewall</span></li>
+              <li><span class="no">24</span><a href="/jewish-presence-in-science-fiction-after-the-2000s/" data-space-slug="jewish-presence-in-science-fiction-after-the-2000s">Jewish Presence in Science Fiction After the 2000s</a> <span class="d">: Jewish writers, characters and presence in the field, the record checked</span></li>
+              <li><span class="no">25</span><a href="/mormons-and-science-fiction/" data-space-slug="mormons-and-science-fiction">Mormons and Science Fiction</a> <span class="d">: writers, the BYU pipeline, theology in the work</span></li>
+              <li><span class="no">26</span><a href="/christians-in-science-fiction/" data-space-slug="christians-in-science-fiction">Christians in Science Fiction</a> <span class="d">: Christian writers, readers and theology inside the field</span></li>
+              <li><span class="no">27</span><a href="/neo-paganism-and-science-fiction-in-the-long-seventies/" data-space-slug="neo-paganism-and-science-fiction-in-the-long-seventies">Neo Paganism and Science Fiction in the Long Seventies</a> <span class="d">: the pagan revival and SF in the same years</span></li>
+              <li><span class="no">28</span><a href="/pagan-and-psychedelic-influences-in-sf-art/" data-space-slug="pagan-and-psychedelic-influences-in-sf-art">Pagan and Psychedelic Influences in SF Art</a> <span class="d">: the art wing, on covers and posters</span></li>
+              <li><span class="no">29</span><a href="/cults-fandom-and-the-underground/" data-space-slug="cults-fandom-and-the-underground">Cults, Fandom and the Underground</a> <span class="d">: where fandom, cults and the underground overlapped</span></li>
+              <li><span class="no">30</span><a href="/the-hidden-dna-scientology-and-science-fiction-publishing/" data-space-slug="the-hidden-dna-scientology-and-science-fiction-publishing">The Hidden DNA: Scientology and Science Fiction Publishing</a> <span class="d">: Hubbard, Campbell, Dianetics</span></li>
+              <li><span class="no">31</span><a href="/meters-for-invisible-things-e-meters-psionics-and-fringe-devices/" data-space-slug="meters-for-invisible-things-e-meters-psionics-and-fringe-devices">Meters for Invisible Things: E-Meters, Psionics and Fringe Devices</a> <span class="d">: the devices built to measure what cannot be seen</span></li>
+              <li><span class="no">32</span><a href="/the-psychic-space-program/" data-space-slug="the-psychic-space-program">The Psychic Space Program</a> <span class="d">: remote viewing and the state's psychic research years</span></li>
+              <li><span class="no">33</span><a href="/the-psychology-experiments/" data-space-slug="the-psychology-experiments">The Psychology Experiments</a> <span class="d">: the era's famous experiments, and what the record shows now</span></li>
+              <li><span class="no">34</span><a href="/the-real-futurists-and-the-future-of-the-end-of-the-world/" data-space-slug="the-real-futurists-and-the-future-of-the-end-of-the-world">The Real Futurists, and the Future of the End of the World</a> <span class="d">: 24 predictions for the year 2000, scored</span></li>
+            </ul>
+          </div>
+<div class="idx-cat">
+            <h3>Directories and print culture</h3>
+            <p class="idx-note">Stops 35 to 42. The reference layer: countries, books, films, posters, covers, magazines, pulp.</p>
+            <ul class="idx-list">
+              <li><span class="no">35</span><a href="/science-fiction-by-country-1967-1985/" data-space-slug="science-fiction-by-country-1967-1985">Science Fiction by Country, 1967-1985</a> <span class="d">: the period's SF, nation by nation</span></li>
+              <li><span class="no">36</span><a href="/directory-of-sci-fi-books-1967-1984/" data-space-slug="directory-of-sci-fi-books-1967-1984">Directory of Sci-Fi Books, 1967-1984</a></li>
+              <li><span class="no">37</span><a href="/directory-of-sci-fi-films-and-tv-1967-1984/" data-space-slug="directory-of-sci-fi-films-and-tv-1967-1984">Directory of Sci-Fi Films and TV, 1967-1984</a></li>
+              <li><span class="no">38</span><a href="/directory-of-sci-fi-posters-1967-1984/" data-space-slug="directory-of-sci-fi-posters-1967-1984">Directory of Sci-Fi Posters, 1967-1984</a> <span class="d">: the poster record</span></li>
+              <li><span class="no">39</span><a href="/directory-of-sci-fi-novel-covers-1967-1984/" data-space-slug="directory-of-sci-fi-novel-covers-1967-1984">Directory of Sci-Fi Novel Covers, 1967-1984</a> <span class="d">: the cover record</span></li>
+              <li><span class="no">40</span><a href="/directory-of-sci-fi-magazines-and-zines-1967-1984/" data-space-slug="directory-of-sci-fi-magazines-and-zines-1967-1984">Directory of Sci-Fi Magazines and Zines, 1967-1984</a> <span class="d">: the magazine and zine record</span></li>
+              <li><span class="no">41</span><a href="/novelizations-and-70s-pulp/" data-space-slug="novelizations-and-70s-pulp">Novelizations and 70s Pulp</a> <span class="d">: the tie-in novel and the pulp economy behind it</span></li>
+              <li><span class="no">42</span><a href="/exploitation-films/" data-space-slug="exploitation-films">Exploitation Films</a> <span class="d">: the drive-in cycles, the ballyhoo, and the grosses nobody can verify</span></li>
+            </ul>
+          </div>
+<div class="idx-cat">
+            <h3>Sound</h3>
+            <p class="idx-note">Stops 43 to 45. What the future sounded like.</p>
+            <ul class="idx-list">
+              <li><span class="no">43</span><a href="/sci-fi-music-of-the-era/" data-space-slug="sci-fi-music-of-the-era">Sci-Fi Music of the Era</a> <span class="d">: the period's SF music, 1967 to 1984</span></li>
+              <li><span class="no">44</span><a href="/glam-rock-and-disco-the-future-you-could-dance-to/" data-space-slug="glam-rock-and-disco-the-future-you-could-dance-to">Glam Rock and Disco: The Future You Could Dance To</a> <span class="d">: Bowie to the Mothership</span></li>
+              <li><span class="no">45</span><a href="/hard-rock-and-heavy-metal-the-blue-collar-future/" data-space-slug="hard-rock-and-heavy-metal-the-blue-collar-future">Hard Rock and Heavy Metal: The Blue Collar Future</a> <span class="d">: factory work, detuned guitars, the shift worker's future</span></li>
+            </ul>
+          </div>
+<div class="idx-cat">
+            <h3>Design and the built future</h3>
+            <p class="idx-note">Stops 46 to 52. Designers, buildings, clothes, ships, rooms, tubes.</p>
+            <ul class="idx-list">
+              <li><span class="no">46</span><a href="/the-designers-baseline-and-bench/" data-space-slug="the-designers-baseline-and-bench">The Designers: Baseline and Bench</a> <span class="d">: the visual futurists and the bench behind them</span></li>
+              <li><span class="no">47</span><a href="/madison-avenue/" data-space-slug="madison-avenue">Madison Avenue</a> <span class="d">: the Creative Revolution, sponsored futurism, and the subliminal hoax</span></li>
+              <li><span class="no">48</span><a href="/the-architecture-of-sci-fi-real-buildings-as-the-future/" data-space-slug="the-architecture-of-sci-fi-real-buildings-as-the-future">The Architecture of Sci-Fi: Real Buildings as the Future</a> <span class="d">: real buildings cast as the future</span></li>
+              <li><span class="no">49</span><a href="/sci-fi-fashion-what-the-future-wore/" data-space-slug="sci-fi-fashion-what-the-future-wore">Sci-Fi Fashion: What the Future Wore</a> <span class="d">: the future's wardrobe, 1967 to 1984</span></li>
+              <li><span class="no">50</span><a href="/the-kitbash-aesthetic-ships-and-stations/" data-space-slug="the-kitbash-aesthetic-ships-and-stations">The Kitbash Aesthetic: Ships and Stations</a> <span class="d">: donor kits, greebles, the assembled look</span></li>
+              <li><span class="no">51</span><a href="/the-spaceship-interior-the-control-room/" data-space-slug="the-spaceship-interior-the-control-room">The Spaceship Interior: The Control Room</a> <span class="d">: Houston, the cockpit, the analogue console, who sat where</span></li>
+              <li><span class="no">52</span><a href="/the-goo-tube-and-cryo-a-history/" data-space-slug="the-goo-tube-and-cryo-a-history">The Goo Tube and Cryo: A History</a> <span class="d">: suspension, goo and cryo on the period's screens</span></li>
+            </ul>
+          </div>
+<div class="idx-cat">
+            <h3>Machines and access to tools</h3>
+            <p class="idx-note">Stops 53 to 55. Computing, from the machine room to the bedroom desk.</p>
+            <ul class="idx-list">
+              <li><span class="no">53</span><a href="/from-big-iron-to-the-pc/" data-space-slug="from-big-iron-to-the-pc">From Big Iron to the PC</a> <span class="d">: from the mainframe room to the desk machine</span></li>
+              <li><span class="no">54</span><a href="/bbs-culture-and-early-computing/" data-space-slug="bbs-culture-and-early-computing">BBS Culture and Early Computing</a> <span class="d">: bulletin boards and the first networked hobbyists</span></li>
+              <li><span class="no">55</span><a href="/a-whole-earth-catalog-for-retro-and-analog-computing/" data-space-slug="a-whole-earth-catalog-for-retro-and-analog-computing">A Whole Earth Catalog for Retro and Analog Computing</a> <span class="d">: the catalog form, applied to retro and analog machines</span></li>
+            </ul>
+          </div>
+<div class="idx-cat">
+            <h3>The field now, and acknowledgments</h3>
+            <p class="idx-note">Stops 56 to 58. Where the field went, and who keeps the record.</p>
+            <ul class="idx-list">
+              <li><span class="no">56</span><a href="/the-gentrification-of-modern-science-fiction/" data-space-slug="the-gentrification-of-modern-science-fiction">The Gentrification of Modern Science Fiction</a> <span class="d">: the class shift in modern SF</span></li>
+              <li><span class="no">57</span><a href="/ai-as-a-new-medium-for-science-fiction/" data-space-slug="ai-as-a-new-medium-for-science-fiction">AI as a New Medium for Science Fiction</a> <span class="d">: AI as the field's newest medium, not only its subject</span></li>
+              <li><span class="no">58</span><a href="/fellow-archivists-acknowledgments/" data-space-slug="fellow-archivists-acknowledgments">Fellow Archivists: Acknowledgments</a> <span class="d">: the neighbourhood, credited, last stop</span></li>
+            </ul>
+          </div>
+</section>
+<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/masculinity-in-the-long-seventies/"><span class="dir">&larr; Previous &middot; Stop 22 of 58</span><span class="ttl">Masculinity in the Long Seventies</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 23 of 58</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/jewish-presence-in-science-fiction-after-the-2000s/"><span class="dir">Next &middot; Stop 24 of 58 &rarr;</span><span class="ttl">Jewish Presence in Science Fiction After the 2000s</span></a></nav>
+<footer>
+        <p>A reference dossier on the future as seen from 1967 to 1984. Method: documented record only, no verdicts; period framing and the record now are kept separate throughout, and every contested, single-source or retrospective claim carries its flag in place.</p>
+      </footer>
+
+    </div>
+
+    <script>
+      (function () {
+        var buttons = Array.prototype.slice.call(document.querySelectorAll('.fbtn'));
+        var entries = Array.prototype.slice.call(document.querySelectorAll('.entry'));
+        var sections = Array.prototype.slice.call(document.querySelectorAll('section.dossier'));
+        var count = document.getElementById('fcount');
+
+        function apply(filter) {
+          var shown = 0;
+          entries.forEach(function (el) {
+            var flags = (el.getAttribute('data-flags') || '').split(/\s+/).filter(Boolean);
+            var match = filter === 'all' || flags.indexOf(filter) !== -1;
+            el.classList.toggle('hidden-entry', !match);
+            if (match) shown++;
+          });
+          sections.forEach(function (sec) {
+            var secEntries = sec.querySelectorAll('.entry');
+            if (!secEntries.length) return; /* timeline & open-questions sections always show */
+            var any = Array.prototype.some.call(secEntries, function (el) {
+              return !el.classList.contains('hidden-entry');
+            });
+            sec.style.display = any ? '' : 'none';
+          });
+          count.textContent = filter === 'all'
+            ? entries.length + ' entries'
+            : shown + ' of ' + entries.length + ' entries';
+          buttons.forEach(function (b) {
+            b.setAttribute('aria-pressed', b.getAttribute('data-filter') === filter ? 'true' : 'false');
+          });
+        }
+
+        buttons.forEach(function (b) {
+          b.addEventListener('click', function () { apply(b.getAttribute('data-filter')); });
+        });
+        apply('all');
+      })();
+    </script>
+  <script>(function(){function go(sel){var el=document.querySelector(sel);if(el){var h=el.getAttribute("href");if(h)window.location.href=h;}}document.addEventListener("keydown",function(e){if(e.metaKey||e.ctrlKey||e.altKey)return;var t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(e.key==="ArrowRight")go(".sq-strip .sq-card.next");else if(e.key==="ArrowLeft")go(".sq-strip .sq-card.prev");});})();</script>
+</body>
+</html>
