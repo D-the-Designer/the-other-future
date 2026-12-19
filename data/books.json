@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 299,
+ "count": 304,
  "records": [
   {
    "title": "A Torrent of Faces",
@@ -382,6 +382,15 @@
    "note": "H finalist; Neanderthal, ghosts and a wheeled alien on a future campus."
   },
   {
+   "title": "The Image of the Beast",
+   "author": "Philip José Farmer",
+   "year": 1968,
+   "country": "US",
+   "publisher": "Essex House",
+   "form": "Novel",
+   "note": "Erotic SF from the Los Angeles imprint Essex House; Herald Childe investigates a death and finds a hidden city of immortals."
+  },
+  {
    "title": "The Last Starship from Earth",
    "author": "John Boyd",
    "year": 1968,
@@ -416,6 +425,16 @@
    "publisher": "Doubleday",
    "form": "Novel",
    "note": "Cultural-interference novel; representative Doubleday midlist."
+  },
+  {
+   "title": "A Feast Unknown",
+   "author": "Philip José Farmer",
+   "year": 1969,
+   "country": "US",
+   "publisher": "Essex House",
+   "form": "Novel",
+   "note": "Lord Grandrith and Doc Caliban, Farmer's Tarzan and Doc Savage pastiches, set against each other by a society of immortals; some bibliographies give 1968 ⚠.",
+   "disputed": true
   },
   {
    "title": "Bug Jack Barron",
@@ -1315,6 +1334,15 @@
    "note": "First contact as an engineering problem: the Moties, their cycles, and the Crazy Eddie point."
   },
   {
+   "title": "Walk to the End of the World",
+   "author": "Suzy McKee Charnas",
+   "year": 1974,
+   "country": "US",
+   "publisher": "Ballantine",
+   "form": "Novel",
+   "note": "Holdfast 1: after the Wasting, the men of the Holdfast rule a ruined America and keep women as fems; Alldera flees."
+  },
+  {
    "title": "A Funeral for the Eyes of Fire",
    "author": "Michael Bishop",
    "year": 1975,
@@ -1858,6 +1886,15 @@
    "note": "Nₑ finalist (1979); drought, space station, linguistics."
   },
   {
+   "title": "Motherlines",
+   "author": "Suzy McKee Charnas",
+   "year": 1978,
+   "country": "US",
+   "publisher": "Berkley",
+   "form": "Novel",
+   "note": "Holdfast 2: Alldera reaches the Riding Women, who reproduce without men and keep their lines in common."
+  },
+  {
    "title": "Spacecraft 2000 to 2100 AD",
    "author": "Stewart Cowley",
    "year": 1978,
@@ -2059,6 +2096,15 @@
    "tags": [
     "Locus winner"
    ]
+  },
+  {
+   "title": "Watchtower",
+   "author": "Elizabeth A. Lynn",
+   "year": 1979,
+   "country": "US",
+   "publisher": "Berkley",
+   "form": "Novel",
+   "note": "Chronicles of Tornor 1; World Fantasy Award winner (1980); the watchtower of Tornor taken, its lord's son a prisoner-guest in the south."
   },
   {
    "title": "Beyond the Blue Event Horizon",

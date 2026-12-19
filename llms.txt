@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 64 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 65 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -66,7 +66,7 @@ The communities inside the future, named one by one.
 - [Neo-Paganism and Science Fiction in the Long Seventies](https://theotherfuture.org/neo-paganism-and-science-fiction-in-the-long-seventies/): neo-pagan practice as the period's SF used it
 - [Pagan and Psychedelic Influences in SF Art](https://theotherfuture.org/pagan-and-psychedelic-influences-in-sf-art/): where the period's SF art took its imagery
 - [Cults, Fandom and the Underground](https://theotherfuture.org/cults-fandom-and-the-underground/): three kinds of belonging, and where they overlap
-- [The Hidden DNA: Scientology and Science Fiction Publishing](https://theotherfuture.org/the-hidden-dna-scientology-and-science-fiction-publishing/): Hubbard, Campbell and Dianetics
+- [The Hidden DNA: Scientology and Science Fiction Publishing](https://theotherfuture.org/the-hidden-dna-scientology-and-science-fiction-publishing/): Hubbard, Campbell, Dianetics, and the movement the pulps built: the Sea Org, Snow White, and Clearwater
 - [Meters for Invisible Things: E-Meters, Psionics and Fringe Devices](https://theotherfuture.org/meters-for-invisible-things-e-meters-psionics-and-fringe-devices/): devices built to measure what could not be seen
 - [The Psychic Space Program](https://theotherfuture.org/the-psychic-space-program/): psi research inside the space age
 - [The Psychology Experiments](https://theotherfuture.org/the-psychology-experiments/): the era's famous experiments, and what the record shows now
@@ -78,13 +78,14 @@ The reference layer: countries, books, films, posters, covers, magazines, pulp.
 
 - [Science Fiction by Country, 1967-1985](https://theotherfuture.org/science-fiction-by-country-1967-1985/): the field country by country, inside the window
 - [Dune: The Adaptation and the Original Art](https://theotherfuture.org/dune-the-adaptation-and-the-original-art/): the adaptation history and the original art, 1963 to 1984: Schoenherr and Pennington, the Jacobs and Jodorowsky attempts, and the road to the 1984 film
-- [Directory of Sci-Fi Books, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/): the books year by year: 299 novels, the original-anthology series and single-author collections, and the magazines and records the field ran on
+- [Directory of Sci-Fi Books, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/): the books year by year: 304 novels, the original-anthology series and single-author collections, and the magazines and records the field ran on
 - [Directory of Sci-Fi Films and TV, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/): 603 features, series, TV movies and annex titles, every title carrying the same six links out
 - [Directory of Sci-Fi Posters, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/): the period's posters, listed
 - [Directory of Sci-Fi Novel Covers, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/): the period's covers, listed
 - [Directory of Sci-Fi Magazines and Zines, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-magazines-and-zines-1967-1984/): the magazines and zines that carried the field
 - [Novelizations and 70s Pulp](https://theotherfuture.org/novelizations-and-70s-pulp/): film novelizations and the pulp economy under them
 - [Exploitation Films](https://theotherfuture.org/exploitation-films/): the drive-in cycles, the ballyhoo, and the grosses nobody can verify
+- [Index of People](https://theotherfuture.org/index-of-people/): the people of the field, indexed: every person the directories and benches credit, one entry each, roles stated, works listed and linked
 
 ## Sound
 
@@ -128,10 +129,11 @@ Where the field went, and who keeps the record.
 
 The reference directories are exported as JSON, one file per directory, carrying the fields the pages themselves show. The exports are generated from the pages' own data at https://theotherfuture.org/data/ and follow the same citation rule: cite the sources named on the page, not the export.
 
-- [books.json](https://theotherfuture.org/data/books.json): Directory of Sci-Fi Books, 1967-1984: the 299 novels, as JSON
+- [books.json](https://theotherfuture.org/data/books.json): Directory of Sci-Fi Books, 1967-1984: the 304 novels, as JSON
 - [films-and-tv.json](https://theotherfuture.org/data/films-and-tv.json): Directory of Sci-Fi Films and TV, 1967-1984: 603 entries, as JSON
 - [posters.json](https://theotherfuture.org/data/posters.json): Directory of Sci-Fi Posters, 1967-1984, as JSON
 - [novel-covers.json](https://theotherfuture.org/data/novel-covers.json): Directory of Sci-Fi Novel Covers, 1967-1984, as JSON
 - [magazines.json](https://theotherfuture.org/data/magazines.json): Directory of Sci-Fi Magazines and Zines, 1967-1984, as JSON
 - [music.json](https://theotherfuture.org/data/music.json): Sci-Fi Music of the Era, as JSON
 - [book-mentions.json](https://theotherfuture.org/data/book-mentions.json): Every mention of a Books directory title on the pages covered by the first-mention linking convention, with its disposition, as JSON (generated by book_mentions.py)
+- [people.json](https://theotherfuture.org/data/people.json): Index of People: every person the directories and benches credit, one entry each, with roles and works, as JSON (generated by people_index.py)
