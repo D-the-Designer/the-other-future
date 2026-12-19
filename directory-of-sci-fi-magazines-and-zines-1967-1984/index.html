@@ -343,7 +343,23 @@
 
 
     </style>
-  </head>
+  <style data-ff>
+.ff-toggle{display:none}
+@media (max-width:720px){
+.ff-toggle{display:inline-flex;align-items:center;gap:7px;flex:0 0 auto;font-family:"Archivo",sans-serif;font-size:13.5px;font-weight:700;padding:8px 14px;min-height:42px;cursor:pointer;border:1.5px solid var(--ink,#10151b);border-radius:999px;background:var(--panel,#fdfaf1);color:var(--ink,#10151b)}
+.ff-toggle .ff-badge{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--accent,#c7502b);color:#fff;font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;line-height:1}
+.ff-toggle .ff-badge[hidden]{display:none}
+.ff-toggle .ff-chev{display:inline-block;font-size:11px;color:var(--accent,#c7502b);transition:transform .15s ease}
+.ff-open .ff-toggle .ff-chev{transform:rotate(180deg)}
+.ff-toggle:focus-visible{outline:2px solid var(--accent,#c7502b);outline-offset:2px}
+.toolbar:not(.ff-open) .sort-box{display:none}
+.toolbar:not(.ff-open) .flag-toggle{display:none}
+.toolbar:not(.ff-open) .chips{display:none}
+.toolbar.ff-open .sort-box{flex:1 1 100%}
+.toolbar.ff-open .flag-toggle{flex:1 1 100%}
+}
+</style>
+</head>
   <body>
     <div class="wrap">
       <nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/directory-of-sci-fi-novel-covers-1967-1984/"><span class="dir">&larr; Previous &middot; Stop 39 of 58</span><span class="ttl">Directory of Sci-Fi Novel Covers, 1967-1984</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 40 of 58</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/novelizations-and-70s-pulp/"><span class="dir">Next &middot; Stop 41 of 58 &rarr;</span><span class="ttl">Novelizations and 70s Pulp</span></a></nav>
@@ -427,6 +443,7 @@
           <div class="search-box">
             <input type="search" id="q" placeholder="Search titles, editors, publishers, stories…" aria-label="Search the directory" />
           </div>
+          <button type="button" class="ff-toggle" aria-expanded="false">Filters <span class="ff-badge" hidden>0</span><span class="ff-chev" aria-hidden="true">&#9662;</span></button>
           <div class="sort-box">
             <label class="mono" for="sort" style="font-size:0.75rem;color:var(--muted)">SORT&nbsp;</label>
             <select id="sort" aria-label="Sort entries">
@@ -1506,5 +1523,38 @@
         });
       })();
     </script>
-  </body>
+  
+<script data-ff>
+(function(){
+  var root = document.querySelector(".toolbar");
+  if (!root) return;
+  var btn = root.querySelector(".ff-toggle");
+  if (!btn) return;
+  var badge = btn.querySelector(".ff-badge");
+  function count(){ var n = 0;
+    var chip = root.querySelector('#chips .chip[aria-pressed="true"]');
+    if (chip && chip.getAttribute('data-cat') !== 'all') n++;
+    var f = document.getElementById('flagonly');
+    if (f && f.checked) n++;
+    return n; }
+  function update(){
+    var n = count();
+    badge.textContent = n;
+    badge.hidden = n === 0;
+    btn.setAttribute("aria-label", n ? "Filters, " + n + " active" : "Filters");
+  }
+  btn.addEventListener("click", function(){
+    var open = root.classList.toggle("ff-open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    window.dispatchEvent(new Event("resize"));
+    update();
+  });
+  ["input","change","click"].forEach(function(t){
+    root.addEventListener(t, function(){ setTimeout(update, 0); });
+  });
+  update();
+})();
+</script>
+
+</body>
 </html>

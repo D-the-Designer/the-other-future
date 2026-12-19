@@ -154,6 +154,21 @@
 
 
 </style>
+<style data-ff>
+.ff-toggle{display:none}
+@media (max-width:720px){
+.ff-toggle{display:inline-flex;align-items:center;gap:7px;flex:0 0 auto;font-family:"Archivo",sans-serif;font-size:13.5px;font-weight:700;padding:8px 14px;min-height:42px;cursor:pointer;border:1.5px solid var(--ink,#10151b);border-radius:999px;background:var(--panel,#fdfaf1);color:var(--ink,#10151b)}
+.ff-toggle .ff-badge{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--accent,#c7502b);color:#fff;font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;line-height:1}
+.ff-toggle .ff-badge[hidden]{display:none}
+.ff-toggle .ff-chev{display:inline-block;font-size:11px;color:var(--accent,#c7502b);transition:transform .15s ease}
+.ff-open .ff-toggle .ff-chev{transform:rotate(180deg)}
+.ff-toggle:focus-visible{outline:2px solid var(--accent,#c7502b);outline-offset:2px}
+.controls{align-items:center}
+.controls:not(.ff-open) #bookfilters{display:none}
+.controls.ff-open #bookfilters{flex:1 1 100%}
+#searchgroup{flex:1 1 180px}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -182,6 +197,7 @@
       <label for="q">Search</label>
       <input type="search" id="q" placeholder="Search titles, authors, publishers, notes…" aria-label="Search the directory" />
     </div>
+    <button type="button" class="ff-toggle" aria-expanded="false">Filters <span class="ff-badge" hidden>0</span><span class="ff-chev" aria-hidden="true">&#9662;</span></button>
     <div class="ctrl-group" id="bookfilters">
       <span class="ctrl-label" id="bf-label">Filter books</span>
       <div class="ctrl-row" role="group" aria-labelledby="bf-label">
@@ -680,5 +696,34 @@
   });
 })();
 </script>
+
+<script data-ff>
+(function(){
+  var root = document.querySelector(".controls");
+  if (!root) return;
+  var btn = root.querySelector(".ff-toggle");
+  if (!btn) return;
+  var badge = btn.querySelector(".ff-badge");
+  function count(){ return (document.getElementById('f-year') && document.getElementById('f-year').value !== '' ? 1 : 0) + (document.getElementById('f-form') && document.getElementById('f-form').value !== '' ? 1 : 0) + (document.getElementById('f-ctry') && document.getElementById('f-ctry').value !== '' ? 1 : 0)
+    + (document.getElementById('f-award') && document.getElementById('f-award').getAttribute('aria-pressed') === 'true' ? 1 : 0); }
+  function update(){
+    var n = count();
+    badge.textContent = n;
+    badge.hidden = n === 0;
+    btn.setAttribute("aria-label", n ? "Filters, " + n + " active" : "Filters");
+  }
+  btn.addEventListener("click", function(){
+    var open = root.classList.toggle("ff-open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    window.dispatchEvent(new Event("resize"));
+    update();
+  });
+  ["input","change","click"].forEach(function(t){
+    root.addEventListener(t, function(){ setTimeout(update, 0); });
+  });
+  update();
+})();
+</script>
+
 </body>
 </html>

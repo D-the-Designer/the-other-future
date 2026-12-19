@@ -173,6 +173,22 @@ ul.tight{margin:8px 0;padding-left:20px}ul.tight li{margin-bottom:7px;font-size:
 @media (max-width:860px){.topmenu-in{grid-template-columns:1fr 1fr;gap:20px 22px;padding:18px 20px 22px}.top-menu-btn{padding:8px 12px;font-size:13.5px}}
 @media (max-width:520px){.topmenu-in{grid-template-columns:1fr}.top-menu-btn{padding:8px 10px}}
 </style>
+<style data-ff>
+.ff-toggle{display:none}
+@media (max-width:720px){
+.ff-toggle{display:inline-flex;align-items:center;gap:7px;flex:0 0 auto;font-family:"Archivo",sans-serif;font-size:13.5px;font-weight:700;padding:8px 14px;min-height:42px;cursor:pointer;border:1.5px solid var(--ink,#10151b);border-radius:999px;background:var(--panel,#fdfaf1);color:var(--ink,#10151b)}
+.ff-toggle .ff-badge{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--accent,#c7502b);color:#fff;font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;line-height:1}
+.ff-toggle .ff-badge[hidden]{display:none}
+.ff-toggle .ff-chev{display:inline-block;font-size:11px;color:var(--accent,#c7502b);transition:transform .15s ease}
+.ff-open .ff-toggle .ff-chev{transform:rotate(180deg)}
+.ff-toggle:focus-visible{outline:2px solid var(--accent,#c7502b);outline-offset:2px}
+.controls:not(.ff-open) #artistSel{display:none}
+.controls:not(.ff-open) #confSel{display:none}
+.controls:not(.ff-open) .row[role="group"]{display:none}
+.controls.ff-open select{flex:1 1 100%}
+.controls .chipbtn{font-size:13px;padding:7px 12px;min-height:38px}
+}
+</style>
 </head>
 <body>
 <div style="max-width:1180px;margin:0 auto;padding:0 18px"><nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/directory-of-sci-fi-films-and-tv-1967-1984/"><span class="dir">&larr; Previous &middot; Stop 37 of 58</span><span class="ttl">Directory of Sci-Fi Films and TV, 1967-1984</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 38 of 58</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/directory-of-sci-fi-novel-covers-1967-1984/"><span class="dir">Next &middot; Stop 39 of 58 &rarr;</span><span class="ttl">Directory of Sci-Fi Novel Covers, 1967-1984</span></a></nav></div><header class="topbar"><div class="topbar-in">
@@ -444,6 +460,7 @@ ul.tight{margin:8px 0;padding-left:20px}ul.tight li{margin-bottom:7px;font-size:
 <div class="controls" role="search">
   <div class="row">
     <input type="search" id="q" placeholder="Search film, artist, campaign, format…" aria-label="Search the directory"/>
+    <button type="button" class="ff-toggle" aria-expanded="false">Filters <span class="ff-badge" hidden>0</span><span class="ff-chev" aria-hidden="true">&#9662;</span></button>
     <select id="artistSel" aria-label="Filter by artist"><option value="">All artists</option></select>
     <select id="confSel" aria-label="Filter by confidence">
       <option value="">All grades</option>
@@ -1062,5 +1079,37 @@ render();
   });
 })();
 </script>
+
+<script data-ff>
+(function(){
+  var root = document.querySelector(".controls");
+  if (!root) return;
+  var btn = root.querySelector(".ff-toggle");
+  if (!btn) return;
+  var badge = btn.querySelector(".ff-badge");
+  function count(){ var n = 0;
+    ['artistSel','confSel'].forEach(function(id){ var el = document.getElementById(id); if (el && el.value !== '') n++; });
+    var q = root.querySelector('.chipbtn[aria-pressed="true"]');
+    if (q && q.getAttribute('data-quick') !== '') n++;
+    return n; }
+  function update(){
+    var n = count();
+    badge.textContent = n;
+    badge.hidden = n === 0;
+    btn.setAttribute("aria-label", n ? "Filters, " + n + " active" : "Filters");
+  }
+  btn.addEventListener("click", function(){
+    var open = root.classList.toggle("ff-open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    window.dispatchEvent(new Event("resize"));
+    update();
+  });
+  ["input","change","click"].forEach(function(t){
+    root.addEventListener(t, function(){ setTimeout(update, 0); });
+  });
+  update();
+})();
+</script>
+
 </body>
 </html>
