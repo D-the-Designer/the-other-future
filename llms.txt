@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 61 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 62 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -75,6 +75,7 @@ The communities inside the future, named one by one.
 The reference layer: countries, books, films, posters, covers, magazines, pulp.
 
 - [Science Fiction by Country, 1967-1985](https://theotherfuture.org/science-fiction-by-country-1967-1985/): the field country by country, inside the window
+- [Dune: The Adaptation and the Original Art](https://theotherfuture.org/dune-the-adaptation-and-the-original-art/): the adaptation history and the original art, 1963 to 1984: Schoenherr and Pennington, the Jacobs and Jodorowsky attempts, and the road to the 1984 film
 - [Directory of Sci-Fi Books, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/): the books year by year: 285 novels, the original-anthology series and single-author collections, and the magazines and records the field ran on
 - [Directory of Sci-Fi Films and TV, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/): 582 features, series, TV movies and annex titles, every title carrying the same six links out
 - [Directory of Sci-Fi Posters, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/): the period's posters, listed
