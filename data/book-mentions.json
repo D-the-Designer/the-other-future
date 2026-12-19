@@ -10,6 +10,18 @@
  "mentions": [
   {
    "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": null,
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-demon-seed-1973"
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
    "passage": "One argument, five forms",
    "title_as_printed": "The Terminal Man",
    "directory_title": "The Terminal Man",
@@ -18,6 +30,54 @@
    "first_in_passage": true,
    "disposition": "unlinked",
    "reason": "film reference (the 1974 film) in both passages; the novel is not the subject",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "One argument, five forms",
+   "title_as_printed": "The Stepford Wives",
+   "directory_title": "The Stepford Wives",
+   "author": "Ira Levin",
+   "directory_year": 1972,
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "film reference (the 1975 film’s robot wives, in a survey of screen machine bodies)",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "One argument, five forms",
+   "title_as_printed": "Rosemary’s Baby",
+   "directory_title": "Rosemary's Baby",
+   "author": "Ira Levin",
+   "directory_year": 1967,
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "film reference (the 1968 film, in a survey of screen pregnancy horror with It’s Alive and Embryo)",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "One argument, five forms",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-demon-seed-1973"
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "The Stepford Wives (novel 1972, film 1975)",
+   "title_as_printed": "The Stepford Wives",
+   "directory_title": "The Stepford Wives",
+   "author": "Ira Levin",
+   "directory_year": 1972,
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "cited as an AFI Catalog film record in the entry’s Sources line",
    "target": null
   },
   {
@@ -58,6 +118,126 @@
   },
   {
    "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "Rosemarys Baby (novel 1967, film 1968)",
+   "title_as_printed": "Rosemary’s Baby",
+   "directory_title": "Rosemary's Baby",
+   "author": "Ira Levin",
+   "directory_year": 1967,
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "film reference (the 1968 film’s popularity in an AFI market comparison)",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "Rosemarys Baby (novel 1967, film 1968)",
+   "title_as_printed": "Rosemary’s Baby",
+   "directory_title": "Rosemary's Baby",
+   "author": "Ira Levin",
+   "directory_year": 1967,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "7. Demon Seed: the computer that wanted a body",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-demon-seed-1973"
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "7. Demon Seed: the computer that wanted a body",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "7. Demon Seed: the computer that wanted a body",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "7. Demon Seed: the computer that wanted a body",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "7. Demon Seed: the computer that wanted a body",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "7. Demon Seed: the computer that wanted a body",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "7. Demon Seed: the computer that wanted a body",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "7. Demon Seed: the computer that wanted a body",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
    "passage": "7. Demon Seed: the computer that wanted a body",
    "title_as_printed": "The Terminal Man",
    "directory_title": "The Terminal Man",
@@ -66,6 +246,30 @@
    "first_in_passage": true,
    "disposition": "unlinked",
    "reason": "film reference (the 1974 film) in both passages; the novel is not the subject",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "7. Demon Seed: the computer that wanted a body",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "7. Demon Seed: the computer that wanted a body",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
    "target": null
   },
   {
@@ -82,6 +286,90 @@
   },
   {
    "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "7. Demon Seed: the computer that wanted a body",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "7. Demon Seed: the computer that wanted a body",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "Sources",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "first mention in the passage names the SFE entry in the page’s Sources list, not the book itself",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "Sources",
+   "title_as_printed": "Rosemary’s Baby",
+   "directory_title": "Rosemary's Baby",
+   "author": "Ira Levin",
+   "directory_year": 1967,
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "named among source records (SFE and AFI) in the page’s Sources list",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "Sources",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "Sources",
+   "title_as_printed": "The Stepford Wives",
+   "directory_title": "The Stepford Wives",
+   "author": "Ira Levin",
+   "directory_year": 1972,
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "named among source records (AFI Catalog) in the page’s Sources list",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "Sources",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
    "passage": "Sources",
    "title_as_printed": "The Left Hand of Darkness",
    "directory_title": "The Left Hand of Darkness",
@@ -91,6 +379,30 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-left-hand-of-darkness-1969"
+  },
+  {
+   "page": "https://theotherfuture.org/bodies-in-long-seventies-science-fiction/",
+   "passage": "Sources",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: the designed baby and the clone",
+   "title_as_printed": "The Boys from Brazil",
+   "directory_title": "The Boys from Brazil",
+   "author": "Ira Levin",
+   "directory_year": 1976,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-boys-from-brazil-1976"
   },
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
@@ -127,6 +439,18 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-a-funeral-for-the-eyes-of-fire-1975"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: the designed baby and the clone",
+   "title_as_printed": "The Boys from Brazil",
+   "directory_title": "The Boys from Brazil",
+   "author": "Ira Levin",
+   "directory_year": 1976,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
@@ -175,6 +499,42 @@
    "disposition": "repeat",
    "reason": "repeat mention in the same passage, left plain",
    "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: the lesser known shelf, clones, cut embryos and the banned birth",
+   "title_as_printed": "Cloned Lives",
+   "directory_title": "Cloned Lives",
+   "author": "Pamela Sargent",
+   "directory_year": 1976,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-cloned-lives-1976"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: the lesser known shelf, clones, cut embryos and the banned birth",
+   "title_as_printed": "Cloned Lives",
+   "directory_title": "Cloned Lives",
+   "author": "Pamela Sargent",
+   "directory_year": 1976,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: childhood under inspection",
+   "title_as_printed": "Carrie",
+   "directory_title": "Carrie",
+   "author": "Stephen King",
+   "directory_year": 1974,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-carrie-1974"
   },
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
@@ -251,6 +611,30 @@
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
    "passage": "In the fiction: trials, dogs and the last generation",
+   "title_as_printed": "Carrie",
+   "directory_title": "Carrie",
+   "author": "Stephen King",
+   "directory_year": 1974,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-carrie-1974"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: trials, dogs and the last generation",
+   "title_as_printed": "Carrie",
+   "directory_title": "Carrie",
+   "author": "Stephen King",
+   "directory_year": 1974,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: trials, dogs and the last generation",
    "title_as_printed": "Dhalgren",
    "directory_title": "Dhalgren",
    "author": "Samuel R. Delany",
@@ -275,10 +659,46 @@
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
    "passage": "In the fiction: trials, dogs and the last generation",
+   "title_as_printed": "Carrie",
+   "directory_title": "Carrie",
+   "author": "Stephen King",
+   "directory_year": 1974,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: trials, dogs and the last generation",
    "title_as_printed": "Dhalgren",
    "directory_title": "Dhalgren",
    "author": "Samuel R. Delany",
    "directory_year": 1975,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: the lesser known shelf, the refused ceremony and the early inher",
+   "title_as_printed": "Engine Summer",
+   "directory_title": "Engine Summer",
+   "author": "John Crowley",
+   "directory_year": 1979,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-engine-summer-1979"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: the lesser known shelf, the refused ceremony and the early inher",
+   "title_as_printed": "Engine Summer",
+   "directory_title": "Engine Summer",
+   "author": "John Crowley",
+   "directory_year": 1979,
    "first_in_passage": false,
    "disposition": "repeat",
    "reason": "repeat mention in the same passage, left plain",
@@ -307,6 +727,18 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-friday-1982"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: the brooder, the vow and the replacement wife",
+   "title_as_printed": "Woman on the Edge of Time",
+   "directory_title": "Woman on the Edge of Time",
+   "author": "Marge Piercy",
+   "directory_year": 1976,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-woman-on-the-edge-of-time-1976"
   },
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
@@ -359,6 +791,30 @@
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
    "passage": "In the fiction: the brooder, the vow and the replacement wife",
+   "title_as_printed": "The Stepford Wives",
+   "directory_title": "The Stepford Wives",
+   "author": "Ira Levin",
+   "directory_year": 1972,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-stepford-wives-1972"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: the brooder, the vow and the replacement wife",
+   "title_as_printed": "Woman on the Edge of Time",
+   "directory_title": "Woman on the Edge of Time",
+   "author": "Marge Piercy",
+   "directory_year": 1976,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: the brooder, the vow and the replacement wife",
    "title_as_printed": "The Dispossessed",
    "directory_title": "The Dispossessed",
    "author": "Ursula K. Le Guin",
@@ -394,6 +850,18 @@
   },
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: the brooder, the vow and the replacement wife",
+   "title_as_printed": "The Stepford Wives",
+   "directory_title": "The Stepford Wives",
+   "author": "Ira Levin",
+   "directory_year": 1972,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
    "passage": "In the fiction: the lesser known shelf, the family abolished and the family rein",
    "title_as_printed": "The Female Man",
    "directory_title": "The Female Man",
@@ -415,6 +883,18 @@
    "disposition": "repeat",
    "reason": "repeat mention in the same passage, left plain",
    "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: the nameber, the file and the company store",
+   "title_as_printed": "This Perfect Day",
+   "directory_title": "This Perfect Day",
+   "author": "Ira Levin",
+   "directory_year": 1970,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-this-perfect-day-1970"
   },
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
@@ -463,6 +943,18 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-jagged-orbit-1969"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "In the fiction: the nameber, the file and the company store",
+   "title_as_printed": "This Perfect Day",
+   "directory_title": "This Perfect Day",
+   "author": "Ira Levin",
+   "directory_year": 1970,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
@@ -571,6 +1063,18 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-tau-zero-1970"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "What they predicted: the lifespan forecasts, scored",
+   "title_as_printed": "Logan’s Run",
+   "directory_title": "Logan's Run",
+   "author": "William F. Nolan &amp; George Clayton Johnson",
+   "directory_year": 1967,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-logan-s-run-1967"
   },
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
@@ -730,6 +1234,30 @@
   },
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "The fictional register: rationed youth, merciful death, immortal decay",
+   "title_as_printed": "Logan’s Run",
+   "directory_title": "Logan's Run",
+   "author": "William F. Nolan &amp; George Clayton Johnson",
+   "directory_year": 1967,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-logan-s-run-1967"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "The fictional register: rationed youth, merciful death, immortal decay",
+   "title_as_printed": "Logan’s Run",
+   "directory_title": "Logan's Run",
+   "author": "William F. Nolan &amp; George Clayton Johnson",
+   "directory_year": 1967,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
    "passage": "In the fiction, in print: the organ bank, the parlour, the moratorium",
    "title_as_printed": "A Gift from Earth",
    "directory_title": "A Gift from Earth",
@@ -826,6 +1354,18 @@
   },
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "Dying",
+   "title_as_printed": "Logan’s Run",
+   "directory_title": "Logan's Run",
+   "author": "William F. Nolan &amp; George Clayton Johnson",
+   "directory_year": 1967,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-logan-s-run-1967"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
    "passage": "The fiction, by movement",
    "title_as_printed": "The Ship Who Sang",
    "directory_title": "The Ship Who Sang",
@@ -835,6 +1375,18 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-ship-who-sang-1969"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "The fiction, by movement",
+   "title_as_printed": "The Boys from Brazil",
+   "directory_title": "The Boys from Brazil",
+   "author": "Ira Levin",
+   "directory_year": 1976,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-boys-from-brazil-1976"
   },
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
@@ -899,6 +1451,30 @@
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
    "passage": "The fiction, by movement",
+   "title_as_printed": "Carrie",
+   "directory_title": "Carrie",
+   "author": "Stephen King",
+   "directory_year": 1974,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-carrie-1974"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "The fiction, by movement",
+   "title_as_printed": "Woman on the Edge of Time",
+   "directory_title": "Woman on the Edge of Time",
+   "author": "Marge Piercy",
+   "directory_year": 1976,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-woman-on-the-edge-of-time-1976"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "The fiction, by movement",
    "title_as_printed": "The Left Hand of Darkness",
    "directory_title": "The Left Hand of Darkness",
    "author": "Ursula K. Le Guin",
@@ -919,6 +1495,30 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-triton-1976"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "The fiction, by movement",
+   "title_as_printed": "The Stepford Wives",
+   "directory_title": "The Stepford Wives",
+   "author": "Ira Levin",
+   "directory_year": 1972,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-stepford-wives-1972"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "The fiction, by movement",
+   "title_as_printed": "This Perfect Day",
+   "directory_title": "This Perfect Day",
+   "author": "Ira Levin",
+   "directory_year": 1970,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-this-perfect-day-1970"
   },
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
@@ -1007,6 +1607,30 @@
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
    "passage": "The fiction, by movement",
+   "title_as_printed": "Cloned Lives",
+   "directory_title": "Cloned Lives",
+   "author": "Pamela Sargent",
+   "directory_year": 1976,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-cloned-lives-1976"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "The fiction, by movement",
+   "title_as_printed": "Engine Summer",
+   "directory_title": "Engine Summer",
+   "author": "John Crowley",
+   "directory_year": 1979,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-engine-summer-1979"
+  },
+  {
+   "page": "https://theotherfuture.org/the-future-lifespan/",
+   "passage": "The fiction, by movement",
    "title_as_printed": "The Female Man",
    "directory_title": "The Female Man",
    "author": "Joanna Russ",
@@ -1062,6 +1686,18 @@
    "first_in_passage": true,
    "disposition": "unlinked",
    "reason": "film reference (the 1978 Crichton film); the novel is named only as its source",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/alien-life-and-first-contact/",
+   "passage": "The prestige screen turned inward",
+   "title_as_printed": "Logan’s Run",
+   "directory_title": "Logan's Run",
+   "author": "William F. Nolan &amp; George Clayton Johnson",
+   "directory_year": 1967,
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "film reference (listed as \"Logan’s Run (1976)\" among future-set films in the Franklin survey)",
    "target": null
   },
   {
@@ -1258,6 +1894,30 @@
   },
   {
    "page": "https://theotherfuture.org/alien-life-and-first-contact/",
+   "passage": "The lesser known shelf: languages, leavings and unreadable gifts",
+   "title_as_printed": "The Visitors",
+   "directory_title": "The Visitors",
+   "author": "Clifford D. Simak",
+   "directory_year": 1980,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-visitors-1980"
+  },
+  {
+   "page": "https://theotherfuture.org/alien-life-and-first-contact/",
+   "passage": "The lesser known shelf: languages, leavings and unreadable gifts",
+   "title_as_printed": "The Visitors",
+   "directory_title": "The Visitors",
+   "author": "Clifford D. Simak",
+   "directory_year": 1980,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/alien-life-and-first-contact/",
    "passage": "Alien (1979): contact as infection, plus a labour dispute",
    "title_as_printed": "Solaris",
    "directory_title": "Solaris (English)",
@@ -1283,10 +1943,34 @@
   {
    "page": "https://theotherfuture.org/alien-life-and-first-contact/",
    "passage": "The quieter shelf: longing in the minor key",
+   "title_as_printed": "VALIS",
+   "directory_title": "VALIS",
+   "author": "Philip K. Dick",
+   "directory_year": 1981,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-valis-1981"
+  },
+  {
+   "page": "https://theotherfuture.org/alien-life-and-first-contact/",
+   "passage": "The quieter shelf: longing in the minor key",
    "title_as_printed": "The Listeners",
    "directory_title": "The Listeners",
    "author": "James Gunn",
    "directory_year": 1972,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/alien-life-and-first-contact/",
+   "passage": "The quieter shelf: longing in the minor key",
+   "title_as_printed": "VALIS",
+   "directory_title": "VALIS",
+   "author": "Philip K. Dick",
+   "directory_year": 1981,
    "first_in_passage": false,
    "disposition": "repeat",
    "reason": "repeat mention in the same passage, left plain",
@@ -1319,6 +2003,18 @@
   {
    "page": "https://theotherfuture.org/alien-life-and-first-contact/",
    "passage": "The lesser known shelf: lodgers, castaways and one naturalisation",
+   "title_as_printed": "Nor Crystal Tears",
+   "directory_title": "Nor Crystal Tears",
+   "author": "Alan Dean Foster",
+   "directory_year": 1982,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-nor-crystal-tears-1982"
+  },
+  {
+   "page": "https://theotherfuture.org/alien-life-and-first-contact/",
+   "passage": "The lesser known shelf: lodgers, castaways and one naturalisation",
    "title_as_printed": "The Pride of Chanur",
    "directory_title": "The Pride of Chanur",
    "author": "C. J. Cherryh",
@@ -1327,6 +2023,18 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-pride-of-chanur-1982"
+  },
+  {
+   "page": "https://theotherfuture.org/alien-life-and-first-contact/",
+   "passage": "The lesser known shelf: lodgers, castaways and one naturalisation",
+   "title_as_printed": "Nor Crystal Tears",
+   "directory_title": "Nor Crystal Tears",
+   "author": "Alan Dean Foster",
+   "directory_year": 1982,
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/alien-life-and-first-contact/",
@@ -1375,6 +2083,18 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-rendezvous-with-rama-1973"
+  },
+  {
+   "page": "https://theotherfuture.org/alien-life-and-first-contact/",
+   "passage": "The claim, and the fiction",
+   "title_as_printed": "The Mote in God’s Eye",
+   "directory_title": "The Mote in God's Eye",
+   "author": "Larry Niven &amp; Jerry Pournelle",
+   "directory_year": 1974,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-mote-in-god-s-eye-1974"
   },
   {
    "page": "https://theotherfuture.org/alien-life-and-first-contact/",
@@ -1451,6 +2171,18 @@
   {
    "page": "https://theotherfuture.org/alien-life-and-first-contact/",
    "passage": "The claim, and the fiction",
+   "title_as_printed": "The Visitors",
+   "directory_title": "The Visitors",
+   "author": "Clifford D. Simak",
+   "directory_year": 1980,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-visitors-1980"
+  },
+  {
+   "page": "https://theotherfuture.org/alien-life-and-first-contact/",
+   "passage": "The claim, and the fiction",
    "title_as_printed": "The Listeners",
    "directory_title": "The Listeners",
    "author": "James Gunn",
@@ -1459,6 +2191,30 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-listeners-1972"
+  },
+  {
+   "page": "https://theotherfuture.org/alien-life-and-first-contact/",
+   "passage": "The claim, and the fiction",
+   "title_as_printed": "VALIS",
+   "directory_title": "VALIS",
+   "author": "Philip K. Dick",
+   "directory_year": 1981,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-valis-1981"
+  },
+  {
+   "page": "https://theotherfuture.org/alien-life-and-first-contact/",
+   "passage": "The claim, and the fiction",
+   "title_as_printed": "Nor Crystal Tears",
+   "directory_title": "Nor Crystal Tears",
+   "author": "Alan Dean Foster",
+   "directory_year": 1982,
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-nor-crystal-tears-1982"
   },
   {
    "page": "https://theotherfuture.org/alien-life-and-first-contact/",
