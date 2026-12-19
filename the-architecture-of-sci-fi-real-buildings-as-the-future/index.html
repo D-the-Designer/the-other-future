@@ -128,6 +128,28 @@
       .entry.flagged{border-style:dashed}
       .hidden{display:none !important}
       .noresults{display:none;border:1px dashed var(--line);padding:18px;text-align:center;color:var(--muted);font-family:var(--sans)}
+      /* Synthesis tabs: the reading layer over the film by film record */
+      section.synth{margin:44px 0 0;border-top:3px solid var(--ink);padding-top:18px}
+      section.synth>h2{font-family:var(--display);font-weight:400;font-size:clamp(1.25rem,3.6vw,1.8rem);margin:0 0 12px;line-height:1.3;letter-spacing:.01em}
+      section.synth>p{max-width:700px}
+      .synav{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;padding:2px 2px 6px;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#000 93%,transparent);mask-image:linear-gradient(to right,#000 93%,transparent)}
+      .synav::-webkit-scrollbar{display:none}
+      .synav button{flex:0 0 auto;font-family:var(--sans);font-size:.88rem;font-weight:600;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:8px 16px;cursor:pointer;min-height:40px}
+      .synav button:hover{border-color:var(--accent)}
+      .synav button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+      .spanel{display:none}
+      .spanel.active{display:block}
+      .spanel .shead{max-width:700px;margin:14px 0 0}
+      .spanel .shead h3{font-family:var(--display);font-weight:400;font-size:1.12rem;margin:0 0 8px;line-height:1.4;letter-spacing:.01em}
+      .sgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+      @media (max-width:820px){.sgrid{grid-template-columns:1fr}}
+      .scard{background:var(--panel);border:1px solid var(--line);padding:16px 18px}
+      .scard h3,.scard h4{font-family:var(--display);font-weight:400;font-size:1rem;margin:0 0 6px;line-height:1.45;letter-spacing:.01em}
+      .scard .smeta{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+      .scard p{margin:0 0 10px;font-size:.97rem}
+      .scard p:last-child{margin-bottom:0}
+      .sstack{display:grid;grid-template-columns:1fr;gap:16px;margin-top:18px}
+      .spanel .xlink{max-width:700px;margin:18px 0 0}
       /* Plain sections */
       section.plain{margin:44px 0 0;border-top:3px solid var(--ink);padding-top:18px}
       section.plain>h2{font-family:var(--display);font-weight:400;font-size:clamp(1.25rem,3.6vw,1.8rem);margin:0 0 12px;line-height:1.3;letter-spacing:.01em}
@@ -206,6 +228,7 @@
         <h2 class="method-label">Method</h2>
         <p>Every entry follows the same form: building, architect, location, year built, use in the film, and the building's external home, the preservation society, institution, archive or location record where it properly lives on the web. This shelf is a junction, not a warehouse: follow the links out. Each claim also carries a verification grade, shown as a bordered label: ink for documented, the orange accent for contested or single source, a dashed outline where a claim is not established. A claim graded fan site only is printed because it circulates, and flagged because nothing stronger supports it. Claims that could not be verified at all are collected at the end of the page rather than quietly dropped.</p>
         <p>Every film section below also carries a screening sample, its trailer or, where the building itself is the subject, a film about the building, shown as a poster frame and labelled as a sample, with a watch link to YouTube; select the poster to play the sample on this page. Twenty one samples in all.</p>
+        <p>Between this method note and the film by film record sits a synthesis layer: four tabs, Categories, Eras, Materials and Construction, and The Makers, reading the same buildings by kind, by period, by fabric and by author. Every claim in the tabs traces to an entry below or to a source in the Sources list at the end of the page; where the record conflicts or runs out, the tabs say so.</p>
         <p>Three qualifications run through the whole record. First, the found future was a mix, not a replacement: <i>Logan's Run</i> also used nine MGM sound stages and one of the largest miniature cities then built, and <i>Space: 1999</i> is almost entirely a Pinewood studio production. Second, the buildings were usually brand new, not old: the Fort Worth Water Gardens opened in 1974 and were filmed in 1975; BMW Headquarters was completed in 1972 and filmed in 1974; Thamesmead was first occupied in 1968 and filmed in 1970 and 1971. Filmmakers were borrowing the present's newest architecture, which is why these futures date so specifically. Third, the window closes by inversion: <i>Blade Runner</i> (1982) uses old buildings, from 1893, 1924 and 1939, and production designer and visual futurist Syd Mead's stated method of retrofitting.</p>
         <p class="docnote">This archive documents the period's futures as they were made. Inclusion is documentation, not endorsement. Much of this material has aged badly, and some of its makers are controversial or disgraced; where that is part of the record, the record says so. The purpose here is to document, not to celebrate or to prosecute.</p>
       </div>
@@ -225,6 +248,7 @@
       <nav class="contents" aria-label="Contents">
         <h2>Contents</h2>
         <div class="pillrow">
+          <a class="pill" href="#synthesis">The synthesis: categories, eras, materials, makers</a>
           <a class="pill" href="#prologue">Prologue, before the window <span class="yr">1965 to 1966</span></a>
           <a class="pill" href="#thx">THX 1138 <span class="yr">1971</span></a>
           <a class="pill" href="#clockwork">A Clockwork Orange <span class="yr">1971</span></a>
@@ -247,6 +271,182 @@
         </div>
       </nav>
       <p class="noresults" id="noresults">No entries match that search. Try an architect's surname or a city.</p>
+
+      <section class="synth" id="synthesis">
+        <h2>The synthesis: four readings of the found future</h2>
+        <p>The film by film record below is this page's evidence. These four tabs are its reading layer, the same buildings sorted four ways: by the job they did on screen, by the period that produced them, by what they are made of and how they were built, and by the people on both sides of the borrowing. Every claim in the tabs traces to an entry below or to a named source in the <a href="#sources">Sources</a> list. Where the record conflicts, or runs out, the tabs say so rather than smoothing it over. The planning layer behind the buildings, new towns, megastructures and transit systems built at territorial scale, is carried in the site's Built World research and is drawn on here where it meets a building on this page: Thamesmead's town plan, the megastructure idea, BART's unfinished tubes.</p>
+        <nav class="synav" id="synav" aria-label="Synthesis sections">
+          <button type="button" data-tab="categories" aria-selected="true">Categories</button>
+          <button type="button" data-tab="eras" aria-selected="false">Eras</button>
+          <button type="button" data-tab="materials" aria-selected="false">Materials and Construction</button>
+          <button type="button" data-tab="makers" aria-selected="false">The Makers</button>
+        </nav>
+
+        <div class="spanel active" id="spanel-categories" role="tabpanel" aria-label="Categories">
+          <div class="shead">
+            <h3>Categories: the kinds of building the period reached for</h3>
+            <p>Six kinds of real architecture recur across the record, and each carried a meaning the audience could read before a word of dialogue. The categories are tools for reading, not boxes: Munich's Olympiapark is an expo structure that plays a corporation's leisure world, and the Fort Worth Water Gardens are infrastructure that plays a city's plumbing and its park at once.</p>
+          </div>
+          <div class="sgrid">
+            <article class="scard">
+              <p class="smeta">Category 01 · The administered future</p>
+              <h4>Civic and university brutalism</h4>
+              <p>What it signalled: the state and the university as the future's landlords, welfare state modernism photographed straight. Whether it read as utopia or as the boot depended on the film holding the camera. Thamesmead, built by the Greater London Council's Department of Architecture and Civic Design to Robert Rigg's masterplan, plays the state's housing in <i>A Clockwork Orange</i>; the same film borrows Brunel University's Lecture Theatre Block (Sheppard Robson). The University of California, Irvine, masterplanned by William L. Pereira and Associates with its Social Sciences buildings by A. C. Martin and Associates, plays the totalitarian city of 1991 in <i>Conquest of the Planet of the Apes</i>, and the South Bank Centre (London County Council and GLC Architect's Department under Hubert Bennett) does planetary duty in <i>Doctor Who</i>.</p>
+              <p>Record: <a href="#clockwork">A Clockwork Orange</a> · <a href="#conquest">Conquest of the Planet of the Apes</a> · <a href="#television">Television</a></p>
+            </article>
+            <article class="scard">
+              <p class="smeta">Category 02 · The future in motion</p>
+              <h4>Airports and transit structures</h4>
+              <p>What it signalled: a civilisation still building its circulatory system. <i>THX 1138</i> shot its underground city in infrastructure that did not yet work: the BART tunnels and the Transbay Tube, filmed unfinished in 1969 and 1970 before the system opened in 1972, with the Caldecott Tunnel and the Posey Tube and San Francisco International Airport completing the Bay Area borrowings. The category's caution is carried on this page rather than repeated as fact: Dallas Fort Worth International Airport is asserted as a <i>Logan's Run</i> location in informal lists, and no authoritative support for it was found. See the flag in that entry.</p>
+              <p>Record: <a href="#thx">THX 1138</a> · <a href="#logans">Logan's Run, the DFW flag</a></p>
+            </article>
+            <article class="scard">
+              <p class="smeta">Category 03 · The company as government</p>
+              <h4>Corporate modernism</h4>
+              <p>What it signalled: by the middle of the window the future's default landlord is a corporation, and its architecture is the headquarters tower and the trade mart. Karl Schwanzer's BMW Headquarters in Munich plays the Energy Corporation's seat in <i>Rollerball</i>. <i>Logan's Run</i> builds its city of 2274 from Dallas commerce: the Dallas Market Center's Apparel Mart and World Trade Center, and the Zale Corporation Headquarters as the exterior of Sandman Headquarters, a use the American Cinematographer account states directly. Century City, masterplanned by Welton Becket and Associates and developed from 1963 on the former 20th Century Fox backlot, plays the sterile city of <i>Conquest of the Planet of the Apes</i>: a studio's own backlot, redeveloped, then filmed as the future.</p>
+              <p>Record: <a href="#rollerball">Rollerball</a> · <a href="#logans">Logan's Run</a> · <a href="#conquest">Conquest of the Planet of the Apes</a></p>
+            </article>
+            <article class="scard">
+              <p class="smeta">Category 04 · The future on exhibition</p>
+              <h4>Expo and Olympic structures</h4>
+              <p>What it signalled: tomorrow as a ticketed exhibition, built by nations and corporations against a deadline and meant to be walked through. Munich's Olympiapark, built for the 1972 Games by Günter Behnisch and Partners with Frei Otto's roofs, plays the corporate world of 2018 in <i>Rollerball</i> almost undressed. On the architects' side of this page stand the expo strand's housing proofs: Habitat 67, built for Expo 67 in Montreal, and the Nakagin Capsule Tower in Tokyo, and the strand's engineering extreme, the air supported United States Pavilion at Expo 70 in Osaka, is treated in the Materials and Construction tab. These buildings were designed to be looked at, which is why the camera needed to add so little.</p>
+              <p>Record: <a href="#rollerball">Rollerball</a> · <a href="#architects">The architects' side</a></p>
+            </article>
+            <article class="scard">
+              <p class="smeta">Category 05 · The working plant</p>
+              <h4>Industrial and infrastructure sites</h4>
+              <p>What it signalled: the systems the future runs on, energy, water and waste, filmed at the real plants. Fawley Power Station near Southampton gives <i>Rollerball</i> its industrial exteriors. <i>Soylent Green</i>, otherwise a backlot film, goes to real industry for its climax: the El Segundo power generating station and the Hyperion water reclamation plant. British television worked the same seam hardest, because its budgets were smallest: <i>Blake's 7</i> built other planets out of power stations and quarries. The Fort Worth Water Gardens belong here as much as in any park category: a city's water, engineered into terraces, playing the hydro plant exterior in <i>Logan's Run</i>.</p>
+              <p>Record: <a href="#rollerball">Rollerball</a> · <a href="#soylent">Soylent Green</a> · <a href="#television">Television</a> · <a href="#logans">Logan's Run</a></p>
+            </article>
+            <article class="scard">
+              <p class="smeta">Category 06 · Temples, old and new</p>
+              <h4>Sacred and monumental</h4>
+              <p>What it signalled: the future still builds temples, and modernism had a sacred geometry of its own to lend. I. M. Pei's Mesa Laboratory for the National Center for Atmospheric Research, modelled on the Mesa Verde cliff dwellings, is a laboratory built like a shrine, and <i>Sleeper</i> uses it as one; the same film borrows two actual churches, the Mile Hi Church of Religious Science and the Church of the Risen Christ. Frank Lloyd Wright's Marin County Civic Center plays the civic temple of <i>THX 1138</i>'s administered world, its skylit gallery a nave for the state. At the category's monumental end, flagged post-window with its film, Ricardo Bofill's Les Espaces d'Abraxas is a housing palace so theatrical that <i>Brazil</i> needed to add nothing.</p>
+              <p>Record: <a href="#sleeper">Sleeper</a> · <a href="#thx">THX 1138</a> · <a href="#brazil">Brazil</a></p>
+            </article>
+          </div>
+          <p class="xlink">The design record behind individual productions, researched to the same standard, is carried in the <a href="/directory-of-sci-fi-films-and-tv-1967-1984/">Films and TV directory</a> under each production's own entry.</p>
+        </div>
+
+        <div class="spanel" id="spanel-eras" role="tabpanel" aria-label="Eras">
+          <div class="shead">
+            <h3>Eras: how the found future changed across the window</h3>
+            <p>Four movements. The buildings do not change nearly as fast as the meanings read into them, which is the era story in one sentence: the window opens with new public architecture trusted as the future, and closes with old buildings retrofitted into it.</p>
+          </div>
+          <div class="sstack">
+            <article class="scard">
+              <p class="smeta">Era 01 · 1965 to 1969</p>
+              <h4>Modernist confidence, the inheritance</h4>
+              <p>The method is invented just before the window, in the two flagged prologue films: <i>Alphaville</i> (1965) assembles its future from night Paris with no sets at all, and <i>Fahrenheit 451</i> (1966) raids the Alton Estate at Roehampton for its opening. The logic is simple and confident: the newest public architecture simply is the future, so the present, freshly rebuilt, needs no dressing. The building stock that the seventies would spend a decade filming was completing around them: Habitat 67 in 1967, the South Bank halls in 1967 and 1968, the Marin County Civic Center in stages to 1970. The planning culture underneath was at full stretch, new towns designated on three continents and the megastructure idea in print since Fumihiko Maki coined the word in 1964.</p>
+              <p>Record: <a href="#prologue">Prologue</a> · <a href="#architects">The architects' side</a></p>
+            </article>
+            <article class="scard">
+              <p class="smeta">Era 02 · 1970 to 1974</p>
+              <h4>The brutalist years</h4>
+              <p>Concrete becomes the future's default material, and the same stock is read in opposite directions within a few years. Thamesmead was first occupied in 1968 and filmed in 1970 and 1971, three years old and already playing state violence in <i>A Clockwork Orange</i>; Historic England's record calls it the only complete new town development within Greater London. <i>THX 1138</i> films the administered future in Bay Area civic modernism and unfinished transit. <i>Conquest of the Planet of the Apes</i> turns a new campus and a new office district into the totalitarian city, while <i>Sleeper</i> plays the identical architectural language for comedy in Colorado. Reyner Banham's survey of the megastructure movement, published in 1976, already carries the subtitle Urban Futures of the Recent Past: the idea had risen, been built and been historicised inside the window.</p>
+              <p>Record: <a href="#clockwork">A Clockwork Orange</a> · <a href="#thx">THX 1138</a> · <a href="#conquest">Conquest of the Planet of the Apes</a> · <a href="#sleeper">Sleeper</a></p>
+            </article>
+            <article class="scard">
+              <p class="smeta">Era 03 · 1975 to 1977</p>
+              <h4>Corporate gloss and the Sun Belt turn</h4>
+              <p>The future's patron changes. <i>Rollerball</i> (1975) takes Munich's three year old Olympic corporate modernism for the world of 2018, and <i>Logan's Run</i> (1976) builds its domed city from the newest commercial infrastructure in Dallas, Houston and Fort Worth: trade marts, a jewellery company's headquarters, a water garden, a hotel atrium. American Cinematographer's June 1976 production account documents the method and reports a saving of three million dollars. The era's signature interior type, the atrium, had been set at the window's opening by the Hyatt Regency Atlanta of 1967, designed by Edwards and Portman and documented by SAH Archipedia as the birthplace of the modern atrium hotel. The architect of the Houston Hyatt that <i>Logan's Run</i> used is not established in the sources read, and this page does not attribute it: see <a href="#unverified">Could not verify</a>.</p>
+              <p>Record: <a href="#rollerball">Rollerball</a> · <a href="#logans">Logan's Run</a></p>
+            </article>
+            <article class="scard">
+              <p class="smeta">Era 04 · 1978 to 1984</p>
+              <h4>Retrofit, and the closing inversion</h4>
+              <p>The split shows first in <i>Coma</i> (1978), included on this page for one canonical brutalist exterior and for the instructive division between the real exterior and the built interior. Then the method inverts outright. <i>Blade Runner</i> (1982) finds its future in old buildings, the Bradbury Building of 1893, the Ennis House of 1924, Union Station of 1939, and layers signage, conduit and rain over them and over the Warner Bros. backlot street. Visual futurist Syd Mead's stated method, given to Architect magazine and quoted in the entry below, is retrofitting: old fabric with added services is what a future looks like. The coda stands outside the window, flagged with its film: <i>Brazil</i> (1985) at Bofill's Abraxas, the found method's monumental afterlife, in a postmodern housing palace that needs no dressing at all.</p>
+              <p>Record: <a href="#coma">Coma</a> · <a href="#bladerunner">Blade Runner</a> · <a href="#brazil">Brazil</a></p>
+            </article>
+          </div>
+        </div>
+
+        <div class="spanel" id="spanel-materials" role="tabpanel" aria-label="Materials and Construction">
+          <div class="shead">
+            <h3>Materials and Construction: what the found future is made of</h3>
+            <p>The precision rule of this page applies here in full: a finish, a system or a fabric is named only where the record gives it, and where the record says concrete and no more, the tab says concrete and no more. Read closely, the period's one famous material turns out to be several different crafts.</p>
+          </div>
+          <div class="sgrid">
+            <article class="scard">
+              <p class="smeta">Material 01 · Concrete, finish one</p>
+              <h4>Cast in place, board-marked</h4>
+              <p>The South Bank halls that <i>Doctor Who</i> used are faced in concrete that remembers its moulds. Historic England's list description gives the specification: in situ concrete whose surface is produced by the markings of the rip-sawn boards used to cast it, with precast concrete panels finished in Cornish granite chips on the same complex. The Southbank Centre's own account adds the mould material, Baltic pine, and calls the result a wooden building cast in concrete. Board-marking is not rawness; it is a chosen finish, specified, and labour intensive.</p>
+              <p>Sources: Historic England list description, Queen Elizabeth Hall, Purcell Room and Hayward Gallery; Southbank Centre, Concrete Dreams. Record: <a href="#television">Television</a></p>
+            </article>
+            <article class="scard">
+              <p class="smeta">Material 02 · Concrete, finish two</p>
+              <h4>Hammered by hand</h4>
+              <p>Two of this page's buildings wear concrete that was attacked after it set, to opposite colour effects. Historic England records the Barbican Estate, on the architects' side below, as poured in situ reinforced concrete with exposed surfaces largely pick-hammered and smaller areas bush-hammered, exposing the Pen Lee granite aggregate packed inside. The National Register nomination for Pei's Mesa Laboratory, filmed in <i>Sleeper</i>, records crushed red sandstone aggregate and red sandstone gravel, cast with vertical fins and bush-hammered to expose the red gravel, so the laboratory reflects the Flatirons behind it. Grey granite in London, red sandstone in Colorado: the same technique, tuned to two landscapes.</p>
+              <p>Sources: Historic England, Barbican Estate list entry 1352667; National Register nomination, Mesa Laboratory. Record: <a href="#architects">The architects' side</a> · <a href="#sleeper">Sleeper</a></p>
+            </article>
+            <article class="scard">
+              <p class="smeta">Material 03 · Prefabrication</p>
+              <h4>Panels, boxes and capsules: the factory as building site</h4>
+              <p>Thamesmead, the estate <i>A Clockwork Orange</i> made famous, was system built for speed. The Thamesmead Community Archive documents the method: the French Balency and Schuhl precast concrete panel system, its panels incorporating service runs, made in an on site Industrialised Building Factory erected in 1967, one of the first structures on the site; Historic England's record confirms the factory and notes that the first area, Binsey Walk, was erected in situ before the system took over. The same logic at two other scales stands on the architects' side: Habitat 67, 354 prefabricated concrete boxes stacked into homes, and the Nakagin Capsule Tower, 140 factory built capsules bolted to two concrete cores, each designed to be replaced on a roughly 25 year cycle and, in the event, never replaced.</p>
+              <p>Sources: Thamesmead Community Archive, The Making of Thamesmead; Historic England, Thamesmead heritage record. Record: <a href="#clockwork">A Clockwork Orange</a> · <a href="#architects">The architects' side</a></p>
+            </article>
+            <article class="scard">
+              <p class="smeta">Material 04 · Steel and skin</p>
+              <h4>Hung towers and netted roofs</h4>
+              <p>Munich gives the window's two engineering set pieces, both filmed in <i>Rollerball</i>. BMW's own history of its headquarters records that Schwanzer's four cylinders are not founded but hung, suspended from a cross shaped steel structure at the roof, built from the top down, the cylinder sections formed at ground level and raised hydraulically. The facade is made of cast aluminium elements, over three thousand of them; the building's fiftieth anniversary coverage records that they were manufactured by a Japanese casting process used in Europe for the first time on this building. Across the Olympiapark, the roofs by Behnisch and Frei Otto are a prestressed steel cable net on a 75 centimetre mesh, engineered by Leonhardt und Andrä with Jörg Schlaich, carrying translucent acrylic glass panels of about 2.9 metres square on flexible fixings, so skin and net move independently. Engineering itself is the image in both: nothing is clad to look like anything else.</p>
+              <p>Sources: BMW Group, 50 years of BMW Headquarters; e-flux, BMW Headquarters at 50; Tensinet and Schlaich Bergermann project records, Olympiapark roofs. Record: <a href="#rollerball">Rollerball</a></p>
+            </article>
+            <article class="scard">
+              <p class="smeta">Material 05 · Fabric and air</p>
+              <h4>The inflatable strand, and its absence on screen</h4>
+              <p>The period's lightest building technology is documented as a real world strand, not a filmed location, and is labelled as such. The United States Pavilion at Expo 70 in Osaka, by Davis Brody with engineers Geiger Berger, was roofed by a cable restrained air supported dome of vinyl coated fiberglass fabric, 262 by 460 feet in plan, anchored to a reinforced concrete compression ring resting on an earth berm, held up by an internal pressure of about three hundredths of a pound per square inch. David Geiger's own account ran in the ASCE's Civil Engineering in March 1970. The finding for this page is the contrast: the filmed futures of the window are almost never inflatable. On screen the future is heavy, concrete, steel and stone; air belongs to the expo ground and, later, the stadium roof.</p>
+              <p>Source: David Geiger, U.S. Pavilion at Expo 70, Civil Engineering (ASCE), March 1970, via Columbia University.</p>
+            </article>
+            <article class="scard">
+              <p class="smeta">Material 06 · The other construction</p>
+              <h4>Location versus set</h4>
+              <p>The found method is itself a construction decision, and the record keeps its limits visible. <i>Logan's Run</i> used its Texas locations alongside nine MGM sound stages and one of the largest miniature cities then built. <i>Soylent Green</i> is the counter example that disciplines the thesis: the AFI records it was shot entirely at MGM, its 2022 New York mostly the derelict backlot street. <i>Space: 1999</i> is the standing exception in the television record, a Pinewood studio production almost throughout. And <i>Blade Runner</i>'s city is a hybrid, real downtown buildings layered with the dressed backlot street. Found and built are not opposites on this page; they are the two halves of one budget.</p>
+              <p>Record: <a href="#logans">Logan's Run</a> · <a href="#soylent">Soylent Green</a> · <a href="#television">Television</a> · <a href="#bladerunner">Blade Runner</a></p>
+            </article>
+          </div>
+        </div>
+
+        <div class="spanel" id="spanel-makers" role="tabpanel" aria-label="The Makers">
+          <div class="shead">
+            <h3>The Makers: two benches, kept apart</h3>
+            <p>The architects who built the future for real clients sit on one bench. The production designers and art directors who borrowed their buildings sit on the other, and the two are not merged: designing the Marin County Civic Center and choosing to film in it are different acts, a decade and a profession apart. One figure crosses between the benches, and he is the hinge of the whole page.</p>
+          </div>
+          <h4 style="font-family:var(--display);font-weight:400;font-size:1rem;margin:22px 0 10px;line-height:1.45">Bench one: the architects</h4>
+          <table class="side">
+            <thead><tr><th>Building</th><th>Architect</th><th>Cast as the future in</th></tr></thead>
+            <tbody>
+              <tr><td>Marin County Civic Center</td><td>Frank Lloyd Wright, Taliesin Associated Architects</td><td><i>THX 1138</i></td></tr>
+              <tr><td>Thamesmead</td><td>GLC Department of Architecture and Civic Design; Robert Rigg, masterplan</td><td><i>A Clockwork Orange</i></td></tr>
+              <tr><td>Lecture Theatre Block, Brunel University</td><td>Richard Sheppard, Robson and Partners; John Heywood, project architect</td><td><i>A Clockwork Orange</i></td></tr>
+              <tr><td>Skybreak House</td><td>Team 4: Norman Foster, Richard Rogers, Su Brumwell, Wendy Cheesman</td><td><i>A Clockwork Orange</i></td></tr>
+              <tr><td>UC Irvine Social Sciences complex</td><td>William L. Pereira and Associates, campus masterplan; A. C. Martin and Associates</td><td><i>Conquest of the Planet of the Apes</i></td></tr>
+              <tr><td>Mesa Laboratory, NCAR</td><td>I. M. Pei</td><td><i>Sleeper</i></td></tr>
+              <tr><td>Sculptured House</td><td>Charles Deaton</td><td><i>Sleeper</i></td></tr>
+              <tr><td>BMW Headquarters and Museum</td><td>Karl Schwanzer</td><td><i>Rollerball</i></td></tr>
+              <tr><td>Olympiapark and its roofs</td><td>Günter Behnisch and Partners; Frei Otto, roofs</td><td><i>Rollerball</i></td></tr>
+              <tr><td>Fort Worth Water Gardens</td><td>Philip Johnson and John Burgee</td><td><i>Logan's Run</i></td></tr>
+              <tr><td>South Bank Centre</td><td>LCC and GLC Architect's Department, under Hubert Bennett</td><td><i>Doctor Who</i></td></tr>
+              <tr><td>Les Espaces d'Abraxas</td><td>Ricardo Bofill, Taller de Arquitectura</td><td><i>Brazil</i>, flagged post-window</td></tr>
+            </tbody>
+          </table>
+          <p style="max-width:700px;margin-top:14px">The architects' side table below adds the buildings that were never filmed and share the language: Chamberlin, Powell and Bon at the Barbican, Ernő Goldfinger at Trellick Tower, Patrick Hodgkinson at the Brunswick Centre, Moshe Safdie at Habitat 67, Kisho Kurokawa at the Nakagin Capsule Tower and Paolo Soleri at Arcosanti.</p>
+          <h4 style="font-family:var(--display);font-weight:400;font-size:1rem;margin:22px 0 10px;line-height:1.45">Bench two: the borrowers</h4>
+          <p style="max-width:700px">The production designers and art directors who did the casting. Michael Haller, art director of <i>THX 1138</i> (AFI Catalog), whose film is mostly other people's buildings organised into a world. John Barry, production designer of <i>A Clockwork Orange</i> (Criterion credits), working under a director who chose locations from architectural guides, as the entry below records. John Box, production designer of <i>Rollerball</i>, whose design won the BAFTA for the category. Dale Hennesy, production designer of <i>Sleeper</i> and production designer and art director of <i>Logan's Run</i> (Art Directors Guild Hall of Fame; the film's own press kit), the borrower behind both the Colorado borrowings and the Texas ones. Edward C. Carfagno, production designer of <i>Demon Seed</i> (AFI Catalog), whose credit anchors this page's corrected entry: no real house, a designed interior. Lawrence G. Paull, production designer of <i>Blade Runner</i>, with Syd Mead, visual futurist, an industrial designer by trade, whose retrofitting doctrine the entry below quotes. Norman Garwood, production designer of <i>Brazil</i> (BAFTA), flagged post-window with his film.</p>
+          <p style="max-width:700px">The hinge is William Pereira. Before the campus masterplan and Century City, Pereira was a Hollywood art director; the traffic section below documents the loop, a set designer's architecture returning to film as a totalitarian city. Mead crosses the same border from the other side, an industrial designer hired into production design whose architectural rendering for U.S. Steel got him the job.</p>
+          <h4 style="font-family:var(--display);font-weight:400;font-size:1rem;margin:22px 0 10px;line-height:1.45">Contested and unresolved credits, carried as such</h4>
+          <div class="unverified">
+            <ul>
+              <li><b>Bradbury Building, authorship:</b> historically debated. Sumner Hunt held the original commission; George H. Wyman executed the building; SAH Archipedia carries both names. The tabs do not settle it.</li>
+              <li><b>Skybreak House:</b> a Team 4 work, credited four ways by design: Foster, Rogers, Brumwell and Cheesman. Any single name version is a simplification.</li>
+              <li><b>Rudi-Sedlmayer-Halle, architect:</b> sources conflict and the attribution is not published on this page. The year, 1972, and the film use are secure.</li>
+              <li><b>Dallas Apparel Mart Great Hall, building architect:</b> the ASC's 1976 account documents the space and its artist, Paul Maxwell, not its architect.</li>
+              <li><b>Hyatt Regency Houston, architect:</b> not established in the sources read. It is not attributed to John Portman on this page, whatever the atrium type's Atlanta origin.</li>
+              <li><b>Unattributed, film use verified:</b> the Chelsea Drugstore, the Mile Hi Church, the Xerox building in Lexington and the Thousand Oaks Civic Center. See <a href="#unverified">Could not verify</a>.</li>
+            </ul>
+          </div>
+          <p class="xlink">Production design records for the productions named here, with their own makers, materials and gaps, are carried in the <a href="/directory-of-sci-fi-films-and-tv-1967-1984/">Films and TV directory</a>; the records for <i>Space: 1999</i>, <i>Doctor Who</i> and <i>Blake's 7</i> link back to this page. The Control Room dossier's <a href="/the-spaceship-interior-the-control-room/#production-supplement">production supplement</a> carries the same method indoors: plan, lighting, paint and costing for the room these buildings so often contained.</p>
+        </div>
+      </section>
 
       <section class="film" id="prologue">
         <h2>Prologue, before the window <span class="yr">1965 to 1966</span></h2>
@@ -1063,6 +1263,8 @@
             <li><b><i>Blake's 7</i> episode-level locations:</b> a meticulous fan archive only, with no BBC or BFI institutional corroboration found.</li>
             <li><b><i>Soylent Green</i>, the Marina del Rey "Chelsea Towers West":</b> location site only, and in tension with the AFI's "shot entirely at MGM."</li>
             <li><b>Dallas Apparel Mart Great Hall, building architect:</b> the ASC documents the space and its artist, Paul Maxwell, not its architect.</li>
+            <li><b>Thamesmead South, a "Bison Wall Frame" attribution:</b> a recent photography book source names a Bison wall frame system at Thamesmead South. It conflicts with the Thamesmead Community Archive and Historic England, which document the Balency and Schuhl panel system and the on site factory. The Bison attribution is not used.</li>
+            <li><b>Habitat 67, the homes count:</b> this page gives 146 homes; other sources, including the site's Built World research notes, give 158 residences. The module count, 354 prefabricated boxes, is consistent across sources; the homes count is not reconciled here.</li>
           </ul>
         </div>
       </section>
@@ -1088,6 +1290,12 @@
           <li>Photographs: Wikimedia Commons file records, each linked from its caption with its licence (CC BY, CC BY-SA or CC0 as stated there); photographs for which no openly licensed record of the building was found are retained from their credited sources, all rights reserved, as their captions state.</li>
           <li>Screening samples: the films’ own trailers, title sequences and period documentaries, captioned in place as poster frames with watch links to YouTube; selecting a poster loads the youtube-nocookie embed; the Nakagin interior is MoMA’s photogrammetry film, and the Syd Mead film comes from his official channel.</li>
           <li><a href="https://www.architectmagazine.com/design/culture/film-visual-futurist-the-art-and-life-of-syd-mead-and-more_o">Architect magazine, Syd Mead, visual futurist</a> · <a href="https://www.dezeen.com/2019/11/13/team-4-key-projects-foster-rogers-cheesman-brumwell/">Dezeen, Team 4 key projects</a> · <a href="https://bunkerhilllosangeles.com/2025/01/04/bunkerpocalypse-part-ii/">Bunker Hill Los Angeles, The Omega Man location history</a></li>
+          <li>Added for the synthesis tabs, 18 December 2026. Historic England: <a href="https://historicengland.org.uk/listing/the-list/list-entry/1352667">Barbican Estate, list entry 1352667</a> · <a href="https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/970932">Thamesmead, heritage record</a></li>
+          <li><a href="https://www.southbankcentre.co.uk/magazine/concrete-dreams-celebrating-the-southbank-centres-brutalist-buildings/">Southbank Centre, Concrete Dreams</a> · <a href="https://c20society.org.uk/40-buildings-saved/31-hayward-gallery-queen-elizabeth-hall-london">Twentieth Century Society, Hayward Gallery and Queen Elizabeth Hall</a></li>
+          <li><a href="https://thamesmeadcommunityarchive.org.uk/explore/stories/construction-the-making-of-thamesmead/">Thamesmead Community Archive, The Making of Thamesmead</a> · <a href="https://documents.bouldercolorado.gov/WebLink/DocView.aspx?id=206038&amp;dbid=0&amp;repo=LF8PROD2">National Register nomination, Mesa Laboratory, NCAR, via City of Boulder</a></li>
+          <li>David Geiger, <a href="http://www.columbia.edu/cu/gsapp/BT/DOMES/OSAKA/cable.html">U.S. Pavilion at Expo 70, Civil Engineering (ASCE), March 1970, via Columbia University</a> · <a href="https://sah-archipedia.org/buildings/GA-01-121-0082">SAH Archipedia, Hyatt Regency Hotel, Atlanta</a></li>
+          <li><a href="https://www.e-flux.com/announcements/479588/bmw-headquarters-celebrates-50th-anniversary">e-flux, BMW Headquarters celebrates 50 years</a> · <a href="https://www.tensinet.com/index.php/projects-database/projects/3779">Tensinet, Olympiapark roofs, project record</a></li>
+          <li><a href="https://adg.org/awards/hall-of-fame/dale-hennesy/">Art Directors Guild, Hall of Fame: Dale Hennesy</a> · <a href="https://www.criterion.com/films/30441-a-clockwork-orange">Criterion, A Clockwork Orange, credits</a> · <a href="https://www.thesetdecorator.com/awards/bafta">Set Decorators Society, BAFTA production design record</a></li>
         </ul>
       </section>
 
@@ -1374,6 +1582,30 @@
           }, { rootMargin: "-15% 0px -70% 0px" });
           Array.prototype.slice.call(document.querySelectorAll("section[id]")).forEach(function (s) { obs.observe(s); });
         }
+      })();
+    </script>
+    <script>
+      (function () {
+        "use strict";
+        // Synthesis tabs: one panel visible at a time; deep links use
+        // #synth-categories, #synth-eras, #synth-materials, #synth-makers.
+        var nav = document.getElementById("synav");
+        if (!nav) { return; }
+        var btns = Array.prototype.slice.call(nav.querySelectorAll("button"));
+        function go(id) {
+          btns.forEach(function (b) {
+            var on = b.getAttribute("data-tab") === id;
+            b.setAttribute("aria-selected", on ? "true" : "false");
+            var p = document.getElementById("spanel-" + b.getAttribute("data-tab"));
+            if (p) { p.classList.toggle("active", on); }
+          });
+        }
+        nav.addEventListener("click", function (e) {
+          var b = e.target && e.target.closest ? e.target.closest("button") : null;
+          if (b) { go(b.getAttribute("data-tab")); }
+        });
+        var h = (location.hash || "").replace("#synth-", "");
+        if (["categories", "eras", "materials", "makers"].indexOf(h) >= 0) { go(h); }
       })();
     </script>
   </body>
