@@ -6527,7 +6527,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (Tangerine Dream’s score for the 1984 film, in a list of the band’s film work)",
    "target": null
   },
   {
@@ -6553,7 +6553,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (Gil Mellé’s fully electronic score for the 1971 film)",
    "target": null
   },
   {
@@ -6566,7 +6566,7 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "not the book: the mention names Klaus Schulze’s 1979 album Dune, an SF-titled record",
    "target": null
   },
   {
@@ -6579,7 +6579,7 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "not the book: the mention names Herbie Hancock’s 1983 album Future Shock",
    "target": null
   },
   {
@@ -6604,9 +6604,9 @@
    "directory_year": 1969,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-black-corridor-1969"
   },
   {
    "page": "https://theotherfuture.org/hard-rock-and-heavy-metal-the-blue-collar-future/",
@@ -6617,9 +6617,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/"
   },
   {
    "page": "https://theotherfuture.org/hard-rock-and-heavy-metal-the-blue-collar-future/",
@@ -6630,9 +6630,9 @@
    "directory_year": 1969,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-black-corridor-1969"
   },
   {
    "page": "https://theotherfuture.org/hard-rock-and-heavy-metal-the-blue-collar-future/",
@@ -6643,9 +6643,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/"
   },
   {
    "page": "https://theotherfuture.org/graphic-design-the-bought-in-future/",
@@ -6657,7 +6657,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (\"the computer screen on film... 2001: A Space Odyssey (1968) set the template\")",
    "target": null
   },
   {
@@ -6670,7 +6670,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (the Pan Am Space Clipper in Kubrick’s film, sold as a real airline’s future)",
    "target": null
   },
   {
@@ -6709,7 +6709,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (the life-clock crystal among screen uniforms: Star Trek, Space: 1999, UFO)",
    "target": null
   },
   {
@@ -6722,7 +6722,7 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (the stillsuit as designed for the 1984 film, in a section on screen costume grammars)",
    "target": null
   },
   {
@@ -6735,7 +6735,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (an MGM publicity still caption in Sources and Flags)",
    "target": null
   },
   {
@@ -6761,7 +6761,7 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (a film still caption: \"Bob Ringwood (costume design), Dune (1984): the stillsuit as second skin\")",
    "target": null
   },
   {
@@ -6787,7 +6787,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (a chronology of screen costume)",
    "target": null
   },
   {
@@ -6813,7 +6813,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (a film still caption: \"Bill Thomas (costume design), Logan’s Run (1976). Source: MGM film still\")",
    "target": null
   },
   {
@@ -6826,7 +6826,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (a film still caption: \"Hardy Amies (costume design), 2001: A Space Odyssey (1968)\")",
    "target": null
   },
   {
@@ -6852,7 +6852,7 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (\"Blade Runner and Dune layer all three grammars at once\": the 1984 film’s costume)",
    "target": null
   },
   {
@@ -6865,7 +6865,7 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (a film still caption: \"Bob Ringwood (costume design), Dune (1984): Paul Atreides\")",
    "target": null
   },
   {
@@ -6878,7 +6878,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (screen uniforms: Star Trek TOS, UFO, Space: 1999)",
    "target": null
   },
   {
@@ -6904,7 +6904,7 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (\"Blade Runner and Dune (1982–84) close the window by hybridising all three\": screen costume)",
    "target": null
   },
   {
@@ -6917,7 +6917,7 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (a film still caption: \"Dune (1984): uniform as life-support workwear\")",
    "target": null
   },
   {
@@ -6930,7 +6930,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (a film still caption: \"Hardy Amies (costume design), 2001: A Space Odyssey (1968): Amies restraint\")",
    "target": null
   },
   {
@@ -6943,7 +6943,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "mention already inside a link (#/analysis); left as it stands",
    "target": null
   },
   {
@@ -6956,7 +6956,7 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "mention already inside a link (#/open-questions); left as it stands",
    "target": null
   },
   {
@@ -6981,9 +6981,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#ettinger"
   },
   {
    "page": "https://theotherfuture.org/the-goo-tube-and-cryo-a-history/",
@@ -6994,9 +6994,9 @@
    "directory_year": 1969,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dune-messiah-1969"
   },
   {
    "page": "https://theotherfuture.org/the-goo-tube-and-cryo-a-history/",
@@ -7046,9 +7046,9 @@
    "directory_year": 1969,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dune-messiah-1969"
   },
   {
    "page": "https://theotherfuture.org/the-goo-tube-and-cryo-a-history/",
@@ -7086,7 +7086,7 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (\"Lynch’s Dune is the period’s screen Dune\", in the screening room)",
    "target": null
   },
   {
@@ -7176,9 +7176,9 @@
    "directory_year": 1974,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-forever-war-1974"
   },
   {
    "page": "https://theotherfuture.org/the-goo-tube-and-cryo-a-history/",
@@ -7267,9 +7267,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#ettinger"
   },
   {
    "page": "https://theotherfuture.org/the-goo-tube-and-cryo-a-history/",
@@ -7294,7 +7294,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "mention already inside a link (https://en.wikipedia.org/wiki/The_Forever_War); left as it stands",
    "target": null
   },
   {
@@ -7320,7 +7320,7 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (the 1984 trailer, in the page’s imagery notes)",
    "target": null
   },
   {
@@ -7345,9 +7345,9 @@
    "directory_year": 1969,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dune-messiah-1969"
   },
   {
    "page": "https://theotherfuture.org/ai-as-a-new-medium-for-science-fiction/",
