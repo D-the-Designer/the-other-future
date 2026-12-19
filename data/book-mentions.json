@@ -6111,7 +6111,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (the title sits in a film still caption: \"Andrei Tarkovsky, Solaris (1972)... Mosfilm film still\")",
    "target": null
   },
   {
@@ -6124,7 +6124,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (the title sits in a theatrical poster caption, \"Original theatrical poster for 2001: A Space Odyssey (1968)\")",
    "target": null
   },
   {
@@ -6137,7 +6137,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (a film still caption in the Eastern Europe section: \"Still from Solaris (1972)\")",
    "target": null
   },
   {
@@ -6176,7 +6176,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "named as a film still source in the page’s image credits (\"the Solaris and Stalker stills via Senses Atlas and JustWatch\")",
    "target": null
   },
   {
@@ -6214,9 +6214,9 @@
    "directory_year": 1969,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dune-messiah-1969"
   },
   {
    "page": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/",
@@ -6227,9 +6227,9 @@
    "directory_year": 1976,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-children-of-dune-1976"
   },
   {
    "page": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/",
@@ -6240,9 +6240,9 @@
    "directory_year": 1976,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-children-of-dune-1976"
   },
   {
    "page": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/",
@@ -6253,9 +6253,9 @@
    "directory_year": 1969,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dune-messiah-1969"
   },
   {
    "page": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/",
@@ -6292,9 +6292,9 @@
    "directory_year": 1969,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dune-messiah-1969"
   },
   {
    "page": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/",
@@ -6305,9 +6305,9 @@
    "directory_year": 1976,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-children-of-dune-1976"
   },
   {
    "page": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/",
@@ -6331,9 +6331,9 @@
    "directory_year": 1976,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-children-of-dune-1976"
   },
   {
    "page": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/",
@@ -6357,9 +6357,9 @@
    "directory_year": 1969,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dune-messiah-1969"
   },
   {
    "page": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/",
@@ -6435,9 +6435,9 @@
    "directory_year": 1969,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dune-messiah-1969"
   },
   {
    "page": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/",
@@ -6448,9 +6448,9 @@
    "directory_year": 1976,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-children-of-dune-1976"
   },
   {
    "page": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/",
@@ -6461,9 +6461,9 @@
    "directory_year": 1969,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dune-messiah-1969"
   },
   {
    "page": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/",
@@ -6474,9 +6474,9 @@
    "directory_year": 1976,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-children-of-dune-1976"
   },
   {
    "page": "https://theotherfuture.org/novelizations-and-70s-pulp/",
@@ -6487,9 +6487,9 @@
    "directory_year": 1967,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-rosemary-s-baby-1967"
   },
   {
    "page": "https://theotherfuture.org/exploitation-films/",
@@ -6501,7 +6501,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "reason": "film reference (Castle produced, and did not direct, the 1968 film; the entry corrects a frequent credit error)",
    "target": null
   },
   {
