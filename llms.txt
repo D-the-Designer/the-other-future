@@ -79,7 +79,7 @@ The reference layer: countries, books, films, posters, covers, magazines, pulp.
 - [Science Fiction by Country, 1967-1985](https://theotherfuture.org/science-fiction-by-country-1967-1985/): the field country by country, inside the window
 - [Dune: The Adaptation and the Original Art](https://theotherfuture.org/dune-the-adaptation-and-the-original-art/): the adaptation history and the original art, 1963 to 1984: Schoenherr and Pennington, the Jacobs and Jodorowsky attempts, and the road to the 1984 film
 - [Directory of Sci-Fi Books, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/): the books year by year: 299 novels, the original-anthology series and single-author collections, and the magazines and records the field ran on
-- [Directory of Sci-Fi Films and TV, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/): 582 features, series, TV movies and annex titles, every title carrying the same six links out
+- [Directory of Sci-Fi Films and TV, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/): 603 features, series, TV movies and annex titles, every title carrying the same six links out
 - [Directory of Sci-Fi Posters, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/): the period's posters, listed
 - [Directory of Sci-Fi Novel Covers, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/): the period's covers, listed
 - [Directory of Sci-Fi Magazines and Zines, 1967-1984](https://theotherfuture.org/directory-of-sci-fi-magazines-and-zines-1967-1984/): the magazines and zines that carried the field
@@ -129,7 +129,7 @@ Where the field went, and who keeps the record.
 The reference directories are exported as JSON, one file per directory, carrying the fields the pages themselves show. The exports are generated from the pages' own data at https://theotherfuture.org/data/ and follow the same citation rule: cite the sources named on the page, not the export.
 
 - [books.json](https://theotherfuture.org/data/books.json): Directory of Sci-Fi Books, 1967-1984: the 299 novels, as JSON
-- [films-and-tv.json](https://theotherfuture.org/data/films-and-tv.json): Directory of Sci-Fi Films and TV, 1967-1984: 582 entries, as JSON
+- [films-and-tv.json](https://theotherfuture.org/data/films-and-tv.json): Directory of Sci-Fi Films and TV, 1967-1984: 603 entries, as JSON
 - [posters.json](https://theotherfuture.org/data/posters.json): Directory of Sci-Fi Posters, 1967-1984, as JSON
 - [novel-covers.json](https://theotherfuture.org/data/novel-covers.json): Directory of Sci-Fi Novel Covers, 1967-1984, as JSON
 - [magazines.json](https://theotherfuture.org/data/magazines.json): Directory of Sci-Fi Magazines and Zines, 1967-1984, as JSON

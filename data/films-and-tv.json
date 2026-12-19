@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Films and TV, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/",
- "count": 582,
+ "count": 603,
  "sections": {
   "features": [
    {
@@ -6994,6 +6994,22 @@
     }
    },
    {
+    "title": "Space Ghost",
+    "year": 1966,
+    "run": "1966–1968; new segments 1981–82",
+    "country": "USA",
+    "director_or_creator": "Alex Toth (design); Hanna-Barbera",
+    "note": "Space Ghost and Dino Boy on CBS: Toth’s ghost-suited hero, a boundary root filed at its start year, revived inside the window with 22 new segments in NBC’s Space Stars (1981).",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Space%20Ghost%201966&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Space%20Ghost%201966",
+     "trailer": "https://www.youtube.com/results?search_query=Space%20Ghost%201966%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Space%20Ghost%201966",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Space%20Ghost",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Space%20Ghost%201966%20movie%20poster"
+    }
+   },
+   {
     "title": "The Prisoner",
     "year": 1967,
     "run": "1967–1968 · 17 episodes",
@@ -7065,6 +7081,38 @@
     }
    },
    {
+    "title": "The Herculoids",
+    "year": 1967,
+    "run": "1967–1968; new segments 1981–82",
+    "country": "USA",
+    "director_or_creator": "Alex Toth; Hanna-Barbera",
+    "note": "A human family on the planet Amzot, defended by energy creatures; designed by Toth for CBS and revived in the Space Stars segments of 1981.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=The%20Herculoids%201967&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=The%20Herculoids%201967",
+     "trailer": "https://www.youtube.com/results?search_query=The%20Herculoids%201967%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=The%20Herculoids%201967",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=The%20Herculoids",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=The%20Herculoids%201967%20movie%20poster"
+    }
+   },
+   {
+    "title": "Journey to the Center of the Earth",
+    "year": 1967,
+    "run": "1967 · 17 episodes",
+    "country": "USA",
+    "director_or_creator": "Filmation, with 20th Century Fox TV",
+    "note": "Professor Lindenbrook’s party, still underground; a cartoon sequel to Fox’s 1959 feature, on ABC.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Journey%20to%20the%20Center%20of%20the%20Earth%201967&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Journey%20to%20the%20Center%20of%20the%20Earth%201967",
+     "trailer": "https://www.youtube.com/results?search_query=Journey%20to%20the%20Center%20of%20the%20Earth%201967%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Journey%20to%20the%20Center%20of%20the%20Earth%201967",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Journey%20to%20the%20Center%20of%20the%20Earth",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Journey%20to%20the%20Center%20of%20the%20Earth%201967%20movie%20poster"
+    }
+   },
+   {
     "title": "Land of the Giants",
     "year": 1968,
     "run": "1968–1970",
@@ -7078,6 +7126,22 @@
      "youtube": "https://www.youtube.com/results?search_query=Land%20of%20the%20Giants%201968",
      "where_to_watch": "https://www.justwatch.com/us/search?q=Land%20of%20the%20Giants",
      "poster_art": "https://www.google.com/search?tbm=isch&q=Land%20of%20the%20Giants%201968%20movie%20poster"
+    }
+   },
+   {
+    "title": "Fantastic Voyage",
+    "year": 1968,
+    "run": "1968–1969 · 17 episodes",
+    "country": "USA",
+    "director_or_creator": "Filmation, with 20th Century Fox TV",
+    "note": "The 1966 feature’s shrinking premise as a standing force: the Combined Miniature Defense Force and its craft Voyager, on ABC.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Fantastic%20Voyage%201968&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Fantastic%20Voyage%201968",
+     "trailer": "https://www.youtube.com/results?search_query=Fantastic%20Voyage%201968%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Fantastic%20Voyage%201968",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Fantastic%20Voyage",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Fantastic%20Voyage%201968%20movie%20poster"
     }
    },
    {
@@ -7236,6 +7300,22 @@
     }
    },
    {
+    "title": "Sealab 2020",
+    "year": 1972,
+    "run": "1972 · 13 episodes aired",
+    "country": "USA",
+    "director_or_creator": "Hanna-Barbera",
+    "note": "A research colony on the Challenger Seamount in a then-future 2020; NBC’s undersea SF, made to an educational brief.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Sealab%202020%201972&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Sealab%202020%201972",
+     "trailer": "https://www.youtube.com/results?search_query=Sealab%202020%201972%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Sealab%202020%201972",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Sealab%202020",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Sealab%202020%201972%20movie%20poster"
+    }
+   },
+   {
     "title": "Moonbase 3",
     "year": 1973,
     "run": "1973 · 6 episodes",
@@ -7281,6 +7361,41 @@
      "youtube": "https://www.youtube.com/results?search_query=Star%20Trek%3A%20The%20Animated%20Series%201973",
      "where_to_watch": "https://www.justwatch.com/us/search?q=Star%20Trek%3A%20The%20Animated%20Series",
      "poster_art": "https://www.google.com/search?tbm=isch&q=Star%20Trek%3A%20The%20Animated%20Series%201973%20movie%20poster"
+    }
+   },
+   {
+    "title": "My Favorite Martians",
+    "year": 1973,
+    "run": "1973 · 16 episodes",
+    "country": "USA",
+    "director_or_creator": "Filmation, with Jack Chertok Productions",
+    "note": "The 1963–66 sitcom as a Saturday-morning cartoon, on CBS; Jonathan Harris voices Uncle Martin, and scripts were drawn from the live-action series’ unmade fourth season.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=My%20Favorite%20Martians%201973&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=My%20Favorite%20Martians%201973",
+     "trailer": "https://www.youtube.com/results?search_query=My%20Favorite%20Martians%201973%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=My%20Favorite%20Martians%201973",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=My%20Favorite%20Martians",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=My%20Favorite%20Martians%201973%20movie%20poster"
+    }
+   },
+   {
+    "title": "Super Friends",
+    "year": 1973,
+    "run": "1973–1985",
+    "country": "USA",
+    "director_or_creator": "Hanna-Barbera",
+    "note": "DC’s heroes in hour-long episodes first (1973, with Wendy, Marvin and Wonder Dog), then under successive titles to 1985; superhero animation, included under the animation facet by the same policy as the 1967 titles.",
+    "flags": [
+     "borderline"
+    ],
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Super%20Friends%201973&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Super%20Friends%201973",
+     "trailer": "https://www.youtube.com/results?search_query=Super%20Friends%201973%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Super%20Friends%201973",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Super%20Friends",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Super%20Friends%201973%20movie%20poster"
     }
    },
    {
@@ -7345,6 +7460,22 @@
      "youtube": "https://www.youtube.com/results?search_query=Land%20of%20the%20Lost%201974",
      "where_to_watch": "https://www.justwatch.com/us/search?q=Land%20of%20the%20Lost",
      "poster_art": "https://www.google.com/search?tbm=isch&q=Land%20of%20the%20Lost%201974%20movie%20poster"
+    }
+   },
+   {
+    "title": "Valley of the Dinosaurs",
+    "year": 1974,
+    "run": "1974 · 16 episodes",
+    "country": "USA",
+    "director_or_creator": "Hanna-Barbera",
+    "note": "The Butler family swept through a whirlpool into a prehistoric valley; CBS’s animated companion to Land of the Lost, which began the same morning.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Valley%20of%20the%20Dinosaurs%201974&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Valley%20of%20the%20Dinosaurs%201974",
+     "trailer": "https://www.youtube.com/results?search_query=Valley%20of%20the%20Dinosaurs%201974%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Valley%20of%20the%20Dinosaurs%201974",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Valley%20of%20the%20Dinosaurs",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Valley%20of%20the%20Dinosaurs%201974%20movie%20poster"
     }
    },
    {
@@ -7518,6 +7649,25 @@
     }
    },
    {
+    "title": "Tarzan, Lord of the Jungle",
+    "year": 1976,
+    "run": "1976–1979 · 36 episodes",
+    "country": "USA",
+    "director_or_creator": "Filmation",
+    "note": "Burroughs’s hero, rotoscoped after Burne Hogarth’s drawings; lost-world adventure with SF episodes (a space god, a land beneath the Earth), included under the animation facet.",
+    "flags": [
+     "borderline"
+    ],
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Tarzan%2C%20Lord%20of%20the%20Jungle%201976&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Tarzan%2C%20Lord%20of%20the%20Jungle%201976",
+     "trailer": "https://www.youtube.com/results?search_query=Tarzan%2C%20Lord%20of%20the%20Jungle%201976%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Tarzan%2C%20Lord%20of%20the%20Jungle%201976",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Tarzan%2C%20Lord%20of%20the%20Jungle",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Tarzan%2C%20Lord%20of%20the%20Jungle%201976%20movie%20poster"
+    }
+   },
+   {
     "title": "The Bionic Woman",
     "year": 1976,
     "run": "1976–1978",
@@ -7663,6 +7813,23 @@
      "youtube": "https://www.youtube.com/results?search_query=Space%20Academy%201977",
      "where_to_watch": "https://www.justwatch.com/us/search?q=Space%20Academy",
      "poster_art": "https://www.google.com/search?tbm=isch&q=Space%20Academy%201977%20movie%20poster"
+    }
+   },
+   {
+    "title": "The Space Sentinels",
+    "alt_title": "The Young Sentinels",
+    "year": 1977,
+    "run": "1977 · 13 episodes",
+    "country": "USA",
+    "director_or_creator": "Filmation",
+    "note": "Three young heroes run by the computer Sentinel One from a volcano base; begun as The Young Sentinels and retitled mid-run to lean on Star Wars, on NBC.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=The%20Space%20Sentinels%201977&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=The%20Space%20Sentinels%201977",
+     "trailer": "https://www.youtube.com/results?search_query=The%20Space%20Sentinels%201977%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=The%20Space%20Sentinels%201977",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=The%20Space%20Sentinels",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=The%20Space%20Sentinels%201977%20movie%20poster"
     }
    },
    {
@@ -7822,6 +7989,55 @@
     }
    },
    {
+    "title": "Battle of the Planets",
+    "year": 1978,
+    "run": "1978–1980 · 85 episodes",
+    "country": "USA/Japan",
+    "director_or_creator": "Sandy Frank; Tatsunoko (original)",
+    "note": "Science Ninja Team Gatchaman (Japan, 1972) re-edited for US syndication: 85 of its 105 episodes, the violence cut and the robot 7-Zark-7 added to cover the joins.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Battle%20of%20the%20Planets%201978&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Battle%20of%20the%20Planets%201978",
+     "trailer": "https://www.youtube.com/results?search_query=Battle%20of%20the%20Planets%201978%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Battle%20of%20the%20Planets%201978",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Battle%20of%20the%20Planets",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Battle%20of%20the%20Planets%201978%20movie%20poster"
+    }
+   },
+   {
+    "title": "Godzilla",
+    "alt_title": "The Godzilla Power Hour",
+    "year": 1978,
+    "run": "1978–1979 · 26 episodes",
+    "country": "USA/Japan",
+    "director_or_creator": "Hanna-Barbera, with Toho",
+    "note": "Toho’s monster as a Saturday-morning ally, summoned by the crew of the research vessel Calico; Godzooky added for comedy, and Ted Cassidy’s voice in place of the trademark roar, on NBC.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Godzilla%201978&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Godzilla%201978",
+     "trailer": "https://www.youtube.com/results?search_query=Godzilla%201978%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Godzilla%201978",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Godzilla",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Godzilla%201978%20movie%20poster"
+    }
+   },
+   {
+    "title": "Jason of Star Command",
+    "year": 1978,
+    "run": "1978–1979 · 28 episodes",
+    "country": "USA",
+    "director_or_creator": "Arthur H. Nadel; Filmation",
+    "note": "Live action, not a cartoon: a soldier of fortune against the Dragonship of Dragos, spun out of Space Academy. The first season ran as 15-minute serial chapters inside Tarzan and the Super 7; the second stood alone in half hours, on CBS.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Jason%20of%20Star%20Command%201978&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Jason%20of%20Star%20Command%201978",
+     "trailer": "https://www.youtube.com/results?search_query=Jason%20of%20Star%20Command%201978%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Jason%20of%20Star%20Command%201978",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Jason%20of%20Star%20Command",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Jason%20of%20Star%20Command%201978%20movie%20poster"
+    }
+   },
+   {
     "title": "Sapphire & Steel",
     "year": 1979,
     "run": "1979–1982",
@@ -7924,6 +8140,38 @@
     }
    },
    {
+    "title": "The New Adventures of Flash Gordon",
+    "year": 1979,
+    "run": "1979–1982 · 32 episodes",
+    "country": "USA",
+    "director_or_creator": "Filmation, with King Features",
+    "note": "Ming the Merciless again: a 16-chapter serial in the 1930s manner first, then single episodes; among the most faithful Saturday-morning adaptations, on NBC.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=The%20New%20Adventures%20of%20Flash%20Gordon%201979&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=The%20New%20Adventures%20of%20Flash%20Gordon%201979",
+     "trailer": "https://www.youtube.com/results?search_query=The%20New%20Adventures%20of%20Flash%20Gordon%201979%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=The%20New%20Adventures%20of%20Flash%20Gordon%201979",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=The%20New%20Adventures%20of%20Flash%20Gordon",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=The%20New%20Adventures%20of%20Flash%20Gordon%201979%20movie%20poster"
+    }
+   },
+   {
+    "title": "Star Blazers",
+    "year": 1979,
+    "run": "1979–1984",
+    "country": "USA/Japan",
+    "director_or_creator": "Westchester Corp.; Claster Television",
+    "note": "Space Battleship Yamato (see non-Anglophone series, 1974) re-voiced for US syndication: the Iscandar and Comet Empire seasons in 1979–80, the Bolar Wars season adapted in 1984 and only test-marketed at the time.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Star%20Blazers%201979&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Star%20Blazers%201979",
+     "trailer": "https://www.youtube.com/results?search_query=Star%20Blazers%201979%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Star%20Blazers%201979",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Star%20Blazers",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Star%20Blazers%201979%20movie%20poster"
+    }
+   },
+   {
     "title": "Galactica 1980",
     "year": 1980,
     "run": "1980",
@@ -7988,6 +8236,22 @@
      "youtube": "https://www.youtube.com/results?search_query=Hammer%20House%20of%20Horror%201980",
      "where_to_watch": "https://www.justwatch.com/us/search?q=Hammer%20House%20of%20Horror",
      "poster_art": "https://www.google.com/search?tbm=isch&q=Hammer%20House%20of%20Horror%201980%20movie%20poster"
+    }
+   },
+   {
+    "title": "Thundarr the Barbarian",
+    "year": 1980,
+    "run": "1980–1982 · 21 episodes",
+    "country": "USA",
+    "director_or_creator": "Steve Gerber; Ruby-Spears",
+    "note": "Two thousand years after a passing comet broke the Moon (1994, in the telling), a barbarian, a sorceress and a beast-man cross a ruined Earth of science and sorcery; character designs by Alex Toth and Jack Kirby, on ABC.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Thundarr%20the%20Barbarian%201980&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Thundarr%20the%20Barbarian%201980",
+     "trailer": "https://www.youtube.com/results?search_query=Thundarr%20the%20Barbarian%201980%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Thundarr%20the%20Barbarian%201980",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Thundarr%20the%20Barbarian",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Thundarr%20the%20Barbarian%201980%20movie%20poster"
     }
    },
    {
@@ -8061,6 +8325,22 @@
     }
    },
    {
+    "title": "Blackstar",
+    "year": 1981,
+    "run": "1981 · 13 episodes",
+    "country": "USA",
+    "director_or_creator": "Filmation",
+    "note": "Astronaut John Blackstar stranded on the planet Sagar, holding one half of the Power Sword against the Overlord who holds the other; Filmation’s sword-and-planet rehearsal for He-Man, on CBS.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Blackstar%201981&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Blackstar%201981",
+     "trailer": "https://www.youtube.com/results?search_query=Blackstar%201981%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Blackstar%201981",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Blackstar",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Blackstar%201981%20movie%20poster"
+    }
+   },
+   {
     "title": "Knight Rider",
     "year": 1982,
     "run": "1982–1986",
@@ -8122,6 +8402,22 @@
      "youtube": "https://www.youtube.com/results?search_query=The%20Phoenix%201982",
      "where_to_watch": "https://www.justwatch.com/us/search?q=The%20Phoenix",
      "poster_art": "https://www.google.com/search?tbm=isch&q=The%20Phoenix%201982%20movie%20poster"
+    }
+   },
+   {
+    "title": "Gilligan's Planet",
+    "year": 1982,
+    "run": "1982 · 13 episodes",
+    "country": "USA",
+    "director_or_creator": "Filmation, with MGM/UA Television",
+    "note": "The Professor’s home-made rocket strands the castaways a second time, on an alien planet; the original cast voices, Tina Louise excepted, and Filmation’s last network Saturday-morning cartoon, on CBS.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Gilligan's%20Planet%201982&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Gilligan's%20Planet%201982",
+     "trailer": "https://www.youtube.com/results?search_query=Gilligan's%20Planet%201982%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Gilligan's%20Planet%201982",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Gilligan's%20Planet",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Gilligan's%20Planet%201982%20movie%20poster"
     }
    },
    {
@@ -8189,6 +8485,44 @@
      "youtube": "https://www.youtube.com/results?search_query=Terrahawks%201983",
      "where_to_watch": "https://www.justwatch.com/us/search?q=Terrahawks",
      "poster_art": "https://www.google.com/search?tbm=isch&q=Terrahawks%201983%20movie%20poster"
+    }
+   },
+   {
+    "title": "Dungeons & Dragons",
+    "year": 1983,
+    "run": "1983–1985 · 27 episodes",
+    "country": "USA/Japan",
+    "director_or_creator": "Marvel Productions, with TSR",
+    "note": "Six children armed by the Dungeon Master and hunted by Venger; the game as a cartoon, animated by Toei and cancelled before its scripted finale, Requiem, could be made. Fantasy, included under the animation facet.",
+    "flags": [
+     "borderline"
+    ],
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Dungeons%20%26%20Dragons%201983&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Dungeons%20%26%20Dragons%201983",
+     "trailer": "https://www.youtube.com/results?search_query=Dungeons%20%26%20Dragons%201983%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Dungeons%20%26%20Dragons%201983",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Dungeons%20%26%20Dragons",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Dungeons%20%26%20Dragons%201983%20movie%20poster"
+    }
+   },
+   {
+    "title": "He-Man and the Masters of the Universe",
+    "year": 1983,
+    "run": "1983–1985 · 130 episodes",
+    "country": "USA",
+    "director_or_creator": "Filmation, for Mattel",
+    "note": "Sword-and-planet Eternia in first-run syndication: the first syndicated cartoon built on a toy line, at 65 episodes a season, and the shape of the decade that followed. Included under the animation facet, by the same policy as The Transformers.",
+    "flags": [
+     "borderline"
+    ],
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=He-Man%20and%20the%20Masters%20of%20the%20Universe%201983&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=He-Man%20and%20the%20Masters%20of%20the%20Universe%201983",
+     "trailer": "https://www.youtube.com/results?search_query=He-Man%20and%20the%20Masters%20of%20the%20Universe%201983%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=He-Man%20and%20the%20Masters%20of%20the%20Universe%201983",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=He-Man%20and%20the%20Masters%20of%20the%20Universe",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=He-Man%20and%20the%20Masters%20of%20the%20Universe%201983%20movie%20poster"
     }
    },
    {
@@ -8310,7 +8644,7 @@
     "run": "1974–1975",
     "country": "Japan",
     "director_or_creator": "Leiji Matsumoto",
-    "note": "Animated series; Earth has one year to reach Iscandar. Parent of the 1977–83 features in the film section.",
+    "note": "Animated series; Earth has one year to reach Iscandar. Parent of the 1977–83 features in the film section; its US version is listed separately as Star Blazers (1979).",
     "production_design": "[Documented] The ship began as Asteroid Ship Icarus and Asteroid 6, a hollowed asteroid vessel, before producer Yoshinobu Nishizaki and writers Eiichi Yamamoto and Aritsune Toyota settled on the Imperial Japanese Navy battleship Yamato, a decision that predates Leiji Matsumoto joining as art director and setting designer. [Contested] Authorship: Matsumoto is credited with setting design and art direction, while a later court ruling recognised Nishizaki as author of the Yamato works; the credit should not be simplified to Matsumoto alone. [Documented] Matsumoto lengthened and sleekened the hull, away from art deco styling towards functional Second World War machinery, while Studio Nue, credited as design collaborator, cleaned up and extended the mecha under Matsumoto's approval, with Kazutaka Miyatake and Naoyuki Katoh designing. [Documented] Comprehensive model sheets became necessary once many animators had to draw the ship from every angle, and design art is reproduced in the 1977 Roman Album, the first in Tokuma Shoten's series. [Single source] Chief director Noboru Ishiguro recalled episode 1 using twice the intended cels and budget, and the run cut from 39 episodes to 26; he also recalled optical compositing requiring masks, a day and about $3,000 for one scene. [Single source] A 1977 magazine report claimed dozens of colours were tested to convey the weight of a massive block of iron, with the paint supplier left with many unused colours. [Open] No per episode yen budget, complete settei volume, colour specification chart, cel paint material list or named background studio for the television series was found; the 1977 feature is a re edit of the series, with background art by Hachiro Tsukima.",
     "design_dossiers": [
      {
@@ -8364,6 +8698,23 @@
      "youtube": "https://www.youtube.com/results?search_query=Mobile%20Suit%20Gundam%201979",
      "where_to_watch": "https://www.justwatch.com/us/search?q=Mobile%20Suit%20Gundam",
      "poster_art": "https://www.google.com/search?tbm=isch&q=Mobile%20Suit%20Gundam%201979%20movie%20poster"
+    }
+   },
+   {
+    "title": "Ulysses 31",
+    "alt_title": "Ulysse 31",
+    "year": 1981,
+    "run": "1981–1982 · 26 episodes",
+    "country": "France/Japan",
+    "director_or_creator": "Jean Chalopin; DIC Audiovisuel & Tokyo Movie Shinsha",
+    "note": "The Odyssey in the 31st century: Ulysses and his crew cursed to wander the Olympus galaxy; a French-Japanese co-production for FR3, thin in the English-language record.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Ulysses%2031%201981&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Ulysses%2031%201981",
+     "trailer": "https://www.youtube.com/results?search_query=Ulysses%2031%201981%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Ulysses%2031%201981",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Ulysses%2031",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Ulysses%2031%201981%20movie%20poster"
     }
    }
   ],
