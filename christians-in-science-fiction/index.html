@@ -8,7 +8,7 @@
 <title>Christians in Science Fiction</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Archivo:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 
   /* Lazenby Computer, self-hosted (copied from The Other Future home page) */
@@ -33,10 +33,10 @@
   *{box-sizing:border-box}
   html{scroll-behavior:smooth;scroll-padding-top:24px}
   @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;font-size:16px;line-height:1.55}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55}
   h1,h2,h3{font-family:"Michroma",sans-serif;font-weight:400}
   p,li,blockquote{overflow-wrap:break-word}
-  a{color:var(--accent);text-underline-offset:3px}
+  a{color:var(--signal-text);text-underline-offset:3px}
   .wrap{max-width:1180px;margin:0 auto;padding:0 20px 64px}
   /* Masthead wordmark */
   .masthead{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;padding:20px 0 2px}
@@ -45,8 +45,8 @@
   /* Hero */
   .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;padding:28px 0 28px;align-items:start}
   .hero h1{font-size:clamp(1.75rem,4.6vw,3rem);line-height:1.12;margin:0 0 16px;color:var(--ink)}
-  .hero .lede{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(1.15rem,2.4vw,1.45rem);line-height:1.4;margin:0 0 18px;color:var(--ink)}
-  .hero p{color:var(--ink);max-width:700px;font-family:"Source Serif 4",Georgia,serif;font-size:1.02rem}
+  .hero .lede{font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:clamp(1.15rem,2.4vw,1.45rem);line-height:1.4;margin:0 0 18px;color:var(--ink)}
+  .hero p{color:var(--ink);max-width:700px;font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:1.02rem}
   .hero p strong{color:var(--ink)}
   .hero figure{margin:0}
   .hero figure img{width:100%;height:auto;display:block;border:1px solid var(--line);box-shadow:var(--shadow)}
@@ -54,13 +54,13 @@
   .imgcap{font-family:"Archivo",sans-serif;font-size:13px;color:var(--muted);line-height:1.45;margin:-4px 0 10px}
   /* METHOD component */
   .method{border:1px solid var(--line);background:var(--surface);padding:16px 18px;margin-top:20px;max-width:700px}
-  .method-label{font-family:"Michroma",sans-serif;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:8px}
+  .method-label{font-family:"Michroma",sans-serif;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--signal-text);display:block;margin-bottom:8px}
   .method h2{font-size:.98rem;margin:0 0 6px;font-family:"Archivo",sans-serif;font-weight:700;line-height:1.35}
-  .method p{margin:0;font-size:.95rem;color:var(--ink);font-family:"Source Serif 4",Georgia,serif}
+  .method p{margin:0;font-size:.95rem;color:var(--ink);font-family:"Archivo",Helvetica,Arial,sans-serif}
   .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 8px}
   .fact{background:var(--surface);border:1px solid var(--line);padding:14px 16px}
   .fact b{display:block;font-family:"Michroma",sans-serif;font-size:1.35rem;line-height:1.15;color:var(--ink)}
-  .fact span{font-size:.86rem;color:var(--ink);display:block;margin-top:6px;line-height:1.45;font-family:"Source Serif 4",Georgia,serif}
+  .fact span{font-size:.86rem;color:var(--ink);display:block;margin-top:6px;line-height:1.45;font-family:"Archivo",Helvetica,Arial,sans-serif}
   /* Section nav: one pill pattern, scrolls horizontally with a fade */
   nav.toc{position:sticky;top:0;z-index:20;background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin:18px 0 8px}
   nav.toc ul{list-style:none;margin:0;padding:2px 2px 6px;display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(to right,#000 88%,transparent 100%);-webkit-mask-image:linear-gradient(to right,#000 88%,transparent 100%)}
@@ -70,79 +70,79 @@
   nav.toc a[aria-current="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
   section{padding:30px 0 6px;scroll-margin-top:84px}
   section>h2{font-size:clamp(1.35rem,3vw,1.85rem);line-height:1.2;margin:0 0 10px}
-  section>.intro{color:var(--ink);max-width:700px;margin:0 0 20px;font-family:"Source Serif 4",Georgia,serif;font-size:1.02rem}
+  section>.intro{color:var(--ink);max-width:700px;margin:0 0 20px;font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:1.02rem}
   section>.intro strong{color:var(--ink)}
   h3.sub{font-size:1.05rem;margin:26px 0 12px;line-height:1.35}
   /* Timeline */
   .timeline{border-left:3px solid var(--line);margin:10px 0 10px 8px;padding:0;list-style:none}
   .timeline li{position:relative;padding:0 0 18px 26px}
   .timeline li::before{content:"";position:absolute;left:-8px;top:5px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}
-  .timeline .yr{font-family:"IBM Plex Mono",monospace;font-weight:600;color:var(--ink);font-size:.92rem}
-  .timeline p{margin:2px 0 0;max-width:700px;color:var(--ink);font-family:"Source Serif 4",Georgia,serif}
+  .timeline .yr{font-family:"Michroma","Eurostile",sans-serif;font-weight:600;color:var(--ink);font-size:.92rem}
+  .timeline p{margin:2px 0 0;max-width:700px;color:var(--ink);font-family:"Archivo",Helvetica,Arial,sans-serif}
   .timeline p span{color:var(--ink)}
   /* Writers */
   .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
   .filters button{font:inherit;font-size:.9rem;font-weight:600;padding:8px 14px;min-height:40px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;border-radius:999px}
-  .filters button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+  .filters button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--signal-text)}
   .writers{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   .writer{background:var(--surface);border:1px solid var(--line);padding:18px 20px}
   .writer h3{margin:0 0 2px;font-size:1.02rem;line-height:1.3}
-  .writer .dates{font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:var(--muted)}
-  .tag{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:3px 9px;background:transparent;color:var(--ink);margin:8px 6px 8px 0;border:1px solid var(--ink);border-radius:999px;line-height:1.5}
-  .tag.contrast{border-color:var(--accent);color:var(--accent)}
-  .tag.later{border:1px dashed var(--muted);color:var(--muted)}
+  .writer .dates{font-family:"Michroma","Eurostile",sans-serif;font-size:.82rem;color:var(--muted)}
+  .tag{display:inline-block;font-family:"Michroma","Eurostile",sans-serif;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:3px 9px;background:transparent;color:var(--ink);margin:8px 6px 8px 0;border:1px solid var(--ink);border-radius:999px;line-height:1.5}
+  .tag.contrast{border-color:var(--signal-text);color:var(--signal-text)}
+  .tag.later{border:1px solid var(--muted);color:var(--muted)}
   .grade-key{font-size:.85rem;color:var(--muted);margin:0 0 14px}
   .grade-key .tag{margin:0 4px 0 2px}
-  .writer p{margin:6px 0;font-size:.98rem;color:var(--ink);font-family:"Source Serif 4",Georgia,serif}
+  .writer p{margin:6px 0;font-size:.98rem;color:var(--ink);font-family:"Archivo",Helvetica,Arial,sans-serif}
   .writer p.small{font-size:.92rem;color:var(--ink)}
   .src{font-size:.8rem;color:var(--muted);font-family:"Archivo",sans-serif}
-  .src a{color:var(--accent)}
-  blockquote{margin:14px 0;padding:14px 18px;background:var(--quote-bg);border-left:4px solid var(--accent);font-family:"Source Serif 4",Georgia,serif;font-size:1.08rem;line-height:1.45;color:var(--ink)}
+  .src a{color:var(--signal-text)}
+  blockquote{margin:14px 0;padding:14px 18px;background:var(--quote-bg);border-left:4px solid var(--accent);font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:1.08rem;line-height:1.45;color:var(--ink)}
   blockquote p{margin:0 0 6px}
   blockquote cite{font-family:"Archivo",sans-serif;font-style:normal;font-size:.82rem;color:var(--muted)}
   /* Pull element: relief inside the dense two-column runs */
   .pull{margin:26px auto;padding:28px 22px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);text-align:center;max-width:760px}
-  .pull p{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(1.3rem,3vw,1.7rem);line-height:1.35;margin:0 0 10px;color:var(--ink)}
+  .pull p{font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:clamp(1.3rem,3vw,1.7rem);line-height:1.35;margin:0 0 10px;color:var(--ink)}
   .pull cite{font-family:"Archivo",sans-serif;font-style:normal;font-size:.85rem;color:var(--muted)}
-  .gap-box{border:1px dashed var(--warn-line);background:var(--warn-bg);padding:16px 18px;margin-top:14px}
+  .gap-box{border:1px solid var(--warn-line);background:var(--warn-bg);padding:16px 18px;margin-top:14px}
   .gap-box h3{margin:0 0 6px;font-size:.98rem;line-height:1.35}
-  .gap-box p{margin:0;font-size:.98rem;color:var(--ink);font-family:"Source Serif 4",Georgia,serif}
+  .gap-box p{margin:0;font-size:.98rem;color:var(--ink);font-family:"Archivo",Helvetica,Arial,sans-serif}
   /* Works */
   .works{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   .work{background:var(--surface);border:1px solid var(--line);padding:20px 22px}
   .work.full{grid-column:1/-1}
   .work h3{margin:0 0 4px;font-size:1.08rem;line-height:1.3}
-  .work .meta{font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:var(--muted);font-weight:600;margin-bottom:8px}
-  .work p{margin:7px 0;font-size:.99rem;color:var(--ink);font-family:"Source Serif 4",Georgia,serif}
+  .work .meta{font-family:"Michroma","Eurostile",sans-serif;font-size:.82rem;color:var(--muted);font-weight:600;margin-bottom:8px}
+  .work p{margin:7px 0;font-size:.99rem;color:var(--ink);font-family:"Archivo",Helvetica,Arial,sans-serif}
   .work p.small{font-size:.93rem;color:var(--ink)}
   .parts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
   .part{background:var(--surface2);padding:12px 14px}
-  .part b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:1.05rem;color:var(--ink)}
+  .part b{display:block;font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:1.05rem;color:var(--ink)}
   .part span{font-size:.85rem;color:var(--ink)}
   /* Institutions */
   .inst{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   .inst .card{background:var(--surface);border:1px solid var(--line);padding:18px 20px}
   .inst .card h3{margin:0 0 6px;font-size:1rem;line-height:1.35}
-  .inst .card p{margin:6px 0;font-size:.98rem;color:var(--ink);font-family:"Source Serif 4",Georgia,serif}
+  .inst .card p{margin:6px 0;font-size:.98rem;color:var(--ink);font-family:"Archivo",Helvetica,Arial,sans-serif}
   .rename{display:flex;flex-wrap:wrap;gap:0;margin:12px 0 4px;border:1px solid var(--line)}
   .rename div{flex:1 1 140px;padding:10px 12px;background:var(--surface2);border-right:1px solid var(--line)}
   .rename div:last-child{border-right:none}
   .rename b{display:block;font-size:.95rem}
-  .rename span{font-size:.8rem;color:var(--muted);font-family:"IBM Plex Mono",monospace}
+  .rename span{font-size:.8rem;color:var(--muted);font-family:"Michroma","Eurostile",sans-serif}
   /* Voices */
   .voices{display:grid;grid-template-columns:1fr;gap:4px}
   /* Comparison */
   .compare{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);font-size:.94rem}
   .compare th,.compare td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top}
   .compare th{font-family:"Archivo",sans-serif;font-size:.95rem;background:var(--surface2);color:var(--ink)}
-  .compare td{color:var(--ink);font-family:"Source Serif 4",Georgia,serif}
+  .compare td{color:var(--ink);font-family:"Archivo",Helvetica,Arial,sans-serif}
   .compare td:first-child{font-weight:700;width:18%;font-family:"Archivo",sans-serif}
   .note{border:1px solid var(--line);background:var(--surface);padding:16px 18px;margin-top:14px}
   .note h3{margin:0 0 6px;font-size:1rem;font-family:"Archivo",sans-serif}
-  .note p{margin:0;font-size:.97rem;color:var(--ink);font-family:"Source Serif 4",Georgia,serif}
+  .note p{margin:0;font-size:.97rem;color:var(--ink);font-family:"Archivo",Helvetica,Arial,sans-serif}
   /* Open questions */
   ol.openq{margin:0;padding-left:22px}
-  ol.openq li{margin:0 0 12px;max-width:700px;color:var(--ink);font-family:"Source Serif 4",Georgia,serif}
+  ol.openq li{margin:0 0 12px;max-width:700px;color:var(--ink);font-family:"Archivo",Helvetica,Arial,sans-serif}
   ol.openq li b{color:var(--ink)}
   /* Sources */
   .sources{columns:2;column-gap:36px;font-size:.88rem}
@@ -165,24 +165,24 @@
   .vid .frame{position:relative;padding-top:56.25%;background:#000}
   .vid .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .vid h3{font-size:.95rem;margin:10px 0 4px;line-height:1.35}
-  .vid p{font-size:.95rem;color:var(--ink);margin:0;font-family:"Source Serif 4",Georgia,serif}
+  .vid p{font-size:.95rem;color:var(--ink);margin:0;font-family:"Archivo",Helvetica,Arial,sans-serif}
   .vid p.watch{font-family:"Archivo",sans-serif;font-size:.85rem;margin-top:6px}
   /* Complete index */
   .idx-tools{margin:0 0 6px}
   .idx-tools input{width:100%;max-width:560px;font-family:"Archivo",sans-serif;font-size:.95rem;padding:10px 12px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:3px;min-height:44px}
-  .idx-count{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.06em;color:var(--muted);margin:4px 0 14px;text-transform:uppercase}
+  .idx-count{font-family:"Michroma","Eurostile",sans-serif;font-size:.72rem;letter-spacing:.06em;color:var(--muted);margin:4px 0 14px;text-transform:uppercase}
   .idx-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 34px;align-items:start}
   .idx-cat h3{font-size:.92rem;margin:18px 0 4px;border-bottom:1px solid var(--line);padding-bottom:5px;font-family:"Archivo",sans-serif;font-weight:700}
   .idx-cat:first-child h3{margin-top:0}
   .idx-note{font-size:.84rem;color:var(--muted);margin:0 0 6px}
   .idx-list{list-style:none;margin:0;padding:0}
   .idx-list li{padding:6px 0;border-bottom:1px solid var(--line);font-size:.92rem;line-height:1.45;color:var(--ink)}
-  .idx-list .no{font-family:"IBM Plex Mono",monospace;font-size:.74rem;font-weight:600;color:var(--muted);margin-right:6px}
+  .idx-list .no{font-family:"Michroma","Eurostile",sans-serif;font-size:.74rem;font-weight:600;color:var(--muted);margin-right:6px}
   .idx-list a{text-decoration:none;font-weight:600}
   .idx-list a:hover{text-decoration:underline;text-underline-offset:3px}
   .idx-list .d{color:var(--muted)}
-  .idx-list .here-tag{display:inline-block;vertical-align:1px;margin-left:7px;font-family:"IBM Plex Mono",monospace;font-size:.62rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:var(--accent);color:var(--accent-ink);padding:2px 7px;border-radius:2px}
-  .idx-empty{display:none;font-size:.94rem;color:var(--muted);border:1px dashed var(--line);background:var(--surface2);padding:14px 18px}
+  .idx-list .here-tag{display:inline-block;vertical-align:1px;margin-left:7px;font-family:"Michroma","Eurostile",sans-serif;font-size:.62rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:var(--accent);color:var(--accent-ink);padding:2px 7px;border-radius:2px}
+  .idx-empty{display:none;font-size:.94rem;color:var(--muted);border:1px solid var(--line);background:var(--surface2);padding:14px 18px}
   .idx-empty.show{display:block}
   @media (max-width:860px){
     .hero{grid-template-columns:1fr;padding-top:26px}
@@ -207,20 +207,77 @@
 .sq-strip{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;margin:18px 0}
 .sq-strip a,.sq-strip .sq-off{display:block;background:var(--panel,#ffffff);border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--ink,#191919)}
 .sq-strip a:hover{border-color:var(--accent,#c7502b)}
-.sq-strip .dir{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
+.sq-strip .dir{font-family:"Michroma","Eurostile",sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
 .sq-strip .ttl{font-weight:700;font-size:1.02rem;display:block;margin-top:4px;line-height:1.35}
 .sq-strip .mid{text-align:center}
 .sq-strip .next{text-align:right}
-.sq-strip .sq-off{opacity:.55}
+.sq-strip .sq-off{opacity:1}
 @media (max-width:640px){.sq-strip{grid-template-columns:1fr}.sq-strip .next{text-align:left}}
 
 
 </style>
+<style id="tof-restyle-b4">
+/* The Other Future restyle port, batch 4: the new design system on this page (RESTYLE-PORT-SPEC.md). */
+:root{--signal:#c7502b;--signal-text:#b04420;--muted:#59564e}
+@media (prefers-color-scheme:dark){:root{--signal-text:#e0683c;--muted:#a8a49a}}
+*{border-radius:0!important;box-shadow:none!important}
+:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+body{font-family:"Archivo",Helvetica,Arial,sans-serif}
+figcaption{font-family:"Archivo",Helvetica,Arial,sans-serif}
+h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
+
+.skip-link{position:absolute;left:16px;top:-80px;z-index:200;font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.5;background:#f7f5ef;color:#101010;border:2px solid #101010;border-left:4px solid var(--signal);padding:12px 16px;min-height:44px;text-decoration:none;display:inline-flex;align-items:center}
+.skip-link:focus{top:12px}
+.topbar.tof-topbar{position:sticky;top:0;z-index:80;background:var(--bg,#f7f5ef);color:var(--ink,#101010);border-bottom:3px solid var(--ink,#101010)}
+.tof-bar-in{max-width:1180px;margin:0 auto;padding:7px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.tof-brand{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.tof-mark{font-family:"Lazenby Computer",monospace;font-weight:700;font-size:27px;line-height:1;text-decoration:none;color:inherit}
+.tof-yrs{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.tof-index-btn{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;border:2px solid var(--ink,#101010);color:inherit;background:transparent;padding:10px 14px;min-height:44px;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.tof-sign-wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.tof-signage{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border:3px solid var(--ink,#101010);padding:10px 16px;margin-top:12px}
+.tof-sign-no{font-family:"Michroma","Eurostile",sans-serif;font-size:40px;line-height:1;color:var(--signal)}
+.tof-sign-arrow{font-family:"Michroma","Eurostile",sans-serif;font-size:24px;line-height:1;color:var(--signal)}
+.tof-sign-names{display:flex;flex-direction:column;gap:2px}
+.tof-sign-name{font-family:"Michroma","Eurostile",sans-serif;font-size:17px;letter-spacing:.1em;text-transform:uppercase;line-height:1.2}
+.tof-sign-group{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.35}
+.tof-bsp{font-family:"Michroma","Eurostile",sans-serif;font-size:10px;text-transform:uppercase;line-height:1.5;margin-left:auto;color:var(--signal-text);letter-spacing:.18em}
+.sq-strip{display:grid;grid-template-columns:1fr 1fr 1fr;border:2px solid var(--ink,#101010);margin:12px 0}
+.sq-card{display:block;padding:9px 14px;min-height:44px;min-width:0}
+.sq-card + .sq-card{border-left:2px solid var(--ink,#101010)}
+.sq-card .dir{font-family:"Michroma","Eurostile",sans-serif;color:var(--signal-text);white-space:nowrap;font-size:12px;letter-spacing:.05em;line-height:1.4;text-transform:uppercase}
+.sq-card .ttl{font-weight:600;line-height:1.35}
+.sq-card.next{text-align:right}
+.sq-strip .sq-off{opacity:1}
+.sq-off,.sq-off .dir,.sq-off .ttl{color:var(--muted)!important}
+@media (max-width:900px){.sq-strip{grid-template-columns:1fr}.sq-card + .sq-card{border-left:none;border-top:2px solid var(--ink,#101010)}.sq-card.next{text-align:left}}
+.tag{font-family:"Michroma","Eurostile",sans-serif;font-size:.72em;letter-spacing:.12em;text-transform:uppercase;line-height:1.4;color:var(--signal-text)!important;background:none!important;border:none!important;padding:0!important;display:inline;white-space:normal}
+.tag::before{content:"";display:inline-block;width:.58em;height:.58em;background:var(--signal);margin-right:.5em;vertical-align:baseline}
+.here-tag{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink,#101010);border:2px solid var(--ink,#101010);border-left:4px solid var(--signal);background:none;padding:3px 7px;line-height:1.4}
+[role="tab"]{min-height:44px}
+[data-filter]{min-height:44px}
+</style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#index">Skip to the complete index</a>
+<header class="topbar tof-topbar">
+  <div class="tof-bar-in">
+    <div class="tof-brand"><a class="tof-mark" href="#top">THE OTHER FUTURE</a><span class="tof-yrs">Long Seventies / 1967 to 1984</span></div>
+    <div class="tof-actions"><a class="tof-index-btn" href="#index"><span aria-hidden="true">&darr;</span> Index</a></div>
+  </div>
+</header>
+<div class="tof-sign-wrap"><div class="tof-signage" aria-label="Stop 27 signage">
+  <span class="tof-sign-no">27</span>
+  <span class="tof-sign-arrow" aria-hidden="true">&darr;</span>
+  <span class="tof-sign-names"><span class="tof-sign-name">Christians in Science Fiction</span><span class="tof-sign-group">People and cultures</span></span>
+  <span class="tof-bsp" title="Stop address: group, stop within group, section">003 &middot; 27 &middot; 00</span>
+</div></div>
+
 <div class="wrap">
 
-<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/mormons-and-science-fiction/"><span class="dir">&larr; Previous &middot; Stop 26 of 62</span><span class="ttl">Mormons and Science Fiction</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 27 of 62</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/neo-paganism-and-science-fiction-in-the-long-seventies/"><span class="dir">Next &middot; Stop 28 of 62 &rarr;</span><span class="ttl">Neo-Paganism and Science Fiction in the Long Seventies</span></a></nav><div class="masthead"><a class="mast-mark" href="/">THE OTHER FUTURE</a><span class="mast-note">A guide to the future as seen during the Long Seventies</span></div>
+<nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/mormons-and-science-fiction/"><span class="dir">&larr; Previous &middot; Stop 26 of 62</span><span class="ttl">Mormons and Science Fiction</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 27 of 62</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/neo-paganism-and-science-fiction-in-the-long-seventies/"><span class="dir">Next &middot; Stop 28 of 62 &rarr;</span><span class="ttl">Neo-Paganism and Science Fiction in the Long Seventies</span></a></nav>
+<main id="main"><div class="masthead"><a class="mast-mark" href="/">THE OTHER FUTURE</a><span class="mast-note">A guide to the future as seen during the Long Seventies</span></div>
 
 
 
@@ -431,7 +488,7 @@
     <h3>The Orthodox gap, stated plainly</h3>
     <p>No mainstream SF writer in the window was found with documented Eastern Orthodox affiliation. Searches returned no equivalent of Miller or Wolfe for Orthodoxy in SFE, Locus or general sources. The documented Orthodox presence is later and fannish: DoxaCon (founded Washington DC, 2013), co-founded by Fr David Subu, an Orthodox priest. This page invents no Orthodox window writer to fill the gap. See Open Questions. <span class="src">Source: <a href="https://angelusnews.com/news/sci-fi-fantasy-and-faith-a-look-inside-the-christian-comicon">Angelus News, on DoxaCon</a></span></p>
   </div>
-  <p class="small" style="color:var(--ink);font-size:.95rem;margin-top:14px;font-family:'Source Serif 4',Georgia,serif;max-width:700px">On evangelicals and fundamentalists inside mainstream SF in the window: the record is thin inside the mainstream and thick in the separate CBA lane, and that asymmetry is itself the finding. No documented fundamentalist writer with a mainstream SF career in the window was found. Fundamentalist energy in the period went into anti-occult campaigning and, post-window, into <em>Left Behind</em>.</p>
+  <p class="small" style="color:var(--ink);font-size:.95rem;margin-top:14px;font-family:'Archivo',Helvetica,Arial,sans-serif;max-width:700px">On evangelicals and fundamentalists inside mainstream SF in the window: the record is thin inside the mainstream and thick in the separate CBA lane, and that asymmetry is itself the finding. No documented fundamentalist writer with a mainstream SF career in the window was found. Fundamentalist energy in the period went into anti-occult campaigning and, post-window, into <em>Left Behind</em>.</p>
 </section>
 
 <section id="theology">
@@ -864,7 +921,8 @@
   <p class="src" style="color:var(--ink)">Images and video on this page: all photographs and book covers are real, sourced from the open web on 17 December 2026 and held in this page's own files; none is AI generated. Covers: <em>A Canticle for Leibowitz</em>, first-edition jacket by Milton Glaser (via Literary Hub); <em>A Case of Conscience</em> (SF Masterworks edition); <em>Out of the Silent Planet</em> (Scribner edition); <em>Shadow &amp; Claw</em> (Tor Essentials, via ISFDB); <em>Left Behind</em> (25th anniversary edition); a first edition of <em>A Wrinkle in Time</em> photographed by the Texas A&amp;M University Foundation. Photographs: Walter M. Miller Jr.; Gene Wolfe (Open Library); R. A. Lafferty (Fahrenheit); Anthony Boucher at his bookshelves (Galactic Journey); C. S. Lewis; Madeleine L'Engle (PlayMakers Repertory Company); Paul Linebarger; Arthur C. Clarke with <em>The Exploration of Space</em> (Gnome Press); Frank Herbert (Store norske leksikon); the Abbey of Monte Cassino (World History Encyclopedia); the Cathedral of St John the Divine, New York; the Vatican Observatory telescope at Castel Gandolfo (vaticanobservatory.org). Video, embedded from YouTube: Extra Sci Fi on <em>Canticle</em>; Gene Wolfe interviewed by Chris Merrick, 1984; <em>Nightcap</em> with Asimov, Ellison and Wolfe, 1982; <em>The Magic Never Ends</em>, the PBS Lewis documentary; Madeleine L'Engle at the Veritas Forum, 1998, and the <em>Wrinkle in Time</em> 50th anniversary celebration; Frank Herbert interviewed by Bryant Gumbel, NBC, 1982; Arthur C. Clarke reading "The Star"; Br Guy Consolmagno at the University of Mary.</p>
 </section>
 
-<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/mormons-and-science-fiction/"><span class="dir">&larr; Previous &middot; Stop 26 of 62</span><span class="ttl">Mormons and Science Fiction</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 27 of 62</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/neo-paganism-and-science-fiction-in-the-long-seventies/"><span class="dir">Next &middot; Stop 28 of 62 &rarr;</span><span class="ttl">Neo-Paganism and Science Fiction in the Long Seventies</span></a></nav>
+</main>
+<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/mormons-and-science-fiction/"><span class="dir">&larr; Previous &middot; Stop 26 of 62</span><span class="ttl">Mormons and Science Fiction</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 27 of 62</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/neo-paganism-and-science-fiction-in-the-long-seventies/"><span class="dir">Next &middot; Stop 28 of 62 &rarr;</span><span class="ttl">Neo-Paganism and Science Fiction in the Long Seventies</span></a></nav>
 
 <footer>
   <p>Companion to this guide's page on Mormons and SF. Affiliation on this page is documented affiliation only. Where the record runs out, the page says so, in the Open Questions section above, rather than filling the gap.</p>
@@ -945,7 +1003,7 @@
   /* Arrow keys walk the reading order (stop 27 of 62) */
   var SEQ_PREV = "/mormons-and-science-fiction/";
   var SEQ_NEXT = "/neo-paganism-and-science-fiction-in-the-long-seventies/";
-  document.addEventListener("keydown", function(e){
+  document.addEventListener("keydown", function(e){ if (e.target !== document.body) return;
     if (e.metaKey || e.ctrlKey || e.altKey) { return; }
     var t = e.target;
     if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT" || t.isContentEditable)) { return; }

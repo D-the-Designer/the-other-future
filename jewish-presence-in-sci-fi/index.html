@@ -196,7 +196,7 @@
   .idx-list li.here a{color:var(--ink)}
   .here-tag{display:inline-block;vertical-align:1px;margin-left:7px;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--accent);color:var(--accent-ink);padding:2px 7px;border-radius:999px}
   @media (prefers-color-scheme:dark){.here-tag{color:#0f1e35;background:#c9d9f2}}
-  .idx-empty{display:none;font-size:.94rem;color:var(--muted);border:1px dashed var(--line2);background:var(--panel);border-radius:10px;padding:14px 18px}
+  .idx-empty{display:none;font-size:.94rem;color:var(--muted);border:1px solid var(--line2);background:var(--panel);border-radius:10px;padding:14px 18px}
   .idx-empty.show{display:block}
   /* previous / next bar */
   .seqfoot{margin:28px 0 8px;border-top:2px solid var(--line2);padding-top:18px}
@@ -236,7 +236,7 @@ h2{font-family:"Michroma",sans-serif}
 .sq-strip .ttl{font-weight:700;font-size:1.02rem;display:block;margin-top:4px;line-height:1.35}
 .sq-strip .mid{text-align:center}
 .sq-strip .next{text-align:right}
-.sq-strip .sq-off{opacity:.55}
+.sq-strip .sq-off{opacity:1}
 @media (max-width:640px){.sq-strip{grid-template-columns:1fr}.sq-strip .next{text-align:left}}
 
 /* ===== The Other Future: complete index (canonical dialect) ===== */
@@ -254,9 +254,61 @@ h2{font-family:"Michroma",sans-serif}
 .tof-idx .idx-list .d{color:var(--muted,#5c5a52);font-weight:400}
 .tof-idx .here-tag{font-family:"IBM Plex Mono",monospace;font-size:.66rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent,#c7502b);border:1px solid currentColor;border-radius:99px;padding:1px 7px}
 </style>
+<style id="tof-restyle-b4">
+/* The Other Future restyle port, batch 4: the new design system on this page (RESTYLE-PORT-SPEC.md). */
+:root{--signal:#c7502b;--signal-text:#b04420;--muted:#59564e}
+@media (prefers-color-scheme:dark){:root{--signal-text:#e0683c;--muted:#a8a49a}}
+*{border-radius:0!important;box-shadow:none!important}
+:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+
+.skip-link{position:absolute;left:16px;top:-80px;z-index:200;font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.5;background:#f7f5ef;color:#101010;border:2px solid #101010;border-left:4px solid var(--signal);padding:12px 16px;min-height:44px;text-decoration:none;display:inline-flex;align-items:center}
+.skip-link:focus{top:12px}
+.topbar.tof-topbar{position:sticky;top:0;z-index:80;background:var(--bg,#f7f5ef);color:var(--ink,#101010);border-bottom:3px solid var(--ink,#101010)}
+.tof-bar-in{max-width:1180px;margin:0 auto;padding:7px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.tof-brand{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.tof-mark{font-family:"Lazenby Computer",monospace;font-weight:700;font-size:27px;line-height:1;text-decoration:none;color:inherit}
+.tof-yrs{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.tof-index-btn{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;border:2px solid var(--ink,#101010);color:inherit;background:transparent;padding:10px 14px;min-height:44px;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.tof-sign-wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.tof-signage{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border:3px solid var(--ink,#101010);padding:10px 16px;margin-top:12px}
+.tof-sign-no{font-family:"Michroma","Eurostile",sans-serif;font-size:40px;line-height:1;color:var(--signal)}
+.tof-sign-arrow{font-family:"Michroma","Eurostile",sans-serif;font-size:24px;line-height:1;color:var(--signal)}
+.tof-sign-names{display:flex;flex-direction:column;gap:2px}
+.tof-sign-name{font-family:"Michroma","Eurostile",sans-serif;font-size:17px;letter-spacing:.1em;text-transform:uppercase;line-height:1.2}
+.tof-sign-group{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.35}
+.tof-bsp{font-family:"Michroma","Eurostile",sans-serif;font-size:10px;text-transform:uppercase;line-height:1.5;margin-left:auto;color:var(--signal-text);letter-spacing:.18em}
+.sq-strip{display:grid;grid-template-columns:1fr 1fr 1fr;border:2px solid var(--ink,#101010);margin:12px 0}
+.sq-card{display:block;padding:9px 14px;min-height:44px;min-width:0}
+.sq-card + .sq-card{border-left:2px solid var(--ink,#101010)}
+.sq-card .dir{font-family:"Michroma","Eurostile",sans-serif;color:var(--signal-text);white-space:nowrap;font-size:12px;letter-spacing:.05em;line-height:1.4;text-transform:uppercase}
+.sq-card .ttl{font-weight:600;line-height:1.35}
+.sq-card.next{text-align:right}
+.sq-strip .sq-off{opacity:1}
+.sq-off,.sq-off .dir,.sq-off .ttl{color:var(--muted)!important}
+@media (max-width:900px){.sq-strip{grid-template-columns:1fr}.sq-card + .sq-card{border-left:none;border-top:2px solid var(--ink,#101010)}.sq-card.next{text-align:left}}
+.tag{font-family:"Michroma","Eurostile",sans-serif;font-size:.72em;letter-spacing:.12em;text-transform:uppercase;line-height:1.4;color:var(--signal-text)!important;background:none!important;border:none!important;padding:0!important;display:inline;white-space:normal}
+.tag::before{content:"";display:inline-block;width:.58em;height:.58em;background:var(--signal);margin-right:.5em;vertical-align:baseline}
+.here-tag{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink,#101010);border:2px solid var(--ink,#101010);border-left:4px solid var(--signal);background:none;padding:3px 7px;line-height:1.4}
+[role="tab"]{min-height:44px}
+</style>
 </head>
 <body>
-<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/bodies-in-long-seventies-science-fiction/"><span class="dir">&larr; Previous &middot; Stop 24 of 62</span><span class="ttl">Bodies in Long Seventies Science Fiction</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 25 of 62</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/mormons-and-science-fiction/"><span class="dir">Next &middot; Stop 26 of 62 &rarr;</span><span class="ttl">Mormons and Science Fiction</span></a></nav>
+<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#site-index">Skip to the complete index</a>
+<header class="topbar tof-topbar">
+  <div class="tof-bar-in">
+    <div class="tof-brand"><a class="tof-mark" href="#top">THE OTHER FUTURE</a><span class="tof-yrs">Long Seventies / 1967 to 1984</span></div>
+    <div class="tof-actions"><a class="tof-index-btn" href="#site-index"><span aria-hidden="true">&darr;</span> Index</a></div>
+  </div>
+</header>
+<div class="tof-sign-wrap"><div class="tof-signage" aria-label="Stop 25 signage">
+  <span class="tof-sign-no">25</span>
+  <span class="tof-sign-arrow" aria-hidden="true">&darr;</span>
+  <span class="tof-sign-names"><span class="tof-sign-name">Jewish Presence in Sci-Fi</span><span class="tof-sign-group">People and cultures</span></span>
+  <span class="tof-bsp" title="Stop address: group, stop within group, section">003 &middot; 25 &middot; 00</span>
+</div></div>
+
+<nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/bodies-in-long-seventies-science-fiction/"><span class="dir">&larr; Previous &middot; Stop 24 of 62</span><span class="ttl">Bodies in Long Seventies Science Fiction</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 25 of 62</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/mormons-and-science-fiction/"><span class="dir">Next &middot; Stop 26 of 62 &rarr;</span><span class="ttl">Mormons and Science Fiction</span></a></nav>
 
 
 
@@ -286,7 +338,7 @@ h2{font-family:"Michroma",sans-serif}
   </div>
 </nav>
 
-<main class="wrap">
+<main class="wrap" id="main">
 
   
 
@@ -657,7 +709,7 @@ h2{font-family:"Michroma",sans-serif}
             </ul>
           </div>
 </section>
-<nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/bodies-in-long-seventies-science-fiction/"><span class="dir">&larr; Previous &middot; Stop 24 of 62</span><span class="ttl">Bodies in Long Seventies Science Fiction</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 25 of 62</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/mormons-and-science-fiction/"><span class="dir">Next &middot; Stop 26 of 62 &rarr;</span><span class="ttl">Mormons and Science Fiction</span></a></nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/bodies-in-long-seventies-science-fiction/"><span class="dir">&larr; Previous &middot; Stop 24 of 62</span><span class="ttl">Bodies in Long Seventies Science Fiction</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 25 of 62</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/mormons-and-science-fiction/"><span class="dir">Next &middot; Stop 26 of 62 &rarr;</span><span class="ttl">Mormons and Science Fiction</span></a></nav>
 <footer>
     <p>Research snapshot: web index, 16&ndash;17 December 2026. This page reproduces the research report&rsquo;s values, hedges and source links as found; where the report flags a dispute, a second-tier source, or an unverified claim, the flag travels with the entry. No percentage for Jewish share of the field is given anywhere on this page, because none was found with a traceable source.</p>
     <p><strong>Images and video.</strong> Every image on this page is a real published artefact, reproduced for reference: the April 1926 <em>Amazing Stories</em> cover; the book cover for <em>Wandering Stars</em>; Leonard Nimoy as Spock in <em>Star Trek: The Original Series</em>; and press portraits, including Yousuf Karsh&rsquo;s 1985 portrait of Isaac Asimov, Alfred Eisenstaedt&rsquo;s portrait of Hugo Gernsback, and Kevin Nixon&rsquo;s portrait of Lavie Tidhar. No image is AI-generated. Videos are embedded from YouTube: <em>Nightcap</em> (1982) and the US National Archives&rsquo; 1975 Asimov interview.</p>
@@ -668,6 +720,6 @@ h2{font-family:"Michroma",sans-serif}
 
 
 
-<script>(function(){function go(sel){var el=document.querySelector(sel);if(el){var h=el.getAttribute("href");if(h)window.location.href=h;}}document.addEventListener("keydown",function(e){if(e.metaKey||e.ctrlKey||e.altKey)return;var t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(e.key==="ArrowRight")go(".sq-strip .sq-card.next");else if(e.key==="ArrowLeft")go(".sq-strip .sq-card.prev");});})();</script>
+<script>(function(){function go(sel){var el=document.querySelector(sel);if(el){var h=el.getAttribute("href");if(h)window.location.href=h;}}document.addEventListener("keydown",function(e){ if (e.target !== document.body) return;if(e.metaKey||e.ctrlKey||e.altKey)return;var t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(e.key==="ArrowRight")go(".sq-strip .sq-card.next");else if(e.key==="ArrowLeft")go(".sq-strip .sq-card.prev");});})();</script>
 </body>
 </html>
