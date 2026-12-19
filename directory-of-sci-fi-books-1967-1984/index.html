@@ -129,6 +129,7 @@
   .yearhead span{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
   .entry{display:grid;grid-template-columns:3.4rem 1fr;column-gap:16px;padding:13px 0;border-bottom:1px solid var(--ink);counter-increment:entry}
   .entry::before{content:counter(entry,decimal-leading-zero);font-family:"Michroma",sans-serif;font-size:.95rem;line-height:1.35;color:var(--signal-text)}
+  .entry.hl{outline:3px solid var(--signal);outline-offset:3px}
   .entry > div{min-width:0}
   .entry h4{font-family:"Archivo",sans-serif;font-size:1.12rem;font-weight:700;margin:0;line-height:1.25}
   .entry .byline{font-size:.95rem;font-weight:700;color:var(--ink);margin:3px 0 0}
@@ -535,6 +536,7 @@
         '<div class="meta">'+meta+'</div>'+
         '<p class="note">'+b.note+'</p>'+ chips(b.tags, b.disp, b.form!=='Novel' ? b.form : '') +
         '</div></article>');
+      e.id = 'bk-' + b.title.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'') + '-' + b.year;
       group.appendChild(e);
     });
     booksList.appendChild(group);
@@ -723,7 +725,21 @@
     fAward.setAttribute('aria-pressed', on? 'false':'true');
     applyFilters();
   });
+  /* ---- deep links: #bk-<title>-<year> opens the books tab, clears filters, scrolls to the entry ---- */
+  function openHash(){
+    var h = location.hash;
+    if(h.indexOf('#bk-')!==0) return;
+    var target = document.getElementById(h.slice(1));
+    if(!target) return;
+    q.value=''; fy.value=''; fForm.value=''; fCtry.value='';
+    fAward.setAttribute('aria-pressed','false');
+    show('books');
+    target.classList.add('hl');
+    target.scrollIntoView();
+  }
+  window.addEventListener('hashchange', openHash);
   applyFilters();
+  openHash();
 })();
 </script>
 <script>
