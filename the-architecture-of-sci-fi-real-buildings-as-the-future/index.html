@@ -7,7 +7,7 @@
     <link rel="icon" href="data:," />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Archivo:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
     
     <title>The Architecture of Sci-Fi: Real Buildings as the Future</title>
     <meta name="description" content="A film by film directory of the real modernist and brutalist buildings that played the future in science fiction film and television, 1967 to 1984, with architects, dates, verification grades and links to each building's home on the web." />
@@ -21,9 +21,9 @@
       :root{
         --bg:#f7f4ec; --panel:#fffdf8; --panel2:#efe9db; --ink:#10151b; --muted:#5d5a52;
         --line:#d8d2c4; --accent:#c7502b; --unk-line:#8a8578;
-        --mono:"IBM Plex Mono",ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
-        --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
-        --sans:"Archivo",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+        --mono:"Michroma","Eurostile",sans-serif;
+        --serif:"Archivo",Helvetica,Arial,sans-serif;
+        --sans:"Archivo",Helvetica,Arial,sans-serif;
         --display:"Michroma","Archivo",sans-serif;
         --wordmark:"Lazenby Computer","Michroma",sans-serif;
       }
@@ -37,7 +37,7 @@
       html{scroll-behavior:smooth;scroll-padding-top:24px}
       @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
       body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);line-height:1.55;font-size:16.5px}
-      a{color:var(--accent)}
+      a{color:var(--signal-text)}
       a:focus-visible,.pill:focus-visible,.facade:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
       .wrap{max-width:1180px;margin:0 auto;padding:0 18px 64px}
       /* Masthead */
@@ -65,14 +65,14 @@
       /* Grade labels: one component, three states */
       .badge{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;padding:3px 9px;border-radius:99px;background:transparent;max-width:100%;overflow-wrap:anywhere}
       .b-ok,.b-mid{border:1px solid var(--ink);color:var(--ink)}
-      .b-flag{border:1px solid var(--accent);color:var(--accent)}
-      .b-unk{border:1px dashed var(--unk-line);color:var(--muted)}
+      .b-flag{border:1px solid var(--accent);color:var(--signal-text)}
+      .b-unk{border:1px solid var(--unk-line);color:var(--muted)}
       /* Contents: pill row section nav */
       nav.contents{margin:26px 0 6px}
       nav.contents h2{font-family:var(--display);font-size:1.02rem;letter-spacing:.06em;margin:0 0 10px;font-weight:400}
       .pillrow{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 12px;scrollbar-width:thin;-webkit-mask-image:linear-gradient(to right,#000 93%,transparent);mask-image:linear-gradient(to right,#000 93%,transparent)}
       .pill{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;min-height:40px;font-family:var(--sans);font-size:.86rem;font-weight:600;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:8px 14px;text-decoration:none}
-      .pill:hover{border-color:var(--accent)}
+      .pill:hover{border-color:var(--signal-text)}
       .pill .yr{font-family:var(--mono);font-size:.72rem;font-weight:400;color:var(--muted)}
       .pill.active{background:var(--ink);color:var(--bg);border-color:var(--ink)}
       .pill.active .yr{color:var(--bg);opacity:.75}
@@ -125,9 +125,9 @@
       .entry p.use{margin:0 0 10px}
       .entry .home{font-family:var(--sans);font-size:.9rem;margin:0}
       .entry .home a{font-weight:600}
-      .entry.flagged{border-style:dashed}
+      .entry.flagged{border-style:solid}
       .hidden{display:none !important}
-      .noresults{display:none;border:1px dashed var(--line);padding:18px;text-align:center;color:var(--muted);font-family:var(--sans)}
+      .noresults{display:none;border:1px solid var(--line);padding:18px;text-align:center;color:var(--muted);font-family:var(--sans)}
       /* Synthesis tabs: the reading layer over the film by film record */
       section.synth{margin:44px 0 0;border-top:3px solid var(--ink);padding-top:18px}
       section.synth>h2{font-family:var(--display);font-weight:400;font-size:clamp(1.25rem,3.6vw,1.8rem);margin:0 0 12px;line-height:1.3;letter-spacing:.01em}
@@ -135,7 +135,7 @@
       .synav{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;padding:2px 2px 6px;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#000 93%,transparent);mask-image:linear-gradient(to right,#000 93%,transparent)}
       .synav::-webkit-scrollbar{display:none}
       .synav button{flex:0 0 auto;font-family:var(--sans);font-size:.88rem;font-weight:600;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:8px 16px;cursor:pointer;min-height:40px}
-      .synav button:hover{border-color:var(--accent)}
+      .synav button:hover{border-color:var(--signal-text)}
       .synav button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
       .spanel{display:none}
       .spanel.active{display:block}
@@ -165,7 +165,7 @@
         table.side td:first-child{font-family:var(--serif);font-weight:600;font-size:1.05rem}
       }
       .traffic li{margin-bottom:12px;max-width:700px}
-      .unverified{background:var(--panel);border:1px dashed var(--line);padding:18px 20px}
+      .unverified{background:var(--panel);border:1px solid var(--line);padding:18px 20px}
       .unverified li{margin-bottom:10px;max-width:700px}
       .sources{font-family:var(--sans);font-size:.88rem;color:var(--muted)}
       .sources li{margin-bottom:6px;overflow-wrap:anywhere}
@@ -189,7 +189,7 @@
       .idx-list a:hover{text-decoration:underline;text-underline-offset:3px}
       .idx-list .d{color:var(--muted)}
       .idx-list .here-tag{display:inline-block;vertical-align:1px;margin-left:7px;font-family:var(--mono);font-size:.62rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:var(--accent);color:#fff;padding:2px 7px;border-radius:2px}
-      .idx-empty{display:none;font-family:var(--sans);font-size:.94rem;color:var(--muted);border:1px dashed var(--line);background:var(--panel);padding:14px 18px}
+      .idx-empty{display:none;font-family:var(--sans);font-size:.94rem;color:var(--muted);border:1px solid var(--line);background:var(--panel);padding:14px 18px}
       .idx-empty.show{display:block}
       footer{margin-top:56px;border-top:1px solid var(--line);padding-top:16px;font-family:var(--sans);font-size:.88rem;color:var(--muted);max-width:700px}
       /* ===== The Other Future: canonical sequence chrome, identical on all 62 pages ===== */
@@ -197,11 +197,11 @@
 .sq-strip{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;margin:18px 0}
       .sq-strip a,.sq-strip .sq-off{display:block;background:var(--panel,#ffffff);border:1px solid var(--line,#d8d2c4);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--ink,#191919)}
       .sq-strip a:hover{border-color:var(--accent,#c7502b)}
-      .sq-strip .dir{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
+      .sq-strip .dir{font-family:"Michroma","Eurostile",sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
       .sq-strip .ttl{font-weight:700;font-size:1.02rem;display:block;margin-top:4px;line-height:1.35}
       .sq-strip .mid{text-align:center}
       .sq-strip .next{text-align:right}
-      .sq-strip .sq-off{opacity:.55}
+      .sq-strip .sq-off{opacity:1}
       @media (max-width:640px){.sq-strip{grid-template-columns:1fr}.sq-strip .next{text-align:left}}
       
       
@@ -209,11 +209,68 @@
       
 
     </style>
-  </head>
+  <style id="tof-restyle-b7">
+/* The Other Future restyle port, batch 7: the new design system on this page (RESTYLE-PORT-SPEC.md). */
+:root{--signal:#c7502b;--signal-text:#b04420;--muted:#59564e}
+@media (prefers-color-scheme:dark){:root{--signal-text:#e0683c;--muted:#a8a49a}}
+*{border-radius:0!important;box-shadow:none!important}
+:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+body{font-family:"Archivo",Helvetica,Arial,sans-serif}
+figcaption{font-family:"Archivo",Helvetica,Arial,sans-serif}
+h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
+
+.skip-link{position:absolute;left:16px;top:-80px;z-index:200;font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.5;background:#f7f5ef;color:#101010;border:2px solid #101010;border-left:4px solid var(--signal);padding:12px 16px;min-height:44px;text-decoration:none;display:inline-flex;align-items:center}
+.skip-link:focus{top:12px}
+.topbar.tof-topbar{position:sticky;top:0;z-index:80;background:var(--bg,#f7f5ef);color:var(--ink,#101010);border-bottom:3px solid var(--ink,#101010)}
+.tof-bar-in{max-width:1180px;margin:0 auto;padding:7px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.tof-brand{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.tof-mark{font-family:"Lazenby Computer",monospace;font-weight:700;font-size:27px;line-height:1;text-decoration:none;color:inherit}
+.tof-yrs{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.tof-index-btn{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;border:2px solid var(--ink,#101010);color:inherit;background:transparent;padding:10px 14px;min-height:44px;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.tof-sign-wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.tof-signage{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border:3px solid var(--ink,#101010);padding:10px 16px;margin-top:12px}
+.tof-sign-no{font-family:"Michroma","Eurostile",sans-serif;font-size:40px;line-height:1;color:var(--signal)}
+.tof-sign-arrow{font-family:"Michroma","Eurostile",sans-serif;font-size:24px;line-height:1;color:var(--signal)}
+.tof-sign-names{display:flex;flex-direction:column;gap:2px}
+.tof-sign-name{font-family:"Michroma","Eurostile",sans-serif;font-size:17px;letter-spacing:.1em;text-transform:uppercase;line-height:1.2}
+.tof-sign-group{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.35}
+.tof-bsp{font-family:"Michroma","Eurostile",sans-serif;font-size:10px;text-transform:uppercase;line-height:1.5;margin-left:auto;color:var(--signal-text);letter-spacing:.18em}
+.sq-strip{display:grid;grid-template-columns:1fr 1fr 1fr;border:2px solid var(--ink,#101010);margin:12px 0}
+.sq-card{display:block;padding:9px 14px;min-height:44px;min-width:0}
+.sq-card + .sq-card{border-left:2px solid var(--ink,#101010)}
+.sq-card .dir{font-family:"Michroma","Eurostile",sans-serif;color:var(--signal-text);white-space:nowrap;font-size:12px;letter-spacing:.05em;line-height:1.4;text-transform:uppercase}
+.sq-card .ttl{font-weight:600;line-height:1.35}
+.sq-card.next{text-align:right}
+.sq-strip .sq-off{opacity:1}
+.sq-off,.sq-off .dir,.sq-off .ttl{color:var(--muted)!important}
+@media (max-width:900px){.sq-strip{grid-template-columns:1fr}.sq-card + .sq-card{border-left:none;border-top:2px solid var(--ink,#101010)}.sq-card.next{text-align:left}}
+.badge{font-family:"Michroma","Eurostile",sans-serif;font-size:.72em;letter-spacing:.12em;text-transform:uppercase;line-height:1.4;color:var(--signal-text)!important;background:none!important;border:none!important;padding:0!important;display:inline;white-space:normal}
+.badge::before{content:"";display:inline-block;width:.58em;height:.58em;background:var(--signal);margin-right:.5em;vertical-align:baseline}
+.here-tag{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink,#101010);border:2px solid var(--ink,#101010);border-left:4px solid var(--signal);background:none;padding:3px 7px;line-height:1.4}
+[role="tab"]{min-height:44px}
+.synav button{min-height:44px}
+</style>
+</head>
   <body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#index">Skip to the complete index</a>
+<header class="topbar tof-topbar">
+  <div class="tof-bar-in">
+    <div class="tof-brand"><a class="tof-mark" href="#top">THE OTHER FUTURE</a><span class="tof-yrs">Long Seventies / 1967 to 1984</span></div>
+    <div class="tof-actions"><a class="tof-index-btn" href="#index"><span aria-hidden="true">&darr;</span> Index</a></div>
+  </div>
+</header>
+<div class="tof-sign-wrap"><div class="tof-signage" aria-label="Stop 51 signage">
+  <span class="tof-sign-no">51</span>
+  <span class="tof-sign-arrow" aria-hidden="true">&darr;</span>
+  <span class="tof-sign-names"><span class="tof-sign-name">The Architecture of Sci-Fi: Real Buildings as the Future</span><span class="tof-sign-group">Design and the built future</span></span>
+  <span class="tof-bsp" title="Stop address: group, stop within group, section">006 &middot; 51 &middot; 00</span>
+</div></div>
+
     <div class="wrap" id="top">
       
-      <nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/madison-avenue/"><span class="dir">&larr; Previous &middot; Stop 50 of 62</span><span class="ttl">Madison Avenue</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 51 of 62</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/sci-fi-fashion-what-the-future-wore/"><span class="dir">Next &middot; Stop 52 of 62 &rarr;</span><span class="ttl">Sci-Fi Fashion: What the Future Wore</span></a></nav>
+      <nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/madison-avenue/"><span class="dir">&larr; Previous &middot; Stop 50 of 62</span><span class="ttl">Madison Avenue</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 51 of 62</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/sci-fi-fashion-what-the-future-wore/"><span class="dir">Next &middot; Stop 52 of 62 &rarr;</span><span class="ttl">Sci-Fi Fashion: What the Future Wore</span></a></nav>
+<main id="main">
       <p class="wordmark">The Other Future</p>
       <p class="kicker-line">REFERENCE SHELF · <b>ARCHITECTURE</b></p>
       <h1>The Architecture of Sci-Fi: Real Buildings as the Future</h1>
@@ -270,19 +327,19 @@
           <a class="pill" href="#sources">Sources</a>
         </div>
       </nav>
-      <p class="noresults" id="noresults">No entries match that search. Try an architect's surname or a city.</p>
+      <p class="noresults" id="noresults" role="status">No entries match that search. Try an architect's surname or a city.</p>
 
       <section class="synth" id="synthesis">
         <h2>The synthesis: four readings of the found future</h2>
         <p>The film by film record below is this page's evidence. These four tabs are its reading layer, the same buildings sorted four ways: by the job they did on screen, by the period that produced them, by what they are made of and how they were built, and by the people on both sides of the borrowing. Every claim in the tabs traces to an entry below or to a named source in the <a href="#sources">Sources</a> list. Where the record conflicts, or runs out, the tabs say so rather than smoothing it over. The planning layer behind the buildings, new towns, megastructures and transit systems built at territorial scale, is carried in the site's Built World research and is drawn on here where it meets a building on this page: Thamesmead's town plan, the megastructure idea, BART's unfinished tubes.</p>
-        <nav class="synav" id="synav" aria-label="Synthesis sections">
-          <button type="button" data-tab="categories" aria-selected="true">Categories</button>
-          <button type="button" data-tab="eras" aria-selected="false">Eras</button>
-          <button type="button" data-tab="materials" aria-selected="false">Materials and Construction</button>
-          <button type="button" data-tab="makers" aria-selected="false">The Makers</button>
+        <nav class="synav" id="synav" aria-label="Synthesis sections" role="tablist">
+          <button type="button" data-tab="categories" aria-selected="true" role="tab" id="synthtab-categories" aria-controls="spanel-categories" tabindex="0">Categories</button>
+          <button type="button" data-tab="eras" aria-selected="false" role="tab" id="synthtab-eras" aria-controls="spanel-eras" tabindex="-1">Eras</button>
+          <button type="button" data-tab="materials" aria-selected="false" role="tab" id="synthtab-materials" aria-controls="spanel-materials" tabindex="-1">Materials and Construction</button>
+          <button type="button" data-tab="makers" aria-selected="false" role="tab" id="synthtab-makers" aria-controls="spanel-makers" tabindex="-1">The Makers</button>
         </nav>
 
-        <div class="spanel active" id="spanel-categories" role="tabpanel" aria-label="Categories">
+        <div class="spanel active" id="spanel-categories" role="tabpanel" aria-labelledby="synthtab-categories">
           <div class="shead">
             <h3>Categories: the kinds of building the period reached for</h3>
             <p>Six kinds of real architecture recur across the record, and each carried a meaning the audience could read before a word of dialogue. The categories are tools for reading, not boxes: Munich's Olympiapark is an expo structure that plays a corporation's leisure world, and the Fort Worth Water Gardens are infrastructure that plays a city's plumbing and its park at once.</p>
@@ -328,7 +385,7 @@
           <p class="xlink">The design record behind individual productions, researched to the same standard, is carried in the <a href="/directory-of-sci-fi-films-and-tv-1967-1984/">Films and TV directory</a> under each production's own entry.</p>
         </div>
 
-        <div class="spanel" id="spanel-eras" role="tabpanel" aria-label="Eras">
+        <div class="spanel" id="spanel-eras" role="tabpanel" aria-labelledby="synthtab-eras">
           <div class="shead">
             <h3>Eras: how the found future changed across the window</h3>
             <p>Four movements. The buildings do not change nearly as fast as the meanings read into them, which is the era story in one sentence: the window opens with new public architecture trusted as the future, and closes with old buildings retrofitted into it.</p>
@@ -361,7 +418,7 @@
           </div>
         </div>
 
-        <div class="spanel" id="spanel-materials" role="tabpanel" aria-label="Materials and Construction">
+        <div class="spanel" id="spanel-materials" role="tabpanel" aria-labelledby="synthtab-materials">
           <div class="shead">
             <h3>Materials and Construction: what the found future is made of</h3>
             <p>The precision rule of this page applies here in full: a finish, a system or a fabric is named only where the record gives it, and where the record says concrete and no more, the tab says concrete and no more. Read closely, the period's one famous material turns out to be several different crafts.</p>
@@ -406,7 +463,7 @@
           </div>
         </div>
 
-        <div class="spanel" id="spanel-makers" role="tabpanel" aria-label="The Makers">
+        <div class="spanel" id="spanel-makers" role="tabpanel" aria-labelledby="synthtab-makers">
           <div class="shead">
             <h3>The Makers: two benches, kept apart</h3>
             <p>The architects who built the future for real clients sit on one bench. The production designers and art directors who borrowed their buildings sit on the other, and the two are not merged: designing the Marin County Civic Center and choosing to film in it are different acts, a decade and a profession apart. One figure crosses between the benches, and he is the hinge of the whole page.</p>
@@ -1431,7 +1488,8 @@
         <p class="idx-empty" id="idx-empty">No stop on the site matches that filter. Clear the filter to see all 62 stops.</p>
       </section>
 
-      <nav class="sq-strip" aria-label="Browse the whole site in order"><a class="sq-card prev" href="/madison-avenue/"><span class="dir">&larr; Previous &middot; Stop 50 of 62</span><span class="ttl">Madison Avenue</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 51 of 62</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/sci-fi-fashion-what-the-future-wore/"><span class="dir">Next &middot; Stop 52 of 62 &rarr;</span><span class="ttl">Sci-Fi Fashion: What the Future Wore</span></a></nav>
+      </main>
+<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/madison-avenue/"><span class="dir">&larr; Previous &middot; Stop 50 of 62</span><span class="ttl">Madison Avenue</span></a><a class="sq-card mid" href="#index"><span class="dir">Stop 51 of 62</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/sci-fi-fashion-what-the-future-wore/"><span class="dir">Next &middot; Stop 52 of 62 &rarr;</span><span class="ttl">Sci-Fi Fashion: What the Future Wore</span></a></nav>
 
       <footer>
         <p>Part of The Other Future reference shelf. This page is a directory: it documents the period's futures as they were made, and inclusion is documentation, not endorsement. Entries link out to the archives, institutions and preservation bodies where these buildings properly live on the web. Photographs are real photographs of the real buildings. Every caption carries the image's source citation and its rights wording: where a public-domain or openly licensed record of the same building was found in Wikimedia Commons, the Library of Congress, NASA or Openverse, searched via Common Clip, that record is used and its licence is stated and linked; where none was found, the credited source photograph is retained and captioned all rights reserved, with the reason stated in its caption. No AI illustration is used. Entries for which no real photograph could be sourced are left unillustrated. Twenty one screening samples, trailers, title sequences and building documentaries, are shown as poster frames with watch links to YouTube and labelled as samples; twenty play on this page when their poster is selected, and one, whose owner has disabled embedding, plays on YouTube itself. Research snapshot: sources read 16 to 17 December 2026.</p>
@@ -1514,7 +1572,7 @@
         }
         var SEQ_PREV = "/madison-avenue/";
         var SEQ_NEXT = "/sci-fi-fashion-what-the-future-wore/";
-        document.addEventListener("keydown", function (e) {
+        document.addEventListener("keydown", function (e) { if (e.target !== document.body) return;
           if (e.metaKey || e.ctrlKey || e.altKey) { return; }
           var tg = e.target;
           if (tg && (tg.tagName === "INPUT" || tg.tagName === "TEXTAREA" || tg.tagName === "SELECT" || tg.isContentEditable)) { return; }
@@ -1611,5 +1669,6 @@
         if (["categories", "eras", "materials", "makers"].indexOf(h) >= 0) { go(h); }
       })();
     </script>
-  </body>
+  <script id="tof-tabs-b7">(function(){var nav=document.getElementById("synav");if(!nav)return;var btns=Array.prototype.slice.call(nav.querySelectorAll("button[data-tab]"));function sync(){btns.forEach(function(b){var on=b.getAttribute("aria-selected")==="true";b.setAttribute("tabindex",on?"0":"-1");});}nav.addEventListener("click",function(){setTimeout(sync,0);});btns.forEach(function(b,i){b.addEventListener("keydown",function(e){var idx=null;if(e.key==="ArrowRight")idx=(i+1)%btns.length;else if(e.key==="ArrowLeft")idx=(i-1+btns.length)%btns.length;else if(e.key==="Home")idx=0;else if(e.key==="End")idx=btns.length-1;if(idx!==null){e.preventDefault();btns[idx].click();btns[idx].focus();sync();}});});sync();})();</script>
+</body>
 </html>
