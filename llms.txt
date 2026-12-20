@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 84 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 85 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -147,6 +147,7 @@ The surrounding record the science fiction grew out of, gathered as it is resear
 - [The Skeptics (Pasadena)](https://theotherfuture.org/the-skeptics-pasadena/): the skeptics: organised doubt and its Pasadena address, from Feynman's 1974 Caltech address and CSICOP's 1976 founding to Project Alpha, the Southern California Skeptics at Caltech, and the Altadena society that followed
 - [Uri Geller](https://theotherfuture.org/uri-geller/): uri geller: the SRI experiments and the 1974 Nature paper with its referees' objections, the metal bending the paper carried no controlled evidence for, the Carson failure and the Dimbleby phenomenon, Randi's feud and Marks and Kammann's findings, Taylor's endorsement and withdrawal, the child claimants, and Project Alpha as the field's lesson in testing
 - [The Source Family and Krishna Venta](https://theotherfuture.org/the-source-family-and-krishna-venta/): the source family and krishna venta: the Los Angeles guru commune in two generations, Krishna Venta and the Fountain of the World at Box Canyon, 1948 to the bombing of 10 December 1958, and Father Yod and the Source Family, the Source restaurant, the Mother House, Ya Ho Wha 13, Hawaii and the hang gliding death of 25 August 1975, with no direct link between the two groups documented
+- [Everywoman's Village](https://theotherfuture.org/everywomans-village/): everywoman's village: the Van Nuys community adult school of 1963 to 1999, founded by three unnamed women for women whose education marriage and motherhood had interrupted, the 1966 LIFE framing, the 1985 directory snapshot, and the founders' absence stated on the page
 - [Epilogue: What Came Next](https://theotherfuture.org/epilogue-what-came-next/): the transition out of the Long Seventies and what came next: what ended, what carried it, and what it became
 
 ## The directories as data
