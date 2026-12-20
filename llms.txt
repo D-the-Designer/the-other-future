@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 67 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 68 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -125,6 +125,12 @@ Where the field went, and who keeps the record.
 - [The Gentrification of Modern Science Fiction](https://theotherfuture.org/the-gentrification-of-modern-science-fiction/): the field's changing class base and address
 - [AI as a New Medium for Science Fiction](https://theotherfuture.org/ai-as-a-new-medium-for-science-fiction/): AI treated as a medium for the genre
 - [Fellow Archivists: Acknowledgments](https://theotherfuture.org/fellow-archivists-acknowledgments/): the people and sites keeping this material alive, credited
+
+## Historical Context
+
+The surrounding record the science fiction grew out of, gathered as it is researched; the Epilogue closes the sequence.
+
+- [Historical Context](https://theotherfuture.org/historical-context/): the period's surrounding record: the soil the science fiction grew in, gathered as it is researched
 - [Epilogue: What Came Next](https://theotherfuture.org/epilogue-what-came-next/): the transition out of the Long Seventies and what came next: what ended, what carried it, and what it became
 
 ## The directories as data
