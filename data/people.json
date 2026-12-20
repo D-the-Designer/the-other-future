@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 816,
+ "count": 817,
  "records": [
   {
    "name": "Chris Achilleos",
@@ -2071,6 +2071,12 @@
      "year": "1975",
      "role": "Writer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-heritage-of-hastur-1975"
+    },
+    {
+     "title": "The Forbidden Tower",
+     "year": "1977",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-forbidden-tower-1977"
     }
    ],
    "profiles": [],
@@ -4861,6 +4867,12 @@
      "year": "1976",
      "role": "Writer",
      "url": null
+    },
+    {
+     "title": "Stars in My Pocket Like Grains of Sand",
+     "year": "1984",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-stars-in-my-pocket-like-grains-of-sand-1984"
     },
     {
      "title": "The Motion of Light in Water",
@@ -7925,6 +7937,12 @@
      "year": "1974",
      "role": "Writer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-forever-war-1974"
+    },
+    {
+     "title": "Worlds",
+     "year": "1981",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-worlds-1981"
     }
    ],
    "profiles": [],
@@ -15063,6 +15081,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-riggs-derek"
+  },
+  {
+   "name": "Robert Rimmer",
+   "sort_name": "Rimmer, Robert",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Proposition 31",
+     "year": "1968",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-proposition-31-1968"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-rimmer-robert"
   },
   {
    "name": "Bob Ringwood",

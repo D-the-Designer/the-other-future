@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 304,
+ "count": 308,
  "records": [
   {
    "title": "A Torrent of Faces",
@@ -309,6 +309,15 @@
    "publisher": "Ace",
    "form": "Novel",
    "note": "Alyx debut; feminist New Wave adventure, Ace Special."
+  },
+  {
+   "title": "Proposition 31",
+   "author": "Robert Rimmer",
+   "year": 1968,
+   "country": "US",
+   "publisher": "New American Library",
+   "form": "Novel",
+   "note": "Advocacy as a case study: two suburban couples form a group marriage to raise their five children and campaign to legalise it; Rimmer in window, after The Harrad Experiment (1966)."
   },
   {
    "title": "Report on Probability A",
@@ -1708,6 +1717,15 @@
    "disputed": true
   },
   {
+   "title": "The Forbidden Tower",
+   "author": "Marion Zimmer Bradley",
+   "year": 1977,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Darkover: two couples wed on the same day are bound by their matrix circle into one four person marriage; H finalist."
+  },
+  {
    "title": "Gateway",
    "author": "Frederik Pohl",
    "year": 1977,
@@ -2453,6 +2471,15 @@
    "note": "Dick's theological novel of the Vast Active Living Intelligence System, drawn from his experiences of February and March 1974."
   },
   {
+   "title": "Worlds",
+   "author": "Joe Haldeman",
+   "year": 1981,
+   "country": "US",
+   "publisher": "Viking",
+   "form": "Novel",
+   "note": "Line families as ordinary demography in the orbital Worlds; O'Hara marries two engineers, then a third husband from Earth."
+  },
+  {
    "title": "2010: Odyssey Two",
    "author": "Arthur C. Clarke",
    "year": 1982,
@@ -2945,6 +2972,15 @@
    "publisher": "Bluejay",
    "form": "Novel",
    "note": "Bobble weapon; Bluejay Books — Jim Baen's short-lived hardcover house, specialty-press case."
+  },
+  {
+   "title": "Stars in My Pocket Like Grains of Sand",
+   "author": "Samuel R. Delany",
+   "year": 1984,
+   "country": "US",
+   "publisher": "Bantam",
+   "form": "Novel",
+   "note": "A galaxy divided between the Family and the Sygn, two ideologies of kinship; first half of a diptych never completed."
   },
   {
    "title": "The Wild Shore",
