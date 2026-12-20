@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 89 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 90 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -130,7 +130,7 @@ Where the field went, and who keeps the record.
 
 ## Historical Context
 
-The surrounding record the science fiction grew out of, gathered as it is researched; the Epilogue closes the sequence.
+The surrounding record the science fiction grew out of, gathered as it is researched.
 
 - [Historical Context](https://theotherfuture.org/historical-context/): the period's surrounding record: the soil the science fiction grew in, gathered as it is researched
 - [Project Paperclip](https://theotherfuture.org/project-paperclip/): the specialists brought to America after the war, the rule that excluded Nazis on paper, the dossiers revised anyway, and the slave labour underneath the rocket programme
@@ -152,6 +152,12 @@ The surrounding record the science fiction grew out of, gathered as it is resear
 - [Everywoman's Village](https://theotherfuture.org/everywomans-village/): everywoman's village: the Van Nuys community adult school of 1963 to 1999, founded by three unnamed women for women whose education marriage and motherhood had interrupted, the 1966 LIFE framing, the 1985 directory snapshot, and the founders' absence stated on the page
 - [Box Canyon](https://theotherfuture.org/box-canyon/): box canyon: the place record of the Simi Hills canyon that held the Fountain of the World, Spahn Ranch placed outside it at two and a half miles, the Manson visits of late 1968 at their weights, Bell Ranch as its film record, and what remains
 - [LASFS](https://theotherfuture.org/lasfs/): lasfs: the Los Angeles Science Fantasy Society, founded 1934, the oldest surviving SF club, Ackerman at his proportion, the clubhouses, Shangri L'Affaires, Loscon from 1975, and L.A.con II in 1984
+
+## Retrofuture
+
+The period's futures looked back at: the word, the scored record, the look by decade, and the revival that mines the period; the Epilogue closes the sequence.
+
+- [Retrofuture](https://theotherfuture.org/retrofuture/): the Retrofuture section landing: the word retrofuturism as an afterlife word (1981, 1986), the existing coverage of past futures stated fairly, and the section programme, the prediction record, the look by decade, and the revival
 - [Epilogue: What Came Next](https://theotherfuture.org/epilogue-what-came-next/): the transition out of the Long Seventies and what came next: what ended, what carried it, and what it became
 
 ## The directories as data
