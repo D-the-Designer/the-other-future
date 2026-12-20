@@ -1432,6 +1432,20 @@
   },
   {
    "page": "https://theotherfuture.org/the-end-of-the-world/",
+   "passage": "Plague and ecology",
+   "markup": "em",
+   "title_as_printed": "The Population Bomb",
+   "directory_title": "The Population Bomb",
+   "author": null,
+   "directory_year": null,
+   "treatment": "fuller treatment elsewhere",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#ehrlich"
+  },
+  {
+   "page": "https://theotherfuture.org/the-end-of-the-world/",
    "passage": "Two traditions, kept distinct",
    "markup": "em",
    "title_as_printed": "The Drowned World",
@@ -11030,9 +11044,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "mention inside the treatment itself, left unlinked",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#skinner"
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
@@ -11072,9 +11086,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "mention inside the treatment itself, left unlinked",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#advertising-roots"
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
@@ -11100,9 +11114,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "mention inside the treatment itself, left unlinked",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#people-shapers"
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
@@ -11170,9 +11184,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "mention inside the treatment itself, left unlinked",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#kahn"
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
@@ -11198,9 +11212,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "mention inside the treatment itself, left unlinked",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#toffler"
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
@@ -11310,9 +11324,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "mention inside the treatment itself, left unlinked",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#ettinger"
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
@@ -11380,9 +11394,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "mention inside the treatment itself, left unlinked",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#ehrlich"
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
@@ -11436,9 +11450,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "mention inside the treatment itself, left unlinked",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#club-of-rome"
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
@@ -11478,9 +11492,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "film reference (the 1972 Future Shock documentary, named in a film caption in the Lindsey entry: \"the same voice that narrated Future Shock six years earlier\")",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#toffler"
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
@@ -11596,6 +11610,20 @@
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
+   "passage": "The end of the world: the subject the scores belong to",
+   "markup": "em",
+   "title_as_printed": "The Population Bomb",
+   "directory_title": "The Population Bomb",
+   "author": null,
+   "directory_year": null,
+   "treatment": "fuller treatment elsewhere",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#ehrlich"
+  },
+  {
+   "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
    "passage": "Sources",
    "markup": "i",
    "title_as_printed": "The Limits to Growth",
@@ -11604,9 +11632,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "named as a source record (the report’s full text, linked) in the page’s Sources list",
-   "target": null
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#club-of-rome"
   },
   {
    "page": "https://theotherfuture.org/science-fiction-by-country-1967-1985/",
