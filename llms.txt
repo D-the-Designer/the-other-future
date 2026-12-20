@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 95 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 96 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -163,6 +163,7 @@ The period's futures looked back at: the word, the scored record, the look by de
 - [Retrofuture](https://theotherfuture.org/retrofuture/): the Retrofuture section landing: the word retrofuturism as an afterlife word (1981, 1986), the existing coverage of past futures stated fairly, and the section programme, the prediction record, the look by decade, and the revival
 - [Retrofuture: The Prediction Record](https://theotherfuture.org/retrofuture-the-prediction-record/): the period futures scored: Albright panel scoring of Kahn and Wiener 1967, the Delphi study unscored, and seventeen named cases in three classes, arrived, arrived inverted, and never came
 - [Retrofuture: The Look by Decade](https://theotherfuture.org/retrofuture-the-look-by-decade/): the three decade looks as distinct visual systems: moulded white shells, earth tone work, chrome and grid, with the later shorthand names dated
+- [Retrofuture: The Revival](https://theotherfuture.org/retrofuture-the-revival/): the modern revival mining the period: the worm, the screen revivals, the named styles, the critics, preservation, and the generated look, all labelled afterlife
 - [Epilogue: What Came Next](https://theotherfuture.org/epilogue-what-came-next/): the transition out of the Long Seventies and what came next: what ended, what carried it, and what it became
 
 ## The directories as data
