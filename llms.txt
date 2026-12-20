@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 77 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 78 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -140,6 +140,7 @@ The surrounding record the science fiction grew out of, gathered as it is resear
 - [Ken Kesey](https://theotherfuture.org/ken-kesey/): the hinge between the Beats and the hippies: Perry Lane and the Menlo Park experiments, Cuckoo's Nest and Sometimes a Great Notion, La Honda, Furthur and Cassady at the wheel, the Acid Tests, the ban, Mexico and jail, the Graduation, Wolfe as the record's carrier, and the farm
 - [The Age of Aquarius](https://theotherfuture.org/the-age-of-aquarius/): the astrological age that never agreed its own start date: precession, Hair, the 5th Dimension, the column and the boom, the 1975 objections, two failed dated prophecies, and the Aquarian Conspiracy
 - [est: Erhard Seminars Training](https://theotherfuture.org/est-erhard-seminars-training/): the human potential business at its most systematic: Erhard, the antecedents, the two weekends, the rules and the confrontations, the totals kept distinct, the Hunger Project, the cult charge, and the Forum at the window's edge
+- [Amway](https://theotherfuture.org/amway/): the motivational sales organisation as a total system for selling, believing and belonging: the founders and the Plan, the rallies and the tools, the positive thinking lineage, the 1979 FTC ruling and its retail rules, and the critics' charges kept distinct
 - [Epilogue: What Came Next](https://theotherfuture.org/epilogue-what-came-next/): the transition out of the Long Seventies and what came next: what ended, what carried it, and what it became
 
 ## The directories as data
