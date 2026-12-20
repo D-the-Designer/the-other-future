@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Album Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/",
- "count": 46,
+ "count": 55,
  "records": [
   {
    "album": "Sgt. Pepper's Lonely Hearts Club Band",
@@ -234,6 +234,21 @@
    "note": "A photographic strip narrative for a concept double album: Rael's story told in staged frames across the gatefold, the sleeve as storyboard."
   },
   {
+   "album": "Standing on the Verge of Getting It On",
+   "act": "Funkadelic",
+   "edition": "Westbound, 1974",
+   "sleeve_artist": "Pedro Bell",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Bell's second Funkadelic sleeve: an outer space landscape with the United Streaker Front banner. The National Museum of African American History and Culture's object record (2022.31.1ab) describes the cover art as designed by George Clinton and Pedro Bell and drawn by Bell and his brother Bruse Bell.",
+   "links": [
+    {
+     "label": "The sleeve at the NMAAHC",
+     "url": "https://www.si.edu/object/standing-verge-getting-it:nmaahc_2022.31.1ab"
+    }
+   ]
+  },
+  {
    "album": "Warrior on the Edge of Time",
    "act": "Hawkwind",
    "edition": "United Artists, 1975 · shield fold out",
@@ -259,6 +274,15 @@
    "attribution_grade": "UNATTRIBUTED",
    "method": "photo",
    "note": "Clinton as Starchild climbing out of the Mothership: one of the decade's defining images, and no sleeve design credit is consistently documented in the sources this directory checked. Printed as a blank rather than filled with a guess, on the Novel Covers directory's rule. The ship itself toured as a stage prop from 1976."
+  },
+  {
+   "album": "Let's Take It to the Stage",
+   "act": "Funkadelic",
+   "edition": "Westbound, 1975",
+   "sleeve_artist": "Pedro Bell",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Bell's third Funkadelic sleeve, the picture book manner settling in: dense hand lettering and marginal cartoons that extend the songs rather than illustrate them."
   },
   {
    "album": "Tales of Mystery and Imagination",
@@ -313,6 +337,24 @@
    "attribution_grade": "VERIFIED",
    "method": "design",
    "note": "Elgie's storybook characters lined up across a Hipgnosis frame: the post Gabriel band introducing its cast as figures in a tale."
+  },
+  {
+   "album": "Hardcore Jollies",
+   "act": "Funkadelic",
+   "edition": "Warner Bros., 1976",
+   "sleeve_artist": "Pedro Bell",
+   "attribution_grade": "SINGLE CATALOGUE",
+   "method": "paint",
+   "note": "Bell's first Warner Bros. Funkadelic sleeve, the band following Parliament's label era in reverse: Westbound to Warner in the year the Casablanca run peaked. Graded on a single catalogue family in this directory's research."
+  },
+  {
+   "album": "Tales of Kidd Funkadelic",
+   "act": "Funkadelic",
+   "edition": "Westbound, 1976",
+   "sleeve_artist": "Pedro Bell",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Bell sleeved a record that was not a new album at all: a Westbound collection of outtakes and unreleased material, issued in 1976 as the band left the label. The sleeve is a Bell; the concept album framing sometimes given the record is not."
   },
   {
    "album": "Animals",
@@ -423,6 +465,21 @@
    "note": "Bell's flag planting on a cosmic shore, the P-Funk picture book at its most confident, five years on from Cosmic Slop."
   },
   {
+   "album": "Motor Booty Affair",
+   "act": "Parliament",
+   "edition": "Casablanca, 1978 · gatefold with cutout insert",
+   "sleeve_artist": "Overton Loyd",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Loyd's underwater gatefold: the Atlantis interior, a picture disc variant and cardboard cutout figures of the characters, the most elaborate P-Funk package. The record's own label spells the character Rumpofsteelskin. An original is held by the NMAAHC (2015.172.28abc).",
+   "links": [
+    {
+     "label": "The sleeve at the NMAAHC",
+     "url": "https://www.si.edu/object/motor-booty-affair:nmaahc_2015.172.28abc"
+    }
+   ]
+  },
+  {
    "album": "Unknown Pleasures",
    "act": "Joy Division",
    "edition": "Factory, 1979",
@@ -453,6 +510,33 @@
    ]
   },
   {
+   "album": "Uncle Jam Wants You",
+   "act": "Funkadelic",
+   "edition": "Warner Bros., 1979",
+   "sleeve_artist": "Pedro Bell (inside and back only, front cover photograph)",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Graded partial, and printed that way: the front is a photograph, Clinton in the peacock chair in fatigues, holding the Bop Gun and Flash Light props, on the model of the Huey Newton portrait. Bell's painting is the inside and back. The album was certified gold (RIAA, 22 January 1980)."
+  },
+  {
+   "album": "This Boot Is Made for Fonk-N",
+   "act": "Bootsy's Rubber Band",
+   "edition": "Warner Bros., 1979",
+   "sleeve_artist": "Overton Loyd",
+   "attribution_grade": "SINGLE CATALOGUE",
+   "method": "paint",
+   "note": "Loyd crosses to the Rubber Band: Bootsy's matinee branch of the P-Funk system, sleeved by Parliament's comic hand. Graded on a single catalogue family in this directory's research."
+  },
+  {
+   "album": "Gloryhallastoopid (Or Pin the Tail on the Funky)",
+   "act": "Parliament",
+   "edition": "Casablanca, 1979",
+   "sleeve_artist": "Overton Loyd",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Loyd's cover and interior comic for the mythology's last Casablanca chapter: the Black Hole, Star Child turned into a mule, and the Funk credited with the Big Bang itself."
+  },
+  {
    "album": "Iron Maiden",
    "act": "Iron Maiden",
    "edition": "EMI, 1980",
@@ -460,6 +544,15 @@
    "attribution_grade": "VERIFIED",
    "method": "paint",
    "note": "Eddie began as Riggs's own speculative painting, Electric Matthew Says Hello, made a year or two earlier for a punk sleeve that never happened. Manager Rod Smallwood found it in the portfolio; the band asked for more hair. Riggs painted to weekend deadlines, a Friday call and a Monday painting, in acrylic on board."
+  },
+  {
+   "album": "The Electric Spanking of War Babies",
+   "act": "Funkadelic",
+   "edition": "Warner Bros., 1981",
+   "sleeve_artist": "Pedro Bell",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Bell's 1981 sleeve, and the censorship printed on it: Warner Bros. required his original, a phallic spaceship carrying a naked woman, to be covered, and the issued sleeve carries Bell's own lime green cover up shape, peek holes, and the taunt that this was the cover they were too scared to print. The original art went inside the gatefold."
   },
   {
    "album": "Asia",

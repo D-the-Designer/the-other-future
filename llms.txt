@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 87 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 88 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -95,6 +95,7 @@ What the future sounded like.
 
 - [Sci-Fi Music of the Era](https://theotherfuture.org/sci-fi-music-of-the-era/): scores, synths and the period's SF sound
 - [Glam Rock and Disco: The Future You Could Dance To](https://theotherfuture.org/glam-rock-and-disco-the-future-you-could-dance-to/): glam and disco as futures you could wear and dance to
+- [Sci Fi in Funk](https://theotherfuture.org/sci-fi-in-funk/): sci fi in funk: parliament's serialised mothership mythology across five albums, funkadelic's cosmic line, bell and loyd's sleeves, worrell's flash light bass, the earth tour landing and its smithsonian replica, and the wider field
 - [Hard Rock and Heavy Metal: The Blue Collar Future](https://theotherfuture.org/hard-rock-and-heavy-metal-the-blue-collar-future/): metal's factory-floor futurism; the subtitle is this site's synthesis, flagged as such on the page
 
 ## Design and the built future
