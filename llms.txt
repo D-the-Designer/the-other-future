@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 80 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 81 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -143,6 +143,7 @@ The surrounding record the science fiction grew out of, gathered as it is resear
 - [Amway](https://theotherfuture.org/amway/): the motivational sales organisation as a total system for selling, believing and belonging: the founders and the Plan, the rallies and the tools, the positive thinking lineage, the 1979 FTC ruling and its retail rules, and the critics' charges kept distinct
 - [Suburban Planning, Public Design, and the Engineered Environment Awaiting the WW2 Vet](https://theotherfuture.org/suburban-planning-and-the-engineered-environment/): the engineered environment awaiting the WW2 vet: the GI Bill and its unequal administration, Levittown, the FHA and VA mortgage machinery, the Interstate, the new towns, Gruen's mall, and the standard house forms
 - [Lost Technology](https://theotherfuture.org/lost-technology/): lost, superseded and stranded technology: the definition problem, rail, the SST and Concorde, the nuclear ship and aircraft, the analogue stratum, Roman concrete, Damascus steel, Greek fire, the Antikythera mechanism, the Domesday discs, and the corrections
+- [Pneumatic Tubes](https://theotherfuture.org/pneumatic-tubes/): pneumatic tubes: the despatch experiments, the city mail tubes of Paris, Berlin, Vienna, Prague and New York, the Lamson cash carriers and the drive in bank, the hospital tubes, Beach's one block railway and the atmospheric line, and the capsule as the period's image of the future
 - [Epilogue: What Came Next](https://theotherfuture.org/epilogue-what-came-next/): the transition out of the Long Seventies and what came next: what ended, what carried it, and what it became
 
 ## The directories as data
