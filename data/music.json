@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Sci-Fi Music of the Era",
  "source_page": "https://theotherfuture.org/sci-fi-music-of-the-era/",
- "count": 49,
+ "count": 55,
  "records": [
   {
    "section": "The Scores: Film & TV Music as a Designed Element",
@@ -827,6 +827,97 @@
     }
    ],
    "sources": "libguides.bgsu.edu · ovff.org · interfilk.org · fanlore.org (index)"
+  },
+  {
+   "section": "The Sleeve: The LP Cover as Mass-Market SF Art",
+   "strand": "s5",
+   "year": 1977,
+   "artist": "The Distribution",
+   "work": null,
+   "note": "US LP and EP shipments peaked at 344.0 million units in 1977 and 341.3 million in 1978, at an average 1978 retail price of $7.32. Shipments are the labels’ deliveries to shops, not till sales, and are printed as such in the directory. The canvas was twelve inches square, and the prestige format was the gatefold, twelve by twenty four: Brain Salad Surgery (1973) is a die-cut triptych that opens like doors, Hawkwind’s Space Ritual (1973) a six panel fold out, Warrior on the Edge of Time (1975) a sleeve that unfolds into a shield. The format’s inventor stands at the root: Alex Steinweiss, Columbia’s first art director from 1939, who made the first illustrated album cover in 1940 and whose 1942 illustration Hipgnosis would partly copy for the prism thirty years later.",
+   "links": [
+    {
+     "label": "The Album Covers directory",
+     "url": "/directory-of-sci-fi-album-covers-1967-1984/"
+    }
+   ],
+   "sources": "RIAA shipment statistics (1988 statistical overview); the Steinweiss literature."
+  },
+  {
+   "section": "The Sleeve: The LP Cover as Mass-Market SF Art",
+   "strand": "s5",
+   "year": 1968,
+   "artist": "Hipgnosis",
+   "work": null,
+   "note": "Storm Thorgerson and Aubrey Powell’s house (Peter Christopherson joined 1974, partner 1978; bench: George Hardie, Colin Elgie, Richard Evans, Richard Manning) worked by building impossible things for real and photographing them, mostly on Hasselblad, then finishing in the darkroom: multiple exposure, cut and paste, airbrush, hand tinting. A stuntman was actually set on fire for Wish You Were Here (1975); a real 40 foot inflatable pig was flown over Battersea for Animals (1977), escaped on the second day, cancelled flights at Heathrow, and the released sleeve is a composite of day one’s sky and day three’s pig. They had no set fee and asked to be paid what the work was worth. The prism for The Dark Side of the Moon (1973) was drawn by Hardie.",
+   "flag_note": "Sales and money, at checkable weight: 45 million copies for Dark Side is an industry estimate, 65 million (Powell, in interview) is worse; the certifications are RIAA 15x platinum US, BPI 14x platinum UK. On the standard account (Hi-Fi News, single source) Thorgerson and Powell took &pound;600 each and Hardie a flat fee, no royalties.",
+   "links": [
+    {
+     "label": "Hipgnosis in the directory bench",
+     "url": "/directory-of-sci-fi-album-covers-1967-1984/#artists"
+    }
+   ],
+   "sources": "Powell’s published accounts; the Pink Floyd official archive (Animals); Hi-Fi News, Under the Covers (fee)."
+  },
+  {
+   "section": "The Sleeve: The LP Cover as Mass-Market SF Art",
+   "strand": "s5",
+   "year": 1971,
+   "artist": "Roger Dean",
+   "work": null,
+   "note": "Dean’s Yes sleeves from Fragile (1971) onward are one continuous world carried across a decade of records, the bubble logo (1972) on top, with Uriah Heep, the original Virgin Records logo and Asia (1982) around them. He painted at near print size and then kept the work in circulation himself: Views (1975) and the Dragon’s Dream and Paper Tiger art books republished the sleeve painters as book artists, which is how most of this imagery survived the vinyl era. As the Yes entry in the Prog strand notes, Dean does not call his work science fiction, and this page prints the refusal with the pictures.",
+   "links": [
+    {
+     "label": "Dean in the directory bench",
+     "url": "/directory-of-sci-fi-album-covers-1967-1984/#artists"
+    }
+   ],
+   "sources": "Dean’s site and catalogues; SFE."
+  },
+  {
+   "section": "The Sleeve: The LP Cover as Mass-Market SF Art",
+   "strand": "s5",
+   "year": 1971,
+   "artist": "Barney Bubbles",
+   "work": null,
+   "note": "Colin Fulcher, working unsigned and under aliases (Eddie Brash on Warrior on the Edge of Time ), was Hawkwind’s visual director rather than their sleeve man: the unfolding hawk of In Search of Space (1971), the six panel Space Ritual (1973), the shield fold out of Warrior (1975), plus the band’s posters, adverts and stage plans. From 1977 he ran the same total design discipline at Stiff and Radar for Costello and the new wave. He died by suicide in 1983.",
+   "links": [
+    {
+     "label": "Bubbles’s sleeves in the directory",
+     "url": "/directory-of-sci-fi-album-covers-1967-1984/"
+    }
+   ],
+   "sources": "the Hawkwind sleeve literature; Reasons to Be Cheerful, the Bubbles monograph tradition."
+  },
+  {
+   "section": "The Sleeve: The LP Cover as Mass-Market SF Art",
+   "strand": "s5",
+   "year": 1953,
+   "artist": "The Bench Crosses Over",
+   "work": null,
+   "note": "The sleeve economy drew on every other printed SF economy this site tracks. Frank Kelly Freas re-created his own October 1953 Astounding cover for Queen’s News of the World (1977), at drummer Roger Taylor’s request. Rick Griffin’s Aoxomoxoa (1969) began as a concert poster. Shusei Nagaoka, a Japanese SF illustrator, painted ELO’s Out of the Blue spaceship (1977, designed by Kosh) and Earth, Wind and Fire’s All ’n All the same year. Richard Corben carried underground comix onto Bat Out of Hell (1977). The Novel Covers directory’s bench and this strand’s are one labour market seen from two sides.",
+   "links": [
+    {
+     "label": "The crossovers, listed",
+     "url": "/directory-of-sci-fi-album-covers-1967-1984/#crossovers"
+    }
+   ],
+   "sources": "Bonhams sale record (Freas); the sleeve credits as graded in the directory."
+  },
+  {
+   "section": "The Sleeve: The LP Cover as Mass-Market SF Art",
+   "strand": "s5",
+   "year": 1975,
+   "artist": "The Blank and the Data Plot",
+   "work": null,
+   "note": "Parliament’s Mothership Connection (1975) is one of the decade’s defining images, Clinton as Starchild climbing out of the ship, and no sleeve design credit is consistently documented: the directory prints it UNATTRIBUTED rather than guessing. Four years later Peter Saville’s Unknown Pleasures sleeve made the opposite kind of honesty famous: the waves are not drawn but found, radio astronomer Harold D. Craft Jr.’s 1970 data plot of pulsar CP 1919, reversed to white on black and stripped of the band’s name. A directory earns its credits by how it handles these two cases.",
+   "links": [
+    {
+     "label": "Open questions and blanks",
+     "url": "/directory-of-sci-fi-album-covers-1967-1984/#open"
+    }
+   ],
+   "sources": "the directory’s research notes; Science Museum Group, Factory research (Unknown Pleasures)."
   }
  ]
 }
