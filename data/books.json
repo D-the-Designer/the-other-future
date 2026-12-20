@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 308,
+ "count": 327,
  "records": [
   {
    "title": "A Torrent of Faces",
@@ -190,6 +190,15 @@
    "publisher": "Doubleday",
    "form": "Novel",
    "note": "Cryonics and a lottery for immortality."
+  },
+  {
+   "title": "Outlaw of Gor",
+   "author": "John Norman",
+   "year": 1967,
+   "country": "US",
+   "publisher": "Ballantine",
+   "form": "Novel",
+   "note": "Gor 2; Cabot returns to find himself outlawed in Ko-ro-ba; the Burroughs machinery still leads."
   },
   {
    "title": "2001: A Space Odyssey",
@@ -436,6 +445,15 @@
    "note": "Cultural-interference novel; representative Doubleday midlist."
   },
   {
+   "title": "Priest-Kings of Gor",
+   "author": "John Norman",
+   "year": 1968,
+   "country": "US",
+   "publisher": "Ballantine",
+   "form": "Novel",
+   "note": "Gor 3; Cabot reaches the Sardar and meets the Priest-Kings; the Nest War."
+  },
+  {
    "title": "A Feast Unknown",
    "author": "Philip José Farmer",
    "year": 1969,
@@ -617,6 +635,15 @@
    "publisher": "Ballantine",
    "form": "Novel",
    "note": "H finalist; time-tourism novel."
+  },
+  {
+   "title": "Nomads of Gor",
+   "author": "John Norman",
+   "year": 1969,
+   "country": "US",
+   "publisher": "Ballantine",
+   "form": "Novel",
+   "note": "Gor 4; the wagon peoples of the southern plains."
   },
   {
    "title": "A Maze of Death",
@@ -817,6 +844,15 @@
    "note": "Nₑ finalist; androids, a tower, a god-figure."
   },
   {
+   "title": "Assassin of Gor",
+   "author": "John Norman",
+   "year": 1970,
+   "country": "US",
+   "publisher": "Ballantine",
+   "form": "Novel",
+   "note": "Gor 5; Cabot inside Ar's assassin caste; the dissertation habit grows."
+  },
+  {
    "title": "A Time of Changes",
    "author": "Robert Silverberg",
    "year": 1971,
@@ -981,6 +1017,15 @@
    "disputed": true
   },
   {
+   "title": "Raiders of Gor",
+   "author": "John Norman",
+   "year": 1971,
+   "country": "US",
+   "publisher": "Ballantine",
+   "form": "Novel",
+   "note": "Gor 6; the turn: Cabot himself enslaved at Port Kar, and the sexual content moves to the centre."
+  },
+  {
    "title": "A Choice of Gods",
    "author": "Clifford D. Simak",
    "year": 1972,
@@ -1095,6 +1140,15 @@
    "form": "Novel",
    "note": "Nₑ finalist; AI novel (rev. Release 2.0 , 1988 ⚠).",
    "disputed": true
+  },
+  {
+   "title": "Captive of Gor",
+   "author": "John Norman",
+   "year": 1972,
+   "country": "US",
+   "publisher": "Ballantine",
+   "form": "Novel",
+   "note": "Gor 7; the first woman narrator, Elinor Brinton, abducted from Earth and enslaved; the signature form begins."
   },
   {
    "title": "Breakfast of Champions",
@@ -1352,6 +1406,15 @@
    "note": "Holdfast 1: after the Wasting, the men of the Holdfast rule a ruined America and keep women as fems; Alldera flees."
   },
   {
+   "title": "Hunters of Gor",
+   "author": "John Norman",
+   "year": 1974,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Gor 8; the first DAW volume; Cabot hunts Talena as the Kurii war widens."
+  },
+  {
    "title": "A Funeral for the Eyes of Fire",
    "author": "Michael Bishop",
    "year": 1975,
@@ -1530,6 +1593,15 @@
    "note": "Vonnegut-pastiche joke novel with a real bibliographic afterlife."
   },
   {
+   "title": "Marauders of Gor",
+   "author": "John Norman",
+   "year": 1975,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Gor 9; the northern volume, Torvaldsland and its sea raiders."
+  },
+  {
    "title": "A Heritage of Stars",
    "author": "Clifford D. Simak",
    "year": 1976,
@@ -1665,6 +1737,15 @@
    "publisher": "Knopf",
    "form": "Novel",
    "note": "A woman in a mental hospital is contacted from Mattapoisett, an egalitarian 2137, against a sealed dystopian New York."
+  },
+  {
+   "title": "Tribesmen of Gor",
+   "author": "John Norman",
+   "year": 1976,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Gor 10; the desert volume, the Tahari and its tribes."
   },
   {
    "title": "A Scanner Darkly",
@@ -1872,6 +1953,15 @@
    "note": "Eight Worlds 1; information from Ophiuchi, cloning and exile."
   },
   {
+   "title": "Slave Girl of Gor",
+   "author": "John Norman",
+   "year": 1977,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Gor 11; Judy Thornton narrates from inside the collar."
+  },
+  {
    "title": "Blind Voices",
    "author": "Tom Reamy",
    "year": 1978,
@@ -2000,6 +2090,15 @@
    "note": "Tiptree's first novel; telepaths and a cosmic Destroyer."
   },
   {
+   "title": "Beasts of Gor",
+   "author": "John Norman",
+   "year": 1978,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Gor 12; the polar volume; a Kurii base in the ice."
+  },
+  {
    "title": "Engine Summer",
    "author": "John Crowley",
    "year": 1979,
@@ -2123,6 +2222,15 @@
    "publisher": "Berkley",
    "form": "Novel",
    "note": "Chronicles of Tornor 1; World Fantasy Award winner (1980); the watchtower of Tornor taken, its lord's son a prisoner-guest in the south."
+  },
+  {
+   "title": "Explorers of Gor",
+   "author": "John Norman",
+   "year": 1979,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Gor 13; the river expedition south into the equatorial lands."
   },
   {
    "title": "Beyond the Blue Event Horizon",
@@ -2367,6 +2475,15 @@
    "note": "H finalist; Gaea 2."
   },
   {
+   "title": "Fighting Slave of Gor",
+   "author": "John Norman",
+   "year": 1980,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Gor 14; Jason Marshall, a male abductee, narrates."
+  },
+  {
    "title": "Downbelow Station",
    "author": "C. J. Cherryh",
    "year": 1981,
@@ -2478,6 +2595,24 @@
    "publisher": "Viking",
    "form": "Novel",
    "note": "Line families as ordinary demography in the orbital Worlds; O'Hara marries two engineers, then a third husband from Earth."
+  },
+  {
+   "title": "Rogue of Gor",
+   "author": "John Norman",
+   "year": 1981,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Gor 15; the Marshall sequence continues through the river war."
+  },
+  {
+   "title": "Guardsman of Gor",
+   "author": "John Norman",
+   "year": 1981,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Gor 16; the Marshall sequence closes at the Vosk."
   },
   {
    "title": "2010: Odyssey Two",
@@ -2638,6 +2773,15 @@
    "form": "Novel",
    "note": "PKD finalist; literary dystopia, SF-scope boundary ⚠.",
    "disputed": true
+  },
+  {
+   "title": "Savages of Gor",
+   "author": "John Norman",
+   "year": 1982,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Gor 17; the Kaiila plains volume."
   },
   {
    "title": "Against Infinity",
@@ -2817,6 +2961,24 @@
    "tags": [
     "BSFA winner"
    ]
+  },
+  {
+   "title": "Blood Brothers of Gor",
+   "author": "John Norman",
+   "year": 1983,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Gor 18; the Kaiila sequence closes."
+  },
+  {
+   "title": "Kajira of Gor",
+   "author": "John Norman",
+   "year": 1983,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Gor 19; Tiffany Collins narrates; kajira is the Gorean word the title carries."
   },
   {
    "title": "Chanur's Venture",
@@ -3000,6 +3162,15 @@
    "form": "Novel",
    "note": "Ace SF Special (Knight-edited tail of Carr's series ⚠ series numbering disputed, see §3); time-travel blues novel.",
    "disputed": true
+  },
+  {
+   "title": "Players of Gor",
+   "author": "John Norman",
+   "year": 1984,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Gor 20; Cabot among the travelling players, and the Kurii plot with them."
   }
  ]
 }
