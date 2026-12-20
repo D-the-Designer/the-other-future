@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 88 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 89 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -61,6 +61,7 @@ The communities inside the future, named one by one.
 - [Sexuality in the Long Seventies](https://theotherfuture.org/sexuality-in-the-long-seventies/): the sexual revolution as the field wrote it, published it and lived it: the taboo, the programme, the arrangements, the women, the market, and the turn
 - [The Future Lifespan](https://theotherfuture.org/the-future-lifespan/): the life course as the period designed it, from the test tube baby to the brain death criteria
 - [Alien Life and First Contact](https://theotherfuture.org/alien-life-and-first-contact/): the alien demoted from default subject to special effect: contact as incomprehension, as infection, as longing and as neighbour, and the real programme that sent the messages and got back two maybes
+- [Mutants in Long Seventies Science Fiction](https://theotherfuture.org/mutants-in-long-seventies-science-fiction/): the mutant as the period's figure: the atomic inheritance, Muller and radiation genetics, Wyndham's telepaths, the X-Men reinvented from 1975, the post nuclear tribes, and the three forms, monster, victim and successor
 - [Jewish Presence in Sci-Fi](https://theotherfuture.org/jewish-presence-in-sci-fi/): Jewish writers, characters and presence in the field, the record checked
 - [Mormons and Science Fiction](https://theotherfuture.org/mormons-and-science-fiction/): Latter-day Saint writers and the BYU pipeline
 - [Christians in Science Fiction](https://theotherfuture.org/christians-in-science-fiction/): Christian writers and Christian material in the field
