@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 818,
+ "count": 827,
  "records": [
   {
    "name": "Chris Achilleos",
@@ -3235,10 +3235,82 @@
    ],
    "works": [
     {
+     "title": "The City of Gold and Lead",
+     "year": "1967",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-city-of-gold-and-lead-1967"
+    },
+    {
+     "title": "The White Mountains",
+     "year": "1967",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-white-mountains-1967"
+    },
+    {
+     "title": "The Pool of Fire",
+     "year": "1968",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-pool-of-fire-1968"
+    },
+    {
+     "title": "The Lotus Caves",
+     "year": "1969",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-lotus-caves-1969"
+    },
+    {
      "title": "The Guardians",
      "year": "1970",
      "role": "Writer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-guardians-1970"
+    },
+    {
+     "title": "The Prince in Waiting",
+     "year": "1970",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-prince-in-waiting-1970"
+    },
+    {
+     "title": "Beyond the Burning Lands",
+     "year": "1971",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-beyond-the-burning-lands-1971"
+    },
+    {
+     "title": "The Sword of the Spirits",
+     "year": "1972",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-sword-of-the-spirits-1972"
+    },
+    {
+     "title": "Dom and Va",
+     "year": "1973",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dom-and-va-1973"
+    },
+    {
+     "title": "Wild Jack",
+     "year": "1974",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-wild-jack-1974"
+    },
+    {
+     "title": "Empty World",
+     "year": "1977",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-empty-world-1977"
+    },
+    {
+     "title": "Fireball",
+     "year": "1981",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-fireball-1981"
+    },
+    {
+     "title": "New Found Land",
+     "year": "1983",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-new-found-land-1983"
     }
    ],
    "profiles": [],
@@ -9016,6 +9088,79 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-hooper-tobe"
   },
   {
+   "name": "H. M. Hoover",
+   "sort_name": "Hoover, H. M.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Children of Morrow",
+     "year": "1973",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-children-of-morrow-1973"
+    },
+    {
+     "title": "Treasures of Morrow",
+     "year": "1976",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-treasures-of-morrow-1976"
+    },
+    {
+     "title": "The Delikon",
+     "year": "1977",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-delikon-1977"
+    },
+    {
+     "title": "The Rains of Eridan",
+     "year": "1977",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-rains-of-eridan-1977"
+    },
+    {
+     "title": "The Lost Star",
+     "year": "1979",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-lost-star-1979"
+    },
+    {
+     "title": "Return to Earth",
+     "year": "1980",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-return-to-earth-1980"
+    },
+    {
+     "title": "This Time of Darkness",
+     "year": "1980",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-this-time-of-darkness-1980"
+    },
+    {
+     "title": "Another Heaven, Another Earth",
+     "year": "1981",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-another-heaven-another-earth-1981"
+    },
+    {
+     "title": "The Bell Tree",
+     "year": "1982",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-bell-tree-1982"
+    },
+    {
+     "title": "The Shepherd Moon",
+     "year": "1984",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-shepherd-moon-1984"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-hoover-h-m"
+  },
+  {
    "name": "Pauline Hopkins",
    "sort_name": "Hopkins, Pauline",
    "variants": [],
@@ -9145,6 +9290,49 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-hughes-john"
+  },
+  {
+   "name": "Monica Hughes",
+   "sort_name": "Hughes, Monica",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Earthdark",
+     "year": "1977",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-earthdark-1977"
+    },
+    {
+     "title": "The Tomorrow City",
+     "year": "1978",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-tomorrow-city-1978"
+    },
+    {
+     "title": "The Keeper of the Isis Light",
+     "year": "1980",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-keeper-of-the-isis-light-1980"
+    },
+    {
+     "title": "The Guardian of Isis",
+     "year": "1981",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-guardian-of-isis-1981"
+    },
+    {
+     "title": "The Isis Pedlar",
+     "year": "1982",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-isis-pedlar-1982"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-hughes-monica"
   },
   {
    "name": "Ed Hunt",
@@ -10553,6 +10741,31 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-kubrick-stanley"
   },
   {
+   "name": "Madeleine L'Engle",
+   "sort_name": "L'Engle, Madeleine",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "A Wind in the Door",
+     "year": "1973",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-a-wind-in-the-door-1973"
+    },
+    {
+     "title": "A Swiftly Tilting Planet",
+     "year": "1978",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-a-swiftly-tilting-planet-1978"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-l-engle-madeleine"
+  },
+  {
    "name": "Aldo Lado",
    "sort_name": "Lado, Aldo",
    "variants": [],
@@ -10812,6 +11025,55 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-laughlin-michael"
+  },
+  {
+   "name": "Louise Lawrence",
+   "sort_name": "Lawrence, Louise",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Andra",
+     "year": "1971",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-andra-1971"
+    },
+    {
+     "title": "The Power of Stars",
+     "year": "1972",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-power-of-stars-1972"
+    },
+    {
+     "title": "Star Lord",
+     "year": "1978",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-star-lord-1978"
+    },
+    {
+     "title": "The Earth Witch",
+     "year": "1981",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-earth-witch-1981"
+    },
+    {
+     "title": "Calling B for Butterfly",
+     "year": "1982",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-calling-b-for-butterfly-1982"
+    },
+    {
+     "title": "The Dram Road",
+     "year": "1983",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-dram-road-1983"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-lawrence-louise"
   },
   {
    "name": "Ursula K. Le Guin",
@@ -11527,6 +11789,43 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-maclean-katherine"
+  },
+  {
+   "name": "Dorothy Madlee",
+   "sort_name": "Madlee, Dorothy",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Star Ka'at",
+     "year": "1976",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-star-ka-at-1976"
+    },
+    {
+     "title": "Star Ka'at World",
+     "year": "1978",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-star-ka-at-world-1978"
+    },
+    {
+     "title": "Star Ka'ats and the Plant People",
+     "year": "1979",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-star-ka-ats-and-the-plant-people-1979"
+    },
+    {
+     "title": "Star Ka'ats and the Winged Warriors",
+     "year": "1981",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-star-ka-ats-and-the-winged-warriors-1981"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-madlee-dorothy"
   },
   {
    "name": "Gitt Magrini",
@@ -12701,6 +13000,31 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-miller-george"
   },
   {
+   "name": "Phyllis Miller",
+   "sort_name": "Miller, Phyllis",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Seven Spells to Sunday",
+     "year": "1979",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-seven-spells-to-sunday-1979"
+    },
+    {
+     "title": "House of Shadows",
+     "year": "1984",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-house-of-shadows-1984"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-miller-phyllis"
+  },
+  {
    "name": "Andy Milligan",
    "sort_name": "Milligan, Andy",
    "variants": [],
@@ -13770,10 +14094,208 @@
      "url": null
     },
     {
+     "title": "Octagon Magic",
+     "year": "1967",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-octagon-magic-1967"
+    },
+    {
+     "title": "Operation Time Search",
+     "year": "1967",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-operation-time-search-1967"
+    },
+    {
+     "title": "Dark Piper",
+     "year": "1968",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dark-piper-1968"
+    },
+    {
+     "title": "Fur Magic",
+     "year": "1968",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-fur-magic-1968"
+    },
+    {
      "title": "The Zero Stone",
+     "year": "1968",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-zero-stone-1968"
+    },
+    {
+     "title": "Postmarked the Stars",
      "year": "1969",
      "role": "Writer",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-zero-stone-1969"
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-postmarked-the-stars-1969"
+    },
+    {
+     "title": "Uncharted Stars",
+     "year": "1969",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-uncharted-stars-1969"
+    },
+    {
+     "title": "Dread Companion",
+     "year": "1970",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dread-companion-1970"
+    },
+    {
+     "title": "Ice Crown",
+     "year": "1970",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-ice-crown-1970"
+    },
+    {
+     "title": "Android at Arms",
+     "year": "1971",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-android-at-arms-1971"
+    },
+    {
+     "title": "Exiles of the Stars",
+     "year": "1971",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-exiles-of-the-stars-1971"
+    },
+    {
+     "title": "Breed to Come",
+     "year": "1972",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-breed-to-come-1972"
+    },
+    {
+     "title": "Dragon Magic",
+     "year": "1972",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dragon-magic-1972"
+    },
+    {
+     "title": "Forerunner Foray",
+     "year": "1973",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-forerunner-foray-1973"
+    },
+    {
+     "title": "Here Abide Monsters",
+     "year": "1973",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-here-abide-monsters-1973"
+    },
+    {
+     "title": "Iron Cage",
+     "year": "1974",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-iron-cage-1974"
+    },
+    {
+     "title": "Lavender-Green Magic",
+     "year": "1974",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-lavender-green-magic-1974"
+    },
+    {
+     "title": "Knave of Dreams",
+     "year": "1975",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-knave-of-dreams-1975"
+    },
+    {
+     "title": "No Night Without Stars",
+     "year": "1975",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-no-night-without-stars-1975"
+    },
+    {
+     "title": "Outside",
+     "year": "1975",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-outside-1975"
+    },
+    {
+     "title": "Red Hart Magic",
+     "year": "1976",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-red-hart-magic-1976"
+    },
+    {
+     "title": "Star Ka'at",
+     "year": "1976",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-star-ka-at-1976"
+    },
+    {
+     "title": "Wraiths of Time",
+     "year": "1976",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-wraiths-of-time-1976"
+    },
+    {
+     "title": "Quag Keep",
+     "year": "1978",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-quag-keep-1978"
+    },
+    {
+     "title": "Star Ka'at World",
+     "year": "1978",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-star-ka-at-world-1978"
+    },
+    {
+     "title": "Yurth Burden",
+     "year": "1978",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-yurth-burden-1978"
+    },
+    {
+     "title": "Seven Spells to Sunday",
+     "year": "1979",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-seven-spells-to-sunday-1979"
+    },
+    {
+     "title": "Star Ka'ats and the Plant People",
+     "year": "1979",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-star-ka-ats-and-the-plant-people-1979"
+    },
+    {
+     "title": "Voorloper",
+     "year": "1980",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-voorloper-1980"
+    },
+    {
+     "title": "Forerunner",
+     "year": "1981",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-forerunner-1981"
+    },
+    {
+     "title": "Star Ka'ats and the Winged Warriors",
+     "year": "1981",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-star-ka-ats-and-the-winged-warriors-1981"
+    },
+    {
+     "title": "Moon Called",
+     "year": "1982",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-moon-called-1982"
+    },
+    {
+     "title": "Wheel of Stars",
+     "year": "1983",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-wheel-of-stars-1983"
+    },
+    {
+     "title": "House of Shadows",
+     "year": "1984",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-house-of-shadows-1984"
     },
     {
      "title": "a defining career in SF and YA",
@@ -13808,6 +14330,31 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-o-bannon-dan"
+  },
+  {
+   "name": "Robert C. O'Brien",
+   "sort_name": "O'Brien, Robert C.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Mrs. Frisby and the Rats of NIMH",
+     "year": "1971",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-mrs-frisby-and-the-rats-of-nimh-1971"
+    },
+    {
+     "title": "Z for Zachariah",
+     "year": "1974",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-z-for-zachariah-1974"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-o-brien-robert-c"
   },
   {
    "name": "Jim O'Connolly",
@@ -17040,6 +17587,37 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-sladek-john"
   },
   {
+   "name": "William Sleator",
+   "sort_name": "Sleator, William",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "House of Stairs",
+     "year": "1974",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-house-of-stairs-1974"
+    },
+    {
+     "title": "The Green Futures of Tycho",
+     "year": "1981",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-green-futures-of-tycho-1981"
+    },
+    {
+     "title": "Interstellar Pig",
+     "year": "1984",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-interstellar-pig-1984"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-sleator-william"
+  },
+  {
    "name": "Jack Smight",
    "sort_name": "Smight, Jack",
    "variants": [],
@@ -17107,6 +17685,61 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-smith-wayne"
+  },
+  {
+   "name": "Zilpha Keatley Snyder",
+   "sort_name": "Snyder, Zilpha Keatley",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "The Egypt Game",
+     "year": "1967",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-egypt-game-1967"
+    },
+    {
+     "title": "The Changeling",
+     "year": "1970",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-changeling-1970"
+    },
+    {
+     "title": "The Headless Cupid",
+     "year": "1971",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-headless-cupid-1971"
+    },
+    {
+     "title": "The Witches of Worm",
+     "year": "1972",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-witches-of-worm-1972"
+    },
+    {
+     "title": "Below the Root",
+     "year": "1975",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-below-the-root-1975"
+    },
+    {
+     "title": "And All Between",
+     "year": "1976",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-and-all-between-1976"
+    },
+    {
+     "title": "Until the Celebration",
+     "year": "1977",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-until-the-celebration-1977"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-snyder-zilpha-keatley"
   },
   {
    "name": "Paolo Soleri",

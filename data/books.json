@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 327,
+ "count": 407,
  "records": [
   {
    "title": "A Torrent of Faces",
@@ -199,6 +199,51 @@
    "publisher": "Ballantine",
    "form": "Novel",
    "note": "Gor 2; Cabot returns to find himself outlawed in Ko-ro-ba; the Burroughs machinery still leads."
+  },
+  {
+   "title": "The White Mountains",
+   "author": "John Christopher",
+   "year": 1967,
+   "country": "UK",
+   "publisher": "Hamilton",
+   "form": "Novel",
+   "note": "Tripods 1: the capped world, and the boys who run for the free mountains; the juvenile shelf's postwar giant."
+  },
+  {
+   "title": "The City of Gold and Lead",
+   "author": "John Christopher",
+   "year": 1967,
+   "country": "UK",
+   "publisher": "Hamilton",
+   "form": "Novel",
+   "note": "Tripods 2: inside the Tripods' city, in disguise, at the Games."
+  },
+  {
+   "title": "Operation Time Search",
+   "author": "Andre Norton",
+   "year": 1967,
+   "country": "US",
+   "publisher": "Harcourt Brace",
+   "form": "Novel",
+   "note": "A time experiment strands a young man across the eras; YA time travel from the shelf's longest career."
+  },
+  {
+   "title": "Octagon Magic",
+   "author": "Andre Norton",
+   "year": 1967,
+   "country": "US",
+   "publisher": "World Publishing",
+   "form": "Novel",
+   "note": "Magic sequence, for younger readers: a lonely girl, and a house whose octagon room opens the past."
+  },
+  {
+   "title": "The Egypt Game",
+   "author": "Zilpha Keatley Snyder",
+   "year": 1967,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "Newbery Honor: six children, a vacant lot, and an Egypt they build themselves."
   },
   {
    "title": "2001: A Space Odyssey",
@@ -454,6 +499,42 @@
    "note": "Gor 3; Cabot reaches the Sardar and meets the Priest-Kings; the Nest War."
   },
   {
+   "title": "The Zero Stone",
+   "author": "Andre Norton",
+   "year": 1968,
+   "country": "US",
+   "publisher": "Viking",
+   "form": "Novel",
+   "note": "Murdock Jern space-adventure; prolific YA/midlist staple; first published 1968 (some lists, and this directory until its correction, file it 1969)."
+  },
+  {
+   "title": "The Pool of Fire",
+   "author": "John Christopher",
+   "year": 1968,
+   "country": "UK",
+   "publisher": "Hamilton",
+   "form": "Novel",
+   "note": "Tripods 3: the resistance strikes at the Masters; the BBC television adaptation stopped one book short of it."
+  },
+  {
+   "title": "Dark Piper",
+   "author": "Andre Norton",
+   "year": 1968,
+   "country": "US",
+   "publisher": "Harcourt Brace",
+   "form": "Novel",
+   "note": "A colony world after the war: the piper who leads the children underground."
+  },
+  {
+   "title": "Fur Magic",
+   "author": "Andre Norton",
+   "year": 1968,
+   "country": "US",
+   "publisher": "World Publishing",
+   "form": "Novel",
+   "note": "Magic sequence: a boy carried into a world of Native American animal magic."
+  },
+  {
    "title": "A Feast Unknown",
    "author": "Philip José Farmer",
    "year": 1969,
@@ -610,15 +691,6 @@
    "note": "Fix-up of the brainship stories."
   },
   {
-   "title": "The Zero Stone",
-   "author": "Andre Norton",
-   "year": 1969,
-   "country": "US",
-   "publisher": "Viking",
-   "form": "Novel",
-   "note": "Murdock Jern space-adventure; prolific YA/midlist staple."
-  },
-  {
    "title": "Ubik",
    "author": "Philip K. Dick",
    "year": 1969,
@@ -644,6 +716,33 @@
    "publisher": "Ballantine",
    "form": "Novel",
    "note": "Gor 4; the wagon peoples of the southern plains."
+  },
+  {
+   "title": "The Lotus Caves",
+   "author": "John Christopher",
+   "year": 1969,
+   "country": "UK",
+   "publisher": "Hamilton",
+   "form": "Novel",
+   "note": "Two boys on the Moon, and the thing living in the caves below the dome."
+  },
+  {
+   "title": "Uncharted Stars",
+   "author": "Andre Norton",
+   "year": 1969,
+   "country": "US",
+   "publisher": "Viking",
+   "form": "Novel",
+   "note": "Zero Stone 2: Murdock Jern and the alien Eet, outlawed and pursued."
+  },
+  {
+   "title": "Postmarked the Stars",
+   "author": "Andre Norton",
+   "year": 1969,
+   "country": "US",
+   "publisher": "Harcourt Brace",
+   "form": "Novel",
+   "note": "Solar Queen 4: the Free Trader crew returns after a decade, on a mail contract with a derelict in it."
   },
   {
    "title": "A Maze of Death",
@@ -853,6 +952,42 @@
    "note": "Gor 5; Cabot inside Ar's assassin caste; the dissertation habit grows."
   },
   {
+   "title": "The Prince in Waiting",
+   "author": "John Christopher",
+   "year": 1970,
+   "country": "UK",
+   "publisher": "Hamilton",
+   "form": "Novel",
+   "note": "Sword of the Spirits 1: a medievalised England whose Spirits are surviving scientists in disguise."
+  },
+  {
+   "title": "Dread Companion",
+   "author": "Andre Norton",
+   "year": 1970,
+   "country": "US",
+   "publisher": "Harcourt Brace",
+   "form": "Novel",
+   "note": "A governess follows her two charges to a world that unmakes people."
+  },
+  {
+   "title": "Ice Crown",
+   "author": "Andre Norton",
+   "year": 1970,
+   "country": "US",
+   "publisher": "Viking",
+   "form": "Novel",
+   "note": "A lost colony's hidden princess, and the crown that thinks."
+  },
+  {
+   "title": "The Changeling",
+   "author": "Zilpha Keatley Snyder",
+   "year": 1970,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "Two girls and the invented country they rule; the Green Sky world is seeded here."
+  },
+  {
    "title": "A Time of Changes",
    "author": "Robert Silverberg",
    "year": 1971,
@@ -1026,6 +1161,60 @@
    "note": "Gor 6; the turn: Cabot himself enslaved at Port Kar, and the sexual content moves to the centre."
   },
   {
+   "title": "Beyond the Burning Lands",
+   "author": "John Christopher",
+   "year": 1971,
+   "country": "UK",
+   "publisher": "Hamilton",
+   "form": "Novel",
+   "note": "Sword of the Spirits 2."
+  },
+  {
+   "title": "Android at Arms",
+   "author": "Andre Norton",
+   "year": 1971,
+   "country": "US",
+   "publisher": "Harcourt Brace",
+   "form": "Novel",
+   "note": "Sleepers from a fallen empire wake to a changed galaxy."
+  },
+  {
+   "title": "Exiles of the Stars",
+   "author": "Andre Norton",
+   "year": 1971,
+   "country": "US",
+   "publisher": "Viking",
+   "form": "Novel",
+   "note": "Sequel to The Moon of Three Rings: the Free Traders and the Thassa."
+  },
+  {
+   "title": "Mrs. Frisby and the Rats of NIMH",
+   "author": "Robert C. O'Brien",
+   "year": 1971,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "Newbery Medal 1972: the NIMH rats' literate colony under the rosebush; animal fantasy in furniture, SF in premise."
+  },
+  {
+   "title": "The Headless Cupid",
+   "author": "Zilpha Keatley Snyder",
+   "year": 1971,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "Newbery Honor: a stepsister, a stolen cupid and a haunted house."
+  },
+  {
+   "title": "Andra",
+   "author": "Louise Lawrence",
+   "year": 1971,
+   "country": "UK",
+   "publisher": "Collins",
+   "form": "Novel",
+   "note": "A girl in an underground city, a dead boy's brain graft, and 1987 remembered; televised in Australia in 1976."
+  },
+  {
    "title": "A Choice of Gods",
    "author": "Clifford D. Simak",
    "year": 1972,
@@ -1151,6 +1340,51 @@
    "note": "Gor 7; the first woman narrator, Elinor Brinton, abducted from Earth and enslaved; the signature form begins."
   },
   {
+   "title": "The Sword of the Spirits",
+   "author": "John Christopher",
+   "year": 1972,
+   "country": "UK",
+   "publisher": "Hamilton",
+   "form": "Novel",
+   "note": "Sword of the Spirits 3."
+  },
+  {
+   "title": "Breed to Come",
+   "author": "Andre Norton",
+   "year": 1972,
+   "country": "US",
+   "publisher": "Viking",
+   "form": "Novel",
+   "note": "After humanity's flight, the cats' People inherit the Earth."
+  },
+  {
+   "title": "Dragon Magic",
+   "author": "Andre Norton",
+   "year": 1972,
+   "country": "US",
+   "publisher": "Crowell",
+   "form": "Novel",
+   "note": "Magic sequence: four children, and four dragons out of a puzzle."
+  },
+  {
+   "title": "The Witches of Worm",
+   "author": "Zilpha Keatley Snyder",
+   "year": 1972,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "Newbery Honor: a girl, a cat, and a haunting that may be her own anger."
+  },
+  {
+   "title": "The Power of Stars",
+   "author": "Louise Lawrence",
+   "year": 1972,
+   "country": "UK",
+   "publisher": "Collins",
+   "form": "Novel",
+   "note": "Standalone YA SF."
+  },
+  {
    "title": "Breakfast of Champions",
    "author": "Kurt Vonnegut",
    "year": 1973,
@@ -1261,6 +1495,51 @@
    "publisher": "Putnam",
    "form": "Novel",
    "note": "Nₑ finalist; Lazarus Long frame novel."
+  },
+  {
+   "title": "Dom and Va",
+   "author": "John Christopher",
+   "year": 1973,
+   "country": "US",
+   "publisher": "Macmillan",
+   "form": "Novel",
+   "note": "Expanded from the 1972 chapbook In the Beginning: first humans, remade by a dying civilisation's machine."
+  },
+  {
+   "title": "Forerunner Foray",
+   "author": "Andre Norton",
+   "year": 1973,
+   "country": "US",
+   "publisher": "Viking",
+   "form": "Novel",
+   "note": "Forerunner 3: the ruins of Ziantho, and a mind reaching across time."
+  },
+  {
+   "title": "Here Abide Monsters",
+   "author": "Andre Norton",
+   "year": 1973,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "A fairy ring that is a gate: Earth exiles on a world of monsters."
+  },
+  {
+   "title": "A Wind in the Door",
+   "author": "Madeleine L'Engle",
+   "year": 1973,
+   "country": "US",
+   "publisher": "Farrar, Straus & Giroux",
+   "form": "Novel",
+   "note": "Time trilogy 2: inside Charles Wallace, among dragons and mitochondria."
+  },
+  {
+   "title": "Children of Morrow",
+   "author": "H. M. Hoover",
+   "year": 1973,
+   "country": "US",
+   "publisher": "Four Winds",
+   "form": "Novel",
+   "note": "Morrow 1: two children cross a ruined America toward the sea people's city."
   },
   {
    "title": "334",
@@ -1413,6 +1692,51 @@
    "publisher": "DAW",
    "form": "Novel",
    "note": "Gor 8; the first DAW volume; Cabot hunts Talena as the Kurii war widens."
+  },
+  {
+   "title": "Wild Jack",
+   "author": "John Christopher",
+   "year": 1974,
+   "country": "US",
+   "publisher": "Macmillan",
+   "form": "Novel",
+   "note": "A privileged boy runs with the outlawed poor of a divided future England."
+  },
+  {
+   "title": "Iron Cage",
+   "author": "Andre Norton",
+   "year": 1974,
+   "country": "US",
+   "publisher": "Viking",
+   "form": "Novel",
+   "note": "A boy raised by animals, against the men who caged him."
+  },
+  {
+   "title": "Lavender-Green Magic",
+   "author": "Andre Norton",
+   "year": 1974,
+   "country": "US",
+   "publisher": "Crowell",
+   "form": "Novel",
+   "note": "Magic sequence: twins in a New England town's layered past."
+  },
+  {
+   "title": "Z for Zachariah",
+   "author": "Robert C. O'Brien",
+   "year": 1974,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "After the nuclear war, one girl in one unpoisoned valley; completed posthumously from O'Brien's notes."
+  },
+  {
+   "title": "House of Stairs",
+   "author": "William Sleator",
+   "year": 1974,
+   "country": "US",
+   "publisher": "Dutton",
+   "form": "Novel",
+   "note": "Five teenagers in an endless stair house, conditioned like rats; an ALA Best Book for Young Adults."
   },
   {
    "title": "A Funeral for the Eyes of Fire",
@@ -1602,6 +1926,42 @@
    "note": "Gor 9; the northern volume, Torvaldsland and its sea raiders."
   },
   {
+   "title": "Outside",
+   "author": "Andre Norton",
+   "year": 1975,
+   "country": "US",
+   "publisher": "Walker",
+   "form": "Novel",
+   "note": "A boy who has never left the domed city walks out of it."
+  },
+  {
+   "title": "No Night Without Stars",
+   "author": "Andre Norton",
+   "year": 1975,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "After the disaster, a girl and a herald cross a changed coast."
+  },
+  {
+   "title": "Knave of Dreams",
+   "author": "Andre Norton",
+   "year": 1975,
+   "country": "US",
+   "publisher": "Viking",
+   "form": "Novel",
+   "note": "Twins split across dimensions, one of them a king's knave."
+  },
+  {
+   "title": "Below the Root",
+   "author": "Zilpha Keatley Snyder",
+   "year": 1975,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "Green Sky 1: the Kindar in the trees, and the Erdlings below the root."
+  },
+  {
    "title": "A Heritage of Stars",
    "author": "Clifford D. Simak",
    "year": 1976,
@@ -1746,6 +2106,51 @@
    "publisher": "DAW",
    "form": "Novel",
    "note": "Gor 10; the desert volume, the Tahari and its tribes."
+  },
+  {
+   "title": "Wraiths of Time",
+   "author": "Andre Norton",
+   "year": 1976,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "A scholar drawn into an ancient Egypt ruled by alien gods."
+  },
+  {
+   "title": "Red Hart Magic",
+   "author": "Andre Norton",
+   "year": 1976,
+   "country": "US",
+   "publisher": "Crowell",
+   "form": "Novel",
+   "note": "Magic sequence: two children in a coaching inn's haunted past."
+  },
+  {
+   "title": "Star Ka'at",
+   "author": "Andre Norton & Dorothy Madlee",
+   "year": 1976,
+   "country": "US",
+   "publisher": "Walker",
+   "form": "Novel",
+   "note": "Star Ka'at 1, with Dorothy Madlee: the cats know the aliens are coming."
+  },
+  {
+   "title": "And All Between",
+   "author": "Zilpha Keatley Snyder",
+   "year": 1976,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "Green Sky 2."
+  },
+  {
+   "title": "Treasures of Morrow",
+   "author": "H. M. Hoover",
+   "year": 1976,
+   "country": "US",
+   "publisher": "Publisher not verified in this pass",
+   "form": "Novel",
+   "note": "Morrow 2."
   },
   {
    "title": "A Scanner Darkly",
@@ -1962,6 +2367,51 @@
    "note": "Gor 11; Judy Thornton narrates from inside the collar."
   },
   {
+   "title": "Empty World",
+   "author": "John Christopher",
+   "year": 1977,
+   "country": "UK",
+   "publisher": "Hamilton",
+   "form": "Novel",
+   "note": "A plague empties the world; one boy survives, alone in London."
+  },
+  {
+   "title": "Until the Celebration",
+   "author": "Zilpha Keatley Snyder",
+   "year": 1977,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "Green Sky 3."
+  },
+  {
+   "title": "The Delikon",
+   "author": "H. M. Hoover",
+   "year": 1977,
+   "country": "US",
+   "publisher": "Publisher not verified in this pass",
+   "form": "Novel",
+   "note": "An alien people, the Delikon, and the Earth children sent to meet them."
+  },
+  {
+   "title": "The Rains of Eridan",
+   "author": "H. M. Hoover",
+   "year": 1977,
+   "country": "US",
+   "publisher": "Publisher not verified in this pass",
+   "form": "Novel",
+   "note": "A colony girl on Eridan, where the rain itself is the enemy."
+  },
+  {
+   "title": "Earthdark",
+   "author": "Monica Hughes",
+   "year": 1977,
+   "country": "CA",
+   "publisher": "Hamilton",
+   "form": "Novel",
+   "note": "Sequel to Crisis on Conshelf Ten (1970): the Moon base after Earth's silence; a Canadian writer published from London."
+  },
+  {
    "title": "Blind Voices",
    "author": "Tom Reamy",
    "year": 1978,
@@ -2099,6 +2549,60 @@
    "note": "Gor 12; the polar volume; a Kurii base in the ice."
   },
   {
+   "title": "Quag Keep",
+   "author": "Andre Norton",
+   "year": 1978,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "Gamers drawn bodily into the world of their own game; the role-playing novel arrives early."
+  },
+  {
+   "title": "Yurth Burden",
+   "author": "Andre Norton",
+   "year": 1978,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "A mute alien underclass, and the girl who can speak to them."
+  },
+  {
+   "title": "Star Ka'at World",
+   "author": "Andre Norton & Dorothy Madlee",
+   "year": 1978,
+   "country": "US",
+   "publisher": "Walker",
+   "form": "Novel",
+   "note": "Star Ka'at 2, with Dorothy Madlee."
+  },
+  {
+   "title": "A Swiftly Tilting Planet",
+   "author": "Madeleine L'Engle",
+   "year": 1978,
+   "country": "US",
+   "publisher": "Farrar, Straus & Giroux",
+   "form": "Novel",
+   "note": "Time trilogy 3: Charles Wallace rides the unicorn through the echoes of time; National Book Award, paperback, 1980."
+  },
+  {
+   "title": "The Tomorrow City",
+   "author": "Monica Hughes",
+   "year": 1978,
+   "country": "CA",
+   "publisher": "Hamilton",
+   "form": "Novel",
+   "note": "A city run by computer, and the children who want out of its care."
+  },
+  {
+   "title": "Star Lord",
+   "author": "Louise Lawrence",
+   "year": 1978,
+   "country": "US",
+   "publisher": "Harper & Row",
+   "form": "Novel",
+   "note": "Standalone YA SF; US edition as filed by the Science Fiction Encyclopedia."
+  },
+  {
    "title": "Engine Summer",
    "author": "John Crowley",
    "year": 1979,
@@ -2231,6 +2735,33 @@
    "publisher": "DAW",
    "form": "Novel",
    "note": "Gor 13; the river expedition south into the equatorial lands."
+  },
+  {
+   "title": "Star Ka'ats and the Plant People",
+   "author": "Andre Norton & Dorothy Madlee",
+   "year": 1979,
+   "country": "US",
+   "publisher": "Walker",
+   "form": "Novel",
+   "note": "Star Ka'at 3, with Dorothy Madlee."
+  },
+  {
+   "title": "Seven Spells to Sunday",
+   "author": "Andre Norton & Phyllis Miller",
+   "year": 1979,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "With Phyllis Miller: a week's worth of wishes, one spell a day."
+  },
+  {
+   "title": "The Lost Star",
+   "author": "H. M. Hoover",
+   "year": 1979,
+   "country": "US",
+   "publisher": "Publisher not verified in this pass",
+   "form": "Novel",
+   "note": "Standalone YA SF."
   },
   {
    "title": "Beyond the Blue Event Horizon",
@@ -2484,6 +3015,42 @@
    "note": "Gor 14; Jason Marshall, a male abductee, narrates."
   },
   {
+   "title": "Voorloper",
+   "author": "Andre Norton",
+   "year": 1980,
+   "country": "US",
+   "publisher": "Ace",
+   "form": "Novel",
+   "note": "A border world, a psychic girl, and Forerunner ruins underfoot."
+  },
+  {
+   "title": "This Time of Darkness",
+   "author": "H. M. Hoover",
+   "year": 1980,
+   "country": "US",
+   "publisher": "Viking",
+   "form": "Novel",
+   "note": "A girl escapes the decaying underground city with a boy who says he comes from Outside; her most reprinted book."
+  },
+  {
+   "title": "Return to Earth",
+   "author": "H. M. Hoover",
+   "year": 1980,
+   "country": "US",
+   "publisher": "Publisher not verified in this pass",
+   "form": "Novel",
+   "note": "Standalone YA SF."
+  },
+  {
+   "title": "The Keeper of the Isis Light",
+   "author": "Monica Hughes",
+   "year": 1980,
+   "country": "CA",
+   "publisher": "Hamilton",
+   "form": "Novel",
+   "note": "Isis 1: Olwen, altered for the planet, keeps its light alone; Phoenix Award 2000."
+  },
+  {
    "title": "Downbelow Station",
    "author": "C. J. Cherryh",
    "year": 1981,
@@ -2613,6 +3180,69 @@
    "publisher": "DAW",
    "form": "Novel",
    "note": "Gor 16; the Marshall sequence closes at the Vosk."
+  },
+  {
+   "title": "Fireball",
+   "author": "John Christopher",
+   "year": 1981,
+   "country": "UK",
+   "publisher": "Gollancz",
+   "form": "Novel",
+   "note": "Fireball 1: two cousins dropped into a Roman Empire that never fell."
+  },
+  {
+   "title": "Forerunner",
+   "author": "Andre Norton",
+   "year": 1981,
+   "country": "US",
+   "publisher": "Tor",
+   "form": "Novel",
+   "note": "Forerunner 4: the last of the line Forerunner Foray began."
+  },
+  {
+   "title": "Star Ka'ats and the Winged Warriors",
+   "author": "Andre Norton & Dorothy Madlee",
+   "year": 1981,
+   "country": "US",
+   "publisher": "Walker",
+   "form": "Novel",
+   "note": "Star Ka'at 4, with Dorothy Madlee."
+  },
+  {
+   "title": "Another Heaven, Another Earth",
+   "author": "H. M. Hoover",
+   "year": 1981,
+   "country": "US",
+   "publisher": "Publisher not verified in this pass",
+   "form": "Novel",
+   "note": "Standalone YA SF: a colony's second chance."
+  },
+  {
+   "title": "The Guardian of Isis",
+   "author": "Monica Hughes",
+   "year": 1981,
+   "country": "CA",
+   "publisher": "Hamilton",
+   "form": "Novel",
+   "note": "Isis 2."
+  },
+  {
+   "title": "The Earth Witch",
+   "author": "Louise Lawrence",
+   "year": 1981,
+   "country": "US",
+   "publisher": "Harper & Row",
+   "form": "Novel",
+   "note": "Standalone YA SF."
+  },
+  {
+   "title": "The Green Futures of Tycho",
+   "author": "William Sleator",
+   "year": 1981,
+   "country": "US",
+   "publisher": "Dutton",
+   "form": "Novel",
+   "note": "A boy with a time device visits his own futures, and dislikes them all."
   },
   {
    "title": "2010: Odyssey Two",
@@ -2782,6 +3412,42 @@
    "publisher": "DAW",
    "form": "Novel",
    "note": "Gor 17; the Kaiila plains volume."
+  },
+  {
+   "title": "Moon Called",
+   "author": "Andre Norton",
+   "year": 1982,
+   "country": "US",
+   "publisher": "Simon & Schuster",
+   "form": "Novel",
+   "note": "Science fantasy quest: the moon called, and the hunted girl answers."
+  },
+  {
+   "title": "The Bell Tree",
+   "author": "H. M. Hoover",
+   "year": 1982,
+   "country": "US",
+   "publisher": "Publisher not verified in this pass",
+   "form": "Novel",
+   "note": "Standalone YA SF."
+  },
+  {
+   "title": "The Isis Pedlar",
+   "author": "Monica Hughes",
+   "year": 1982,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "Isis 3; filed as Atheneum 1982, first US edition, the Hamish Hamilton claim for this volume contested."
+  },
+  {
+   "title": "Calling B for Butterfly",
+   "author": "Louise Lawrence",
+   "year": 1982,
+   "country": "US",
+   "publisher": "Harper & Row",
+   "form": "Novel",
+   "note": "Standalone YA SF."
   },
   {
    "title": "Against Infinity",
@@ -2981,6 +3647,33 @@
    "note": "Gor 19; Tiffany Collins narrates; kajira is the Gorean word the title carries."
   },
   {
+   "title": "New Found Land",
+   "author": "John Christopher",
+   "year": 1983,
+   "country": "UK",
+   "publisher": "Gollancz",
+   "form": "Novel",
+   "note": "Fireball 2: the alternate America."
+  },
+  {
+   "title": "Wheel of Stars",
+   "author": "Andre Norton",
+   "year": 1983,
+   "country": "US",
+   "publisher": "Simon & Schuster",
+   "form": "Novel",
+   "note": "A talent for finding, a ring of standing stones, and a door."
+  },
+  {
+   "title": "The Dram Road",
+   "author": "Louise Lawrence",
+   "year": 1983,
+   "country": "US",
+   "publisher": "Harper & Row",
+   "form": "Novel",
+   "note": "Standalone YA SF."
+  },
+  {
    "title": "Chanur's Venture",
    "author": "C. J. Cherryh",
    "year": 1984,
@@ -3171,6 +3864,33 @@
    "publisher": "DAW",
    "form": "Novel",
    "note": "Gor 20; Cabot among the travelling players, and the Kurii plot with them."
+  },
+  {
+   "title": "House of Shadows",
+   "author": "Andre Norton & Phyllis Miller",
+   "year": 1984,
+   "country": "US",
+   "publisher": "Atheneum",
+   "form": "Novel",
+   "note": "With Phyllis Miller: a dollhouse with a past, and the children drawn into it."
+  },
+  {
+   "title": "The Shepherd Moon",
+   "author": "H. M. Hoover",
+   "year": 1984,
+   "country": "US",
+   "publisher": "Publisher not verified in this pass",
+   "form": "Novel",
+   "note": "Standalone YA SF; her in-window run closes here."
+  },
+  {
+   "title": "Interstellar Pig",
+   "author": "William Sleator",
+   "year": 1984,
+   "country": "US",
+   "publisher": "Dutton",
+   "form": "Novel",
+   "note": "A board game that is real, and the aliens at the table are playing for Earth."
   }
  ]
 }
