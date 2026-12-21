@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Novel Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
- "count": 139,
+ "count": 180,
  "records": [
   {
    "title": "Dune",
@@ -2232,6 +2232,629 @@
      "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
     }
    ]
+  },
+  {
+   "title": "The Tarzan Books: the Ballantine republication",
+   "author": "Edgar Rice Burroughs",
+   "edition": "Ballantine Books, 1977, all 24 volumes of the series",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ballantine",
+   "note": "A programme record, not a single edition. The SF Encyclopedia states it in the form printed here: Vallejo painted 'covers for all 24 of Burroughs's Tarzan books when Ballantine republished them in 1977'. The 24 counts the books in the programme, not an audited total of paintings, and no painting total is printed. ISFDB publication records sampled for the audit confirm the pattern at title level, among them Tarzan and the Castaways (Ballantine, Sep 1977, 0-345-25964-5, the same cover carried through the Ballantine reprints of 1978, 1979, 1980 and 1984) and Tarzan and the Foreign Legion (Ballantine, Sep 1977, 0-345-25962-9; the original painting is dated 1976 in an auction record, Single source). ISFDB cover art entries date sampled paintings to 1976 and 1977, the campaign behind the programme. A Tarzan calendar followed in 1978.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    },
+    {
+     "label": "SF Encyclopedia entry",
+     "url": "https://sf-encyclopedia.com/entry/vallejo_boris"
+    }
+   ]
+  },
+  {
+   "title": "Tarnsman of Gor",
+   "author": "John Norman",
+   "edition": "Ballantine Books, Jun 1976, 0-345-25179-2",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ballantine",
+   "note": "The first of the seven, and the image by which the series is now generally pictured. This title's Del Rey printing is Feb 1977, 0-345-27135-1, the same painting. One of the seven Gor paintings Vallejo made for the Ballantine reprints of 1976, books 1 to 7, carried into the Del Rey / Ballantine printings from 1977. They are not DAW covers: DAW published the later Gor volumes with other artists.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    },
+    {
+     "label": "SF Encyclopedia entry",
+     "url": "https://sf-encyclopedia.com/entry/vallejo_boris"
+    }
+   ]
+  },
+  {
+   "title": "Outlaw of Gor",
+   "author": "John Norman",
+   "edition": "Ballantine Books, 1976",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ballantine",
+   "note": "Second of the seven 1976 Ballantine Gor paintings. One of the seven Gor paintings Vallejo made for the Ballantine reprints of 1976, books 1 to 7, carried into the Del Rey / Ballantine printings from 1977. They are not DAW covers: DAW published the later Gor volumes with other artists.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Priest-Kings of Gor",
+   "author": "John Norman",
+   "edition": "Ballantine Books, 1976",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ballantine",
+   "note": "Third of the seven 1976 Ballantine Gor paintings. One of the seven Gor paintings Vallejo made for the Ballantine reprints of 1976, books 1 to 7, carried into the Del Rey / Ballantine printings from 1977. They are not DAW covers: DAW published the later Gor volumes with other artists.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Nomads of Gor",
+   "author": "John Norman",
+   "edition": "Ballantine Books, Jun 1976, 0-345-25182-2",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ballantine",
+   "note": "Fourth of the seven; this title's Del Rey printing is Jun 1977, the same painting. One of the seven Gor paintings Vallejo made for the Ballantine reprints of 1976, books 1 to 7, carried into the Del Rey / Ballantine printings from 1977. They are not DAW covers: DAW published the later Gor volumes with other artists.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Assassin of Gor",
+   "author": "John Norman",
+   "edition": "Ballantine Books, Jun 1976, 0-345-25183-0",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ballantine",
+   "note": "Fifth of the seven; this title's Del Rey printing is Jul 1977, 0-345-27347-8. The trap in this title: the 1970 Ballantine Assassin of Gor cover is Gino D'Achille, not Vallejo. A widely read photo essay captions the 1970 cover as Vallejo's; both halves are true of different printings, and any text dating a Vallejo Assassin to 1970, or a D'Achille Assassin to 1976, is wrong.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Raiders of Gor",
+   "author": "John Norman",
+   "edition": "Ballantine Books, 1976",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ballantine",
+   "note": "Sixth of the seven 1976 Ballantine Gor paintings. One of the seven Gor paintings Vallejo made for the Ballantine reprints of 1976, books 1 to 7, carried into the Del Rey / Ballantine printings from 1977. They are not DAW covers: DAW published the later Gor volumes with other artists.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Captive of Gor",
+   "author": "John Norman",
+   "edition": "Ballantine Books, Aug 1976, 0-345-25185-7",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ballantine",
+   "note": "Seventh and last of the seven; this title's Del Rey printing is Dec 1977, 0-345-27582-9. The volumes after book 7 carry other hands, D'Achille, Richard Hescox, Ken W. Kelly and Claudio Berni among them, and the claim that Vallejo painted the Del Rey Gor covers as a run fails in both directions.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Red Terrors",
+   "author": "Kenneth Robeson",
+   "edition": "Bantam Books, 1976, Doc Savage singles no. 83",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "bantam",
+   "note": "Kenneth Robeson is the Bantam house name. Borisography gives Vallejo's Bantam Doc Savage covers as singles numbers 83 to 88, painted 1976 and published across 1976 to 1977, after James Bama's run of 62 of the first 67; a fan index compiled on a different numbering scatters the credits and cannot be reconciled with the Bantam singles sequence ISFDB corroborates for numbers 86 and 87. A period fan history records that Bantam 'actually contracted Boris Vallejo to turn out half a dozen', and judges them too bright and pastel (Single source, period fan criticism, carried as reception).",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Mountain Monster",
+   "author": "Kenneth Robeson",
+   "edition": "Bantam Books, 1976, Doc Savage singles no. 84",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "bantam",
+   "note": "Second of the six Bantam Doc Savage covers, singles 83 to 88.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Boss of Terror",
+   "author": "Kenneth Robeson",
+   "edition": "Bantam Books, 1976, Doc Savage singles no. 85",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "bantam",
+   "note": "Third of the six Bantam Doc Savage covers, singles 83 to 88.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Ghost",
+   "author": "Kenneth Robeson",
+   "edition": "Bantam Books, Jan 1977, Doc Savage singles no. 86, 0-553-02862-6",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "bantam",
+   "note": "Fourth of the six. The ISFDB publication record and Heritage Auctions' record of the original painting agree.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Spotted Men",
+   "author": "Kenneth Robeson",
+   "edition": "Bantam Books, Mar 1977, Doc Savage singles no. 87, 0-553-10075-0",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "bantam",
+   "note": "Fifth of the six. Heritage titles the original painting The Spotted Man: a title variant, not a seventh cover.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Roar Devil",
+   "author": "Kenneth Robeson",
+   "edition": "Bantam Books, 1977, Doc Savage singles no. 88",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "bantam",
+   "note": "Sixth and last of the six Bantam Doc Savage covers, singles 83 to 88.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "I Am a Barbarian",
+   "author": "Edgar Rice Burroughs",
+   "edition": "Ace Books, 1975",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ace",
+   "note": "Vallejo's first paperback cover, on the introduction to his own 1978 art book and the SF Encyclopedia, which reads it as the style in embryo: 'a muscular, nearly-naked warrior using a sword to defend a similarly undressed woman against an approaching tiger'.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Of Men and Monsters",
+   "author": "William Tenn",
+   "edition": "Ballantine Books, 1975",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ballantine",
+   "note": "From ISFDB's cover art records for 1975, the year his paperback line opens.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Dragon and the George",
+   "author": "Gordon R. Dickson",
+   "edition": "Ballantine Books, Oct 1976",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ballantine",
+   "note": "Named as verified on his bench entry since the directory's early passes; given its own record here.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Broken Sword",
+   "author": "Poul Anderson",
+   "edition": "Del Rey / Ballantine, Mar 1977, 0-345-25512-7",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "delrey",
+   "note": "The ISFDB publication record was read in full for the audit.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Maker of Universes",
+   "author": "Philip Jose Farmer",
+   "edition": "Ace Books, Jun 1977",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ace",
+   "note": "The Farmer World of Tiers Ace cover verified at publication level. The remaining Ace Farmer titles (The Gates of Creation, A Private Cosmos, Behind the Walls of Terra) are verified at cover art level and held below record grade until their ISFDB title records are pulled.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Lavalite World",
+   "author": "Philip Jose Farmer",
+   "edition": "Ace Books, 1977",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "ace",
+   "note": "Graded ISFDB-only in this pass: the cover art entry is Vallejo's and the Ace edition is the Vallejo edition, with the publication record to be confirmed against the ISFDB title record before the grade rises.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Conan of Aquilonia",
+   "author": "L. Sprague de Camp and Lin Carter",
+   "edition": "Ace Books, 1977",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "ace",
+   "note": "Graded ISFDB-only in this pass, from the cover art records. His son Dorian posed for this painting, on Vallejo's own account in the 1980 WSFA Journal interview.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Magic Goes Away",
+   "author": "Larry Niven",
+   "edition": "Ace Books, Oct 1978, trade paperback, 0-441-51544-4",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ace",
+   "note": "The ISFDB publication record was read in full for the audit.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Berserker",
+   "author": "Fred Saberhagen",
+   "edition": "Ace Books, Sep 1978, 0-441-05404-8",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "ace",
+   "note": "The ISFDB publication record was read in full for the audit. The first of three Saberhagen covers benched in this pass.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Ice Schooner",
+   "author": "Michael Moorcock",
+   "edition": "Dell, Oct 1978, 0-440-14445-0",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "dell",
+   "note": "The ISFDB publication record was read in full for the audit.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Fantastic Art of Boris Vallejo",
+   "author": "Boris Vallejo",
+   "edition": "Del Rey / Ballantine, May 1978",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "delrey",
+   "note": "His own art book, introduction by Lester del Rey, whose text gives the commercial logic of the period cover from the editor's side: except for a few best sellers the cover art must sell the book, reproduced at about four by seven inches in rows and tiers that bury any single volume in a blur. ISFDB gives both a Del Rey / Ballantine hardcover (0-345-27521-7) and a Ballantine trade paperback (0-345-27397-4) of the same date; both are correct, for different formats, and a record printing only one should name its format.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Berserker Man",
+   "author": "Fred Saberhagen",
+   "edition": "Ace Books, 1979",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "ace",
+   "note": "From ISFDB's cover art records; graded ISFDB-only in this pass.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Conan of the Isles",
+   "author": "L. Sprague de Camp and Lin Carter",
+   "edition": "Ace Books, 1979",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "ace",
+   "note": "From ISFDB's cover art records and the Borisography Conan page; graded ISFDB-only in this pass.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Berserker's Planet",
+   "author": "Fred Saberhagen",
+   "edition": "Ace Books, 1980",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "ace",
+   "note": "From ISFDB's cover art records; graded ISFDB-only in this pass.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Red Sonja: The Ring of Ikribu",
+   "author": "David C. Smith and Richard L. Tierney",
+   "edition": "Ace Books, Dec 1981",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "ace",
+   "note": "First of the six. One of six Ace Red Sonja covers, December 1981 onward: Documented at series level on the Borisography series page with ISFDB cover art entries for each title, Single source at individual publisher level, and graded ISFDB-only here.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Red Sonja: Demon Night",
+   "author": "David C. Smith and Richard L. Tierney",
+   "edition": "Ace Books, 1982",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "ace",
+   "note": "Second of the six Ace Red Sonja covers.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Red Sonja: When Hell Laughs",
+   "author": "David C. Smith and Richard L. Tierney",
+   "edition": "Ace Books, 1982",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "ace",
+   "note": "Third of the six Ace Red Sonja covers.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Red Sonja: Endithor's Daughter",
+   "author": "David C. Smith and Richard L. Tierney",
+   "edition": "Ace Books, 1982",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "ace",
+   "note": "Fourth of the six Ace Red Sonja covers.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Red Sonja: Against the Prince of Hell",
+   "author": "David C. Smith and Richard L. Tierney",
+   "edition": "Ace Books, 1983",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "ace",
+   "note": "Fifth of the six Ace Red Sonja covers.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Red Sonja: Star of Doom",
+   "author": "David C. Smith and Richard L. Tierney",
+   "edition": "Ace Books, 1983",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "ace",
+   "note": "Sixth and last of the six Ace Red Sonja covers.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Star Trek II: The Wrath of Khan",
+   "author": "Vonda N. McIntyre",
+   "edition": "Pocket Books, 1982",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "pocket",
+   "note": "The Smithsonian names this novelisation's cover among his Star Trek work and gives the line's scale: his art appeared on at least nineteen Star Trek novels. Five titles of the line are benched here, the ones with a second anchor beyond the cover art lists. Two further numbered titles in the sequence are suspected by Borisography to be his but carry no artist credit and no visible signature, and are not attributed (Allegation).",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Wounded Sky",
+   "author": "Diane Duane",
+   "edition": "Pocket Books, 1983",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "pocket",
+   "note": "From the ISFDB cover art entries and the Borisography Star Trek page; graded ISFDB-only in this pass.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Corona",
+   "author": "Greg Bear",
+   "edition": "Pocket Books, 1984",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "pocket",
+   "note": "From the ISFDB cover art entries and the Borisography Star Trek page; graded ISFDB-only in this pass.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Final Reflection",
+   "author": "John M. Ford",
+   "edition": "Pocket Books, 1984",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "pocket",
+   "note": "From the ISFDB cover art entries and the Borisography Star Trek page; graded ISFDB-only in this pass.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "The Vulcan Academy Murders",
+   "author": "Jean Lorrah",
+   "edition": "Pocket Books, 1984",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "pocket",
+   "note": "From the ISFDB cover art entries; graded ISFDB-only in this pass. The SF Encyclopedia singles this one out of a line of mostly 'routine portraits of the original series' stars' as 'mildly more interesting': Spock confronting a lizard like creature.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Conan the Magnificent",
+   "author": "Robert Jordan",
+   "edition": "Tor, 1984",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "tor",
+   "note": "Documented on the ISFDB cover art records and the Borisography Conan page.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
+  },
+  {
+   "title": "Conan the Victorious",
+   "author": "Robert Jordan",
+   "edition": "Tor, 1984",
+   "cover_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "line": "tor",
+   "note": "Documented on the ISFDB cover art records and the Borisography Conan page.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
+    }
+   ]
   }
  ],
  "artists": [
@@ -2306,19 +2929,19 @@
   {
    "name": "Boris Vallejo",
    "dates": "b. 1941",
-   "bio": "Muscular, glossy figure work. The in-window SF anchor is Gateway (St Martin's, Apr 1977), not Conan-style fantasy. Also verified: The Maker of Universes (Farmer, Ace, June 1977); The Dragon and the George (Dickson, Ballantine, Oct 1976); art book The Fantastic Art of Boris Vallejo (Del Rey, May 1978).",
+   "bio": "Born Lima, Peru, 8 January 1941 (Documented four ways: the SF Encyclopedia, ISFDB, the Smithsonian and his own 1980 WSFA Journal interview). Trained at the Escuela Nacional Superior Autonoma de Bellas Artes in Lima, entered in 1957 aged 16 on a five year scholarship, with a prize medal; the 'largely self taught' version in circulation contradicts the scholarship record and stands Contested against it. Two years of freelance advertising work in Lima followed, product images for sales catalogues and newspaper inserts. He emigrated to the United States in 1964 (the exact day, 13 September 1964, is Single source, the 1980 interview), worked in the advertising department of Interstate Department Stores, Hartford then New York, and went freelance in fashion art and Christmas card illustration: a decade of selling products off crowded racks before the paperback work, and the root of it. In Greenwich Village he saw Frank Frazetta's work and decided that was the work he wanted to do. His Warren record is two jobs, on his own account ('issue number 9 was the second and last job I did for Warren'): Vampirella no. 9 (January 1971, his cover with framing art by Wally Wood; David Roach's publisher history calls it his first published cover) and the Eerie cover of July 1971, which his own 1978 art book captions as his first commission in the fantasy field, commissioned first and published second. No Creepy cover by Vallejo verifies (Allegation), and there is no 1980 Vampirella cover by him: no. 86, April 1980, is Terrance Lindall. He moved to Warren's rival Skywald (Nightmare, June 1971, the first of five Skywald covers on a single source). For Marvel's magazines he painted eight of the first fifteen covers of The Savage Sword of Conan (nos. 1, 4, 5, 7, 9, 10, 12 and 15, 1974 to 1976; the count of seven in circulation drops no. 5, whose original painting Heritage Auctions holds, and is carried here as Contested resolved to eight), a Monsters Unleashed cover in 1974 (issue number unverified) and an Epic Illustrated cover (December 1982). His first paperback cover was I Am a Barbarian (Ace, 1975). The two series that made his paperback name stand in the records below: covers for all 24 of Burroughs's Tarzan books when Ballantine republished them in 1977, in the SF Encyclopedia's programme form (24 counts the books, not an audited painting total), and seven Gor paintings for the Ballantine reprints of 1976, books 1 to 7, carried into the Del Rey printings from 1977. They are not DAW covers: the 1970 Ballantine Assassin of Gor is Gino D'Achille, the 1976 is Vallejo, and no DAW cover by Vallejo is verified; that attribution is an open question, not a fact. Six Bantam Doc Savage covers followed, singles 83 to 88 (1976 to 1977), after James Bama's run. The body is the signature: heroic figures rendered as if photographed, oiled skin and hard highlights, built from photographs he shot himself of models, bodybuilders among them, his wife Doris and his son Dorian (who posed for Conan of Aquilonia) among them, on the 1980 interview's evidence. The SF Encyclopedia's Illustration entry called the late 1970s work 'the erotic fantasies of Boris Vallejo, whose busty bimbos in bondage harked back with a kind of frozen tastelessness to the era of the pin-up girl'; the Vallejo entry carries the measured half of the record, that such images, 'in part due to Vallejo's influence, have now become so commonplace as to attract little attention', which is the form his influence takes here: not the inventor of the heroic paperback body, Frazetta and the pulps precede him, but the painter whose smoother, photographic version of it became the rack's default. He was tagged 'the next Frazetta' on the strength of the Savage Sword covers, and the comparison has never left him. Film posters in window stand in the Posters directory: the Barbarella re-release one sheet of 1977 (the 1968 original is Robert McGinnis), the Empire Strikes Back Coca-Cola premium posters of 1980, filed there as advertising, Knightriders (1981), Q: The Winged Serpent (1982) and National Lampoon's Vacation (1983); The White Buffalo (1977) rests on a single survey. Held below record grade: High Couch of Silistra (Janet E. Morris, Bantam, 1977) and the remaining Farmer Ace titles, verified at cover art level and awaiting their ISFDB title records; and the rest of the Pocket Star Trek line beyond the five benched here. His paintings are in copyright, his for life plus 70 years, and no openly licensed window image of the man or the work was found. Photograph: Stefan Servos, April 2005, CC BY-SA 3.0, outside the window: it documents the man, not the period.",
    "links": [
     {
-     "label": "ISFDB: Gateway",
-     "url": "https://www.isfdb.org/cgi-bin/title.cgi?139867+1"
+     "label": "SF Encyclopedia entry",
+     "url": "https://sf-encyclopedia.com/entry/vallejo_boris"
     },
     {
-     "label": "ISFDB: The Maker of Universes",
-     "url": "https://www.isfdb.org/cgi-bin/title.cgi?144428"
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
     },
     {
-     "label": "ISFDB: The Dragon and the George",
-     "url": "https://isfdb.org/cgi-bin/title.cgi?2069"
+     "label": "Smithsonian: Boris Vallejo, the artist who helped us imagine Star Wars and Star Trek",
+     "url": "https://airandspace.si.edu/stories/editorial/boris-vallejo-artist"
     }
    ]
   },

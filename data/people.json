@@ -19849,18 +19849,31 @@
    "dates": "b. 1941",
    "roles": [
     "Poster artist",
-    "Cover artist"
+    "Cover artist",
+    "Sleeve artist"
    ],
    "works": [
     {
      "title": "Barbarella",
-     "year": "1968",
+     "year": "1977",
      "role": "Poster artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/"
     },
     {
+     "title": "Gateway",
+     "year": "1977",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
      "title": "Vallejo's Empire premiums",
      "year": "1980",
+     "role": "Poster artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/"
+    },
+    {
+     "title": "Knightriders",
+     "year": "1981",
      "role": "Poster artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/"
     },
@@ -19871,7 +19884,259 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/"
     },
     {
-     "title": "Gateway",
+     "title": "National Lampoon's Vacation",
+     "year": "1983",
+     "role": "Poster artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/"
+    },
+    {
+     "title": "Assassin of Gor",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Berserker",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Berserker Man",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Berserker's Planet",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Captive of Gor",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Conan of Aquilonia",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Conan of the Isles",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Conan the Magnificent",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Conan the Victorious",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Corona",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "I Am a Barbarian",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Nomads of Gor",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Of Men and Monsters",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Outlaw of Gor",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Penetrator",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Priest-Kings of Gor",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Raiders of Gor",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Red Sonja: Against the Prince of Hell",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Red Sonja: Demon Night",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Red Sonja: Endithor's Daughter",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Red Sonja: Star of Doom",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Red Sonja: The Ring of Ikribu",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Red Sonja: When Hell Laughs",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Star Trek II: The Wrath of Khan",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Tarnsman of Gor",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Angry Ghost",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Boss of Terror",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Broken Sword",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Dragon and the George",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Fantastic Art of Boris Vallejo",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Final Reflection",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Ice Schooner",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Lavalite World",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Magic Goes Away",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Maker of Universes",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Mountain Monster",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Red Terrors",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Roar Devil",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Spotted Men",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Tarzan Books: the Ballantine republication",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Vulcan Academy Murders",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Wounded Sky",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -19881,6 +20146,10 @@
     {
      "label": "The cover artists bench, Novel Covers directory",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "label": "The sleeve artists bench, Album Covers directory",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-vallejo-boris"

@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Album Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/",
- "count": 71,
+ "count": 72,
  "records": [
   {
    "album": "Sgt. Pepper's Lonely Hearts Club Band",
@@ -821,6 +821,15 @@
      "url": "https://www.rogerdean.com/"
     }
    ]
+  },
+  {
+   "album": "Penetrator",
+   "act": "Ted Nugent",
+   "edition": "Atlantic Records, Feb 1984",
+   "sleeve_artist": "Boris Vallejo",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Cover art by Boris Vallejo, a section of his painting Dragon Tattoo, on the album's own credit as carried in its reference record. His one verified in-window sleeve. Molly Hatchet's Take No Prisoners (Epic, 1981), the band painted as fantasy warriors, is Single source in this pass and held below record grade on his bench entry; Ozzy Osbourne's The Ultimate Sin (1986) is his and outside the window."
   }
  ],
  "artists": [
@@ -954,6 +963,12 @@
    "name": "Paula Scher",
    "dates": "b. 1948",
    "bio": "Designer of Boston's spaceship guitar sleeve (1976), illustrated by Roger Huyssen, lettered by Gerard Huerta, from Tom Scholz's concept. One of the window's most seen images, and a three way credit that lazy sources collapse to one name.",
+   "links": []
+  },
+  {
+   "name": "Boris Vallejo",
+   "dates": "b. 1941",
+   "bio": "Peruvian born paperback and poster painter (b. Lima, 8 January 1941), in the Novel Covers directory at length. One verified in-window sleeve stands above: Penetrator (Ted Nugent, Atlantic, February 1984), a section of his Dragon Tattoo painting. Molly Hatchet's Take No Prisoners (Epic, 1981), the band members painted as fantasy warriors, is Single source in this pass and is held below record grade here. The better known Molly Hatchet sleeves, the 1978 debut and Flirtin' with Disaster (1979), are Frank Frazetta's, Death Dealer and Dark Kingdom, and any Vallejo attribution for them is an error. Ozzy Osbourne's The Ultimate Sin (1986) is his and outside the window.",
    "links": []
   }
  ]

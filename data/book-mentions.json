@@ -6921,6 +6921,20 @@
   },
   {
    "page": "https://theotherfuture.org/gor/",
+   "passage": "2. The publishing record",
+   "markup": "em",
+   "title_as_printed": "Assassin of Gor",
+   "directory_title": "Assassin of Gor",
+   "author": "John Norman",
+   "directory_year": 1970,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-assassin-of-gor-1970"
+  },
+  {
+   "page": "https://theotherfuture.org/gor/",
    "passage": "The series, volume by volume",
    "markup": "em",
    "title_as_printed": "Outlaw of Gor",
@@ -14408,20 +14422,6 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-ship-who-sang-1969"
-  },
-  {
-   "page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
-   "passage": "Artist data entry: Boris Vallejo",
-   "markup": "i",
-   "title_as_printed": "Gateway",
-   "directory_title": "Gateway",
-   "author": "Frederik Pohl",
-   "directory_year": 1977,
-   "treatment": "directory record",
-   "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-gateway-1977"
   },
   {
    "page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
