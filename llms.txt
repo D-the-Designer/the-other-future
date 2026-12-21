@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 103 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 104 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -138,6 +138,7 @@ The surrounding record the science fiction grew out of, gathered as it is resear
 - [Historical Context](https://theotherfuture.org/historical-context/): the period's surrounding record: the soil the science fiction grew in, gathered as it is researched
 - [Project Paperclip](https://theotherfuture.org/project-paperclip/): the specialists brought to America after the war, the rule that excluded Nazis on paper, the dossiers revised anyway, and the slave labour underneath the rocket programme
 - [Cults and Mystical Beliefs, from the 19th Century to 1985](https://theotherfuture.org/cults-and-mystical-beliefs/): the long lineage behind the window's cults, from Hydesville in 1848 to the Satanic Panic's first cases in 1983: Spiritualism, Theosophy, the Golden Dawn, New Thought, the saucer faiths and the new churches, each claim at its checkable weight
+- [The Mystery Boom](https://theotherfuture.org/the-mystery-boom/): the seventies mystery boom as a distribution business: Bigfoot, the Bermuda Triangle and the ancient astronauts in paperbacks, docudramas and syndicated half hours, at the weights the record supports
 - [Disney, Disneyland, the Utilidors and the Imagineers](https://theotherfuture.org/disney-disneyland-and-the-imagineers/): the designed world as a going concern: the park television paid for, the Imagineers, the World's Fair test bed, the unbuilt EPCOT city, the Reedy Creek government, and the utilidors under the Magic Kingdom
 - [Prehistory: The Underpinnings](https://theotherfuture.org/prehistory-the-underpinnings/): the deep past under the period: deep time, Piltdown, Childe's two revolutions, the killer ape, Lucy, ley lines and the first farmers
 - [Hunter S. Thompson](https://theotherfuture.org/hunter-s-thompson/): the counterculture's own reporter: Hell's Angels and the stomping, the Derby piece and Gonzo, Las Vegas and Acosta, the campaign trail and the ibogaine rumour, Aspen and Freak Power
