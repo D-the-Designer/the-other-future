@@ -274,6 +274,11 @@ footer .own{font-family:"Lazenby Computer",monospace;font-weight:700;font-size:2
   *{transition:none!important}
 }
 </style>
+<style>
+/* Anchored headings clear the sticky header: the design system's scroll offset, in the form the Books directory sample carries. */
+section[id], .site-index{scroll-margin-top:168px}
+@media (max-width:640px){section[id], .site-index{scroll-margin-top:230px}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
