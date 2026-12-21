@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 122 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 123 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -106,6 +106,7 @@ The reference layer: countries, books, films, posters, covers, magazines, pulp.
 - [Chris Foss](https://theotherfuture.org/chris-foss/): the maker analysis of the designer and cover artist: acrylic and airbrush on board, the ship as the whole field, the palette orderable by colour word, and the credit discipline of designed, built and filmed kept apart
 - [Steven Spielberg](https://theotherfuture.org/steven-spielberg/): the maker analysis of the filmmaker: two anchor films at opposite poles of one method, Close Encounters storyboarded and anamorphic with 65mm effects against E.T. unstoryboarded, spherical and shot in sequence, Zsigmond's four HMI spotlights, Daviau's muslin ceilings and auditioned lamps, and the suburb as the chamber where first contact registers
 - [Michael Whelan](https://theotherfuture.org/michael-whelan/): the maker analysis of the cover artist: the Works of Wonder process essay as the method, value before colour, the figure on its pedestal, the wraparound rectangle, a palette built work by work from the per book saturated field to the Foundation cool blue, and acrylic on board at the caption record's sizes
+- [Douglas Trumbull](https://theotherfuture.org/douglas-trumbull/): the maker analysis of the effects supervisor and director: the slit scan, front projection and multi pass matte work, Silent Running's carrier interiors and Brainstorm's two gauge system, the Star Trek credit record printed exact, and the Climatron chain from Fuller principle to film dome
 
 ## Sound
 
