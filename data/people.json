@@ -1486,6 +1486,10 @@
     {
      "label": "The cover artists bench, Novel Covers directory",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "label": "Maker analysis: Wayne Barlowe",
+     "url": "https://theotherfuture.org/wayne-barlowe/"
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-barlowe-wayne-douglas"
@@ -11780,7 +11784,12 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
-   "profiles": [],
+   "profiles": [
+    {
+     "label": "Maker analysis: Stanley Kubrick",
+     "url": "https://theotherfuture.org/stanley-kubrick/"
+    }
+   ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-kubrick-stanley"
   },
   {
