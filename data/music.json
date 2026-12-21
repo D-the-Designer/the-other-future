@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Sci-Fi Music of the Era",
  "source_page": "https://theotherfuture.org/sci-fi-music-of-the-era/",
- "count": 55,
+ "count": 56,
  "records": [
   {
    "section": "The Scores: Film & TV Music as a Designed Element",
@@ -289,6 +289,25 @@
     }
    ],
    "sources": "Source: en.wikipedia.org (index)"
+  },
+  {
+   "section": "The Scores: Film & TV Music as a Designed Element",
+   "strand": "s1",
+   "year": 1967,
+   "artist": "The Screen Composers",
+   "work": "the completed directory",
+   "note": "This guide's own directory now carries the music with the films. The Films and TV directory holds 609 records for 1967 to 1984; 580 of them now state who wrote the music, in what form it reached the screen, and what became of it afterwards. The remaining 29 are mostly regional, drive-in and unreleased work whose credits no checkable source names; those records leave the field empty rather than guess. Four hundred and two entries in the site's Index of People now carry a Composer credit, gathered from these records.\n\nRead as a body, the period's screen composers fall into houses. The Hollywood orchestral line runs from Jerry Goldsmith and John Williams through Leonard Rosenman, Lalo Schifrin and Jerry Fielding. British television had its own school: Barry Gray's full-orchestra miniatures, Dudley Simpson, Ron Grainer, and the BBC Radiophonic Workshop behind them. Italy's genre shops worked in teams and under house names: Ennio Morricone, Stelvio Cipriani, Guido and Maurizio De Angelis, Goblin. Japan's studio composers were as systematic: Akira Ifukube, Masaru Sato, Shunsuke Kikuchi, Hiroshi Miyagawa. The Soviet and East European records name Eduard Artemyev, Karl-Ernst Sasse and Alexey Rybnikov. Across the window's second half the synthesiser men arrive and take the field: Wendy Carlos, Vangelis, John Carpenter, Giorgio Moroder, Tangerine Dream.\n\nThe completed record also shows how often the credit is not the whole story. Scores were discarded (Alex North's for 2001 , Michel Magne's for Barbarella ), imposed against the director (Eurythmics on Nineteen Eighty-Four ), rewritten for a foreign release ( The Green Slime , re-scored by Charles Fox for America), and split between a score and songs ( Superman III ). Television ran on libraries and pseudonyms: Filmation's music is Ray Ellis and Norm Prescott working as Yvette Blais and Jeff Michael, and Chocky 's famous theme is a library track. Some of the period's most celebrated soundtracks are not scores at all: Marooned has none, Eraserhead is built from existing records and sound design, and 2001 is tracked with classical recordings. Where the sources disagree about a credit, the directory record says so and labels the claim.",
+   "links": [
+    {
+     "label": "The Films and TV directory",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "label": "Index of People",
+     "url": "https://theotherfuture.org/index-of-people/"
+    }
+   ],
+   "sources": "Source: this site's Films and TV directory and Index of People, cross-checked against IMDb, Wikidata and Wikipedia, December 2026"
   },
   {
    "section": "Electronic & Space Music",
