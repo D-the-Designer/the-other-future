@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 117 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 118 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -101,6 +101,7 @@ The reference layer: countries, books, films, posters, covers, magazines, pulp.
 - [David Cronenberg](https://theotherfuture.org/david-cronenberg/): the maker analysis of the filmmaker: the clinical camera and the body built as a set, the crew that met on Fast Company, the two money mechanisms kept separate, and the palette that reserves saturation for the body
 - [Frank Frazetta](https://theotherfuture.org/frank-frazetta/): the maker analysis of the cover painter: the thumbnail and the burnt umber start, the arrested instant and the diagonal, flesh never pink over a dark warm ground, and one hot accent only
 - [Ron Cobb](https://theotherfuture.org/ron-cobb/): the maker analysis of the designer: the frustrated engineer, pencil and felt tip, the Semiotic Standard and its colour key, and the yellow Nostromo a director had repainted grey
+- [Ridley Scott](https://theotherfuture.org/ridley-scott/): the maker analysis of the filmmaker: Alien and Blade Runner at full production record weight, three levels of light, neon as the light itself, and colour as a property of function and of ownership
 
 ## Sound
 
