@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Novel Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
- "count": 35,
+ "count": 102,
  "records": [
   {
    "title": "Dune",
@@ -668,6 +668,1011 @@
      "url": "https://en.wikipedia.org/wiki/DAW_Books"
     }
    ]
+  },
+  {
+   "title": "The Fafhrd and the Gray Mouser books (Gregg Press set)",
+   "author": "Fritz Leiber",
+   "edition": "Gregg Press, Dec 1977, hardcover, $8.50 each; also George Prior (UK), Dec 1977",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "gregg",
+   "note": "One ISFDB cover art record spanning the six Gregg volumes: Swords and Deviltry, Swords Against Death, Swords in the Mist, Swords Against Wizardry, The Swords of Lankhmar and Swords and Ice Magic. Fantasy, flagged as the bench flags edge of scope work; with the Asimov and Norton Gregg sets below, the visible start of his book cover career in the record.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Lucky Starr books (Gregg Press set)",
+   "author": "Isaac Asimov",
+   "edition": "Gregg Press, Oct 1978, hardcover, $7.95 each",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "gregg",
+   "note": "Six volumes: David Starr: Space Ranger, Lucky Starr and the Pirates of the Asteroids, the Oceans of Venus, the Big Sun of Mercury, the Moons of Jupiter and the Rings of Saturn. VERIFIED for most rows in ISFDB; the Big Sun of Mercury row carries no verification mark and stands as ISFDB ONLY.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Three Hearts and Three Lions",
+   "author": "Poul Anderson",
+   "edition": "Berkley Medallion, Apr 1978, paperback, 0-425-03680-4, $1.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Fantasy, flagged. Corroborated by Black Gate's Berkley Anderson survey, which also credits the two Anderson titles following.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Operation Chaos",
+   "author": "Poul Anderson",
+   "edition": "Berkley Books, May 1978, paperback, 0-425-03750-9, $1.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "One of the Berkley Anderson covers corroborated in this research by Black Gate's Berkley Anderson survey.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "A Different Light",
+   "author": "Elizabeth A. Lynn",
+   "edition": "Berkley Books, Aug 1978, paperback, 0-425-03890-4, $1.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Berkley paperback of August 1978; his Berkley covers that year run from Anderson and Moorcock to Page and Lynn.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Chronicles of Corum",
+   "author": "Michael Moorcock",
+   "edition": "Berkley Medallion, Aug 1978, paperback omnibus, 0-425-03855-6, $1.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Fantasy omnibus, flagged.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Cold Cash War",
+   "author": "Robert Asprin",
+   "edition": "Dell, Aug 1978, paperback, 0-440-11364-4, $1.50 (second printing Nov 1978 at $1.75)",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "dell",
+   "note": "Dell paperback; the second printing, November 1978, raised the cover price from $1.50 to $1.75.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Flame Winds",
+   "author": "Norvell W. Page",
+   "edition": "Berkley Medallion, Sep 1978, paperback, 0-425-03898-X, $1.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Sword and sorcery, flagged.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Vault of the Ages",
+   "author": "Poul Anderson",
+   "edition": "Berkley Books, Oct 1978, paperback, 0-425-03840-8, $1.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Visions and Venturers",
+   "author": "Theodore Sturgeon",
+   "edition": "Dell, Nov 1978, paperback collection, 0-440-12648-7, $1.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "dell",
+   "note": "The same painting was reused on translated editions of other writers' books in the window, Mark S. Geston's Dutch omnibus De tanden van de draak (Gradivus, 1981) and Philip K. Dick's Der unteleportierte Mann (Bastei Lübbe, 1984); it was not painted for those books.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Night's Black Agents",
+   "author": "Fritz Leiber",
+   "edition": "Berkley Books, Mar 1978, paperback collection, 0-425-03669-3, $1.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Filed by ISFDB as a variant of the 1977 Fafhrd cover art record.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Star Wars: A Pop-Up Book",
+   "author": "Random House (tie-in)",
+   "edition": "Random House, 1978, hardcover pop-up book",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "random",
+   "note": "A tie-in novelty book, not a novel cover; carried because the SFE works list and ISFDB both record it in his 1978 work, as part of how he entered the field. Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Time Traders; Galactic Derelict; The Defiant Agents; Key Out of Time (Gregg Press set)",
+   "author": "Andre Norton",
+   "edition": "Gregg Press, Jan 1979, hardcover, $8.95 each (Key Out of Time $9.95)",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "gregg",
+   "note": "Galactic Derelict is VERIFIED in ISFDB; the other three rows carry no verification mark in the record read and stand as ISFDB ONLY, which is the grade this record carries. The Gregg Press publisher year listing for 1979 independently shows all four titles with Barlowe as cover artist.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Sword of the Nurlingas",
+   "author": "Gerald Earl Bailey",
+   "edition": "Berkley Medallion, Jan 1979, paperback, 0-425-03954-4, $1.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Fantasy, flagged.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "All Judgment Fled",
+   "author": "James White",
+   "edition": "Del Rey / Ballantine, Apr 1979, paperback, 0-345-28025-3, $1.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "delrey",
+   "note": "Credited to Wayne Douglas Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Han Solo at Stars' End",
+   "author": "Brian Daley",
+   "edition": "Del Rey / Ballantine, Apr 1979, hardcover, 0-345-28251-5; paperback Oct 1979",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "delrey",
+   "note": "Credited to Wayne Douglas Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Sons of the Bear-God",
+   "author": "Norvell W. Page",
+   "edition": "Berkley Books, Apr 1979, paperback, 0-425-03889-0, $1.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Berkley paperback, April 1979, in the run of covers leading to the Guide's publication that October.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Cold Hand in Mine",
+   "author": "Robert Aickman",
+   "edition": "Berkley Books, Jun 1979, paperback collection, 0-425-04109-3, $1.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "berkley",
+   "note": "Horror collection, flagged.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Soul Catcher",
+   "author": "Frank Herbert",
+   "edition": "Berkley Books, Jul 1979, paperback, 0-425-04250-2, $1.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Berkley paperback, July 1979, in his Berkley run of that year, three months before the Guide.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Nightwatch",
+   "author": "Andrew M. Stephenson",
+   "edition": "Dell, Aug 1979, paperback, 0-440-16232-7, $1.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "dell",
+   "note": "Dell paperback, August 1979, two months before the Guide appeared from Workman.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Sword of Poyana",
+   "author": "Gerald Earl Bailey",
+   "edition": "Berkley Books, Aug 1979, paperback, 0-425-04055-0, $1.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Fantasy, flagged.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Barlowe's Guide to Extraterrestrials",
+   "author": "Wayne Douglas Barlowe and Ian Summers",
+   "edition": "Workman Publishing, Oct 1979, hardcover, 0-89480-113-9; trade paperback 0-89480-112-0",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "workman",
+   "note": "His own book; the cover artist is the author. See the Books directory record and the artist entry for the layered credit record (Meacham's text, uncredited in 1979; Summers as originating editor and producer).",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?906266+1"
+    }
+   ]
+  },
+  {
+   "title": "Beyond the Blue Event Horizon",
+   "author": "Frederik Pohl",
+   "edition": "Del Rey / Ballantine, Feb 1980, hardcover, 0-345-28644-8, $9.95; paperback Dec 1980",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "delrey",
+   "note": "The anchor SF cover of his middle period: the Heechee food factory painting.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Monitor, the Miners and the Shree",
+   "author": "Lee Killough",
+   "edition": "Del Rey / Ballantine, Apr 1980, paperback, 0-345-28456-9, $1.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "delrey",
+   "note": "Del Rey paperback, April 1980, beside the Beyond the Blue Event Horizon hardcover of the same season.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Aliens Among Us",
+   "author": "James White",
+   "edition": "Del Rey / Ballantine, Apr 1981, paperback collection, 0-345-29171-9, $2.25",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "delrey",
+   "note": "Del Rey paperback collection; his James White covers run in this directory from All Judgment Fled (1979) to The Escape Orbit (1983).",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Major Operation",
+   "author": "James White",
+   "edition": "Del Rey / Ballantine, May 1981, paperback collection, 0-345-29381-9, $2.25",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "delrey",
+   "note": "Del Rey paperback collection; the second of his two White covers in the spring of 1981.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Entropy Effect",
+   "author": "Vonda N. McIntyre",
+   "edition": "Timescape / Pocket Books, Jun 1981, paperback, Star Trek Pocket Books 2, 0-671-83692-7, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "timescape",
+   "note": "Timescape paperback; Star Trek Pocket Books 2 in the licensed line.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Lifeship",
+   "author": "Gordon R. Dickson and Harry Harrison",
+   "edition": "Timescape / Pocket Books, Jun 1981, paperback, 0-671-42427-0, $2.25",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "timescape",
+   "note": "Timescape paperback, June 1981, the same month as The Entropy Effect in this directory.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Covenant of the Crown",
+   "author": "Howard Weinstein",
+   "edition": "Timescape / Pocket Books, 1981, paperback, Star Trek Pocket Books 4, 0-671-83307-3",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "SINGLE SOURCE / FLAGGED",
+   "line": "timescape",
+   "note": "SINGLE SOURCE / FLAGGED in this research: the ISFDB Timescape publisher listing shows this title with Barlowe as cover artist, but the individual title page was not read. Held at that label until the title page is checked.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Earthwreck!",
+   "author": "Thomas N. Scortia",
+   "edition": "Fawcett Gold Medal, Sep 1981, paperback, 0-449-14435-6, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "fawcett",
+   "note": "Fawcett Gold Medal paperback, September 1981.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Earth in Twilight",
+   "author": "Doris Piserchia",
+   "edition": "DAW Books, Nov 1981, paperback, DAW Collectors 458, 0-87997-666-7, $2.25",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Secret of the Lost Race",
+   "author": "Andre Norton",
+   "edition": "Ace Books, Dec 1981, paperback, 0-441-75834-7, $1.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "ace",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Silkie",
+   "author": "A. E. van Vogt",
+   "edition": "DAW Books, Jan 1982, paperback, DAW Collectors 465, 0-87997-695-0, $2.25",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "DAW paperback; his DAW van Vogt covers of 1982 are The Silkie, The Darkness on Diamondia and The Battle of Forever.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Jack of Eagles",
+   "author": "James Blish",
+   "edition": "Avon, 1982, paperback, 0-380-61150-3, $2.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "avon",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Mission to the Heart Stars",
+   "author": "James Blish",
+   "edition": "Avon, Mar 1982, paperback, 0-380-57968-5, $1.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "avon",
+   "note": "Avon paperback; the start of his long Avon Blish run of 1982 to 1983 in this directory.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Next Encounter",
+   "author": "Donald Thompson",
+   "edition": "Fawcett Gold Medal, Mar 1982, paperback, 0-449-14458-5, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "fawcett",
+   "note": "Fawcett Gold Medal paperback; the row read in ISFDB carries no verification mark, which is the grade this record carries.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Pillars of Eternity",
+   "author": "Barrington J. Bayley",
+   "edition": "DAW Books, Mar 1982, paperback, DAW Collectors 474, 0-87997-717-5, $2.25",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Darkness on Diamondia",
+   "author": "A. E. van Vogt",
+   "edition": "DAW Books, Apr 1982, paperback, DAW Collectors 478, 0-87997-724-8, $2.25",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The 1982 Annual World's Best SF",
+   "author": "Donald A. Wollheim and Arthur W. Saha, eds.",
+   "edition": "DAW Books, May 1982, paperback anthology, DAW Collectors 480, 0-87997-728-0, $2.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Telzey Toy and Other Stories",
+   "author": "James H. Schmitz",
+   "edition": "Ace Books, May 1982, paperback collection, 0-441-80035-1, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "ace",
+   "note": "Ace paperback collection; his Schmitz covers continue with The Lion Game the following month.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Black Easter and The Day After Judgment",
+   "author": "James Blish",
+   "edition": "Avon, Jun 1982, paperbacks, 0-380-59568-0 and 0-380-59527-3, $2.50 each",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "avon",
+   "note": "One painting, made as a full wrap cover and split in two across the two volumes; recorded once, with both titles named. Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Lion Game",
+   "author": "James H. Schmitz",
+   "edition": "Ace Books, Jun 1982, paperback, 0-441-48433-6, $2.25",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "ace",
+   "note": "Ace paperback, June 1982, beside the Telzey Toy collection of the month before.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Narrow Land",
+   "author": "Jack Vance",
+   "edition": "DAW Books, Jul 1982, paperback collection, DAW Collectors 490, 0-87997-747-7, $2.25",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Doctor Mirabilis",
+   "author": "James Blish",
+   "edition": "Avon, Aug 1982, paperback, 0-380-60335-7, $2.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "avon",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Battle of Forever",
+   "author": "A. E. van Vogt",
+   "edition": "DAW Books, Aug 1982, paperback, DAW Collectors 494, 0-87997-758-2, $2.25",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Last Man on Earth",
+   "author": "Isaac Asimov, Martin Harry Greenberg and Charles G. Waugh, eds.",
+   "edition": "Fawcett Crest / Ballantine, Aug 1982, paperback anthology, 0-449-24531-4, $2.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "fawcett",
+   "note": "Fawcett Crest paperback anthology, August 1982.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Lightfall",
+   "author": "Paul Monette",
+   "edition": "Avon, Oct 1982, paperback, 0-380-81075-1, $5.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "avon",
+   "note": "Mainstream novel, flagged: in the list because ISFDB carries the cover, not because the book is SF. Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Surrogate",
+   "author": "David Combs",
+   "edition": "Avon, Oct 1982, paperback, 0-380-81133-2, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "avon",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Princes of the Air",
+   "author": "John M. Ford",
+   "edition": "Timescape / Pocket Books, Nov 1982, paperback, 0-671-44482-4, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "timescape",
+   "note": "Timescape paperback, November 1982.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "And All the Stars a Stage",
+   "author": "James Blish",
+   "edition": "Avon, Dec 1982, paperback, 0-380-00013-X, $2.25",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "avon",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Aliens from Analog",
+   "author": "Stanley Schmidt, ed.",
+   "edition": "The Dial Press, 1983, hardcover anthology, 0-385-27951-5, $12.95; also Davis Publications digest issue, 1983, $2.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "dial",
+   "note": "A reuse, not a new commission: ISFDB links the cover painting to his Tran, a Guide painting of 1979.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Fallen Star",
+   "author": "James Blish",
+   "edition": "Avon, Feb 1983, paperback, 0-380-62463-X, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "avon",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Escape Orbit",
+   "author": "James White",
+   "edition": "Ace Books, Apr 1983, paperback, 0-441-21590-4, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "ace",
+   "note": "Ace paperback; the last of his James White covers in this directory.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Welcome to Mars",
+   "author": "James Blish",
+   "edition": "Avon, May 1983, paperback, 0-380-63347-7, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "avon",
+   "note": "Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Anywhen",
+   "author": "James Blish",
+   "edition": "Avon, Jul 1983, paperback collection, 0-380-63941-6, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "avon",
+   "note": "Avon paperback collection, in his 1983 Blish run for Avon in this directory.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Galactiad",
+   "author": "Gregory Kern",
+   "edition": "DAW Books, Jul 1983, paperback, DAW Collectors 539, 0-87997-846-5, $1.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "Credited to Wayne Douglas Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Wizard of Linn",
+   "author": "A. E. van Vogt",
+   "edition": "Timescape / Pocket Books, Aug 1983, paperback, 0-671-47948-2, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "timescape",
+   "note": "Timescape paperback; his van Vogt covers in this directory run from the DAW editions of 1982 to this one.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Empire Star",
+   "author": "Samuel R. Delany",
+   "edition": "Bantam Books, Sep 1983, paperback, 0-553-23425-0, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "bantam",
+   "note": "Bantam paperback, September 1983.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Quincunx of Time",
+   "author": "James Blish",
+   "edition": "Avon, Oct 1983, paperback, 0-380-65185-8, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "avon",
+   "note": "Avon paperback; credited in the ISFDB summary listing, the title record giving the cover art title without a byline variant.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Throne of Madness",
+   "author": "Somtow Sucharitkul",
+   "edition": "Timescape / Pocket Books, Oct 1983, paperback, 0-671-45439-0, $2.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "timescape",
+   "note": "Timescape paperback, October 1983.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Blackwater (six volumes and two omnibuses)",
+   "author": "Michael McDowell",
+   "edition": "Avon, Jan to Jun 1983, paperbacks, $2.50 each; omnibuses Avon / SFBC, 1983",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "SINGLE SOURCE / FLAGGED",
+   "line": "avon",
+   "note": "Horror series, flagged throughout. Per volume grades in ISFDB: The Flood, The Levee, The House and Rain ISFDB ONLY; The War and The Fortune SINGLE SOURCE / FLAGGED, resting on the ISFDB summary listing alone; omnibus Volume I VERIFIED, Volume II FLAGGED. The Flood is credited to Wayne Barlow, without the final e: the surname's error form, found on his own covers among others.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Star Rebel",
+   "author": "F. M. Busby",
+   "edition": "Bantam Books, Feb 1984, paperback, 0-553-23852-3, $2.50",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "bantam",
+   "note": "Bantam paperback; the first of his two Busby covers of 1984, the bench's last year.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Alien Debt",
+   "author": "F. M. Busby",
+   "edition": "Bantam Books, Jun 1984, paperback, 0-553-24176-1, $2.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "bantam",
+   "note": "Bantam paperback, June 1984, the second of his two Busby covers that year.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Not in Our Stars",
+   "author": "Jefferson P. Swycaffer",
+   "edition": "Avon, Sep 1984, paperback, 0-380-88526-3, $2.75",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "avon",
+   "note": "Avon paperback, September 1984.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Engines of the Night",
+   "author": "Barry N. Malzberg",
+   "edition": "Bluejay Books, Sep 1984, trade paperback nonfiction, 0-312-94141-2, $6.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "bluejay",
+   "note": "Nonfiction, flagged. Credited to Wayne D. Barlowe.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "The Return of Retief",
+   "author": "Keith Laumer",
+   "edition": "Baen Books, Sep 1984, paperback, 0-671-55903-6, $2.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "baen",
+   "note": "Baen paperback, September 1984.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "title": "Quarreling, They Met the Dragon",
+   "author": "Sharon Baker",
+   "edition": "Avon Books, Oct 1984, paperback, 0-380-89201-4, $2.95",
+   "cover_artist": "Wayne Douglas Barlowe",
+   "attribution_grade": "VERIFIED",
+   "line": "avon",
+   "note": "Avon paperback, October 1984; the last book cover in this directory's Barlowe bench, at the window's edge.",
+   "links": [
+    {
+     "label": "ISFDB author record: Wayne Barlowe",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
   }
  ],
  "artists": [
@@ -919,6 +1924,21 @@
     {
      "label": "Ace Image Library",
      "url": "https://people.uncw.edu/smithms/ace_5n9.html"
+    }
+   ]
+  },
+  {
+   "name": "Wayne Douglas Barlowe",
+   "dates": "b. 1958",
+   "bio": "Born 6 January 1958, Glen Cove, New York, the son of two natural history artists; apprenticed in the American Museum of Natural History's exhibition department, and the training shows. Barlowe's Guide to Extraterrestrials (Workman, 1979) treats fifty of the field's aliens as natural history: portrait plate, range, anatomy, behaviour. Its credits are layered and are printed layered here: the text is by Beth Meacham, uncredited in 1979 and credited from the 1987 second edition; Ian Summers is the project's originating editor and producer (editor in the SFE filing), and the book's acknowledgments name Sally Kovalchick as editor at the publisher. The Guide was a 1980 Hugo finalist in Best Related Non-Fiction Book, not a winner (the winner was Nicholls's Science Fiction Encyclopedia ), and won the 1980 Locus Award for Best Art or Illustrated Book. The surname carries a final e: Wayne Barlow, without it, is an error form found on some of his own covers, and is also an earlier composer. His cover work in this directory runs from the Gregg Press library sets of 1977 to 1979 to the Blish, White, van Vogt and Schmitz reissue economy of the early eighties, and stops in books in late 1984. His paintings are in copyright and none is carried here.",
+   "links": [
+    {
+     "label": "SFE: Barlowe",
+     "url": "https://sf-encyclopedia.com/entry/barlowe_wayne_douglas"
+    },
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
     }
    ]
   }

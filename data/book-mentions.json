@@ -10295,6 +10295,20 @@
   },
   {
    "page": "https://theotherfuture.org/alien-life-and-first-contact/",
+   "passage": null,
+   "markup": "em",
+   "title_as_printed": "Barlowe’s Guide to Extraterrestrials",
+   "directory_title": "Barlowe's Guide to Extraterrestrials",
+   "author": "Wayne Douglas Barlowe &amp; Ian Summers",
+   "directory_year": 1979,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "mention in a heading, left unlinked",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/alien-life-and-first-contact/",
    "passage": "The claim, and the fiction",
    "markup": "em",
    "title_as_printed": "Solaris",
@@ -14436,6 +14450,20 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-left-hand-of-darkness-1969"
+  },
+  {
+   "page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
+   "passage": "Artist data entry: Wayne Douglas Barlowe",
+   "markup": "i",
+   "title_as_printed": "Barlowe's Guide to Extraterrestrials",
+   "directory_title": "Barlowe's Guide to Extraterrestrials",
+   "author": "Wayne Douglas Barlowe &amp; Ian Summers",
+   "directory_year": 1979,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-barlowe-s-guide-to-extraterrestrials-1979"
   },
   {
    "page": "https://theotherfuture.org/novelizations-and-70s-pulp/",

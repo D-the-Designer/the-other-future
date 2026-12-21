@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 407,
+ "count": 408,
  "records": [
   {
    "title": "A Torrent of Faces",
@@ -2762,6 +2762,18 @@
    "publisher": "Publisher not verified in this pass",
    "form": "Novel",
    "note": "Standalone YA SF."
+  },
+  {
+   "title": "Barlowe's Guide to Extraterrestrials",
+   "author": "Wayne Douglas Barlowe & Ian Summers",
+   "year": 1979,
+   "country": "US",
+   "publisher": "Workman",
+   "form": "Handbook",
+   "note": "Fifty aliens from named writers' works, painted as natural history plates, portrait, range, anatomy, behaviour, with a fold out size chart: the field guide form applied to the field's aliens, Clement's Mesklinite to Cherryh's Regul. Text by Beth Meacham, uncredited in 1979 and credited from the 1987 second edition; Ian Summers is editor in the SFE filing and the project's originating editor and producer, and the book's acknowledgments name Sally Kovalchick as editor at the publisher. Hugo finalist 1980, Best Related Non-Fiction Book (the winner was Nicholls's Science Fiction Encyclopedia); Locus Award winner 1980, Best Art or Illustrated Book. There is no Kzin among the fifty: Niven is represented by Pierson's Puppeteer and the Thrint. Sales contested: nearly 400,000 worldwide (artist's site) against over 267,000 in print (jacket copy). First printing October 1979; hardcover 0-89480-113-9, trade paperback 0-89480-112-0; Science Fiction Book Club edition January 1980.",
+   "tags": [
+    "Locus winner"
+   ]
   },
   {
    "title": "Beyond the Blue Event Horizon",
