@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 830,
+ "count": 829,
  "records": [
   {
    "name": "Chris Achilleos",
@@ -7462,45 +7462,111 @@
   {
    "name": "Frank Kelly Freas",
    "sort_name": "Freas, Frank Kelly",
-   "variants": [],
+   "variants": [
+    "Kelly Freas"
+   ],
    "dates": "1922 to 2005",
    "roles": [
+    "Cover artist",
     "Sleeve artist"
    ],
    "works": [
+    {
+     "title": "Astounding: The John W. Campbell Memorial Anthology",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Cemetery World",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Code Duello",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "DAW yellow-spine editions",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Destiny Doll",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Dinosaur Beach",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Gift of the Manti",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
     {
      "title": "News of the World",
      "year": "",
      "role": "Sleeve artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Out of Their Minds",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Tactics of Mistake",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Extraterritorial",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Goblin Reservation",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Warriors of Dawn",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Werewolf Principle",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     }
    ],
    "profiles": [
+    {
+     "label": "The cover artists bench, Novel Covers directory",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
     {
      "label": "The sleeve artists bench, Album Covers directory",
      "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-freas-frank-kelly"
-  },
-  {
-   "name": "Kelly Freas",
-   "sort_name": "Freas, Kelly",
-   "variants": [],
-   "dates": "",
-   "roles": [
-    "Cover artist"
-   ],
-   "works": [
-    {
-     "title": "DAW yellow-spine editions",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    }
-   ],
-   "profiles": [],
-   "anchor": "https://theotherfuture.org/index-of-people/#p-freas-kelly"
   },
   {
    "name": "Edgar Froese",

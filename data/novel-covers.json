@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Novel Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
- "count": 114,
+ "count": 126,
  "records": [
   {
    "title": "Dune",
@@ -653,7 +653,7 @@
    "title": "DAW yellow-spine editions",
    "author": "DAW Books, Nos. 1 to about 580",
    "edition": "DAW, Apr 1972 to June 1984",
-   "cover_artist": "House look: Gaughan, Josh Kirby, Kelly Freas, Whelan, and others",
+   "cover_artist": "House look: Gaughan, Josh Kirby, Frank Kelly Freas, Whelan, and others",
    "attribution_grade": "VERIFIED",
    "line": "daw",
    "note": "No. 1: Andre Norton, Spell of the Witch World (Apr 1972). Yellow spine, red author surname, black title, yellow logo box with the DAW Collectors number on the front. The endpoint (about No. 580, The Book of Ptath , 1984) comes from a collector survey and needs an ISFDB check per title.",
@@ -1853,6 +1853,190 @@
      "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
     }
    ]
+  },
+  {
+   "title": "Code Duello",
+   "author": "Mack Reynolds",
+   "edition": "Ace Books, 1968",
+   "cover_artist": "Frank Kelly Freas",
+   "attribution_grade": "VERIFIED",
+   "line": "ace",
+   "note": "Ace Double H-103, dos-à-dos with The Age of Ruin by John M. Faucette (cover by Gray Morrow). The ISFDB publication record notes ‘Cover by Kelly Freas’ on the copyright page, and the artwork is signed with his initials. The directory files him under the canonical form Frank Kelly Freas; Kelly Freas is the professional form stated as a variant in his bench entry.",
+   "links": [
+    {
+     "label": "ISFDB author record 488",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
+    }
+   ]
+  },
+  {
+   "title": "Dinosaur Beach",
+   "author": "Keith Laumer",
+   "edition": "DAW Books, Sep 1972",
+   "cover_artist": "Frank Kelly Freas",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "DAW Collectors 21, 0-87997-021-9. Reissued DAW, October 1977, 0-87997-332-3. Cover by Kelly Freas, per the ISFDB title record.",
+   "links": [
+    {
+     "label": "ISFDB author record 488",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
+    }
+   ]
+  },
+  {
+   "title": "Tactics of Mistake",
+   "author": "Gordon R. Dickson",
+   "edition": "DAW Books, June 1972",
+   "cover_artist": "Frank Kelly Freas",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "DAW Collectors 9, 0-87997-009-X. Reissued DAW, January 1977, 0-87997-279-3. Cover art dated 1972, recorded as by Kelly Freas in the ISFDB title record.",
+   "links": [
+    {
+     "label": "ISFDB author record 488",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
+    }
+   ]
+  },
+  {
+   "title": "Astounding: The John W. Campbell Memorial Anthology",
+   "author": "ed. Harry Harrison",
+   "edition": "Ballantine Books, 1973",
+   "cover_artist": "Frank Kelly Freas",
+   "attribution_grade": "VERIFIED",
+   "line": "delrey",
+   "note": "The cover reuses his own October 1953 Astounding robot painting, the cover for Tom Godwin’s ‘The Gulf Between’, verified as a reuse by SFE. SFE gives the anthology as 1973; the Freas cover is recorded in ISFDB as a 1974 variant use, and the edition year is Contested between the two. This is the in-window book appearance of the News of the World painting, four years before the album; see the Album Covers directory.",
+   "links": [
+    {
+     "label": "ISFDB author record 488",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
+    },
+    {
+     "label": "Album Covers directory",
+     "url": "/directory-of-sci-fi-album-covers-1967-1984/"
+    }
+   ]
+  },
+  {
+   "title": "The Warriors of Dawn",
+   "author": "M. A. Foster",
+   "edition": "DAW Books, Jan 1975",
+   "cover_artist": "Frank Kelly Freas",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "DAW Collectors 135, 0-87997-152-5. Reissued DAW, April 1977, 0-87997-291-2. Cover art dated 1975, as by Kelly Freas, per the ISFDB title and publication records.",
+   "links": [
+    {
+     "label": "ISFDB author record 488",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
+    }
+   ]
+  },
+  {
+   "title": "The Extraterritorial",
+   "author": "John Morressy",
+   "edition": "Laser Books, Jan 1977",
+   "cover_artist": "Frank Kelly Freas",
+   "attribution_grade": "VERIFIED",
+   "line": "laser",
+   "note": "Laser Books 52, 0-373-72052-1. Cover by Frank Kelly Freas as by Kelly Freas, credited on the title page. SFE states he was assigned to paint all of the covers for the Laser Books series, and the biographies give the total as all 58; individual records in this directory print only where verified title by title, as here.",
+   "links": [
+    {
+     "label": "ISFDB author record 488",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
+    }
+   ]
+  },
+  {
+   "title": "Gift of the Manti",
+   "author": "J. F. Bone and Roy Myers",
+   "edition": "Laser Books, Feb 1977",
+   "cover_artist": "Frank Kelly Freas",
+   "attribution_grade": "VERIFIED",
+   "line": "laser",
+   "note": "Laser Books 56, 0-373-72056-4. Cover by Frank Kelly Freas as by Kelly Freas, credited on the title page; see the series note on The Extraterritorial record.",
+   "links": [
+    {
+     "label": "ISFDB author record 488",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
+    }
+   ]
+  },
+  {
+   "title": "The Werewolf Principle",
+   "author": "Clifford D. Simak",
+   "edition": "DAW Books, Feb 1982",
+   "cover_artist": "Frank Kelly Freas",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "DAW Collectors 471, 0-87997-708-6. One of the distinctive covers SFE notes for DAW’s republications of Simak novels in the 1980s, verified title by title from ISFDB records in this pass.",
+   "links": [
+    {
+     "label": "ISFDB author record 488",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
+    }
+   ]
+  },
+  {
+   "title": "The Goblin Reservation",
+   "author": "Clifford D. Simak",
+   "edition": "DAW Books, May 1982",
+   "cover_artist": "Frank Kelly Freas",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "DAW Collectors 482, catalogue UE1730. Cover by Frank Kelly Freas as by Kelly Freas; ‘Cover art by Kelly Freas’ is noted in the ISFDB record.",
+   "links": [
+    {
+     "label": "ISFDB author record 488",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
+    }
+   ]
+  },
+  {
+   "title": "Destiny Doll",
+   "author": "Clifford D. Simak",
+   "edition": "DAW Books, Oct 1982",
+   "cover_artist": "Frank Kelly Freas",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "DAW Collectors 502, 0-87997-772-8. One of the verified DAW Simak reissue covers of 1982 to 1983.",
+   "links": [
+    {
+     "label": "ISFDB author record 488",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
+    }
+   ]
+  },
+  {
+   "title": "Out of Their Minds",
+   "author": "Clifford D. Simak",
+   "edition": "DAW Books, Jan 1983",
+   "cover_artist": "Frank Kelly Freas",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "DAW Collectors 514, 0-87997-791-4. The cover artist is recorded in the ISFDB publication table as Frank Kelly Freas, the full form.",
+   "links": [
+    {
+     "label": "ISFDB author record 488",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
+    }
+   ]
+  },
+  {
+   "title": "Cemetery World",
+   "author": "Clifford D. Simak",
+   "edition": "DAW Books, May 1983",
+   "cover_artist": "Frank Kelly Freas",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "The expanded edition, with the magazine text restored. Cover by Kelly Freas: the SFE Simak entry gives the edition in exactly this form, and Black Gate’s vintage treasures piece on the novel confirms the May 1983 DAW edition and its new Freas cover.",
+   "links": [
+    {
+     "label": "ISFDB author record 488",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
+    }
+   ]
   }
  ],
  "artists": [
@@ -2146,6 +2330,21 @@
     {
      "label": "Video Data Bank: Ed Emshwiller",
      "url": "https://www.vdb.org/artists/ed-emshwiller"
+    }
+   ]
+  },
+  {
+   "name": "Frank Kelly Freas",
+   "dates": "1922 to 2005",
+   "bio": "Born Francis Sylvester Kelly, 27 August 1922, Hornell, New York; he took the surname Freas after his stepfather adopted him (SFE). Died 2 January 2005, West Hills, Los Angeles. The professional form Kelly Freas is not a late form: ISFDB records it on covers from 1953, the Library of Congress authority file (n84039123) files him under it, and the variant is stated on his Index of People entry; the full form Frank Kelly Freas is the form of his art books, of formal credits, and of the Queen sleeve. First genre assignment: the cover of Weird Tales, November 1950; then hundreds of magazine covers, most famously for Astounding. Mad magazine’s cover artist from 1958 to 1962, painting most of its covers: he refined Alfred E. Neuman’s familiar face, and the claim that he originated the figure is not supported, Norman Mingo having created the standard image before him. Hugo Awards: ten regular Best Professional Artist wins (1955, 1956, 1958, 1959, 1970, 1972, 1973, 1974, 1975, 1976), the first person to receive ten Hugo Awards, a total reached in 1976, plus a Retrospective Hugo awarded in 2001 for 1950 work; the split is printed, never a bare eleven. He was known as the ‘Dean of Science Fiction Artists’, a label attached to him rather than a title he held (Single source family). Frank R. Paul Award, 1977; Science Fiction Hall of Fame induction, 2006, posthumous. He designed the astronauts’ shoulder patch for Skylab 1 (1973). The claim that he was art editor of Analog in 1982 to 1983 does not verify against the magazine’s own mastheads of those years and is not printed: his verified roles of the period are the Starblaze editorship and the presidency of the Association of Science Fiction and Fantasy Artists in 1982 to 1983. In the window he was assigned all the covers for Laser Books (58 in total, per SFE and the biographies; individual records here only where verified title by title), painted the DAW Simak reissues of 1982 to 1983, and re-created his 1953 Astounding robot painting for Queen’s News of the World (1977), whose record sits in the Album Covers directory. The Ace Double covers of 1969 to 1970 listed by the Ace Image Library, The Winds of Darkover (January 1970) among them, rest on that single source family and are not benched as individual records in this pass; The Zen Gun (DAW, 1983) rests on a single collector source and is held at the same weight. His own Frank Kelly Freas: The Art of Science Fiction (Donning, 1977) is the window’s clearest statement of the full name form. His paintings remain in copyright; the portrait carried here is the one Freas photograph that verifies as free.",
+   "links": [
+    {
+     "label": "ISFDB author record 488",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
+    },
+    {
+     "label": "Wikimedia Commons: Kelly82.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Kelly82.jpg"
     }
    ]
   }
