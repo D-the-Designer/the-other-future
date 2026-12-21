@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Novel Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
- "count": 102,
+ "count": 114,
  "records": [
   {
    "title": "Dune",
@@ -1673,6 +1673,186 @@
      "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
     }
    ]
+  },
+  {
+   "title": "Zanthar at the Edge of Never",
+   "author": "Robert Moore Williams",
+   "edition": "Lancer Books (Lancer Easy Eye), 1968",
+   "cover_artist": "Ed Emshwiller",
+   "attribution_grade": "VERIFIED",
+   "line": "Lancer",
+   "note": "The painting was not new to this book: ISFDB notes it was used on the first Lancer edition of Asimov’s The Naked Sun, and a bookseller description of this edition notes a clipped detail of that cover art on the front. Bench it as a verified credit for a reused painting, not as a 1968 commission. Artist not credited on the book, no visible signature on the artwork.",
+   "links": [
+    {
+     "label": "ISFDB publication record",
+     "url": "https://www.isfdb.org/cgi-bin/pl.cgi?238265"
+    }
+   ]
+  },
+  {
+   "title": "Horrors Unknown",
+   "author": "ed. Sam Moskowitz",
+   "edition": "Walker & Co., June 1971",
+   "cover_artist": "Ed Emshwiller",
+   "attribution_grade": "VERIFIED",
+   "line": "Walker",
+   "note": "Anthology, full title Horrors Unknown: Newly Discovered Masterpieces by Great Names in Fantastic Terror. Credited on the book as Ed Emsch, a form SFE treats as a sic for Ed Emshwiller; ISFDB files the cover under Emshwiller’s record as by Ed Emsch only. Jacket design by Carl Weiss is a separate credit and is not merged with the painting credit. A horror anthology, at the edge of this directory’s remit.",
+   "links": [
+    {
+     "label": "SFE: Sam Moskowitz",
+     "url": "https://sf-encyclopedia.com/entry/moskowitz_sam"
+    }
+   ]
+  },
+  {
+   "title": "Again, Dangerous Visions I",
+   "author": "ed. Harlan Ellison",
+   "edition": "Signet / New American Library, Nov 1973",
+   "cover_artist": "Ed Emshwiller",
+   "attribution_grade": "VERIFIED",
+   "line": "Signet",
+   "note": "The same volume carries his interior illustrations: each introduction is preceded by an Emshwiller spot illustration. Signet reissue August 1977 with the same cover. The 1972 Doubleday hardcover of the full anthology carries his interior illustrations but no cover credit in ISFDB, and is not benched as a cover.",
+   "links": [
+    {
+     "label": "ISFDB publication record",
+     "url": "https://www.isfdb.org/cgi-bin/pl.cgi?113661"
+    }
+   ]
+  },
+  {
+   "title": "Again, Dangerous Visions II",
+   "author": "ed. Harlan Ellison",
+   "edition": "Signet / New American Library, Nov 1973",
+   "cover_artist": "Ed Emshwiller",
+   "attribution_grade": "VERIFIED",
+   "line": "Signet",
+   "note": "Companion volume to the record above, issued the same month. Signet reissue August 1977 with the same cover credit per ISFDB.",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?33484"
+    }
+   ]
+  },
+  {
+   "title": "The Magazine of Fantasy and Science Fiction, January 1968",
+   "author": "magazine issue",
+   "edition": "F&SF, January 1968",
+   "cover_artist": "Ed Emshwiller",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "F&SF",
+   "note": "Cover credited to Ed Emsh. ISFDB chronological cover art list; the art was later reused as the cover of Walker Between the Worlds: A Fantasy Novella (2007), per the same record.",
+   "links": [
+    {
+     "label": "ISFDB chronological bibliography",
+     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
+    }
+   ]
+  },
+  {
+   "title": "The Magazine of Fantasy and Science Fiction, July 1969",
+   "author": "magazine issue",
+   "edition": "F&SF, July 1969",
+   "cover_artist": "Ed Emshwiller",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "F&SF",
+   "note": "Cover credited to Ed Emsh. ISFDB chronological cover art list.",
+   "links": [
+    {
+     "label": "ISFDB chronological bibliography",
+     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
+    }
+   ]
+  },
+  {
+   "title": "The Magazine of Fantasy and Science Fiction, December 1969",
+   "author": "magazine issue",
+   "edition": "F&SF, December 1969",
+   "cover_artist": "Ed Emshwiller",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "F&SF",
+   "note": "Cover credited to Ed Emsh. The painting was reused on the German anthology Fragezeichen Zukunft (1984), an in-window reuse, per ISFDB.",
+   "links": [
+    {
+     "label": "ISFDB chronological bibliography",
+     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
+    }
+   ]
+  },
+  {
+   "title": "Galaxie, August 1970",
+   "author": "magazine issue",
+   "edition": "Galaxie (French), August 1970",
+   "cover_artist": "Ed Emshwiller",
+   "attribution_grade": "SINGLE SOURCE / FLAGGED",
+   "line": "Galaxie",
+   "note": "A French magazine cover credit in ISFDB’s list, filed under Ed Emshwiller. Flagged: no second source was read for this item in this pass, and ISFDB’s entry does not settle whether it is a first use or a reuse of a U.S. painting. Verify against the issue itself before printing as fact.",
+   "links": [
+    {
+     "label": "ISFDB chronological bibliography",
+     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
+    }
+   ]
+  },
+  {
+   "title": "The Magazine of Fantasy and Science Fiction, November 1972",
+   "author": "magazine issue",
+   "edition": "F&SF, November 1972",
+   "cover_artist": "Ed Emshwiller",
+   "attribution_grade": "VERIFIED",
+   "line": "F&SF",
+   "note": "Cover filed under Ed Emshwiller in ISFDB and corroborated by the FictionMags Index, which lists the F&SF November 1972 cover in the same Emshwiller entry sequence as Horrors Unknown.",
+   "links": [
+    {
+     "label": "ISFDB chronological bibliography",
+     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
+    }
+   ]
+  },
+  {
+   "title": "The Magazine of Fantasy and Science Fiction, April 1974",
+   "author": "magazine issue",
+   "edition": "F&SF, April 1974",
+   "cover_artist": "Ed Emshwiller",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "F&SF",
+   "note": "ISFDB marks this cover only as by Emsh.",
+   "links": [
+    {
+     "label": "ISFDB chronological bibliography",
+     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
+    }
+   ]
+  },
+  {
+   "title": "The Magazine of Fantasy and Science Fiction, November 1976",
+   "author": "magazine issue",
+   "edition": "F&SF, November 1976",
+   "cover_artist": "Ed Emshwiller",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "F&SF",
+   "note": "Cover credited to Ed Emsh only, per ISFDB. One of the two covers behind the Magazines directory’s statement that Emshwiller contributed into the late 1970s.",
+   "links": [
+    {
+     "label": "ISFDB chronological bibliography",
+     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
+    }
+   ]
+  },
+  {
+   "title": "The Magazine of Fantasy and Science Fiction, February 1979",
+   "author": "magazine issue",
+   "edition": "F&SF, February 1979",
+   "cover_artist": "Ed Emshwiller",
+   "attribution_grade": "ISFDB-ONLY",
+   "line": "F&SF",
+   "note": "His last in-window cover in the ISFDB record, credited under the full first name form Edmund Emshwiller, unusual on his covers, and the last new cover art entry in ISFDB’s chronological list before posthumous reprint uses begin.",
+   "links": [
+    {
+     "label": "ISFDB chronological bibliography",
+     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
+    }
+   ]
   }
  ],
  "artists": [
@@ -1939,6 +2119,33 @@
     {
      "label": "ISFDB author record",
      "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
+    }
+   ]
+  },
+  {
+   "name": "Ed Emshwiller",
+   "dates": "1925 to 1990",
+   "bio": "Edmund Alexander Emshwiller, born 16 February 1925, died 27 July 1990. He signed his sf artwork ‘Emsh’, also as Ed Emsh, Emshwiller, Ed Emsler and Willer; the credit form Ed Emsch on Horrors Unknown (1971) is a sic for Emshwiller, and ‘Edward Emshwiller’ in some records is an error form. Married to the writer Carol Emshwiller, who has her own entry in the Index of People. Trained at the University of Michigan, the École des Beaux-Arts in Paris and the Art Students League in New York. From 1951 he painted over four hundred magazine covers on the SFE count, and many book covers, notably for Ace Books. Hugo Awards: Best Cover Artist 1953, tied with Hannes Bok, and Best Professional Artist in 1960, 1961, 1962 and 1964: five wins in total, four of them in the Professional Artist category. He turned to full-time film-making in 1964, and the bench here is the tail of the cover career: F&SF covers to February 1979, the Signet Again, Dangerous Visions covers of 1973, and one Walker anthology jacket. His largest in-window art job, the interior illustrations for Again, Dangerous Visions (Doubleday, 1972), is not a cover and is cross referenced in those records, not benched as one. Documented reuses of pre-window paintings are carried in the record notes, not as new covers: the Amazing Stories covers of 1963 to 1964 reused on Science Fiction Greats and The Most Thrilling Science Fiction Ever Told in 1969, Science Fiction Adventures in 1974 and Thrilling Science Fiction in 1975. ISFDB has no cover entries for him from 1980 to 1984. His film and video career, Relativity (1966), Scape-mates (1972) and Sunstone (1979) among it, is treated on The Designers stop’s SF Bench. Birthplace: Lansing, Michigan, on the CalArts finding aid’s weight; ISFDB says East Lansing and the SFE header says Big Rapids, Contested. His work is in copyright and no portrait is carried: the one Commons file’s public domain tag is Unverified at file level. Papers: CalArts Institute Archives (CalArts-008).",
+   "links": [
+    {
+     "label": "SFE: Ed Emshwiller",
+     "url": "https://sf-encyclopedia.com/entry/emshwiller_ed"
+    },
+    {
+     "label": "ISFDB author record 550",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?550"
+    },
+    {
+     "label": "CalArts finding aid, CalArts-008",
+     "url": "https://calarts.libraryhost.com/repositories/2/resources/3"
+    },
+    {
+     "label": "MoMA: Sunstone (1979)",
+     "url": "https://www.moma.org/collection/works/120542"
+    },
+    {
+     "label": "Video Data Bank: Ed Emshwiller",
+     "url": "https://www.vdb.org/artists/ed-emshwiller"
     }
    ]
   }
