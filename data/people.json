@@ -893,8 +893,32 @@
    ],
    "works": [
     {
+     "title": "Fritz the Cat",
+     "year": "1972",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Heavy Traffic",
+     "year": "1973",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Coonskin",
+     "year": "1975",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "Wizards",
      "year": "1977",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "The Lord of the Rings",
+     "year": "1978",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }

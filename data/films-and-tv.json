@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Films and TV, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/",
- "count": 603,
+ "count": 607,
  "sections": {
   "features": [
    {
@@ -1538,6 +1538,24 @@
     }
    },
    {
+    "title": "Fritz the Cat",
+    "year": 1972,
+    "country": "USA",
+    "director_or_creator": "Ralph Bakshi",
+    "note": "Bakshi's first feature, from R. Crumb's underground comic; the first animated feature to take an X rating. Not SF: adult underground animation, included under the animation facet as the period's other cartoon line, the one that runs to Wizards in this directory.",
+    "flags": [
+     "borderline"
+    ],
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Fritz%20the%20Cat%201972&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Fritz%20the%20Cat%201972",
+     "trailer": "https://www.youtube.com/results?search_query=Fritz%20the%20Cat%201972%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Fritz%20the%20Cat%201972",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Fritz%20the%20Cat",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Fritz%20the%20Cat%201972%20movie%20poster"
+    }
+   },
+   {
     "title": "Godzilla vs. Gigan",
     "year": 1972,
     "country": "Japan",
@@ -1987,6 +2005,24 @@
      "youtube": "https://www.youtube.com/results?search_query=Flesh%20for%20Frankenstein%201973",
      "where_to_watch": "https://www.justwatch.com/us/search?q=Flesh%20for%20Frankenstein",
      "poster_art": "https://www.google.com/search?tbm=isch&q=Flesh%20for%20Frankenstein%201973%20movie%20poster"
+    }
+   },
+   {
+    "title": "Heavy Traffic",
+    "year": 1973,
+    "country": "USA",
+    "director_or_creator": "Ralph Bakshi",
+    "note": "Bakshi's semi-autobiographical second feature: a young New York cartoonist, live action opening and closing around the animation; rated X. Not SF: underground animation, included under the animation facet.",
+    "flags": [
+     "borderline"
+    ],
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Heavy%20Traffic%201973&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Heavy%20Traffic%201973",
+     "trailer": "https://www.youtube.com/results?search_query=Heavy%20Traffic%201973%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Heavy%20Traffic%201973",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Heavy%20Traffic",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Heavy%20Traffic%201973%20movie%20poster"
     }
    },
    {
@@ -2471,6 +2507,25 @@
      "youtube": "https://www.youtube.com/results?search_query=Bug%201975",
      "where_to_watch": "https://www.justwatch.com/us/search?q=Bug",
      "poster_art": "https://www.google.com/search?tbm=isch&q=Bug%201975%20movie%20poster"
+    }
+   },
+   {
+    "title": "Coonskin",
+    "alt_title": "Street Fight (US reissue title)",
+    "year": 1975,
+    "country": "USA",
+    "director_or_creator": "Ralph Bakshi",
+    "note": "Bakshi's Uncle Remus figures set loose in Harlem; protested by CORE before release, dropped by Paramount and carried by Bryanston. Not SF: underground animation, included under the animation facet.",
+    "flags": [
+     "borderline"
+    ],
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Coonskin%201975&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Coonskin%201975",
+     "trailer": "https://www.youtube.com/results?search_query=Coonskin%201975%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Coonskin%201975",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Coonskin",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Coonskin%201975%20movie%20poster"
     }
    },
    {
@@ -3446,6 +3501,24 @@
      "youtube": "https://www.youtube.com/results?search_query=Laserblast%201978",
      "where_to_watch": "https://www.justwatch.com/us/search?q=Laserblast",
      "poster_art": "https://www.google.com/search?tbm=isch&q=Laserblast%201978%20movie%20poster"
+    }
+   },
+   {
+    "title": "The Lord of the Rings",
+    "year": 1978,
+    "country": "USA",
+    "director_or_creator": "Ralph Bakshi",
+    "note": "Bakshi's Tolkien, built largely on rotoscope, live action traced frame by frame. It covers about half the book, The Fellowship of the Ring and part of The Two Towers, and ends at Helm's Deep; planned as the first of two parts, and the second was never made. Fantasy, included under the animation facet.",
+    "flags": [
+     "borderline"
+    ],
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=The%20Lord%20of%20the%20Rings%201978&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=The%20Lord%20of%20the%20Rings%201978",
+     "trailer": "https://www.youtube.com/results?search_query=The%20Lord%20of%20the%20Rings%201978%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=The%20Lord%20of%20the%20Rings%201978",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=The%20Lord%20of%20the%20Rings",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=The%20Lord%20of%20the%20Rings%201978%20movie%20poster"
     }
    },
    {
