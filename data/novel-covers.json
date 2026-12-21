@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Novel Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
- "count": 180,
+ "count": 198,
  "records": [
   {
    "title": "Dune",
@@ -567,8 +567,8 @@
    "cover_artist": "Frank Frazetta",
    "attribution_grade": "VERIFIED",
    "line": "ace",
-   "note": "FLAGGED: heroic fantasy, 1966 to 1967, an edge-of-window prologue, not SF. Conan the Adventurer 1966, 73-526, $0.60; Conan 1967, 73-685; Conan the Conqueror 1967, 73-572. Eight Lancer paperbacks in total carried Frazetta covers.",
-   "caption": "Frank Frazetta, Conan the Conqueror, Lancer (1967). Source: Pinterest. Rights: © Frank Frazetta / Lancer Books.",
+   "note": "FLAGGED: heroic fantasy, 1966 to 1971, an edge-of-window prologue, not SF. The programme record for the line the directory also files title by title. Eight of the twelve Lancer Conans carried Frazetta covers, in publication order: Conan the Adventurer 1966, 73-526, $0.60 (painting: The Barbarian); Conan 1967, 73-685 (painting: Man Ape); Conan the Warrior 1967, 73-549; Conan the Usurper 1967, 73-599; Conan the Conqueror 1967, 73-572; Conan the Avenger 1968, 73-780; Conan of Cimmeria 1969; Conan the Buccaneer 1971 (painting: The Destroyer). The other four are John Duillo's three (Freebooter, Wanderer, Of the Isles, all 1968) and Boris Vallejo's Conan of Aquilonia, which belongs to the Ace reprints from 1977. Lancer first numbered the books in publication order, then from about 1968 in de Camp and Carter's internal chronology, in which Adventurer is volume 5 and Conan volume 1: listings sorted by the printed numbers scramble the sequence, and publication order is the order printed here. There is no Lancer The Coming of Conan ; that is Gnome Press, 1953. The series sold in the millions and created the first Howard boom; SFE's verdict on the covers' part is that they greatly contributed to Conan's renewed popularity. The stronger claim, that the covers alone sold the books, is Contested: Gary Romeo in The Cimmerian argues the Duillo volumes sold comparably and other Frazetta covered books, Phoenix Prime among them, were not big sellers. That Frazetta saved Lancer is not documented, and the chronology argues against it: Lancer filed for bankruptcy in 1973.",
+   "caption": "Frank Frazetta, Conan the Conqueror (Lancer, 1967). Source: the edition and cover as documented in ISFDB's Conan (Lancer/Ace) publication series record 3317. Rights: © Lancer Books.",
    "links": [
     {
      "label": "ISFDB series record",
@@ -2855,6 +2855,276 @@
      "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
     }
    ]
+  },
+  {
+   "title": "Conan the Adventurer",
+   "author": "Robert E. Howard, L. Sprague de Camp ed.",
+   "edition": "Lancer Books, 1966, paperback, 73-526, $0.60",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "Lancer",
+   "note": "Edge of window prologue: the first Lancer Conan, one year before the window opens. Painting: The Barbarian. The 1982 Conan film's US teaser poster reused this painting, and its production design drew on his Conan paintings; the film's release poster is Renato Casaro's.",
+   "links": [
+    {
+     "label": "ISFDB series record: Conan (Lancer/Ace)",
+     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
+    }
+   ]
+  },
+  {
+   "title": "Conan",
+   "author": "Robert E. Howard, ed. Lin Carter and L. Sprague de Camp",
+   "edition": "Lancer Books, 1967, paperback, 73-685, $0.60",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "Lancer",
+   "note": "Painting: Man Ape, as the site's Novelizations page already captions it.",
+   "links": [
+    {
+     "label": "ISFDB series record: Conan (Lancer/Ace)",
+     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
+    }
+   ]
+  },
+  {
+   "title": "Conan the Warrior",
+   "author": "Robert E. Howard",
+   "edition": "Lancer Books, 1967, paperback, 73-549, $0.60",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "Lancer",
+   "note": "The credit is confirmed by the ISFDB series record and the SFE tradition; the cover artist column for this row is truncated in some exports.",
+   "links": [
+    {
+     "label": "ISFDB series record: Conan (Lancer/Ace)",
+     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
+    }
+   ]
+  },
+  {
+   "title": "Conan the Usurper",
+   "author": "Robert E. Howard and L. Sprague de Camp",
+   "edition": "Lancer Books, 1967, paperback, 73-599, $0.60",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "Lancer",
+   "note": "One of the four Frazetta Conans of 1967, in publication order: Conan, Warrior, Usurper, Conqueror.",
+   "links": [
+    {
+     "label": "ISFDB series record: Conan (Lancer/Ace)",
+     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
+    }
+   ]
+  },
+  {
+   "title": "Conan the Conqueror",
+   "author": "Robert E. Howard",
+   "edition": "Lancer Books, 1967, paperback, 73-572, $0.60",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "Lancer",
+   "note": "The painting sold privately in 2009 for $1 million, per the New York Times obituary (afterlife, carried at obituary weight). The grouped programme record uses this cover as its image.",
+   "links": [
+    {
+     "label": "ISFDB series record: Conan (Lancer/Ace)",
+     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
+    }
+   ]
+  },
+  {
+   "title": "Conan the Avenger",
+   "author": "Björn Nyberg, L. Sprague de Camp and Robert E. Howard",
+   "edition": "Lancer Books, 1968, paperback, 73-780",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "Lancer",
+   "note": "The Lancer retitling of The Return of Conan by Nyberg and de Camp, with Howard material.",
+   "links": [
+    {
+     "label": "ISFDB series record: Conan (Lancer/Ace)",
+     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
+    }
+   ]
+  },
+  {
+   "title": "Conan of Cimmeria",
+   "author": "Robert E. Howard, L. Sprague de Camp and Lin Carter",
+   "edition": "Lancer Books, 1969, paperback",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "Lancer",
+   "note": "The seventh of his eight Lancer Conans.",
+   "links": [
+    {
+     "label": "ISFDB series record: Conan (Lancer/Ace)",
+     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
+    }
+   ]
+  },
+  {
+   "title": "Conan the Buccaneer",
+   "author": "L. Sprague de Camp and Lin Carter",
+   "edition": "Lancer Books, 1971, paperback",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "Lancer",
+   "note": "Painting: The Destroyer. Britannica notes the published cover differs from the painting, in which Conan's axe is not raised. The eighth and last of his Lancer Conans; Ace completed the line after Lancer's collapse.",
+   "links": [
+    {
+     "label": "ISFDB series record: Conan (Lancer/Ace)",
+     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
+    }
+   ]
+  },
+  {
+   "title": "Conan the Freebooter",
+   "author": "Robert E. Howard and L. Sprague de Camp",
+   "edition": "Lancer Books, Oct 1968, paperback, 74-963, $0.75",
+   "cover_artist": "John Duillo",
+   "attribution_grade": "VERIFIED",
+   "line": "Lancer",
+   "note": "A negative record, kept so the error has somewhere to be corrected: this cover is John Duillo's, documented in ISFDB's series record and in SFE's de Camp checklist in so many words, and it is entered in Frazetta's name in many secondary lists. It is not his.",
+   "links": [
+    {
+     "label": "ISFDB series record: Conan (Lancer/Ace)",
+     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
+    }
+   ]
+  },
+  {
+   "title": "Conan the Wanderer",
+   "author": "Robert E. Howard, ed. Lin Carter and L. Sprague de Camp",
+   "edition": "Lancer Books, 1968, paperback, 74-976",
+   "cover_artist": "John Duillo",
+   "attribution_grade": "VERIFIED",
+   "line": "Lancer",
+   "note": "A negative record, as with Conan the Freebooter: Duillo's, not Frazetta's. The third Duillo volume, Conan of the Isles (Lancer, 1968, 73-800), is likewise his. Boris Vallejo's Conan covers belong to the Ace reprints from 1977, Conan of Aquilonia (Ace, 1977) among them, though the Sphere UK edition of Aquilonia (October 1978) used a Frazetta painting, per the same ISFDB record.",
+   "links": [
+    {
+     "label": "ISFDB series record: Conan (Lancer/Ace)",
+     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
+    }
+   ]
+  },
+  {
+   "title": "Death Angel's Shadow",
+   "author": "Karl Edward Wagner",
+   "edition": "Warner Paperback Library, Jun 1973, paperback",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "warner",
+   "note": "Verified at survey weight (Black Gate's Kane survey, editions in hand). The first of five Warner Kane covers.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1825"
+    }
+   ]
+  },
+  {
+   "title": "Bloodstone",
+   "author": "Karl Edward Wagner",
+   "edition": "Warner Paperback Library, Mar 1975, paperback",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "warner",
+   "note": "The Wagner literature is explicit about why Warner commissioned Frazetta: the same ploy that had been used on the Conan books a decade earlier. The influence operating as a business practice.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1825"
+    }
+   ]
+  },
+  {
+   "title": "Dark Crusade",
+   "author": "Karl Edward Wagner",
+   "edition": "Warner Books, 1976, paperback",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "warner",
+   "note": "Painting: Dark Kingdom (1976), the same painting that sleeves Molly Hatchet's Flirtin' with Disaster (1979) in the Album Covers directory.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1825"
+    }
+   ]
+  },
+  {
+   "title": "Darkness Weaves",
+   "author": "Karl Edward Wagner",
+   "edition": "Warner Books, Jan 1978, paperback, 0-446-89598-9, $1.95",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "warner",
+   "note": "Three editions, three artists, do not merge them: the Powell first edition of 1970 is Bill Hughes, this Warner edition is Frazetta's, and the Coronet UK edition of 1978 is Chris Achilleos.",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?5153"
+    }
+   ]
+  },
+  {
+   "title": "Night Winds",
+   "author": "Karl Edward Wagner",
+   "edition": "Warner Books, Aug 1978, paperback",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "warner",
+   "note": "Verified at survey weight. The fifth and last of the Warner Kane covers.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1825"
+    }
+   ]
+  },
+  {
+   "title": "The Moon Maid",
+   "author": "Edgar Rice Burroughs",
+   "edition": "Ace Books, Jan 1974, paperback",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "ace",
+   "note": "Verified at survey weight (Black Gate's Ace Burroughs survey, with the edition in hand). His in-window Burroughs paperback work runs alongside the reissues: Pellucidar (Ace, Sep 1972) already stands in this directory.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1825"
+    }
+   ]
+  },
+  {
+   "title": "The Tritonian Ring",
+   "author": "L. Sprague de Camp",
+   "edition": "Paperback Library, 1968, paperback",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "warner",
+   "note": "Verified on SFE's de Camp checklist. Paperback Library is the Warner imprint line before the Warner Books name.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1825"
+    }
+   ]
+  },
+  {
+   "title": "Phoenix Prime",
+   "author": "Ted White",
+   "edition": "Lancer Books, 1966, paperback, 73-476, $0.60",
+   "cover_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "line": "Lancer",
+   "note": "Root edge, and the standing counterexample in the covers sell books argument: a Frazetta cover on an original novel that did not become a phenomenon, named as such by Gary Romeo in The Cimmerian.",
+   "links": [
+    {
+     "label": "ISFDB series record: Conan (Lancer/Ace)",
+     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
+    }
+   ]
   }
  ],
  "artists": [
@@ -2879,12 +3149,28 @@
   },
   {
    "name": "Frank Frazetta",
-   "dates": "",
-   "bio": "Fantasy first in this window, flagged as such: the Lancer Conan covers of 1966 to 1967 (see book entry). His straight SF in ISFDB is mostly Burroughs reissues, for example Pellucidar (Ace, Sept 1972).",
+   "dates": "1928 to 2010",
+   "bio": "Born Frank Frazzetta, the second z dropped as a professional name; born 9 February 1928, Brooklyn, New York (Sheepshead Bay in the fuller biographies), died 10 May 2010, Fort Myers, Florida. He studied at the Brooklyn Academy of Fine Arts from childhood. The pre window career is comics: the Buck Rogers newspaper strip and Buck Rogers covers for Famous Funnies in 1953 and 1954, assisting Dan Barry on Flash Gordon, nine years ghosting Al Capp's Li'l Abner, and his own short lived strip Johnny Comet. He won the Hugo Award for Best Professional Artist in 1966, on the strength of the Burroughs covers, and 1966 is also the year the Lancer Conan line begins: his window opens at its peak, not before it. The route in was Roy Krenkel's: in 1962 Krenkel passed him work on the Edgar Rice Burroughs reissues at Ace Books and Canaveral Press, shared between Krenkel, Ed Emshwiller and Frazetta, and any checklist handing him the whole Ace Burroughs line is wrong in the same way as the all twelve Conan lists. His verified Ace root covers include Tarzan and the Lost Empire (1962), Tarzan at the Earth's Core, Carson of Venus and Lost on Venus (1963), a further checklist group of Tarzan titles across 1963 to 1964 at checklist weight, and Tarzan and the Castaways for Canaveral (1964); Maza of the Moon (Ace, 1965) is Single source. The Lancer Conans stand in the records below and in the grouped programme record: eight of the twelve, in publication order, Adventurer (1966) to Buccaneer (1971). Conan the Freebooter, Conan the Wanderer and Conan of the Isles are John Duillo's, and the first two stand in this directory as negative records so the commonest error in his checklist has somewhere to be corrected; there is no Lancer The Coming of Conan, which is Gnome Press, 1953. The series sold in the millions and created the first Howard boom; SFE says his sombre but energised paintings greatly contributed to Conan's renewed popularity, and Britannica that they firmly established the character's brooding, menacing look. The sole cause version is Contested (Gary Romeo, The Cimmerian: the Duillo volumes sold comparably, and other Frazetta covered books were not big sellers), and 'Frazetta saved Lancer' is not documented: Lancer filed for bankruptcy in 1973. The Warren record: Creepy no. 1's cover (1964) is Jack Davis, not his; his contribution to that issue was the interior story Werewolf!, his last full length comics story. His Warren covers begin with Creepy nos. 2 and 3 (1965) and the Wolfman painting on Creepy no. 4 (August 1965); he painted all four Blazing Combat covers (1965 to 1966) and Eerie from no. 2 (March 1966). Named peaks: Creepy no. 17 (1967); Creepy no. 27 (1969, The Mongol Tyrant, his first new Warren cover in almost two years); Eerie no. 23 (1969, Egyptian Queen, which Roach calls possibly his finest Warren cover); and Vampirella no. 1 (September 1969), verified four ways. For Vampirella no. 1: Warren first commissioned Alain Aslan, was dissatisfied, and turned to Frazetta; Trina Robbins designed the costume and hair, Forrest J Ackerman named the character and wrote her origin, and Frazetta's part was the published cover and the promotional drawings, not the creation outright. About 30 Warren covers in all is Arnie Fenner's count (Single source), and the Grand Comics Database is the exhaustive home for the issue by issue check. Warren paid poorly and gave him complete freedom and his originals back: the Warren covers are the least art directed work of his career. The paperback line beyond Conan: the five Warner Kane books (1973 to 1978), where the Wagner literature is explicit that Warner commissioned him as the same ploy used on the Conan books a decade earlier; The Moon Maid (Ace, 1974); The Tritonian Ring (Paperback Library, 1968); Phoenix Prime (Lancer, 1966). Held at checklist or single source weight in this pass: The Mucker (Ace, 1974), The People That Time Forgot (Ace, 1973), the Science Fiction Book Club Mars omnibuses (1970 to 1973), Wolfshead (Ballantine, 1969) and Bran Mak Morn (Dell, 1969), each awaiting its ISFDB edition check. Film posters: a 1964 Mad magazine back cover, his caricature of Ringo Starr for an ad parody, brought him to United Artists' attention, which commissioned What's New Pussycat? (1965); the fee story, a year's salary for an afternoon's work at $4,000 to $5,000 in different tellings, is his own oft repeated account and stands as Allegation at that weight. The fuller verified list runs The Secret of My Success, After the Fox and Hotel Paradiso at checklist weight, The Busy Body, The Fearless Vampire Killers (his art forms the poster's lower chase scene, a partial campaign credit), Mad Monster Party? (1967; the 1969 date in some checklists is a reissue era error), Fitzwilly, The Night They Raided Minsky's, Yours, Mine and Ours, Mrs. Pollifax, Spy at Single source, Luana Contested on date only, and The Gauntlet (1977); seven stand as Posters directory records. Fire and Ice (1983) is his at producer weight: the AFI Catalog credits A Ralph Bakshi/Frank Frazetta Production, producers Bakshi and Frazetta, characters and story by both, costume design by Frazetta. He did not paint the film's backgrounds: AFI credits those to James Gurney and Thomas Kincade, and any copy giving him the backgrounds erases two named painters. His own account (Heroic Fantasy, February 1985) has him correcting the Bakshi artists office to office, bringing in his paintings as the target, and drawing the film's wolves and giant lizard himself. The Conan the Barbarian film of 1982: its release poster is Renato Casaro's, painted in his manner; his connection is the US teaser, which reused the 1966 Adventurer painting, and a production design based on his Conan paintings. Sleeves stand in the Album Covers directory: the Herman's Hermits and Roy Orbison MGM sleeves at the window's edge, Dust's Hard Attack (1972), Nazareth's Expect No Mercy (1977, his 1967 painting The Brain) and the three Molly Hatchet sleeves (1978 to 1980). Sad Wings of Destiny is Patrick Woodroffe's and must never take a Frazetta credit. Sea Witch, his Eerie no. 7 cover, resurfaced after the window as a Wolfmother sleeve, the Warren to sleeve pipeline in a single painting. SFE's summary is the strongest sourced sentence on the influence: while previous artists had been popular, none had ever become the sort of celebrity, and brand name, that Frazetta became, and his name has essentially become an adjective for a style of heroic fantasy art; publishers paid high rates for covers that would boost their sales, and recruited imitators when he was not available. The named successors in the record are Boris Vallejo, Ken Kelly (Ellie Frazetta's nephew, trained in his orbit; when Kiss could not meet his price and merchandising terms for Destroyer in 1976 the commission went to Kelly, Single source) and Sanjulian, whom Warren and his readership took as his natural successor at Warren. The afterlife prices are not the window record and are kept out of the entries; the million dollar insurance policy on his hand is Unverified in every source read and is not printed as fact. The Frazetta Art Museum at East Stroudsburg, Pennsylvania, family run on the family's estate, holds approximately 40 original oils on its own account; the chronology of the earlier galleries is Contested in detail. A thyroid condition from about 1986 and strokes in the 2000s, after which he retrained himself to paint left handed, are afterlife facts in one line, as the record gives them. His own books stand in the Books directory: The Fantastic Art of Frank Frazetta (1975) and Book Two (1977). Imagery: his paintings are in copyright, held by the estate and the family's companies, and appear here only as cover reproductions under the directory's rights captions. No free photograph of the man exists, on the Wikipedia file page's own statement. His Famous Funnies Buck Rogers covers are carried on Wikimedia Commons as public domain in the United States on the non renewal basis, to be rechecked per image before any use; and the US Army's 2013 photograph of the Phantom Warrior statue at Fort Hood, modelled on his 1973 Death Dealer, is public domain, the one lawful image of his work's public afterlife, linked below and to be captioned wherever used as a statue, not a portrait.",
    "links": [
     {
-     "label": "ISFDB series record: Conan",
+     "label": "SF Encyclopedia entry",
+     "url": "https://sf-encyclopedia.com/entry/frazetta_frank"
+    },
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1825"
+    },
+    {
+     "label": "ISFDB series record: Conan (Lancer/Ace)",
      "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
+    },
+    {
+     "label": "Britannica biography",
+     "url": "https://www.britannica.com/biography/Frank-Frazetta"
+    },
+    {
+     "label": "Wikimedia Commons: the Phantom Warrior statue, Fort Hood (US Army, public domain)",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Phantom_Warrior,_III_Corps_130226-A-ZU930-001.jpg"
     }
    ]
   },

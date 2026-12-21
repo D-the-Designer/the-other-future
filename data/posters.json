@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Posters, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/",
- "count": 28,
+ "count": 35,
  "records": [
   {
    "film": "2001: A Space Odyssey",
@@ -550,6 +550,132 @@
     {
      "label": "MUBI Notebook, the Vallejo posters",
      "url": "https://mubi.com/en/notebook/posts/movie-poster-of-the-week-national-lampoons-vacation-and-the-posters-of-boris-vallejo"
+    }
+   ]
+  },
+  {
+   "film": "What's New Pussycat?",
+   "year": 1965,
+   "campaign": "US one-sheet (root, before the window)",
+   "artist": "Frank Frazetta",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "The commission that opened his poster career: a 1964 Mad magazine back cover, his caricature of Ringo Starr for an ad parody, brought him to United Artists' attention, and the studio commissioned this poster. The fee story, a year's salary for an afternoon's work at $4,000 to $5,000 in different tellings, is his own oft repeated account: Allegation at artist account weight, printed as his story, not as a payroll record. The family biography states that from 1965 through 1968 he produced artwork for ten films.",
+   "links": [
+    {
+     "label": "Britannica biography",
+     "url": "https://www.britannica.com/biography/Frank-Frazetta"
+    }
+   ]
+  },
+  {
+   "film": "The Fearless Vampire Killers",
+   "year": 1967,
+   "campaign": "US one-sheet",
+   "artist": "Frank Frazetta",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "SFE names it as a genre title among his posters, and the film's reference entry credits its theatrical release poster to him. The family biography adds the precision this directory exists to record: his contribution to the poster is the wild chase scene across its lower portion, a partial campaign credit.",
+   "links": [
+    {
+     "label": "Britannica biography",
+     "url": "https://www.britannica.com/biography/Frank-Frazetta"
+    }
+   ]
+  },
+  {
+   "film": "Mad Monster Party?",
+   "year": 1967,
+   "campaign": "US one-sheet",
+   "artist": "Frank Frazetta",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "SFE names it among his posters. Date caution: the film is a 1967 release; at least one widely copied web checklist dates the poster 1969, which is the film's later reissue era, not its release. Printed 1967.",
+   "links": [
+    {
+     "label": "Britannica biography",
+     "url": "https://www.britannica.com/biography/Frank-Frazetta"
+    }
+   ]
+  },
+  {
+   "film": "Yours, Mine and Ours",
+   "year": 1968,
+   "campaign": "US one-sheet",
+   "artist": "Frank Frazetta",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "One of the ten film artworks of 1965 to 1968 on the family biography's count, at Documented weight.",
+   "links": [
+    {
+     "label": "Britannica biography",
+     "url": "https://www.britannica.com/biography/Frank-Frazetta"
+    }
+   ]
+  },
+  {
+   "film": "The Night They Raided Minsky's",
+   "year": 1968,
+   "campaign": "US one-sheet",
+   "artist": "Frank Frazetta",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "Documented on the family biography and the Comics Reporter obituary list.",
+   "links": [
+    {
+     "label": "Britannica biography",
+     "url": "https://www.britannica.com/biography/Frank-Frazetta"
+    }
+   ]
+  },
+  {
+   "film": "The Gauntlet",
+   "year": 1977,
+   "campaign": "US one-sheet",
+   "artist": "Frank Frazetta",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "The pseudo heroic Eastwood and Locke painting is among his best known posters, on multiple obituary and checklist sources.",
+   "links": [
+    {
+     "label": "Britannica biography",
+     "url": "https://www.britannica.com/biography/Frank-Frazetta"
+    }
+   ]
+  },
+  {
+   "film": "Fire and Ice",
+   "year": 1983,
+   "campaign": "US one-sheet, and the film's design itself",
+   "artist": "Frank Frazetta",
+   "attribution": "Documented",
+   "format": "US one-sheet 27×41″",
+   "territories": [
+    "us"
+   ],
+   "text": "Filed at his documented weight in the film, from the AFI Catalog's credit record: A Ralph Bakshi/Frank Frazetta Production, with producers Ralph Bakshi and Frank Frazetta, characters created by Bakshi and Frazetta, story by Bakshi and Frazetta, screenplay by Roy Thomas and Gerry Conway, and costume design by Frank Frazetta. The film's backgrounds are by James Gurney and Thomas Kincade, and this record does not absorb them. His own account (Heroic Fantasy, February 1985) has him going office to office correcting the Bakshi artists' work, bringing in his paintings as the target, and drawing every frame of the film's wolves and giant lizard himself.",
+   "links": [
+    {
+     "label": "AFI Catalog: Fire and Ice",
+     "url": "https://catalog.afi.com/Catalog/MovieDetailsPrintView/57961"
     }
    ]
   }

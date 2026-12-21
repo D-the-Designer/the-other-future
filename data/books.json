@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 409,
+ "count": 411,
  "records": [
   {
    "title": "A Torrent of Faces",
@@ -1971,6 +1971,15 @@
    "note": "His own first book, with Dominy Hamilton and Carla Capalbo: the period’s own presentation of the work, paintings, sleeves and design, closing with an architecture section, and a biographical outline that is a primary source for his record. Produced and designed by Roger Dean; first edition September 1975, 60,000 copies, per the colophon. Later publisher copy claims a Sunday Times number one and over a million copies sold; printed here as the publisher’s claim, not an audited figure. His second book, Magnetic Storm, with Martyn Dean, followed in 1984 at the window’s edge."
   },
   {
+   "title": "The Fantastic Art of Frank Frazetta",
+   "author": "Frank Frazetta",
+   "year": 1975,
+   "country": "US",
+   "publisher": "Peacock Press",
+   "form": "Handbook",
+   "note": "His own art book, published by Rufus Publications and Peacock Press in 1975. Its sales, over 300,000 copies on the Mental Floss account, are Single source; at any weight the book made him a bestselling author in the window, not only a cover artist. Book Two followed in 1977."
+  },
+  {
    "title": "A Heritage of Stars",
    "author": "Clifford D. Simak",
    "year": 1976,
@@ -2419,6 +2428,15 @@
    "publisher": "Hamilton",
    "form": "Novel",
    "note": "Sequel to Crisis on Conshelf Ten (1970): the Moon base after Earth's silence; a Canadian writer published from London."
+  },
+  {
+   "title": "Frank Frazetta, Book Two",
+   "author": "Frank Frazetta",
+   "year": 1977,
+   "country": "US",
+   "publisher": "Bantam",
+   "form": "Handbook",
+   "note": "Bantam Books and Peacock Press, 1977. The second of his in-window art books; the first, The Fantastic Art of Frank Frazetta (1975), stands in this directory at its year."
   },
   {
    "title": "Blind Voices",

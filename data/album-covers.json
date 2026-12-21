@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Album Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/",
- "count": 72,
+ "count": 79,
  "records": [
   {
    "album": "Sgt. Pepper's Lonely Hearts Club Band",
@@ -830,6 +830,69 @@
    "attribution_grade": "VERIFIED",
    "method": "paint",
    "note": "Cover art by Boris Vallejo, a section of his painting Dragon Tattoo, on the album's own credit as carried in its reference record. His one verified in-window sleeve. Molly Hatchet's Take No Prisoners (Epic, 1981), the band painted as fantasy warriors, is Single source in this pass and held below record grade on his bench entry; Ozzy Osbourne's The Ultimate Sin (1986) is his and outside the window."
+  },
+  {
+   "album": "Both Sides of Herman's Hermits",
+   "act": "Herman's Hermits",
+   "edition": "MGM, 1966",
+   "sleeve_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Root edge, one year before the window. Front cover watercolor, back cover pen and ink; the liner notes misspell him Frizzeta. Verified at checklist weight."
+  },
+  {
+   "album": "The Fastest Guitar Alive (soundtrack)",
+   "act": "Roy Orbison",
+   "edition": "MGM, 1967",
+   "sleeve_artist": "Frank Frazetta",
+   "attribution_grade": "SINGLE SOURCE / FLAGGED",
+   "method": "paint",
+   "note": "Single source in this pass, checklist weight only, and held at the flagged grade until a sleeve credit is read."
+  },
+  {
+   "album": "Hard Attack",
+   "act": "Dust",
+   "edition": "Kama Sutra, 1972",
+   "sleeve_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Painting: Snow Giants. Verified at checklist weight."
+  },
+  {
+   "album": "Expect No Mercy",
+   "act": "Nazareth",
+   "edition": "A&M, 1977",
+   "sleeve_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Painting: The Brain (1967). Already named on the site's Hard Rock page; the directory record is the gap this pass closes."
+  },
+  {
+   "album": "Molly Hatchet",
+   "act": "Molly Hatchet",
+   "edition": "Epic, 1978",
+   "sleeve_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Painting: Death Dealer (1973), the image the US Army's III Corps later modelled its Phantom Warrior statue at Fort Hood on."
+  },
+  {
+   "album": "Flirtin' with Disaster",
+   "act": "Molly Hatchet",
+   "edition": "Epic, 1979",
+   "sleeve_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Painting: Dark Kingdom (1976), shared with the Dark Crusade cover in the Novel Covers directory."
+  },
+  {
+   "album": "Beatin' the Odds",
+   "act": "Molly Hatchet",
+   "edition": "Epic, 1980",
+   "sleeve_artist": "Frank Frazetta",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Verified at checklist weight; the painting title was not settled in this pass."
   }
  ],
  "artists": [
@@ -969,6 +1032,12 @@
    "name": "Boris Vallejo",
    "dates": "b. 1941",
    "bio": "Peruvian born paperback and poster painter (b. Lima, 8 January 1941), in the Novel Covers directory at length. One verified in-window sleeve stands above: Penetrator (Ted Nugent, Atlantic, February 1984), a section of his Dragon Tattoo painting. Molly Hatchet's Take No Prisoners (Epic, 1981), the band members painted as fantasy warriors, is Single source in this pass and is held below record grade here. The better known Molly Hatchet sleeves, the 1978 debut and Flirtin' with Disaster (1979), are Frank Frazetta's, Death Dealer and Dark Kingdom, and any Vallejo attribution for them is an error. Ozzy Osbourne's The Ultimate Sin (1986) is his and outside the window.",
+   "links": []
+  },
+  {
+   "name": "Frank Frazetta",
+   "dates": "1928 to 2010",
+   "bio": "Frank Frazetta (1928 to 2010), in the Novel Covers directory's bench at length. Seven sleeves stand above, from the MGM pop sleeves at the window's edge, the Herman's Hermits liner notes misspelling him Frizzeta, through Dust's Hard Attack (1972) to the three Molly Hatchet sleeves of 1978 to 1980, Death Dealer and Dark Kingdom among the paintings. Sad Wings of Destiny (Judas Priest, 1976) is Patrick Woodroffe's sleeve and must never take a Frazetta credit; the Frazetta sleeve in that comparison is Nazareth's Expect No Mercy (1977). His Eerie no. 7 cover painting Sea Witch resurfaced after the window as a Wolfmother sleeve, the Warren to sleeve pipeline in one painting.",
    "links": []
   }
  ]
