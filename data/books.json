@@ -3,8 +3,35 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 411,
+ "count": 415,
  "records": [
+  {
+   "title": "A Clockwork Orange",
+   "author": "Anthony Burgess",
+   "year": 1962,
+   "country": "UK",
+   "publisher": "Heinemann",
+   "form": "Novel",
+   "note": "Root weight: published 1962, before the window opens, and carried as an anchor record. Alex, a prisoner, volunteers for the Ludovico technique, state aversion therapy, to shorten his sentence; the prison chaplain states the book's thesis in the treatment room, that goodness must be chosen. Burgess named his target himself: behaviourism. The film (Kubrick, 1971) stands in the Films directory. The novel's absence here was a genuine gap for an anchor work; treated in depth at The State and the Mind."
+  },
+  {
+   "title": "One Flew Over the Cuckoo's Nest",
+   "author": "Ken Kesey",
+   "year": 1962,
+   "country": "US",
+   "publisher": "Viking",
+   "form": "Novel",
+   "note": "Root weight: published 1962, before the window opens, and carried as an anchor record. The ward as a total institution, Nurse Ratched its sovereign, electroconvulsive treatment used as punishment, and McMurphy, who feigned madness to escape a work farm, ending lobotomised. Kesey volunteered as a paid subject in government funded drug experiments at the Menlo Park veterans' hospital in 1959 to 1960 and worked nights as an aide on a psychiatric ward; the novel is built from the two experiences. The volunteering is documented; the popular form naming the CIA as the certain funder of his own sessions exceeds what the documents tie to him. Treated in depth at The State and the Mind; his record stands at the Ken Kesey stop."
+  },
+  {
+   "title": "Flowers for Algernon",
+   "author": "Daniel Keyes",
+   "year": 1966,
+   "country": "US",
+   "publisher": "Harcourt, Brace & World",
+   "form": "Novel",
+   "note": "Root weight: the novel of 1966, expanded from his 1959 short story, before the window opens. A university experiment, surgical and enzymatic, raises the intelligence of Charlie Gordon, a man with an intellectual disability, to genius and lets it fall again on the mouse Algernon's curve. The civilian, consented, academic form of the intelligence experiment: against Camp Concentration (1968), which stands in this directory, it marks the line the period itself drew between the experiment as tragedy and the experiment as crime, the line of consent. The film Charly (1968) stands in the Films directory."
+  },
   {
    "title": "A Torrent of Faces",
    "author": "James Blish & Norman L. Knight",
@@ -1737,6 +1764,15 @@
    "publisher": "Dutton",
    "form": "Novel",
    "note": "Five teenagers in an endless stair house, conditioned like rats; an ALA Best Book for Young Adults."
+  },
+  {
+   "title": "The Futurological Congress (English)",
+   "author": "Stanisław Lem",
+   "year": 1974,
+   "country": "Poland→US",
+   "publisher": "Seabury",
+   "form": "Novel",
+   "note": "Polish original, Kongres futurologiczny, 1971; English translation by Michael Kandel, 1974, filed here as an English-language publication event, cross-file 1971. Ijon Tichy wakes in 2039 into a society psychemised entire, drugs for belief, for love, for obedience, and finds the plenty a mask over frozen ruin, layer under layer. The chemical control state at its most complete and most sceptical. Treated in depth at The State and the Mind."
   },
   {
    "title": "A Funeral for the Eyes of Fire",

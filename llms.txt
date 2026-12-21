@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 109 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 110 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -74,6 +74,7 @@ The communities inside the future, named one by one.
 - [Meters for Invisible Things: E-Meters, Psionics and Fringe Devices](https://theotherfuture.org/meters-for-invisible-things-e-meters-psionics-and-fringe-devices/): devices built to measure what could not be seen
 - [The Psychic Space Program](https://theotherfuture.org/the-psychic-space-program/): psi research inside the space age
 - [The Psychology Experiments](https://theotherfuture.org/the-psychology-experiments/): the era's famous experiments, and what the record shows now
+- [The State and the Mind](https://theotherfuture.org/the-state-and-the-mind/): the documented state record of experiments on the mind, the american asylum and its instruments as roots, the issued battle drugs, brainwashing, and the fiction that worked on all of it, star trek in depth
 - [The Real Futurists and the Future of the End of the World](https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/): the professional futurists, their dated predictions scored
 
 ## Directories and print culture

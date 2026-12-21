@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Films and TV, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/",
- "count": 607,
+ "count": 609,
  "sections": {
   "features": [
    {
@@ -2601,6 +2601,21 @@
      "youtube": "https://www.youtube.com/results?search_query=The%20Giant%20Spider%20Invasion%201975",
      "where_to_watch": "https://www.justwatch.com/us/search?q=The%20Giant%20Spider%20Invasion",
      "poster_art": "https://www.google.com/search?tbm=isch&q=The%20Giant%20Spider%20Invasion%201975%20movie%20poster"
+    }
+   },
+   {
+    "title": "One Flew Over the Cuckoo's Nest",
+    "year": 1975,
+    "country": "USA",
+    "director_or_creator": "Miloš Forman",
+    "note": "The ward as Goffman's total institution with Nurse Ratched as its sovereign; electroconvulsive treatment used as punishment; McMurphy, who feigned madness to escape a work farm, ends lobotomised. Kesey's authority is biographical: a paid volunteer in government funded drug experiments at the Menlo Park veterans' hospital in 1959 to 1960 and a night aide on a psychiatric ward. The volunteering is documented; the CIA attribution for his own sessions exceeds the documents. The novel (1962) stands in the Books directory as a root record. Treated in depth at The State and the Mind.",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=One%20Flew%20Over%20the%20Cuckoo's%20Nest%201975&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=One%20Flew%20Over%20the%20Cuckoo's%20Nest%201975",
+     "trailer": "https://www.youtube.com/results?search_query=One%20Flew%20Over%20the%20Cuckoo's%20Nest%201975%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=One%20Flew%20Over%20the%20Cuckoo's%20Nest%201975",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=One%20Flew%20Over%20the%20Cuckoo's%20Nest",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=One%20Flew%20Over%20the%20Cuckoo's%20Nest%201975%20movie%20poster"
     }
    },
    {
@@ -9728,6 +9743,22 @@
    }
   ],
   "annex": [
+   {
+    "title": "The Manchurian Candidate",
+    "year": 1962,
+    "country": "USA",
+    "director_or_creator": "John Frankenheimer",
+    "note": "Root weight: the root of the brainwashing strand. A patrol captured in Korea is conditioned in Manchuria into a shared false memory of a ladies' garden club, and Sergeant Raymond Shaw is made an assassin who kills on the sight of the Queen of Diamonds and remembers nothing. The film's turn is that the conspiracy's American end is Shaw's mother and her husband, a McCarthy figure: the brainwashing fantasy turned back on the country that coined the word. From Richard Condon's novel of 1959. Treated in depth at The State and the Mind.",
+    "annex_group": "roots",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=The%20Manchurian%20Candidate%201962&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=The%20Manchurian%20Candidate%201962",
+     "trailer": "https://www.youtube.com/results?search_query=The%20Manchurian%20Candidate%201962%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=The%20Manchurian%20Candidate%201962",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=The%20Manchurian%20Candidate",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=The%20Manchurian%20Candidate%201962%20movie%20poster"
+    }
+   },
    {
     "title": "Alphaville",
     "year": 1965,

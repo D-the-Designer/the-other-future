@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 830,
+ "count": 834,
  "records": [
   {
    "name": "Chris Achilleos",
@@ -2855,6 +2855,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-budrys-algis"
+  },
+  {
+   "name": "Anthony Burgess",
+   "sort_name": "Burgess, Anthony",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "A Clockwork Orange",
+     "year": "1962",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-a-clockwork-orange-1962"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-burgess-anthony"
   },
   {
    "name": "Martyn Burke",
@@ -7278,6 +7297,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-forbes-bryan"
   },
   {
+   "name": "Miloš Forman",
+   "sort_name": "Forman, Miloš",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "One Flew Over the Cuckoo's Nest",
+     "year": "1975",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-forman-milos"
+  },
+  {
    "name": "Robert L. Forward",
    "sort_name": "Forward, Robert L.",
    "variants": [],
@@ -7483,6 +7521,12 @@
     "Director"
    ],
    "works": [
+    {
+     "title": "The Manchurian Candidate",
+     "year": "1962",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
     {
      "title": "Seconds",
      "year": "1966",
@@ -11184,6 +11228,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-kershner-irvin"
   },
   {
+   "name": "Ken Kesey",
+   "sort_name": "Kesey, Ken",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "One Flew Over the Cuckoo's Nest",
+     "year": "1962",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-one-flew-over-the-cuckoo-s-nest-1962"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-kesey-ken"
+  },
+  {
    "name": "Alexander Key",
    "sort_name": "Key, Alexander",
    "variants": [],
@@ -11201,6 +11264,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-key-alexander"
+  },
+  {
+   "name": "Daniel Keyes",
+   "sort_name": "Keyes, Daniel",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Flowers for Algernon",
+     "year": "1966",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-flowers-for-algernon-1966"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-keyes-daniel"
   },
   {
    "name": "John Maynard Keynes",
@@ -12154,6 +12236,12 @@
      "year": "1970",
      "role": "Writer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-solaris-english-1970"
+    },
+    {
+     "title": "The Futurological Congress (English)",
+     "year": "1974",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-futurological-congress-english-1974"
     }
    ],
    "profiles": [],
