@@ -6325,7 +6325,12 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
-   "profiles": [],
+   "profiles": [
+    {
+     "label": "Maker analysis: David Cronenberg",
+     "url": "https://theotherfuture.org/david-cronenberg/"
+    }
+   ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-cronenberg-david"
   },
   {
