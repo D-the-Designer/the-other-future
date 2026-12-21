@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 104 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 105 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -111,6 +111,7 @@ Designers, buildings, clothes, ships, rooms, tubes.
 - [The Architecture of Sci-Fi: Real Buildings as the Future](https://theotherfuture.org/the-architecture-of-sci-fi-real-buildings-as-the-future/): real buildings cast as the future
 - [Sci-Fi Fashion: What the Future Wore](https://theotherfuture.org/sci-fi-fashion-what-the-future-wore/): costume and fashion in the imagined futures
 - [The Kitbash Aesthetic: Ships and Stations](https://theotherfuture.org/the-kitbash-aesthetic-ships-and-stations/): ships assembled from model kits, and the plausibility that texture bought
+- [The Toy Shelf](https://theotherfuture.org/the-toy-shelf/): the toy as a science fiction medium: Mego's licensed bodies, the Micronauts and Shogun Warriors, and the Kenner hinge of 1977 to 1978
 - [The Spaceship Interior: The Control Room](https://theotherfuture.org/the-spaceship-interior-the-control-room/): Mission Control, the cockpit and the analogue console
 - [The Goo Tube and Cryo: A History](https://theotherfuture.org/the-goo-tube-and-cryo-a-history/): stasis, suspension and the tube as a period device
 
