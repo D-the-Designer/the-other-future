@@ -17380,7 +17380,12 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
-   "profiles": [],
+   "profiles": [
+    {
+     "label": "Maker analysis: George Lucas",
+     "url": "https://theotherfuture.org/george-lucas/"
+    }
+   ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-lucas-george"
   },
   {
