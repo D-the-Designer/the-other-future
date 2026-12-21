@@ -5268,12 +5268,42 @@
    "variants": [],
    "dates": "b. 1944",
    "roles": [
+    "Writer",
+    "Designer",
     "Cover artist",
-    "Sleeve artist"
+    "Sleeve artist",
+    "Furniture designer",
+    "Logo designer",
+    "Publisher",
+    "Architectural designer"
    ],
    "works": [
     {
+     "title": "Views",
+     "year": "1975",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-views-1975"
+    },
+    {
      "title": "Asia",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Bedside Manners Are Extra",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Cactus Choir",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Close to the Edge",
      "year": "",
      "role": "Sleeve artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
@@ -5285,7 +5315,79 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
     },
     {
+     "title": "Drama",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
      "title": "Fragile",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Greenslade",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Gun",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Octopus",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Osibisa",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Relayer",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Snafu",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Tales from Topographic Oceans",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "The Magician's Birthday",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Woyaya",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Yessongs",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Yesterdays",
      "year": "",
      "role": "Sleeve artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"

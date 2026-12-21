@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Album Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/",
- "count": 56,
+ "count": 71,
  "records": [
   {
    "album": "Sgt. Pepper's Lonely Hearts Club Band",
@@ -565,7 +565,7 @@
    "sleeve_artist": "Roger Dean",
    "attribution_grade": "VERIFIED",
    "method": "paint",
-   "note": "Dean inside the window's edge: the sea serpent and the floating sphere for the supergroup's debut, the seventies sleeve economy still running at full scale in 1982.",
+   "note": "Dean inside the window's edge: the sea serpent and the floating sphere for the supergroup's debut, the seventies sleeve economy still running at full scale in 1982. The painting is a sea serpent rising from the ocean toward a floating sphere, and the Asia logo is Dean’s, hard edged by deliberate contrast with the Yes logo (the contrast point Single source, from Dean accounts).",
    "links": [
     {
      "label": "Roger Dean official site",
@@ -596,6 +596,231 @@
      "url": "https://sf-encyclopedia.com/entry/whelan_michael"
     }
    ]
+  },
+  {
+   "album": "Gun",
+   "act": "Gun",
+   "edition": "CBS, 1968",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "His first album cover, made on finishing college. Ronnie Scott and his partners were running an embryonic record label, saw a demonic themed design in Dean’s thesis sketchbook, and asked him to adapt it for Gun. The cover shows a demonic figure, with a church steeple that doubles as a rocket in some descriptions. The foundation record of the whole sleeve career.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "Osibisa",
+   "act": "Osibisa",
+   "edition": "MCA, 1971",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Gatefold. The flying elephants: winged elephants over a landscape, the band name in Dean’s trademark hand drawn typography. His own site describes the first album image as a winged elephant landing in a sunburst of orange and magenta sky, and calls it hugely successful both as an album cover and as a poster. Dean described the brief, in later accounts, as credible African fairytale imagery, and the job as a breakthrough.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "Woyaya",
+   "act": "Osibisa",
+   "edition": "MCA, 1971",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "The album’s own spelling is Wɔyaya. Liner credit, from the CD liner notes as reproduced in the album record: cover illustration and Osibisa logo, Roger Dean; cover design, Roughedge; producer, Tony Visconti. Some UK discographies place the UK issue in January 1972; this directory prints 1971, as the liner notes and the standard album record do.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "Close to the Edge",
+   "act": "Yes",
+   "edition": "Atlantic, 1972",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "design",
+   "note": "Gatefold sleeve designed and illustrated by Dean; liner credit on the original UK Atlantic issue: Roger Dean, cover design, illustration, photography. The front is deliberately minimal, a linear colour gradient from black to green with the new bubble logotype at the top: this record carries the Yes logo’s first use, the album released 8 September 1972 in the UK. The logo’s design date is Contested: designed 1971 to 1972, after Fragile, sketched on a London to Brighton train journey without the band’s prior knowledge, on Dean’s own repeated account; the V and A dates the logotype circa 1971. The inner sleeve landscape was inspired by the tarns of the Lake District. Method is filed as design, the honest grade for the front; the inner sleeve is painting.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "The Magician's Birthday",
+   "act": "Uriah Heep",
+   "edition": "Bronze, 1972",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Gatefold; Mercury in the United States. The second of Heep’s two Dean sleeves of 1972, the other being Demons and Wizards, already in this directory, whose note named this one before it had a record of its own.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "Octopus",
+   "act": "Gentle Giant",
+   "edition": "Vertigo, 1972",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "The Dean credit is UK only: illustration and art for the UK Vertigo issue. The United States and Canadian Columbia issue used a different cover, by Charles White III, from a John Berg concept. Printed as a UK record so the two sleeves are never merged.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "Yessongs",
+   "act": "Yes",
+   "edition": "Atlantic, 1973",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Triple live album in a fold out package. Inside are four individual panels by Dean continuing a theme that began with Fragile, the sequence running from the escaping craft and the breaking world toward the final panel, Pathways, which depicts the emergence of civilisation; the court record in Dean v. Cameron reproduces Yessongs, Pathways (1973), gouache, watercolour and ink. The story that Dean’s cat walked across Pathways while it was wet is a repeated anecdote, Single source family, printed as anecdote.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "Tales from Topographic Oceans",
+   "act": "Yes",
+   "edition": "Atlantic, 1973",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Double album, released 7 December 1973. Gatefold sleeve designed and illustrated by Dean; liner credit in reissue material: cover painting by Roger Dean, and cover design, illustration and logos copyright 1973 by Roger Dean. Dean chose not to continue the Fragile to Yessongs narrative thread here. The landscape drew on English coastal views from Dominy Hamilton’s postcard collection, with representations of the Mayan temple at Chichen Itza and the plains of Nazca. The original artwork is held by the V and A (E.2453-1991), described by the museum as colour airbrushed ink and collage on a black and white photograph, pasted to support card, circa 1973.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "Greenslade",
+   "act": "Greenslade",
+   "edition": "Warner Bros., 1973",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Gatefold. Introduces the multi armed keyboard player figure, which was Dave Greenslade’s own idea, drawn by Dean, to signify the keyboard players’ hands. The claim that the band named itself from a Dean painting title is contradicted by Dave Greenslade’s own account: the band could not settle on a name, their management took to calling them Greenslade, after the founder and keyboardist, and the name stuck. The direction of naming runs from the man to the band to the painting.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "Bedside Manners Are Extra",
+   "act": "Greenslade",
+   "edition": "Warner Bros., 1973",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Sleeve design by Roger Dean, the second of the two Greenslade sleeves of 1973 in this directory. The fourth Greenslade album, Spyglass Guest (1974), is held out of the records: its attribution is contested in secondary tribute material, and no credit scan was read in this pass.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "Snafu",
+   "act": "Snafu",
+   "edition": "WWA, 1973",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Cover art including photography and the whole gatefold inner, per the album’s own credit summary. Dating dispute printed: the album is catalogued as 1973, WWA 003, and a reissue anthology gives its release as January 1974. This directory prints 1973 with the dispute stated.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "Relayer",
+   "act": "Yes",
+   "edition": "Atlantic, 1974",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "A grey, stony world with mounted figures, a marked shift in palette and register from Tales from Topographic Oceans. The original is described in sale and catalogue literature as mixed media and watercolour on board.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "Yesterdays",
+   "act": "Yes",
+   "edition": "Atlantic, 1975",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "A compilation album, marked as such so the Yes spine is not inflated, with a Dean cover. It belongs in the complete run between Relayer and the Hipgnosis break.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "Cactus Choir",
+   "act": "Dave Greenslade",
+   "edition": "Warner Bros., 1976",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "SINGLE SOURCE / FLAGGED",
+   "method": "paint",
+   "note": "A Dean cover, with the Greenslade figure, documented in band discography summaries. Graded flagged in this pass: a credit check against the sleeve itself is recommended before the record is printed at full weight.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
+  },
+  {
+   "album": "Drama",
+   "act": "Yes",
+   "edition": "Atlantic, 1980",
+   "sleeve_artist": "Roger Dean",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "Dean’s return to Yes sleeves, a glacial, craggy twilight landscape, after the break of 1977 to 1978 in which Going for the One and Tormato were sleeved by Hipgnosis, both standing in this directory under that credit. Without this record the directory’s Yes line stopped in 1971.",
+   "links": [
+    {
+     "label": "Roger Dean official site",
+     "url": "https://www.rogerdean.com/"
+    }
+   ]
   }
  ],
  "artists": [
@@ -613,7 +838,7 @@
   {
    "name": "Roger Dean",
    "dates": "b. 1944",
-   "bio": "The window's defining painter of other worlds: Osibisa (1971), the Yes covers from Fragile onward, the bubble logo (1972), Uriah Heep, the original Virgin Records logo, Asia (1982). Co-founded Dragon's Dream and Paper Tiger, the art book houses that carried the sleeve artists into print. Dean himself rejects the science fiction label for his work, a refusal the site prints wherever his entries appear.",
+   "bio": "William Roger Dean, born 31 August 1944, Ashford, Kent. Trained as a designer, not a painter: Canterbury College of Art, silversmithing and furniture design, then the Royal College of Art, furniture design under Professor David Pye, graduating in 1968 with first class honours and a silver medal for work of special distinction. The Sea Urchin Chair, designed as a student and completed in 1967 (United States Patent 3,495,874, filed 12 February 1968; the name is Sea Urchin Chair, and no source read supports the form SeaBee), and the landscape seating for the upstairs disco at Ronnie Scott’s Jazz Club in 1968 precede the sleeves. His first album cover was Gun (1968), adapted from a thesis sketchbook design at the request of Ronnie Scott and his partners. The sleeve work is one continuing design system, not a run of one off pictures: hand drawn lettering and band logos, gatefold paintings that run across front, back and inside, stage sets built with his brother Martyn Dean from 1972, and recurring landforms, floating islands, stone arches and pathways, carried from record to record. For Yes: Fragile (1971); Close to the Edge (1972), carrying the bubble logo’s first use, the logo designed 1971 to 1972, after Fragile, sketched on a London to Brighton train without the band’s prior knowledge; Yessongs and Tales from Topographic Oceans (1973); Relayer (1974); Yesterdays (1975); and Drama (1980), after the 1977 to 1978 break in which Going for the One and Tormato were Hipgnosis sleeves, standing in this directory under that credit. The original Virgin Records logo, the Twins, is his: designed in 1970 on Richard Branson’s commission, on Virgin’s own history and the V and A catalogue, and in use from the label’s first releases in 1973; the decision to replace it came in 1977 on the Sex Pistols signing, and the scrawl that replaced it was created in 1978, not by Dean. He co-founded the publishing houses Dragon’s Dream and Paper Tiger, which carried the sleeve artists into print; his own books are Views (1975), held in the Books directory, and, with Martyn Dean, Magnetic Storm (1984). The Tectonic House, designed with Martyn Dean, was displayed at the International Ideal Home Exhibition, Birmingham, in 1981, not 1983; the Clockwork Orange Retreat Pod is Martyn Dean’s, from 1970, not Roger’s. Dean describes himself primarily as a landscape painter and rejects the science fiction label for his work, a refusal this site prints wherever his entries appear. Two flagged items are held out of the records until credit scans verify them: Heads (Osibisa, 1972) and Spyglass Guest (Greenslade, 1974). The wider verified sleeve list, at summary weight and not benched title by title in this pass, includes Clear Blue Sky, Nucleus, Dr Strangely Strange, Ramases, Atomic Rooster, Budgie and Babe Ruth. Afterlife, at its proper weight only: his 2013 suit against the makers of Avatar, alleging his floating islands had been appropriated, was dismissed on 17 September 2014, the court holding that he has no monopoly on the idea of floating or airborne land. His paintings, sleeves, logos and lettering are in copyright, held by the artist; no photograph of him was verified as openly licensed in this pass, and none is carried. The Sea Urchin Chair patent drawings, a United States government publication, are the strongest candidate for a freely usable image in his record, flagged for verification before any use.",
    "links": [
     {
      "label": "Roger Dean official site",
