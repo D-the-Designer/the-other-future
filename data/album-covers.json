@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Album Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/",
- "count": 55,
+ "count": 56,
  "records": [
   {
    "album": "Sgt. Pepper's Lonely Hearts Club Band",
@@ -581,6 +581,21 @@
    "attribution_grade": "VERIFIED",
    "method": "design",
    "note": "The Eye of Horus as corporate surveillance emblem, Hipgnosis's last years in the window: the house dissolved in 1983, a year before the window closes."
+  },
+  {
+   "album": "Victory",
+   "act": "The Jacksons",
+   "edition": "Epic, 1984",
+   "sleeve_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "method": "paint",
+   "note": "His only verified in-window album cover. SFE states he was asked by Michael Jackson to paint the cover for the Jacksons' Victory album (1984), and his honours and discography summaries list Victory among his album covers. His better known album work, Meat Loaf's Bat Out of Hell II: Back into Hell (1993) and the Cirith Ungol and Sepultura uses, is post window and belongs to the later line only.",
+   "links": [
+    {
+     "label": "SFE: Whelan",
+     "url": "https://sf-encyclopedia.com/entry/whelan_michael"
+    }
+   ]
   }
  ],
  "artists": [

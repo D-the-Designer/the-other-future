@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Novel Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
- "count": 126,
+ "count": 139,
  "records": [
   {
    "title": "Dune",
@@ -2037,6 +2037,201 @@
      "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
     }
    ]
+  },
+  {
+   "title": "Elric of Melniboné",
+   "author": "Michael Moorcock",
+   "edition": "DAW Books, Oct 1976",
+   "cover_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "DAW Collectors 214. ISFDB title record, October 1976, cover Michael Whelan; reissued DAW January 1978, same artist. The first of the six DAW Elric paperbacks benched here in the report’s priority order.",
+   "links": [
+    {
+     "label": "ISFDB author record 1804",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
+    }
+   ]
+  },
+  {
+   "title": "The Sailor on the Seas of Fate",
+   "author": "Michael Moorcock",
+   "edition": "DAW Books, Dec 1976",
+   "cover_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "DAW Collectors 220. ISFDB cover art record dated December 1976, from the publication record.",
+   "links": [
+    {
+     "label": "ISFDB author record 1804",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
+    }
+   ]
+  },
+  {
+   "title": "The Weird of the White Wolf",
+   "author": "Michael Moorcock",
+   "edition": "DAW Books, Mar 1977",
+   "cover_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "DAW Collectors 233. ISFDB title record, March 1977.",
+   "links": [
+    {
+     "label": "ISFDB author record 1804",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
+    }
+   ]
+  },
+  {
+   "title": "The Vanishing Tower",
+   "author": "Michael Moorcock",
+   "edition": "DAW Books, 1977",
+   "cover_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "One of the six book DAW Elric saga completed in 1977, on the studio year review and the saga statement in the Moorcock bibliography; the month was not opened in an ISFDB title record in this pass and is not printed. He returned to the book in 1980 to 1981 for the Archival Press edition, painting Elric Demonslayer as frontispiece and slipcase cover, with twelve black and white interior illustrations.",
+   "links": [
+    {
+     "label": "ISFDB author record 1804",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
+    }
+   ]
+  },
+  {
+   "title": "The Bane of the Black Sword",
+   "author": "Michael Moorcock",
+   "edition": "DAW Books, 1977",
+   "cover_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "The year is documented by the DAW saga statement and the Moorcock bibliographies; the month, August 1977, rests on the studio year review alone, Single source for the month.",
+   "links": [
+    {
+     "label": "ISFDB author record 1804",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
+    }
+   ]
+  },
+  {
+   "title": "Stormbringer",
+   "author": "Michael Moorcock",
+   "edition": "DAW Books, 1977",
+   "cover_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "ISFDB cover art list, 1977; the month, November 1977, rests on the studio year review alone, Single source for the month. The last of the six DAW Elric paperbacks of 1976 to 1977.",
+   "links": [
+    {
+     "label": "ISFDB author record 1804",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
+    }
+   ]
+  },
+  {
+   "title": "Dying for Tomorrow",
+   "author": "Michael Moorcock",
+   "edition": "DAW Books, Mar 1978",
+   "cover_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "DAW Collectors 282. ISFDB DAW 1978 publisher list, March 1978, cover Michael Whelan. A Moorcock collection in the DAW line, not an Elric novel; benched so the DAW Moorcock run is not mistaken for Elric only.",
+   "links": [
+    {
+     "label": "ISFDB author record 1804",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
+    }
+   ]
+  },
+  {
+   "title": "Well of Shiuan",
+   "author": "C. J. Cherryh",
+   "edition": "DAW Books, 1978",
+   "cover_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "The second Morgaine book, and the start of the long Cherryh run this directory had not traced. Verified in the ISFDB summary bibliography; April 1978 on the studio year review.",
+   "links": [
+    {
+     "label": "ISFDB author record 1804",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
+    }
+   ]
+  },
+  {
+   "title": "Kutath",
+   "author": "C. J. Cherryh",
+   "edition": "DAW Books, 1980",
+   "cover_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "The third volume of the Faded Sun trilogy in its DAW form. February 1980 on the studio year review; verified in the ISFDB summary bibliography.",
+   "links": [
+    {
+     "label": "ISFDB author record 1804",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
+    }
+   ]
+  },
+  {
+   "title": "Sunfall",
+   "author": "C. J. Cherryh",
+   "edition": "DAW Books, 1981",
+   "cover_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "line": "daw",
+   "note": "May 1981 on the studio year review; verified in the ISFDB summary bibliography.",
+   "links": [
+    {
+     "label": "ISFDB author record 1804",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
+    }
+   ]
+  },
+  {
+   "title": "Chanur's Venture",
+   "author": "C. J. Cherryh",
+   "edition": "Phantasia Press, 1984",
+   "cover_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "line": "phantasia",
+   "note": "Hardcover, with the DAW paperback following in 1985. The ISFDB award bibliography records its 1985 Chesley nominations in both the hardcover and paperback cover categories: nominated, not the winner.",
+   "links": [
+    {
+     "label": "ISFDB author record 1804",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
+    }
+   ]
+  },
+  {
+   "title": "The Snow Queen",
+   "author": "Joan D. Vinge",
+   "edition": "Dial Press / Dell, 1980",
+   "cover_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "line": "dial",
+   "note": "The cover singled out in the Reactor Hugo history as a representative Whelan; ISFDB cover list.",
+   "links": [
+    {
+     "label": "ISFDB author record 1804",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
+    }
+   ]
+  },
+  {
+   "title": "The Integral Trees",
+   "author": "Larry Niven",
+   "edition": "Del Rey, 1983",
+   "cover_artist": "Michael Whelan",
+   "attribution_grade": "VERIFIED",
+   "line": "delrey",
+   "note": "The cover won Best Cover Illustration, Hardcover, at the first Chesley Awards in 1985, per the SFE Chesley entry. Some records give the Del Rey hardcover in 1984; the year is Contested between 1983 and 1984, and this directory files the 1983 edition on the SFE Chesley entry’s dating.",
+   "links": [
+    {
+     "label": "ISFDB author record 1804",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
+    }
+   ]
   }
  ],
  "artists": [
@@ -2073,7 +2268,7 @@
   {
    "name": "Michael Whelan",
    "dates": "b. 1950",
-   "bio": "From 1973; the dominant artist of the second half of the window. Hugo for Best Professional Artist seven years in a row, 1980 to 1986, the streak broken only by declining a 1987 nomination, with six more wins after. Anchors: The White Dragon (1978) and the Pern re-covers; the Del Rey Foundation and Robots scheme (1983 to 1984). His titled first cover in 1973 was not pinned in this research; see Open questions.",
+   "bio": "Born 29 June 1950, Culver City, California. BA in art, San Jose State University, 1973, after first studying biology and anatomy toward a pre-medical course; then about nine months at the Art Center College of Design in Pasadena, left for professional work. Correction printed: his career does not start in 1973, and no 1973 first cover exists; 1973 is the graduation year, and an earlier form of this entry’s ‘first cover, 1973’ claim is withdrawn. The documented firsts are separate and are printed separately: he showed work at conventions including the 1974 Worldcon, where the German agent Thomas Schluck contracted European uses; Donald A. Wollheim of DAW Books, acting on slides submitted in August 1974, gave him his first American professional book assignment, the cover painting and frontispiece drawing for Lin Carter’s The Enchantress of World’s End (DAW, May 1975). Ten book covers followed in 1975, eight of them DAW. DAW, founded by Donald A. Wollheim with his wife Elsie in April 1972, was a relationship, not just a first client: in his own words the house was ‘really Don and Elsie and Betsy Wollheim’, ‘a real mom and pop organization’. His DAW covers carried the yellow-spine house look of the later 1970s: the six Elric paperbacks of 1976 to 1977 benched below, the Cherryh run from Well of Shiuan (1978), and the Year’s Best Horror Stories line, twelve covers between 1975 and 1987 on his studio’s count, missing one book in the run. The Moorcock bibliography’s documented form is that the DAW paperbacks ‘helped define the look of Elric and his sword Stormbringer’; the stronger claim that Whelan created Elric’s visual form, full stop, is Contested, James Cawthorn having drawn Elric before him. The turning point he credits himself is Anne McCaffrey’s The White Dragon (Del Rey, June 1978), his and McCaffrey’s first hardcover; his studio’s claim that it was the first science fiction book to reach the New York Times hardcover bestseller list is Single source in that form. Wonderworks (1979), a compilation of his art, is his first book. Honours, verified year by year: Best Professional Artist finalist in 1978 and second place in 1979, then thirteen Best Professional Artist Hugo wins (1980 to 1986 consecutively, 1988, 1989, 1991, 1992, 2000, 2002), fifteen Hugos in all with the 1988 Best Non Fiction Book win for Michael Whelan’s Works of Wonder and the 1992 Best Original Artwork win; the form ‘fifteen Hugo Awards for Best Professional Artist’ in his own house materials is wrong. Frank R. Paul Award, 1979. Locus Best Artist first place every year from 1980 through 1984 in the window, and on through 1986. World Fantasy Award, Best Artist, 1981, 1982 and 1983. There were no Chesley Awards before 1985; his first Chesley came at the first awards, 1985, Best Cover Illustration, Hardcover, for The Integral Trees. SFE’s assessment, printed as SFE’s: in the 1980s he ‘unquestionably emerged as the field’s most renowned, and most profitable, artist’, and publishers recognised that a Whelan cover would boost a book’s sales. His only verified in-window album cover is The Jacksons’ Victory (Epic, 1984), whose record sits in the Album Covers directory. The bench’s standing gap list, verified in ISFDB in this pass and not yet benched as records: A Spell for Chameleon (1977), Diadem from the Stars (1977), Earthchild (1977), Lamarchos (1978), Stormqueen! (1978), World Without Stars (1978), Death’s Master (1979), the Year’s Best Horror Stories volumes V, VII and IX, Dream Park (1981), Horn Crown (1981), The Dark Tower: The Gunslinger (1982), Moreta: Dragonlady of Pern (1983), The Man of Gold (1984) and Job: A Comedy of Justice (1984). His paintings are in copyright, held by the artist, and none is reproduced as this entry’s image; the portrait carried is an openly licensed photograph of the man, taken three decades after the window.",
    "links": [
     {
      "label": "SFE: Whelan",
@@ -2081,11 +2276,15 @@
     },
     {
      "label": "ISFDB bibliography",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804+None"
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
     },
     {
      "label": "ISFDB awards",
      "url": "https://www.isfdb.org/cgi-bin/eaw.cgi?1804+All"
+    },
+    {
+     "label": "Wikimedia Commons: the Lucca 2017 portrait",
+     "url": "https://commons.wikimedia.org/wiki/File:Michael_Whelan_-_Lucca_2017.jpg"
     }
    ]
   },

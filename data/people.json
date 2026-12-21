@@ -20348,11 +20348,30 @@
    "variants": [],
    "dates": "b. 1950",
    "roles": [
-    "Cover artist"
+    "Cover artist",
+    "Sleeve artist"
    ],
    "works": [
     {
+     "title": "Chanur's Venture",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
      "title": "Dragonflight",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Dying for Tomorrow",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Elric of Melniboné",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -20364,7 +20383,73 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
+     "title": "Kutath",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Stormbringer",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Sunfall",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Bane of the Black Sword",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Integral Trees",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Sailor on the Seas of Fate",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Snow Queen",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Vanishing Tower",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Weird of the White Wolf",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
      "title": "The White Dragon",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Victory",
+     "year": "",
+     "role": "Sleeve artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "title": "Well of Shiuan",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
