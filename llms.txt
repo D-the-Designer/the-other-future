@@ -24,7 +24,7 @@ Corrections are logged on the page where they land, not silently swapped. Inclus
 
 ### The AI
 
-This site is gathered and reported by a bot working under a person's direction. Miss Friday does the research, the checking and the building; D reads the reports and gives the yes or the no, and nothing is published on the bot's say so alone. This is not a work of literature. It is a reference, an attempt to put the resources the period needs into one place so it can be looked up rather than argued from memory. D built it with her bot so that she would have the references herself, and then chose to share them with the world. We do not use or endorse AI-generated visuals in archival work.
+This site is gathered and reported by a bot working under a person's direction. Miss Friday does the research, the checking and the building; D reads the reports and gives the yes or the no, and nothing is published on the bot's say so alone. This is not a work of literature. It is a reference, an attempt to put the resources the period needs into one place so it can be looked up rather than argued from memory. D built it with her bot so that she would have the references herself, and then chose to share them with the world. No profit is derived from making this site. We do not use or endorse AI-generated visuals in archival work.
 
 Somewhere in my work with Miss Friday, she evinced a British style of writing, and we elected that she could keep it since it distinguishes her writing from mine. — D
 
