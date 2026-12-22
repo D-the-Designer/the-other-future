@@ -157,9 +157,9 @@ ul.tight{margin:8px 0;padding-left:20px}ul.tight li{margin-bottom:7px;font-size:
 </style>
 <style>
 /* The Other Future: site Sections menu (shared component, added 2026-12-18) */
-.top-menu-btn{display:inline-flex;align-items:center;gap:7px;background:transparent;color:#e8ecef;border:1px solid #3a4a58;font:inherit;font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px;min-height:40px;cursor:pointer;white-space:nowrap;line-height:1}
-.top-menu-btn:hover{border-color:#ffb59d;color:#fff}
-.top-menu-btn[aria-expanded="true"]{background:#131a21;border-color:var(--signal-text);color:#ffb59d}
+.top-menu-btn{display:inline-flex;align-items:center;gap:7px;background:transparent;color:inherit;border:1px solid currentColor;font:inherit;font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px;min-height:40px;cursor:pointer;white-space:nowrap;line-height:1}
+.top-menu-btn:hover{border-color:var(--signal-text);color:var(--signal-text)}
+.top-menu-btn[aria-expanded="true"]{background:var(--signal);border-color:var(--signal);color:#fff}
 .topmenu{background:#0e141b;border-top:1px solid #232f3a;max-height:calc(100dvh - 62px);overflow-y:auto}
 .topmenu[hidden]{display:none}
 .topmenu-in{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;padding:22px 20px 26px}
@@ -253,6 +253,15 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
 #topMenu{max-height:calc(100dvh - 62px);overflow-y:auto}
 .topmenu-in.topmenu-compact{grid-template-columns:1fr}
 .topmenu-groups a{display:flex;align-items:center;min-height:44px}
+
+/* Source and attribution matter: Archivo at caption size, never Michroma. Standing rule, Dee 2026-12-21. */
+.src,
+.sources,
+.sources li,
+.rights-title,
+.rights-entry,
+.rights-entry p,
+.rights-entry .rights-title{font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:.8125rem;line-height:1.5;text-transform:none;letter-spacing:normal}
 </style>
 <div class="topmenu" id="topMenu" hidden>
     <div class="wrap topmenu-in topmenu-compact">

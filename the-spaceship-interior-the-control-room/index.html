@@ -347,9 +347,9 @@
 </style>
 <style>
 /* The Other Future: site Sections menu (shared component, added 2026-12-18) */
-.top-menu-btn{display:inline-flex;align-items:center;gap:7px;background:transparent;color:#e8ecef;border:1px solid #3a4a58;font:inherit;font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px;min-height:40px;cursor:pointer;white-space:nowrap;line-height:1}
-.top-menu-btn:hover{border-color:#ffb59d;color:#fff}
-.top-menu-btn[aria-expanded="true"]{background:#131a21;border-color:var(--signal-text);color:#ffb59d}
+.top-menu-btn{display:inline-flex;align-items:center;gap:7px;background:transparent;color:inherit;border:1px solid currentColor;font:inherit;font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px;min-height:40px;cursor:pointer;white-space:nowrap;line-height:1}
+.top-menu-btn:hover{border-color:var(--signal-text);color:var(--signal-text)}
+.top-menu-btn[aria-expanded="true"]{background:var(--signal);border-color:var(--signal);color:#fff}
 .topmenu{background:#0e141b;border-top:1px solid #232f3a;max-height:calc(100dvh - 62px);overflow-y:auto}
 .topmenu[hidden]{display:none}
 .topmenu-in{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;padding:22px 20px 26px}
@@ -1038,6 +1038,11 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
 .ps-table{width:100%;border-collapse:collapse;font-size:.93rem;margin:.8rem 0;max-width:700px}
 .ps-table th,.ps-table td{display:table-cell;width:auto;text-align:left;vertical-align:top;padding:.45rem .6rem .45rem 0;border-top:1px solid var(--line);white-space:normal;font-family:"Archivo",Helvetica,Arial,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink)}
 .ps-table th{font-family:"Michroma","Eurostile",sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+/* Source and attribution matter: Archivo at caption size, never Michroma. Standing rule, Dee 2026-12-21. */
+.src,
+.sources,
+.sources li{font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:.8125rem;line-height:1.5;text-transform:none;letter-spacing:normal}
 </style>
 
   <!-- ================= 6. PRODUCTION SUPPLEMENT ================= -->
