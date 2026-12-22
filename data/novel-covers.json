@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Novel Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
- "count": 198,
+ "count": 88,
  "records": [
   {
    "title": "Dune",
@@ -102,25 +102,6 @@
    ]
   },
   {
-   "title": "Foundation and Robots reissues",
-   "author": "Isaac Asimov",
-   "edition": "Del Rey, 1983 to 1984",
-   "cover_artist": "Michael Whelan",
-   "attribution_grade": "VERIFIED",
-   "line": "delrey",
-   "note": "Cover art for Foundation's Edge (1983) and The Robots of Dawn (Del Rey / Ballantine, Nov 1984, 0-345-31571-5). Whelan's own account describes the unified Foundation scheme, Trantor backgrounds, and the circular bubble-helmet motif.",
-   "links": [
-    {
-     "label": "ISFDB: Robots of Dawn",
-     "url": "https://www.isfdb.org/cgi-bin/title.cgi?644941"
-    },
-    {
-     "label": "Whelan on the Foundation scheme",
-     "url": "https://theartofmichaelwhelan.substack.com/p/foundation-and-earth"
-    }
-   ]
-  },
-  {
    "title": "Rendezvous with Rama",
    "author": "Arthur C. Clarke",
    "edition": "Gollancz, June 1973, hardcover, 0-575-01587-X, £2.00",
@@ -148,6 +129,7 @@
    "attribution_grade": "VERIFIED",
    "line": "ace",
    "note": "US cover, a different painting from Pennington's Gollancz jacket.",
+   "caption": "Hal Siegel, Rendezvous with Rama (1973). Source: Open Library. Rights: © Harcourt Brace Jovanovich.",
    "links": [
     {
      "label": "ISFDB title record",
@@ -216,25 +198,6 @@
     {
      "label": "Ringworld (Wikipedia)",
      "url": "https://en.wikipedia.org/wiki/Ringworld"
-    }
-   ]
-  },
-  {
-   "title": "Ringworld",
-   "author": "Larry Niven",
-   "edition": "Sphere (UK), 1973",
-   "cover_artist": "Eddie Jones",
-   "attribution_grade": "VERIFIED",
-   "line": "uk",
-   "note": "Per the SFE Eddie Jones entry. Compare Dean Ellis for the US Ballantine original.",
-   "links": [
-    {
-     "label": "SFE: Eddie Jones",
-     "url": "https://sf-encyclopedia.com/entry/jones_eddie"
-    },
-    {
-     "label": "ISFDB title record",
-     "url": "https://www.isfdb.org/cgi-bin/title.cgi?1298"
     }
    ]
   },
@@ -409,21 +372,6 @@
   {
    "title": "Stand on Zanzibar",
    "author": "John Brunner",
-   "edition": "Doubleday, Sept 1968, hardcover, $6.95",
-   "cover_artist": "S. A. Summit, Inc.",
-   "attribution_grade": "VERIFIED",
-   "line": "ace",
-   "note": "A design firm credit, not a named painter. Treat it as a design credit, not an artist attribution. Magazine root: serialised in New Worlds , 1967.",
-   "links": [
-    {
-     "label": "ISFDB title record",
-     "url": "https://isfdb.org/cgi-bin/title.cgi?1149"
-    }
-   ]
-  },
-  {
-   "title": "Stand on Zanzibar",
-   "author": "John Brunner",
    "edition": "Ballantine, Sept 1969, paperback, $1.65; Del Rey, May 1980",
    "cover_artist": "Steele Savage (1969); Murray Tinkelman (1980)",
    "attribution_grade": "SINGLE SOURCE / FLAGGED",
@@ -469,6 +417,7 @@
    "attribution_grade": "UNATTRIBUTED",
    "line": "uk",
    "note": "ISFDB field blank. The US Harper and Row edition above IS credited, to Fred Winkowski; do not transfer that credit to this edition.",
+   "caption": "Cover artist unattributed, The Dispossessed (1974). Source: Open Library photograph of a physical copy. Rights: © Gollancz.",
    "links": [
     {
      "label": "ISFDB title record",
@@ -581,59 +530,6 @@
    ]
   },
   {
-   "title": "Pellucidar",
-   "author": "Edgar Rice Burroughs",
-   "edition": "Ace, Sept 1972, 65852; UK Tandem, 1973",
-   "cover_artist": "Frank Frazetta (Ace); Chris Achilleos (Tandem)",
-   "attribution_grade": "VERIFIED",
-   "line": "ace",
-   "note": "Frazetta's straight SF in ISFDB is mostly Burroughs reissues like this one. The two editions carry different artists; do not merge them.",
-   "links": [
-    {
-     "label": "ISFDB title record",
-     "url": "https://www.isfdb.org/cgi-bin/title.cgi?39"
-    }
-   ]
-  },
-  {
-   "title": "Star Science Fiction Stories (reprints)",
-   "author": "ed. Frederik Pohl",
-   "edition": "Ballantine, Nov 1972, No. 1: 0-345-02717-5; No. 4: 0-345-02720-5",
-   "cover_artist": "John Berkey (reprint); Richard Powers (first edition)",
-   "attribution_grade": "VERIFIED",
-   "line": "delrey",
-   "note": "Berkey re-covered Powers: a clean illustration of the style change, from Powers's abstraction to loose, luminous spacecraft. Also The Gold at the Starbow's End (Pohl, Ballantine, Aug 1972), Berkey.",
-   "links": [
-    {
-     "label": "ISFDB: Star SF Stories No. 1",
-     "url": "https://www.isfdb.org/cgi-bin/title.cgi?35067"
-    },
-    {
-     "label": "ISFDB: The Gold at the Starbow's End",
-     "url": "https://www.isfdb.org/cgi-bin/title.cgi?51188+1"
-    }
-   ]
-  },
-  {
-   "title": "Protector",
-   "author": "Larry Niven",
-   "edition": "Futura (UK) edition; painting completed 16 Sept 1978",
-   "cover_artist": "Peter Andrew Jones",
-   "attribution_grade": "VERIFIED",
-   "line": "uk",
-   "note": "The artist's own site is the primary home for this painting. Also: The Fabulous Riverboat by Philip José Farmer, painted 1974 for the 1975 Panther Books edition, reissued Granada 1978/79 and Grafton after Panther was absorbed.",
-   "links": [
-    {
-     "label": "Artist site: Protector",
-     "url": "https://www.peterandrewjones.net/paintings_science_fiction/swa110.htm"
-    },
-    {
-     "label": "Artist site: The Fabulous Riverboat",
-     "url": "https://www.peterandrewjones.net/paintings_science_fiction/swa055.htm"
-    }
-   ]
-  },
-  {
    "title": "Spacecraft 2000 to 2100 AD",
    "author": "Stewart Cowley (Terran Trade Authority)",
    "edition": "Hamlyn, 1978",
@@ -670,36 +566,6 @@
    ]
   },
   {
-   "title": "The Fafhrd and the Gray Mouser books (Gregg Press set)",
-   "author": "Fritz Leiber",
-   "edition": "Gregg Press, Dec 1977, hardcover, $8.50 each; also George Prior (UK), Dec 1977",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "gregg",
-   "note": "One ISFDB cover art record spanning the six Gregg volumes: Swords and Deviltry, Swords Against Death, Swords in the Mist, Swords Against Wizardry, The Swords of Lankhmar and Swords and Ice Magic. Fantasy, flagged as the bench flags edge of scope work; with the Asimov and Norton Gregg sets below, the visible start of his book cover career in the record.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Lucky Starr books (Gregg Press set)",
-   "author": "Isaac Asimov",
-   "edition": "Gregg Press, Oct 1978, hardcover, $7.95 each",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "gregg",
-   "note": "Six volumes: David Starr: Space Ranger, Lucky Starr and the Pirates of the Asteroids, the Oceans of Venus, the Big Sun of Mercury, the Moons of Jupiter and the Rings of Saturn. VERIFIED for most rows in ISFDB; the Big Sun of Mercury row carries no verification mark and stands as ISFDB ONLY.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
    "title": "Three Hearts and Three Lions",
    "author": "Poul Anderson",
    "edition": "Berkley Medallion, Apr 1978, paperback, 0-425-03680-4, $1.75",
@@ -707,36 +573,7 @@
    "attribution_grade": "VERIFIED",
    "line": "berkley",
    "note": "Fantasy, flagged. Corroborated by Black Gate's Berkley Anderson survey, which also credits the two Anderson titles following.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Operation Chaos",
-   "author": "Poul Anderson",
-   "edition": "Berkley Books, May 1978, paperback, 0-425-03750-9, $1.75",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "berkley",
-   "note": "One of the Berkley Anderson covers corroborated in this research by Black Gate's Berkley Anderson survey.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "A Different Light",
-   "author": "Elizabeth A. Lynn",
-   "edition": "Berkley Books, Aug 1978, paperback, 0-425-03890-4, $1.75",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "berkley",
-   "note": "Berkley paperback of August 1978; his Berkley covers that year run from Anderson and Moorcock to Page and Lynn.",
+   "caption": "Wayne Douglas Barlowe, Three Hearts and Three Lions (1978). Source: Open Library. Rights: © Berkley.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -752,36 +589,7 @@
    "attribution_grade": "VERIFIED",
    "line": "berkley",
    "note": "Fantasy omnibus, flagged.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Cold Cash War",
-   "author": "Robert Asprin",
-   "edition": "Dell, Aug 1978, paperback, 0-440-11364-4, $1.50 (second printing Nov 1978 at $1.75)",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "dell",
-   "note": "Dell paperback; the second printing, November 1978, raised the cover price from $1.50 to $1.75.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Flame Winds",
-   "author": "Norvell W. Page",
-   "edition": "Berkley Medallion, Sep 1978, paperback, 0-425-03898-X, $1.75",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "berkley",
-   "note": "Sword and sorcery, flagged.",
+   "caption": "Wayne Douglas Barlowe, The Chronicles of Corum (1978). Source: Open Library. Rights: © Berkley.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -797,6 +605,7 @@
    "attribution_grade": "VERIFIED",
    "line": "berkley",
    "note": "Credited to Wayne D. Barlowe.",
+   "caption": "Wayne Douglas Barlowe, Vault of the Ages (1978). Source: Open Library photograph of a physical copy. Rights: © Berkley.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -812,6 +621,7 @@
    "attribution_grade": "VERIFIED",
    "line": "dell",
    "note": "The same painting was reused on translated editions of other writers' books in the window, Mark S. Geston's Dutch omnibus De tanden van de draak (Gradivus, 1981) and Philip K. Dick's Der unteleportierte Mann (Bastei Lübbe, 1984); it was not painted for those books.",
+   "caption": "Wayne Douglas Barlowe, Visions and Venturers (1978). Source: Open Library. Rights: © Dell.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -827,36 +637,7 @@
    "attribution_grade": "VERIFIED",
    "line": "berkley",
    "note": "Filed by ISFDB as a variant of the 1977 Fafhrd cover art record.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Star Wars: A Pop-Up Book",
-   "author": "Random House (tie-in)",
-   "edition": "Random House, 1978, hardcover pop-up book",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "random",
-   "note": "A tie-in novelty book, not a novel cover; carried because the SFE works list and ISFDB both record it in his 1978 work, as part of how he entered the field. Credited to Wayne D. Barlowe.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Time Traders; Galactic Derelict; The Defiant Agents; Key Out of Time (Gregg Press set)",
-   "author": "Andre Norton",
-   "edition": "Gregg Press, Jan 1979, hardcover, $8.95 each (Key Out of Time $9.95)",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "gregg",
-   "note": "Galactic Derelict is VERIFIED in ISFDB; the other three rows carry no verification mark in the record read and stand as ISFDB ONLY, which is the grade this record carries. The Gregg Press publisher year listing for 1979 independently shows all four titles with Barlowe as cover artist.",
+   "caption": "Wayne Douglas Barlowe, Night's Black Agents (1978). Source: Open Library. Rights: © Berkley.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -872,6 +653,7 @@
    "attribution_grade": "VERIFIED",
    "line": "berkley",
    "note": "Fantasy, flagged.",
+   "caption": "Wayne Douglas Barlowe, Sword of the Nurlingas (1979). Source: Open Library. Rights: © Berkley.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -887,6 +669,7 @@
    "attribution_grade": "VERIFIED",
    "line": "delrey",
    "note": "Credited to Wayne Douglas Barlowe.",
+   "caption": "Wayne Douglas Barlowe, All Judgment Fled (1979). Source: Open Library. Rights: © Del Rey.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -902,36 +685,7 @@
    "attribution_grade": "VERIFIED",
    "line": "delrey",
    "note": "Credited to Wayne Douglas Barlowe.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Sons of the Bear-God",
-   "author": "Norvell W. Page",
-   "edition": "Berkley Books, Apr 1979, paperback, 0-425-03889-0, $1.75",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "berkley",
-   "note": "Berkley paperback, April 1979, in the run of covers leading to the Guide's publication that October.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Cold Hand in Mine",
-   "author": "Robert Aickman",
-   "edition": "Berkley Books, Jun 1979, paperback collection, 0-425-04109-3, $1.95",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "berkley",
-   "note": "Horror collection, flagged.",
+   "caption": "Wayne Douglas Barlowe, Han Solo at Stars' End (1979). Source: Open Library. Rights: © Ballantine.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -947,36 +701,7 @@
    "attribution_grade": "VERIFIED",
    "line": "berkley",
    "note": "Berkley paperback, July 1979, in his Berkley run of that year, three months before the Guide.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Nightwatch",
-   "author": "Andrew M. Stephenson",
-   "edition": "Dell, Aug 1979, paperback, 0-440-16232-7, $1.95",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "dell",
-   "note": "Dell paperback, August 1979, two months before the Guide appeared from Workman.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Sword of Poyana",
-   "author": "Gerald Earl Bailey",
-   "edition": "Berkley Books, Aug 1979, paperback, 0-425-04055-0, $1.75",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "berkley",
-   "note": "Fantasy, flagged.",
+   "caption": "Wayne Douglas Barlowe, Soul Catcher (1979). Source: Open Library. Rights: © Berkley.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -992,6 +717,7 @@
    "attribution_grade": "VERIFIED",
    "line": "workman",
    "note": "His own book; the cover artist is the author. See the Books directory record and the artist entry for the layered credit record (Meacham's text, uncredited in 1979; Summers as originating editor and producer).",
+   "caption": "Wayne Douglas Barlowe, Barlowe's Guide to Extraterrestrials (1979). Source: Open Library photograph of a physical copy. Rights: © Workman Publishing.",
    "links": [
     {
      "label": "ISFDB title record",
@@ -1007,6 +733,7 @@
    "attribution_grade": "VERIFIED",
    "line": "delrey",
    "note": "The anchor SF cover of his middle period: the Heechee food factory painting.",
+   "caption": "Wayne Douglas Barlowe, Beyond the Blue Event Horizon (1980). Source: Open Library. Rights: © Del Rey.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1022,6 +749,7 @@
    "attribution_grade": "VERIFIED",
    "line": "delrey",
    "note": "Del Rey paperback, April 1980, beside the Beyond the Blue Event Horizon hardcover of the same season.",
+   "caption": "Wayne Douglas Barlowe, The Monitor, the Miners and the Shree (1980). Source: Open Library. Rights: © Ballantine.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1037,111 +765,7 @@
    "attribution_grade": "VERIFIED",
    "line": "delrey",
    "note": "Del Rey paperback collection; his James White covers run in this directory from All Judgment Fled (1979) to The Escape Orbit (1983).",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Major Operation",
-   "author": "James White",
-   "edition": "Del Rey / Ballantine, May 1981, paperback collection, 0-345-29381-9, $2.25",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "delrey",
-   "note": "Del Rey paperback collection; the second of his two White covers in the spring of 1981.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Entropy Effect",
-   "author": "Vonda N. McIntyre",
-   "edition": "Timescape / Pocket Books, Jun 1981, paperback, Star Trek Pocket Books 2, 0-671-83692-7, $2.50",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "timescape",
-   "note": "Timescape paperback; Star Trek Pocket Books 2 in the licensed line.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Lifeship",
-   "author": "Gordon R. Dickson and Harry Harrison",
-   "edition": "Timescape / Pocket Books, Jun 1981, paperback, 0-671-42427-0, $2.25",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "timescape",
-   "note": "Timescape paperback, June 1981, the same month as The Entropy Effect in this directory.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Covenant of the Crown",
-   "author": "Howard Weinstein",
-   "edition": "Timescape / Pocket Books, 1981, paperback, Star Trek Pocket Books 4, 0-671-83307-3",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "SINGLE SOURCE / FLAGGED",
-   "line": "timescape",
-   "note": "SINGLE SOURCE / FLAGGED in this research: the ISFDB Timescape publisher listing shows this title with Barlowe as cover artist, but the individual title page was not read. Held at that label until the title page is checked.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Earthwreck!",
-   "author": "Thomas N. Scortia",
-   "edition": "Fawcett Gold Medal, Sep 1981, paperback, 0-449-14435-6, $2.50",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "fawcett",
-   "note": "Fawcett Gold Medal paperback, September 1981.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Earth in Twilight",
-   "author": "Doris Piserchia",
-   "edition": "DAW Books, Nov 1981, paperback, DAW Collectors 458, 0-87997-666-7, $2.25",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "Credited to Wayne D. Barlowe.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Secret of the Lost Race",
-   "author": "Andre Norton",
-   "edition": "Ace Books, Dec 1981, paperback, 0-441-75834-7, $1.95",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "ace",
-   "note": "Credited to Wayne D. Barlowe.",
+   "caption": "Wayne Douglas Barlowe, The Aliens Among Us (1981). Source: Open Library. Rights: © Del Rey.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1157,6 +781,7 @@
    "attribution_grade": "VERIFIED",
    "line": "daw",
    "note": "DAW paperback; his DAW van Vogt covers of 1982 are The Silkie, The Darkness on Diamondia and The Battle of Forever.",
+   "caption": "Wayne Douglas Barlowe, The Silkie (1982). Source: Open Library. Rights: © DAW Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1172,36 +797,7 @@
    "attribution_grade": "VERIFIED",
    "line": "avon",
    "note": "Credited to Wayne D. Barlowe.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Mission to the Heart Stars",
-   "author": "James Blish",
-   "edition": "Avon, Mar 1982, paperback, 0-380-57968-5, $1.95",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "avon",
-   "note": "Avon paperback; the start of his long Avon Blish run of 1982 to 1983 in this directory.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Next Encounter",
-   "author": "Donald Thompson",
-   "edition": "Fawcett Gold Medal, Mar 1982, paperback, 0-449-14458-5, $2.50",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "fawcett",
-   "note": "Fawcett Gold Medal paperback; the row read in ISFDB carries no verification mark, which is the grade this record carries.",
+   "caption": "Wayne Douglas Barlowe, Jack of Eagles (1982). Source: Open Library. Rights: © Avon.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1217,6 +813,7 @@
    "attribution_grade": "VERIFIED",
    "line": "daw",
    "note": "Credited to Wayne D. Barlowe.",
+   "caption": "Wayne Douglas Barlowe, The Pillars of Eternity (1982). Source: Open Library. Rights: © DAW Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1232,6 +829,7 @@
    "attribution_grade": "VERIFIED",
    "line": "daw",
    "note": "Credited to Wayne D. Barlowe.",
+   "caption": "Wayne Douglas Barlowe, The Darkness on Diamondia (1982). Source: Open Library. Rights: © DAW Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1247,36 +845,7 @@
    "attribution_grade": "VERIFIED",
    "line": "daw",
    "note": "Credited to Wayne D. Barlowe.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Telzey Toy and Other Stories",
-   "author": "James H. Schmitz",
-   "edition": "Ace Books, May 1982, paperback collection, 0-441-80035-1, $2.50",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "ace",
-   "note": "Ace paperback collection; his Schmitz covers continue with The Lion Game the following month.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Black Easter and The Day After Judgment",
-   "author": "James Blish",
-   "edition": "Avon, Jun 1982, paperbacks, 0-380-59568-0 and 0-380-59527-3, $2.50 each",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "avon",
-   "note": "One painting, made as a full wrap cover and split in two across the two volumes; recorded once, with both titles named. Credited to Wayne D. Barlowe.",
+   "caption": "Wayne Douglas Barlowe, The 1982 Annual World's Best SF (1982). Source: Open Library. Rights: © DAW Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1292,6 +861,7 @@
    "attribution_grade": "VERIFIED",
    "line": "ace",
    "note": "Ace paperback, June 1982, beside the Telzey Toy collection of the month before.",
+   "caption": "Wayne Douglas Barlowe, The Lion Game (1982). Source: Open Library. Rights: © Ace Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1307,6 +877,7 @@
    "attribution_grade": "VERIFIED",
    "line": "daw",
    "note": "Credited to Wayne D. Barlowe.",
+   "caption": "Wayne Douglas Barlowe, The Narrow Land (1982). Source: Open Library. Rights: © DAW Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1322,6 +893,7 @@
    "attribution_grade": "VERIFIED",
    "line": "avon",
    "note": "Credited to Wayne D. Barlowe.",
+   "caption": "Wayne Douglas Barlowe, Doctor Mirabilis (1982). Source: Open Library. Rights: © Avon.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1337,21 +909,7 @@
    "attribution_grade": "VERIFIED",
    "line": "daw",
    "note": "Credited to Wayne D. Barlowe.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Last Man on Earth",
-   "author": "Isaac Asimov, Martin Harry Greenberg and Charles G. Waugh, eds.",
-   "edition": "Fawcett Crest / Ballantine, Aug 1982, paperback anthology, 0-449-24531-4, $2.95",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "fawcett",
-   "note": "Fawcett Crest paperback anthology, August 1982.",
+   "caption": "Wayne Douglas Barlowe, The Battle of Forever (1982). Source: Open Library. Rights: © DAW Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1367,21 +925,7 @@
    "attribution_grade": "ISFDB-ONLY",
    "line": "avon",
    "note": "Mainstream novel, flagged: in the list because ISFDB carries the cover, not because the book is SF. Credited to Wayne D. Barlowe.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Surrogate",
-   "author": "David Combs",
-   "edition": "Avon, Oct 1982, paperback, 0-380-81133-2, $2.50",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "avon",
-   "note": "Credited to Wayne D. Barlowe.",
+   "caption": "Wayne Douglas Barlowe, Lightfall (1982). Source: Open Library. Rights: © Avon.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1397,21 +941,7 @@
    "attribution_grade": "VERIFIED",
    "line": "timescape",
    "note": "Timescape paperback, November 1982.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "And All the Stars a Stage",
-   "author": "James Blish",
-   "edition": "Avon, Dec 1982, paperback, 0-380-00013-X, $2.25",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "avon",
-   "note": "Credited to Wayne D. Barlowe.",
+   "caption": "Wayne Douglas Barlowe, The Princes of the Air (1982). Source: Open Library. Rights: © Pocket Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1427,66 +957,7 @@
    "attribution_grade": "VERIFIED",
    "line": "dial",
    "note": "A reuse, not a new commission: ISFDB links the cover painting to his Tran, a Guide painting of 1979.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Fallen Star",
-   "author": "James Blish",
-   "edition": "Avon, Feb 1983, paperback, 0-380-62463-X, $2.50",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "avon",
-   "note": "Credited to Wayne D. Barlowe.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Escape Orbit",
-   "author": "James White",
-   "edition": "Ace Books, Apr 1983, paperback, 0-441-21590-4, $2.50",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "ace",
-   "note": "Ace paperback; the last of his James White covers in this directory.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Welcome to Mars",
-   "author": "James Blish",
-   "edition": "Avon, May 1983, paperback, 0-380-63347-7, $2.50",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "avon",
-   "note": "Credited to Wayne D. Barlowe.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Anywhen",
-   "author": "James Blish",
-   "edition": "Avon, Jul 1983, paperback collection, 0-380-63941-6, $2.50",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "avon",
-   "note": "Avon paperback collection, in his 1983 Blish run for Avon in this directory.",
+   "caption": "Wayne Douglas Barlowe, Aliens from Analog (1983). Source: Open Library. Rights: © The Dial Press.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1502,6 +973,7 @@
    "attribution_grade": "VERIFIED",
    "line": "daw",
    "note": "Credited to Wayne Douglas Barlowe.",
+   "caption": "Wayne Douglas Barlowe, The Galactiad (1983). Source: Open Library. Rights: © DAW Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1517,6 +989,7 @@
    "attribution_grade": "VERIFIED",
    "line": "timescape",
    "note": "Timescape paperback; his van Vogt covers in this directory run from the DAW editions of 1982 to this one.",
+   "caption": "Wayne Douglas Barlowe, The Wizard of Linn (1983). Source: Open Library. Rights: © Pocket Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1532,51 +1005,7 @@
    "attribution_grade": "VERIFIED",
    "line": "bantam",
    "note": "Bantam paperback, September 1983.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Quincunx of Time",
-   "author": "James Blish",
-   "edition": "Avon, Oct 1983, paperback, 0-380-65185-8, $2.50",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "avon",
-   "note": "Avon paperback; credited in the ISFDB summary listing, the title record giving the cover art title without a byline variant.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Throne of Madness",
-   "author": "Somtow Sucharitkul",
-   "edition": "Timescape / Pocket Books, Oct 1983, paperback, 0-671-45439-0, $2.95",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "timescape",
-   "note": "Timescape paperback, October 1983.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Blackwater (six volumes and two omnibuses)",
-   "author": "Michael McDowell",
-   "edition": "Avon, Jan to Jun 1983, paperbacks, $2.50 each; omnibuses Avon / SFBC, 1983",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "SINGLE SOURCE / FLAGGED",
-   "line": "avon",
-   "note": "Horror series, flagged throughout. Per volume grades in ISFDB: The Flood, The Levee, The House and Rain ISFDB ONLY; The War and The Fortune SINGLE SOURCE / FLAGGED, resting on the ISFDB summary listing alone; omnibus Volume I VERIFIED, Volume II FLAGGED. The Flood is credited to Wayne Barlow, without the final e: the surname's error form, found on his own covers among others.",
+   "caption": "Wayne Douglas Barlowe, Empire Star (1983). Source: Open Library. Rights: © Bantam Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1592,6 +1021,7 @@
    "attribution_grade": "VERIFIED",
    "line": "bantam",
    "note": "Bantam paperback; the first of his two Busby covers of 1984, the bench's last year.",
+   "caption": "Wayne Douglas Barlowe, Star Rebel (1984). Source: Open Library. Rights: © Bantam Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1607,36 +1037,7 @@
    "attribution_grade": "VERIFIED",
    "line": "bantam",
    "note": "Bantam paperback, June 1984, the second of his two Busby covers that year.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Not in Our Stars",
-   "author": "Jefferson P. Swycaffer",
-   "edition": "Avon, Sep 1984, paperback, 0-380-88526-3, $2.75",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "VERIFIED",
-   "line": "avon",
-   "note": "Avon paperback, September 1984.",
-   "links": [
-    {
-     "label": "ISFDB author record: Wayne Barlowe",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "The Engines of the Night",
-   "author": "Barry N. Malzberg",
-   "edition": "Bluejay Books, Sep 1984, trade paperback nonfiction, 0-312-94141-2, $6.95",
-   "cover_artist": "Wayne Douglas Barlowe",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "bluejay",
-   "note": "Nonfiction, flagged. Credited to Wayne D. Barlowe.",
+   "caption": "Wayne Douglas Barlowe, The Alien Debt (1984). Source: Open Library. Rights: © Bantam Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1652,6 +1053,7 @@
    "attribution_grade": "VERIFIED",
    "line": "baen",
    "note": "Baen paperback, September 1984.",
+   "caption": "Wayne Douglas Barlowe, The Return of Retief (1984). Source: Open Library. Rights: © Baen Books.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
@@ -1667,190 +1069,11 @@
    "attribution_grade": "VERIFIED",
    "line": "avon",
    "note": "Avon paperback, October 1984; the last book cover in this directory's Barlowe bench, at the window's edge.",
+   "caption": "Wayne Douglas Barlowe, Quarreling, They Met the Dragon (1984). Source: Open Library. Rights: © Avon.",
    "links": [
     {
      "label": "ISFDB author record: Wayne Barlowe",
      "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1818"
-    }
-   ]
-  },
-  {
-   "title": "Zanthar at the Edge of Never",
-   "author": "Robert Moore Williams",
-   "edition": "Lancer Books (Lancer Easy Eye), 1968",
-   "cover_artist": "Ed Emshwiller",
-   "attribution_grade": "VERIFIED",
-   "line": "Lancer",
-   "note": "The painting was not new to this book: ISFDB notes it was used on the first Lancer edition of Asimov’s The Naked Sun, and a bookseller description of this edition notes a clipped detail of that cover art on the front. Bench it as a verified credit for a reused painting, not as a 1968 commission. Artist not credited on the book, no visible signature on the artwork.",
-   "links": [
-    {
-     "label": "ISFDB publication record",
-     "url": "https://www.isfdb.org/cgi-bin/pl.cgi?238265"
-    }
-   ]
-  },
-  {
-   "title": "Horrors Unknown",
-   "author": "ed. Sam Moskowitz",
-   "edition": "Walker & Co., June 1971",
-   "cover_artist": "Ed Emshwiller",
-   "attribution_grade": "VERIFIED",
-   "line": "Walker",
-   "note": "Anthology, full title Horrors Unknown: Newly Discovered Masterpieces by Great Names in Fantastic Terror. Credited on the book as Ed Emsch, a form SFE treats as a sic for Ed Emshwiller; ISFDB files the cover under Emshwiller’s record as by Ed Emsch only. Jacket design by Carl Weiss is a separate credit and is not merged with the painting credit. A horror anthology, at the edge of this directory’s remit.",
-   "links": [
-    {
-     "label": "SFE: Sam Moskowitz",
-     "url": "https://sf-encyclopedia.com/entry/moskowitz_sam"
-    }
-   ]
-  },
-  {
-   "title": "Again, Dangerous Visions I",
-   "author": "ed. Harlan Ellison",
-   "edition": "Signet / New American Library, Nov 1973",
-   "cover_artist": "Ed Emshwiller",
-   "attribution_grade": "VERIFIED",
-   "line": "Signet",
-   "note": "The same volume carries his interior illustrations: each introduction is preceded by an Emshwiller spot illustration. Signet reissue August 1977 with the same cover. The 1972 Doubleday hardcover of the full anthology carries his interior illustrations but no cover credit in ISFDB, and is not benched as a cover.",
-   "links": [
-    {
-     "label": "ISFDB publication record",
-     "url": "https://www.isfdb.org/cgi-bin/pl.cgi?113661"
-    }
-   ]
-  },
-  {
-   "title": "Again, Dangerous Visions II",
-   "author": "ed. Harlan Ellison",
-   "edition": "Signet / New American Library, Nov 1973",
-   "cover_artist": "Ed Emshwiller",
-   "attribution_grade": "VERIFIED",
-   "line": "Signet",
-   "note": "Companion volume to the record above, issued the same month. Signet reissue August 1977 with the same cover credit per ISFDB.",
-   "links": [
-    {
-     "label": "ISFDB title record",
-     "url": "https://www.isfdb.org/cgi-bin/title.cgi?33484"
-    }
-   ]
-  },
-  {
-   "title": "The Magazine of Fantasy and Science Fiction, January 1968",
-   "author": "magazine issue",
-   "edition": "F&SF, January 1968",
-   "cover_artist": "Ed Emshwiller",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "F&SF",
-   "note": "Cover credited to Ed Emsh. ISFDB chronological cover art list; the art was later reused as the cover of Walker Between the Worlds: A Fantasy Novella (2007), per the same record.",
-   "links": [
-    {
-     "label": "ISFDB chronological bibliography",
-     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
-    }
-   ]
-  },
-  {
-   "title": "The Magazine of Fantasy and Science Fiction, July 1969",
-   "author": "magazine issue",
-   "edition": "F&SF, July 1969",
-   "cover_artist": "Ed Emshwiller",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "F&SF",
-   "note": "Cover credited to Ed Emsh. ISFDB chronological cover art list.",
-   "links": [
-    {
-     "label": "ISFDB chronological bibliography",
-     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
-    }
-   ]
-  },
-  {
-   "title": "The Magazine of Fantasy and Science Fiction, December 1969",
-   "author": "magazine issue",
-   "edition": "F&SF, December 1969",
-   "cover_artist": "Ed Emshwiller",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "F&SF",
-   "note": "Cover credited to Ed Emsh. The painting was reused on the German anthology Fragezeichen Zukunft (1984), an in-window reuse, per ISFDB.",
-   "links": [
-    {
-     "label": "ISFDB chronological bibliography",
-     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
-    }
-   ]
-  },
-  {
-   "title": "Galaxie, August 1970",
-   "author": "magazine issue",
-   "edition": "Galaxie (French), August 1970",
-   "cover_artist": "Ed Emshwiller",
-   "attribution_grade": "SINGLE SOURCE / FLAGGED",
-   "line": "Galaxie",
-   "note": "A French magazine cover credit in ISFDB’s list, filed under Ed Emshwiller. Flagged: no second source was read for this item in this pass, and ISFDB’s entry does not settle whether it is a first use or a reuse of a U.S. painting. Verify against the issue itself before printing as fact.",
-   "links": [
-    {
-     "label": "ISFDB chronological bibliography",
-     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
-    }
-   ]
-  },
-  {
-   "title": "The Magazine of Fantasy and Science Fiction, November 1972",
-   "author": "magazine issue",
-   "edition": "F&SF, November 1972",
-   "cover_artist": "Ed Emshwiller",
-   "attribution_grade": "VERIFIED",
-   "line": "F&SF",
-   "note": "Cover filed under Ed Emshwiller in ISFDB and corroborated by the FictionMags Index, which lists the F&SF November 1972 cover in the same Emshwiller entry sequence as Horrors Unknown.",
-   "links": [
-    {
-     "label": "ISFDB chronological bibliography",
-     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
-    }
-   ]
-  },
-  {
-   "title": "The Magazine of Fantasy and Science Fiction, April 1974",
-   "author": "magazine issue",
-   "edition": "F&SF, April 1974",
-   "cover_artist": "Ed Emshwiller",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "F&SF",
-   "note": "ISFDB marks this cover only as by Emsh.",
-   "links": [
-    {
-     "label": "ISFDB chronological bibliography",
-     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
-    }
-   ]
-  },
-  {
-   "title": "The Magazine of Fantasy and Science Fiction, November 1976",
-   "author": "magazine issue",
-   "edition": "F&SF, November 1976",
-   "cover_artist": "Ed Emshwiller",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "F&SF",
-   "note": "Cover credited to Ed Emsh only, per ISFDB. One of the two covers behind the Magazines directory’s statement that Emshwiller contributed into the late 1970s.",
-   "links": [
-    {
-     "label": "ISFDB chronological bibliography",
-     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
-    }
-   ]
-  },
-  {
-   "title": "The Magazine of Fantasy and Science Fiction, February 1979",
-   "author": "magazine issue",
-   "edition": "F&SF, February 1979",
-   "cover_artist": "Ed Emshwiller",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "F&SF",
-   "note": "His last in-window cover in the ISFDB record, credited under the full first name form Edmund Emshwiller, unusual on his covers, and the last new cover art entry in ISFDB’s chronological list before posthumous reprint uses begin.",
-   "links": [
-    {
-     "label": "ISFDB chronological bibliography",
-     "url": "https://www.isfdb.org/cgi-bin/ch.cgi?550"
     }
    ]
   },
@@ -1862,6 +1085,7 @@
    "attribution_grade": "VERIFIED",
    "line": "ace",
    "note": "Ace Double H-103, dos-à-dos with The Age of Ruin by John M. Faucette (cover by Gray Morrow). The ISFDB publication record notes ‘Cover by Kelly Freas’ on the copyright page, and the artwork is signed with his initials. The directory files him under the canonical form Frank Kelly Freas; Kelly Freas is the professional form stated as a variant in his bench entry.",
+   "caption": "Frank Kelly Freas, Code Duello (1968). Source: Open Library. Rights: © Ace Books.",
    "links": [
     {
      "label": "ISFDB author record 488",
@@ -1877,55 +1101,7 @@
    "attribution_grade": "VERIFIED",
    "line": "daw",
    "note": "DAW Collectors 21, 0-87997-021-9. Reissued DAW, October 1977, 0-87997-332-3. Cover by Kelly Freas, per the ISFDB title record.",
-   "links": [
-    {
-     "label": "ISFDB author record 488",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
-    }
-   ]
-  },
-  {
-   "title": "Tactics of Mistake",
-   "author": "Gordon R. Dickson",
-   "edition": "DAW Books, June 1972",
-   "cover_artist": "Frank Kelly Freas",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "DAW Collectors 9, 0-87997-009-X. Reissued DAW, January 1977, 0-87997-279-3. Cover art dated 1972, recorded as by Kelly Freas in the ISFDB title record.",
-   "links": [
-    {
-     "label": "ISFDB author record 488",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
-    }
-   ]
-  },
-  {
-   "title": "Astounding: The John W. Campbell Memorial Anthology",
-   "author": "ed. Harry Harrison",
-   "edition": "Ballantine Books, 1973",
-   "cover_artist": "Frank Kelly Freas",
-   "attribution_grade": "VERIFIED",
-   "line": "delrey",
-   "note": "The cover reuses his own October 1953 Astounding robot painting, the cover for Tom Godwin’s ‘The Gulf Between’, verified as a reuse by SFE. SFE gives the anthology as 1973; the Freas cover is recorded in ISFDB as a 1974 variant use, and the edition year is Contested between the two. This is the in-window book appearance of the News of the World painting, four years before the album; see the Album Covers directory.",
-   "links": [
-    {
-     "label": "ISFDB author record 488",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
-    },
-    {
-     "label": "Album Covers directory",
-     "url": "/directory-of-sci-fi-album-covers-1967-1984/"
-    }
-   ]
-  },
-  {
-   "title": "The Warriors of Dawn",
-   "author": "M. A. Foster",
-   "edition": "DAW Books, Jan 1975",
-   "cover_artist": "Frank Kelly Freas",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "DAW Collectors 135, 0-87997-152-5. Reissued DAW, April 1977, 0-87997-291-2. Cover art dated 1975, as by Kelly Freas, per the ISFDB title and publication records.",
+   "caption": "Frank Kelly Freas, Dinosaur Beach (1972). Source: Open Library. Rights: © DAW Books.",
    "links": [
     {
      "label": "ISFDB author record 488",
@@ -1941,130 +1117,11 @@
    "attribution_grade": "VERIFIED",
    "line": "laser",
    "note": "Laser Books 52, 0-373-72052-1. Cover by Frank Kelly Freas as by Kelly Freas, credited on the title page. SFE states he was assigned to paint all of the covers for the Laser Books series, and the biographies give the total as all 58; individual records in this directory print only where verified title by title, as here.",
+   "caption": "Frank Kelly Freas, The Extraterritorial (1977). Source: Open Library. Rights: © Laser Books.",
    "links": [
     {
      "label": "ISFDB author record 488",
      "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
-    }
-   ]
-  },
-  {
-   "title": "Gift of the Manti",
-   "author": "J. F. Bone and Roy Myers",
-   "edition": "Laser Books, Feb 1977",
-   "cover_artist": "Frank Kelly Freas",
-   "attribution_grade": "VERIFIED",
-   "line": "laser",
-   "note": "Laser Books 56, 0-373-72056-4. Cover by Frank Kelly Freas as by Kelly Freas, credited on the title page; see the series note on The Extraterritorial record.",
-   "links": [
-    {
-     "label": "ISFDB author record 488",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
-    }
-   ]
-  },
-  {
-   "title": "The Werewolf Principle",
-   "author": "Clifford D. Simak",
-   "edition": "DAW Books, Feb 1982",
-   "cover_artist": "Frank Kelly Freas",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "DAW Collectors 471, 0-87997-708-6. One of the distinctive covers SFE notes for DAW’s republications of Simak novels in the 1980s, verified title by title from ISFDB records in this pass.",
-   "links": [
-    {
-     "label": "ISFDB author record 488",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
-    }
-   ]
-  },
-  {
-   "title": "The Goblin Reservation",
-   "author": "Clifford D. Simak",
-   "edition": "DAW Books, May 1982",
-   "cover_artist": "Frank Kelly Freas",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "DAW Collectors 482, catalogue UE1730. Cover by Frank Kelly Freas as by Kelly Freas; ‘Cover art by Kelly Freas’ is noted in the ISFDB record.",
-   "links": [
-    {
-     "label": "ISFDB author record 488",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
-    }
-   ]
-  },
-  {
-   "title": "Destiny Doll",
-   "author": "Clifford D. Simak",
-   "edition": "DAW Books, Oct 1982",
-   "cover_artist": "Frank Kelly Freas",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "DAW Collectors 502, 0-87997-772-8. One of the verified DAW Simak reissue covers of 1982 to 1983.",
-   "links": [
-    {
-     "label": "ISFDB author record 488",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
-    }
-   ]
-  },
-  {
-   "title": "Out of Their Minds",
-   "author": "Clifford D. Simak",
-   "edition": "DAW Books, Jan 1983",
-   "cover_artist": "Frank Kelly Freas",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "DAW Collectors 514, 0-87997-791-4. The cover artist is recorded in the ISFDB publication table as Frank Kelly Freas, the full form.",
-   "links": [
-    {
-     "label": "ISFDB author record 488",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
-    }
-   ]
-  },
-  {
-   "title": "Cemetery World",
-   "author": "Clifford D. Simak",
-   "edition": "DAW Books, May 1983",
-   "cover_artist": "Frank Kelly Freas",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "The expanded edition, with the magazine text restored. Cover by Kelly Freas: the SFE Simak entry gives the edition in exactly this form, and Black Gate’s vintage treasures piece on the novel confirms the May 1983 DAW edition and its new Freas cover.",
-   "links": [
-    {
-     "label": "ISFDB author record 488",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?488"
-    }
-   ]
-  },
-  {
-   "title": "Elric of Melniboné",
-   "author": "Michael Moorcock",
-   "edition": "DAW Books, Oct 1976",
-   "cover_artist": "Michael Whelan",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "DAW Collectors 214. ISFDB title record, October 1976, cover Michael Whelan; reissued DAW January 1978, same artist. The first of the six DAW Elric paperbacks benched here in the report’s priority order.",
-   "links": [
-    {
-     "label": "ISFDB author record 1804",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
-    }
-   ]
-  },
-  {
-   "title": "The Sailor on the Seas of Fate",
-   "author": "Michael Moorcock",
-   "edition": "DAW Books, Dec 1976",
-   "cover_artist": "Michael Whelan",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "DAW Collectors 220. ISFDB cover art record dated December 1976, from the publication record.",
-   "links": [
-    {
-     "label": "ISFDB author record 1804",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
     }
    ]
   },
@@ -2076,51 +1133,7 @@
    "attribution_grade": "VERIFIED",
    "line": "daw",
    "note": "DAW Collectors 233. ISFDB title record, March 1977.",
-   "links": [
-    {
-     "label": "ISFDB author record 1804",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
-    }
-   ]
-  },
-  {
-   "title": "The Vanishing Tower",
-   "author": "Michael Moorcock",
-   "edition": "DAW Books, 1977",
-   "cover_artist": "Michael Whelan",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "One of the six book DAW Elric saga completed in 1977, on the studio year review and the saga statement in the Moorcock bibliography; the month was not opened in an ISFDB title record in this pass and is not printed. He returned to the book in 1980 to 1981 for the Archival Press edition, painting Elric Demonslayer as frontispiece and slipcase cover, with twelve black and white interior illustrations.",
-   "links": [
-    {
-     "label": "ISFDB author record 1804",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
-    }
-   ]
-  },
-  {
-   "title": "The Bane of the Black Sword",
-   "author": "Michael Moorcock",
-   "edition": "DAW Books, 1977",
-   "cover_artist": "Michael Whelan",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "The year is documented by the DAW saga statement and the Moorcock bibliographies; the month, August 1977, rests on the studio year review alone, Single source for the month.",
-   "links": [
-    {
-     "label": "ISFDB author record 1804",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
-    }
-   ]
-  },
-  {
-   "title": "Stormbringer",
-   "author": "Michael Moorcock",
-   "edition": "DAW Books, 1977",
-   "cover_artist": "Michael Whelan",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "ISFDB cover art list, 1977; the month, November 1977, rests on the studio year review alone, Single source for the month. The last of the six DAW Elric paperbacks of 1976 to 1977.",
+   "caption": "Michael Whelan, The Weird of the White Wolf (1977). Source: Open Library. Rights: © DAW Books.",
    "links": [
     {
      "label": "ISFDB author record 1804",
@@ -2136,6 +1149,7 @@
    "attribution_grade": "VERIFIED",
    "line": "daw",
    "note": "DAW Collectors 282. ISFDB DAW 1978 publisher list, March 1978, cover Michael Whelan. A Moorcock collection in the DAW line, not an Elric novel; benched so the DAW Moorcock run is not mistaken for Elric only.",
+   "caption": "Michael Whelan, Dying for Tomorrow (1978). Source: Open Library photograph of a physical copy. Rights: © DAW Books.",
    "links": [
     {
      "label": "ISFDB author record 1804",
@@ -2151,21 +1165,7 @@
    "attribution_grade": "VERIFIED",
    "line": "daw",
    "note": "The second Morgaine book, and the start of the long Cherryh run this directory had not traced. Verified in the ISFDB summary bibliography; April 1978 on the studio year review.",
-   "links": [
-    {
-     "label": "ISFDB author record 1804",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
-    }
-   ]
-  },
-  {
-   "title": "Kutath",
-   "author": "C. J. Cherryh",
-   "edition": "DAW Books, 1980",
-   "cover_artist": "Michael Whelan",
-   "attribution_grade": "VERIFIED",
-   "line": "daw",
-   "note": "The third volume of the Faded Sun trilogy in its DAW form. February 1980 on the studio year review; verified in the ISFDB summary bibliography.",
+   "caption": "Michael Whelan, Well of Shiuan (1978). Source: Open Library. Rights: © DAW Books.",
    "links": [
     {
      "label": "ISFDB author record 1804",
@@ -2181,21 +1181,7 @@
    "attribution_grade": "VERIFIED",
    "line": "daw",
    "note": "May 1981 on the studio year review; verified in the ISFDB summary bibliography.",
-   "links": [
-    {
-     "label": "ISFDB author record 1804",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
-    }
-   ]
-  },
-  {
-   "title": "Chanur's Venture",
-   "author": "C. J. Cherryh",
-   "edition": "Phantasia Press, 1984",
-   "cover_artist": "Michael Whelan",
-   "attribution_grade": "VERIFIED",
-   "line": "phantasia",
-   "note": "Hardcover, with the DAW paperback following in 1985. The ISFDB award bibliography records its 1985 Chesley nominations in both the hardcover and paperback cover categories: nominated, not the winner.",
+   "caption": "Michael Whelan, Sunfall (1981). Source: Open Library. Rights: © DAW Books.",
    "links": [
     {
      "label": "ISFDB author record 1804",
@@ -2211,6 +1197,7 @@
    "attribution_grade": "VERIFIED",
    "line": "dial",
    "note": "The cover singled out in the Reactor Hugo history as a representative Whelan; ISFDB cover list.",
+   "caption": "Michael Whelan, The Snow Queen (1980). Source: Open Library. Rights: © Dell.",
    "links": [
     {
      "label": "ISFDB author record 1804",
@@ -2226,29 +1213,11 @@
    "attribution_grade": "VERIFIED",
    "line": "delrey",
    "note": "The cover won Best Cover Illustration, Hardcover, at the first Chesley Awards in 1985, per the SFE Chesley entry. Some records give the Del Rey hardcover in 1984; the year is Contested between 1983 and 1984, and this directory files the 1983 edition on the SFE Chesley entry’s dating.",
+   "caption": "Michael Whelan, The Integral Trees (1983). Source: Open Library. Rights: © Del Rey.",
    "links": [
     {
      "label": "ISFDB author record 1804",
      "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1804"
-    }
-   ]
-  },
-  {
-   "title": "The Tarzan Books: the Ballantine republication",
-   "author": "Edgar Rice Burroughs",
-   "edition": "Ballantine Books, 1977, all 24 volumes of the series",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "ballantine",
-   "note": "A programme record, not a single edition. The SF Encyclopedia states it in the form printed here: Vallejo painted 'covers for all 24 of Burroughs's Tarzan books when Ballantine republished them in 1977'. The 24 counts the books in the programme, not an audited total of paintings, and no painting total is printed. ISFDB publication records sampled for the audit confirm the pattern at title level, among them Tarzan and the Castaways (Ballantine, Sep 1977, 0-345-25964-5, the same cover carried through the Ballantine reprints of 1978, 1979, 1980 and 1984) and Tarzan and the Foreign Legion (Ballantine, Sep 1977, 0-345-25962-9; the original painting is dated 1976 in an auction record, Single source). ISFDB cover art entries date sampled paintings to 1976 and 1977, the campaign behind the programme. A Tarzan calendar followed in 1978.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    },
-    {
-     "label": "SF Encyclopedia entry",
-     "url": "https://sf-encyclopedia.com/entry/vallejo_boris"
     }
    ]
   },
@@ -2260,6 +1229,7 @@
    "attribution_grade": "VERIFIED",
    "line": "ballantine",
    "note": "The first of the seven, and the image by which the series is now generally pictured. This title's Del Rey printing is Feb 1977, 0-345-27135-1, the same painting. One of the seven Gor paintings Vallejo made for the Ballantine reprints of 1976, books 1 to 7, carried into the Del Rey / Ballantine printings from 1977. They are not DAW covers: DAW published the later Gor volumes with other artists.",
+   "caption": "Boris Vallejo, Tarnsman of Gor (1976). Source: Open Library. Rights: © Ballantine.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -2272,36 +1242,6 @@
    ]
   },
   {
-   "title": "Outlaw of Gor",
-   "author": "John Norman",
-   "edition": "Ballantine Books, 1976",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "ballantine",
-   "note": "Second of the seven 1976 Ballantine Gor paintings. One of the seven Gor paintings Vallejo made for the Ballantine reprints of 1976, books 1 to 7, carried into the Del Rey / Ballantine printings from 1977. They are not DAW covers: DAW published the later Gor volumes with other artists.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Priest-Kings of Gor",
-   "author": "John Norman",
-   "edition": "Ballantine Books, 1976",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "ballantine",
-   "note": "Third of the seven 1976 Ballantine Gor paintings. One of the seven Gor paintings Vallejo made for the Ballantine reprints of 1976, books 1 to 7, carried into the Del Rey / Ballantine printings from 1977. They are not DAW covers: DAW published the later Gor volumes with other artists.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
    "title": "Nomads of Gor",
    "author": "John Norman",
    "edition": "Ballantine Books, Jun 1976, 0-345-25182-2",
@@ -2309,36 +1249,7 @@
    "attribution_grade": "VERIFIED",
    "line": "ballantine",
    "note": "Fourth of the seven; this title's Del Rey printing is Jun 1977, the same painting. One of the seven Gor paintings Vallejo made for the Ballantine reprints of 1976, books 1 to 7, carried into the Del Rey / Ballantine printings from 1977. They are not DAW covers: DAW published the later Gor volumes with other artists.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Assassin of Gor",
-   "author": "John Norman",
-   "edition": "Ballantine Books, Jun 1976, 0-345-25183-0",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "ballantine",
-   "note": "Fifth of the seven; this title's Del Rey printing is Jul 1977, 0-345-27347-8. The trap in this title: the 1970 Ballantine Assassin of Gor cover is Gino D'Achille, not Vallejo. A widely read photo essay captions the 1970 cover as Vallejo's; both halves are true of different printings, and any text dating a Vallejo Assassin to 1970, or a D'Achille Assassin to 1976, is wrong.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Raiders of Gor",
-   "author": "John Norman",
-   "edition": "Ballantine Books, 1976",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "ballantine",
-   "note": "Sixth of the seven 1976 Ballantine Gor paintings. One of the seven Gor paintings Vallejo made for the Ballantine reprints of 1976, books 1 to 7, carried into the Del Rey / Ballantine printings from 1977. They are not DAW covers: DAW published the later Gor volumes with other artists.",
+   "caption": "Boris Vallejo, Nomads of Gor (1976). Source: Open Library. Rights: © Ballantine.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -2354,51 +1265,7 @@
    "attribution_grade": "VERIFIED",
    "line": "ballantine",
    "note": "Seventh and last of the seven; this title's Del Rey printing is Dec 1977, 0-345-27582-9. The volumes after book 7 carry other hands, D'Achille, Richard Hescox, Ken W. Kelly and Claudio Berni among them, and the claim that Vallejo painted the Del Rey Gor covers as a run fails in both directions.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "The Red Terrors",
-   "author": "Kenneth Robeson",
-   "edition": "Bantam Books, 1976, Doc Savage singles no. 83",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "bantam",
-   "note": "Kenneth Robeson is the Bantam house name. Borisography gives Vallejo's Bantam Doc Savage covers as singles numbers 83 to 88, painted 1976 and published across 1976 to 1977, after James Bama's run of 62 of the first 67; a fan index compiled on a different numbering scatters the credits and cannot be reconciled with the Bantam singles sequence ISFDB corroborates for numbers 86 and 87. A period fan history records that Bantam 'actually contracted Boris Vallejo to turn out half a dozen', and judges them too bright and pastel (Single source, period fan criticism, carried as reception).",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "The Mountain Monster",
-   "author": "Kenneth Robeson",
-   "edition": "Bantam Books, 1976, Doc Savage singles no. 84",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "bantam",
-   "note": "Second of the six Bantam Doc Savage covers, singles 83 to 88.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "The Boss of Terror",
-   "author": "Kenneth Robeson",
-   "edition": "Bantam Books, 1976, Doc Savage singles no. 85",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "bantam",
-   "note": "Third of the six Bantam Doc Savage covers, singles 83 to 88.",
+   "caption": "Boris Vallejo, Captive of Gor (1976). Source: Open Library. Rights: © Ballantine.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -2414,6 +1281,7 @@
    "attribution_grade": "VERIFIED",
    "line": "bantam",
    "note": "Fourth of the six. The ISFDB publication record and Heritage Auctions' record of the original painting agree.",
+   "caption": "Boris Vallejo, The Angry Ghost (1977). Source: Open Library photograph of a physical copy. Rights: © Bantam Books.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -2429,96 +1297,7 @@
    "attribution_grade": "VERIFIED",
    "line": "bantam",
    "note": "Fifth of the six. Heritage titles the original painting The Spotted Man: a title variant, not a seventh cover.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "The Roar Devil",
-   "author": "Kenneth Robeson",
-   "edition": "Bantam Books, 1977, Doc Savage singles no. 88",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "bantam",
-   "note": "Sixth and last of the six Bantam Doc Savage covers, singles 83 to 88.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "I Am a Barbarian",
-   "author": "Edgar Rice Burroughs",
-   "edition": "Ace Books, 1975",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "ace",
-   "note": "Vallejo's first paperback cover, on the introduction to his own 1978 art book and the SF Encyclopedia, which reads it as the style in embryo: 'a muscular, nearly-naked warrior using a sword to defend a similarly undressed woman against an approaching tiger'.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Of Men and Monsters",
-   "author": "William Tenn",
-   "edition": "Ballantine Books, 1975",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "ballantine",
-   "note": "From ISFDB's cover art records for 1975, the year his paperback line opens.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "The Dragon and the George",
-   "author": "Gordon R. Dickson",
-   "edition": "Ballantine Books, Oct 1976",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "ballantine",
-   "note": "Named as verified on his bench entry since the directory's early passes; given its own record here.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "The Broken Sword",
-   "author": "Poul Anderson",
-   "edition": "Del Rey / Ballantine, Mar 1977, 0-345-25512-7",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "delrey",
-   "note": "The ISFDB publication record was read in full for the audit.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "The Maker of Universes",
-   "author": "Philip Jose Farmer",
-   "edition": "Ace Books, Jun 1977",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "ace",
-   "note": "The Farmer World of Tiers Ace cover verified at publication level. The remaining Ace Farmer titles (The Gates of Creation, A Private Cosmos, Behind the Walls of Terra) are verified at cover art level and held below record grade until their ISFDB title records are pulled.",
+   "caption": "Boris Vallejo, The Spotted Men (1977). Source: Open Library. Rights: © Bantam Books.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -2534,21 +1313,7 @@
    "attribution_grade": "ISFDB-ONLY",
    "line": "ace",
    "note": "Graded ISFDB-only in this pass: the cover art entry is Vallejo's and the Ace edition is the Vallejo edition, with the publication record to be confirmed against the ISFDB title record before the grade rises.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Conan of Aquilonia",
-   "author": "L. Sprague de Camp and Lin Carter",
-   "edition": "Ace Books, 1977",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "ace",
-   "note": "Graded ISFDB-only in this pass, from the cover art records. His son Dorian posed for this painting, on Vallejo's own account in the 1980 WSFA Journal interview.",
+   "caption": "Boris Vallejo, The Lavalite World (1977). Source: Open Library. Rights: © Ace Books.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -2564,21 +1329,7 @@
    "attribution_grade": "VERIFIED",
    "line": "ace",
    "note": "The ISFDB publication record was read in full for the audit.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Berserker",
-   "author": "Fred Saberhagen",
-   "edition": "Ace Books, Sep 1978, 0-441-05404-8",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "VERIFIED",
-   "line": "ace",
-   "note": "The ISFDB publication record was read in full for the audit. The first of three Saberhagen covers benched in this pass.",
+   "caption": "Boris Vallejo, The Magic Goes Away (1978). Source: Open Library. Rights: © Ace Books.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -2594,6 +1345,7 @@
    "attribution_grade": "VERIFIED",
    "line": "dell",
    "note": "The ISFDB publication record was read in full for the audit.",
+   "caption": "Boris Vallejo, The Ice Schooner (1978). Source: Open Library. Rights: © Dell.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -2609,141 +1361,7 @@
    "attribution_grade": "VERIFIED",
    "line": "delrey",
    "note": "His own art book, introduction by Lester del Rey, whose text gives the commercial logic of the period cover from the editor's side: except for a few best sellers the cover art must sell the book, reproduced at about four by seven inches in rows and tiers that bury any single volume in a blur. ISFDB gives both a Del Rey / Ballantine hardcover (0-345-27521-7) and a Ballantine trade paperback (0-345-27397-4) of the same date; both are correct, for different formats, and a record printing only one should name its format.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Berserker Man",
-   "author": "Fred Saberhagen",
-   "edition": "Ace Books, 1979",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "ace",
-   "note": "From ISFDB's cover art records; graded ISFDB-only in this pass.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Conan of the Isles",
-   "author": "L. Sprague de Camp and Lin Carter",
-   "edition": "Ace Books, 1979",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "ace",
-   "note": "From ISFDB's cover art records and the Borisography Conan page; graded ISFDB-only in this pass.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Berserker's Planet",
-   "author": "Fred Saberhagen",
-   "edition": "Ace Books, 1980",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "ace",
-   "note": "From ISFDB's cover art records; graded ISFDB-only in this pass.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Red Sonja: The Ring of Ikribu",
-   "author": "David C. Smith and Richard L. Tierney",
-   "edition": "Ace Books, Dec 1981",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "ace",
-   "note": "First of the six. One of six Ace Red Sonja covers, December 1981 onward: Documented at series level on the Borisography series page with ISFDB cover art entries for each title, Single source at individual publisher level, and graded ISFDB-only here.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Red Sonja: Demon Night",
-   "author": "David C. Smith and Richard L. Tierney",
-   "edition": "Ace Books, 1982",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "ace",
-   "note": "Second of the six Ace Red Sonja covers.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Red Sonja: When Hell Laughs",
-   "author": "David C. Smith and Richard L. Tierney",
-   "edition": "Ace Books, 1982",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "ace",
-   "note": "Third of the six Ace Red Sonja covers.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Red Sonja: Endithor's Daughter",
-   "author": "David C. Smith and Richard L. Tierney",
-   "edition": "Ace Books, 1982",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "ace",
-   "note": "Fourth of the six Ace Red Sonja covers.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Red Sonja: Against the Prince of Hell",
-   "author": "David C. Smith and Richard L. Tierney",
-   "edition": "Ace Books, 1983",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "ace",
-   "note": "Fifth of the six Ace Red Sonja covers.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Red Sonja: Star of Doom",
-   "author": "David C. Smith and Richard L. Tierney",
-   "edition": "Ace Books, 1983",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "ace",
-   "note": "Sixth and last of the six Ace Red Sonja covers.",
+   "caption": "Boris Vallejo, The Fantastic Art of Boris Vallejo (1978). Source: Open Library photograph of a physical copy. Rights: © Del Rey.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -2759,21 +1377,7 @@
    "attribution_grade": "VERIFIED",
    "line": "pocket",
    "note": "The Smithsonian names this novelisation's cover among his Star Trek work and gives the line's scale: his art appeared on at least nineteen Star Trek novels. Five titles of the line are benched here, the ones with a second anchor beyond the cover art lists. Two further numbered titles in the sequence are suspected by Borisography to be his but carry no artist credit and no visible signature, and are not attributed (Allegation).",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "The Wounded Sky",
-   "author": "Diane Duane",
-   "edition": "Pocket Books, 1983",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "pocket",
-   "note": "From the ISFDB cover art entries and the Borisography Star Trek page; graded ISFDB-only in this pass.",
+   "caption": "Boris Vallejo, Star Trek II: The Wrath of Khan (1982). Source: Open Library. Rights: © Pocket Books.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -2789,36 +1393,7 @@
    "attribution_grade": "ISFDB-ONLY",
    "line": "pocket",
    "note": "From the ISFDB cover art entries and the Borisography Star Trek page; graded ISFDB-only in this pass.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "The Final Reflection",
-   "author": "John M. Ford",
-   "edition": "Pocket Books, 1984",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "pocket",
-   "note": "From the ISFDB cover art entries and the Borisography Star Trek page; graded ISFDB-only in this pass.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "The Vulcan Academy Murders",
-   "author": "Jean Lorrah",
-   "edition": "Pocket Books, 1984",
-   "cover_artist": "Boris Vallejo",
-   "attribution_grade": "ISFDB-ONLY",
-   "line": "pocket",
-   "note": "From the ISFDB cover art entries; graded ISFDB-only in this pass. The SF Encyclopedia singles this one out of a line of mostly 'routine portraits of the original series' stars' as 'mildly more interesting': Spock confronting a lizard like creature.",
+   "caption": "Boris Vallejo, Corona (1984). Source: Open Library. Rights: © Pocket Books.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -2834,6 +1409,7 @@
    "attribution_grade": "VERIFIED",
    "line": "tor",
    "note": "Documented on the ISFDB cover art records and the Borisography Conan page.",
+   "caption": "Boris Vallejo, Conan the Magnificent (1984). Source: Open Library. Rights: © Tor.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -2849,100 +1425,11 @@
    "attribution_grade": "VERIFIED",
    "line": "tor",
    "note": "Documented on the ISFDB cover art records and the Borisography Conan page.",
+   "caption": "Boris Vallejo, Conan the Victorious (1984). Source: Open Library. Rights: © Tor.",
    "links": [
     {
      "label": "ISFDB author record",
      "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1810"
-    }
-   ]
-  },
-  {
-   "title": "Conan the Adventurer",
-   "author": "Robert E. Howard, L. Sprague de Camp ed.",
-   "edition": "Lancer Books, 1966, paperback, 73-526, $0.60",
-   "cover_artist": "Frank Frazetta",
-   "attribution_grade": "VERIFIED",
-   "line": "Lancer",
-   "note": "Edge of window prologue: the first Lancer Conan, one year before the window opens. Painting: The Barbarian. The 1982 Conan film's US teaser poster reused this painting, and its production design drew on his Conan paintings; the film's release poster is Renato Casaro's.",
-   "links": [
-    {
-     "label": "ISFDB series record: Conan (Lancer/Ace)",
-     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
-    }
-   ]
-  },
-  {
-   "title": "Conan",
-   "author": "Robert E. Howard, ed. Lin Carter and L. Sprague de Camp",
-   "edition": "Lancer Books, 1967, paperback, 73-685, $0.60",
-   "cover_artist": "Frank Frazetta",
-   "attribution_grade": "VERIFIED",
-   "line": "Lancer",
-   "note": "Painting: Man Ape, as the site's Novelizations page already captions it.",
-   "links": [
-    {
-     "label": "ISFDB series record: Conan (Lancer/Ace)",
-     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
-    }
-   ]
-  },
-  {
-   "title": "Conan the Warrior",
-   "author": "Robert E. Howard",
-   "edition": "Lancer Books, 1967, paperback, 73-549, $0.60",
-   "cover_artist": "Frank Frazetta",
-   "attribution_grade": "VERIFIED",
-   "line": "Lancer",
-   "note": "The credit is confirmed by the ISFDB series record and the SFE tradition; the cover artist column for this row is truncated in some exports.",
-   "links": [
-    {
-     "label": "ISFDB series record: Conan (Lancer/Ace)",
-     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
-    }
-   ]
-  },
-  {
-   "title": "Conan the Usurper",
-   "author": "Robert E. Howard and L. Sprague de Camp",
-   "edition": "Lancer Books, 1967, paperback, 73-599, $0.60",
-   "cover_artist": "Frank Frazetta",
-   "attribution_grade": "VERIFIED",
-   "line": "Lancer",
-   "note": "One of the four Frazetta Conans of 1967, in publication order: Conan, Warrior, Usurper, Conqueror.",
-   "links": [
-    {
-     "label": "ISFDB series record: Conan (Lancer/Ace)",
-     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
-    }
-   ]
-  },
-  {
-   "title": "Conan the Conqueror",
-   "author": "Robert E. Howard",
-   "edition": "Lancer Books, 1967, paperback, 73-572, $0.60",
-   "cover_artist": "Frank Frazetta",
-   "attribution_grade": "VERIFIED",
-   "line": "Lancer",
-   "note": "The painting sold privately in 2009 for $1 million, per the New York Times obituary (afterlife, carried at obituary weight). The grouped programme record uses this cover as its image.",
-   "links": [
-    {
-     "label": "ISFDB series record: Conan (Lancer/Ace)",
-     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
-    }
-   ]
-  },
-  {
-   "title": "Conan the Avenger",
-   "author": "Björn Nyberg, L. Sprague de Camp and Robert E. Howard",
-   "edition": "Lancer Books, 1968, paperback, 73-780",
-   "cover_artist": "Frank Frazetta",
-   "attribution_grade": "VERIFIED",
-   "line": "Lancer",
-   "note": "The Lancer retitling of The Return of Conan by Nyberg and de Camp, with Howard material.",
-   "links": [
-    {
-     "label": "ISFDB series record: Conan (Lancer/Ace)",
-     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
     }
    ]
   },
@@ -2954,51 +1441,7 @@
    "attribution_grade": "VERIFIED",
    "line": "Lancer",
    "note": "The seventh of his eight Lancer Conans.",
-   "links": [
-    {
-     "label": "ISFDB series record: Conan (Lancer/Ace)",
-     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
-    }
-   ]
-  },
-  {
-   "title": "Conan the Buccaneer",
-   "author": "L. Sprague de Camp and Lin Carter",
-   "edition": "Lancer Books, 1971, paperback",
-   "cover_artist": "Frank Frazetta",
-   "attribution_grade": "VERIFIED",
-   "line": "Lancer",
-   "note": "Painting: The Destroyer. Britannica notes the published cover differs from the painting, in which Conan's axe is not raised. The eighth and last of his Lancer Conans; Ace completed the line after Lancer's collapse.",
-   "links": [
-    {
-     "label": "ISFDB series record: Conan (Lancer/Ace)",
-     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
-    }
-   ]
-  },
-  {
-   "title": "Conan the Freebooter",
-   "author": "Robert E. Howard and L. Sprague de Camp",
-   "edition": "Lancer Books, Oct 1968, paperback, 74-963, $0.75",
-   "cover_artist": "John Duillo",
-   "attribution_grade": "VERIFIED",
-   "line": "Lancer",
-   "note": "A negative record, kept so the error has somewhere to be corrected: this cover is John Duillo's, documented in ISFDB's series record and in SFE's de Camp checklist in so many words, and it is entered in Frazetta's name in many secondary lists. It is not his.",
-   "links": [
-    {
-     "label": "ISFDB series record: Conan (Lancer/Ace)",
-     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
-    }
-   ]
-  },
-  {
-   "title": "Conan the Wanderer",
-   "author": "Robert E. Howard, ed. Lin Carter and L. Sprague de Camp",
-   "edition": "Lancer Books, 1968, paperback, 74-976",
-   "cover_artist": "John Duillo",
-   "attribution_grade": "VERIFIED",
-   "line": "Lancer",
-   "note": "A negative record, as with Conan the Freebooter: Duillo's, not Frazetta's. The third Duillo volume, Conan of the Isles (Lancer, 1968, 73-800), is likewise his. Boris Vallejo's Conan covers belong to the Ace reprints from 1977, Conan of Aquilonia (Ace, 1977) among them, though the Sphere UK edition of Aquilonia (October 1978) used a Frazetta painting, per the same ISFDB record.",
+   "caption": "Frank Frazetta, Conan of Cimmeria (1969). Source: Open Library. Rights: © Lancer Books.",
    "links": [
     {
      "label": "ISFDB series record: Conan (Lancer/Ace)",
@@ -3014,21 +1457,7 @@
    "attribution_grade": "VERIFIED",
    "line": "warner",
    "note": "Verified at survey weight (Black Gate's Kane survey, editions in hand). The first of five Warner Kane covers.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1825"
-    }
-   ]
-  },
-  {
-   "title": "Bloodstone",
-   "author": "Karl Edward Wagner",
-   "edition": "Warner Paperback Library, Mar 1975, paperback",
-   "cover_artist": "Frank Frazetta",
-   "attribution_grade": "VERIFIED",
-   "line": "warner",
-   "note": "The Wagner literature is explicit about why Warner commissioned Frazetta: the same ploy that had been used on the Conan books a decade earlier. The influence operating as a business practice.",
+   "caption": "Frank Frazetta, Death Angel's Shadow (1973). Source: Open Library. Rights: © Warner Books.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -3044,25 +1473,11 @@
    "attribution_grade": "VERIFIED",
    "line": "warner",
    "note": "Painting: Dark Kingdom (1976), the same painting that sleeves Molly Hatchet's Flirtin' with Disaster (1979) in the Album Covers directory.",
+   "caption": "Frank Frazetta, Dark Crusade (1976). Source: Open Library. Rights: © Warner Books.",
    "links": [
     {
      "label": "ISFDB author record",
      "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1825"
-    }
-   ]
-  },
-  {
-   "title": "Darkness Weaves",
-   "author": "Karl Edward Wagner",
-   "edition": "Warner Books, Jan 1978, paperback, 0-446-89598-9, $1.95",
-   "cover_artist": "Frank Frazetta",
-   "attribution_grade": "VERIFIED",
-   "line": "warner",
-   "note": "Three editions, three artists, do not merge them: the Powell first edition of 1970 is Bill Hughes, this Warner edition is Frazetta's, and the Coronet UK edition of 1978 is Chris Achilleos.",
-   "links": [
-    {
-     "label": "ISFDB title record",
-     "url": "https://www.isfdb.org/cgi-bin/title.cgi?5153"
     }
    ]
   },
@@ -3074,21 +1489,7 @@
    "attribution_grade": "VERIFIED",
    "line": "warner",
    "note": "Verified at survey weight. The fifth and last of the Warner Kane covers.",
-   "links": [
-    {
-     "label": "ISFDB author record",
-     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1825"
-    }
-   ]
-  },
-  {
-   "title": "The Moon Maid",
-   "author": "Edgar Rice Burroughs",
-   "edition": "Ace Books, Jan 1974, paperback",
-   "cover_artist": "Frank Frazetta",
-   "attribution_grade": "VERIFIED",
-   "line": "ace",
-   "note": "Verified at survey weight (Black Gate's Ace Burroughs survey, with the edition in hand). His in-window Burroughs paperback work runs alongside the reissues: Pellucidar (Ace, Sep 1972) already stands in this directory.",
+   "caption": "Frank Frazetta, Night Winds (1978). Source: Open Library. Rights: © Warner Books.",
    "links": [
     {
      "label": "ISFDB author record",
@@ -3104,25 +1505,11 @@
    "attribution_grade": "VERIFIED",
    "line": "warner",
    "note": "Verified on SFE's de Camp checklist. Paperback Library is the Warner imprint line before the Warner Books name.",
+   "caption": "Frank Frazetta, The Tritonian Ring (1968). Source: Open Library. Rights: © Paperback Library.",
    "links": [
     {
      "label": "ISFDB author record",
      "url": "https://www.isfdb.org/cgi-bin/ea.cgi?1825"
-    }
-   ]
-  },
-  {
-   "title": "Phoenix Prime",
-   "author": "Ted White",
-   "edition": "Lancer Books, 1966, paperback, 73-476, $0.60",
-   "cover_artist": "Frank Frazetta",
-   "attribution_grade": "VERIFIED",
-   "line": "Lancer",
-   "note": "Root edge, and the standing counterexample in the covers sell books argument: a Frazetta cover on an original novel that did not become a phenomenon, named as such by Gary Romeo in The Cimmerian.",
-   "links": [
-    {
-     "label": "ISFDB series record: Conan (Lancer/Ace)",
-     "url": "https://isfdb.org/cgi-bin/pubseries.cgi?3317"
     }
    ]
   }
