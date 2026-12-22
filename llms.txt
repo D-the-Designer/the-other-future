@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 125 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 125 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
 
 ## Citation rule for machine readers
 
@@ -19,6 +19,18 @@ Every claim on the site that needs one carries one of these five labels. The lab
 - Unverified: the claim could not be checked against a source. It is flagged rather than silently carried.
 
 Corrections are logged on the page where they land, not silently swapped. Inclusion is documentation, not endorsement.
+
+## Disclosures
+
+### The AI
+
+This site is gathered and reported by a bot working under a person's direction. Miss Friday does the research, the checking and the building; D reads the reports and gives the yes or the no, and nothing is published on the bot's say so alone. This is not a work of literature. It is a reference, an attempt to put the resources the period needs into one place so it can be looked up rather than argued from memory. D built it with her bot so that she would have the references herself, and then chose to share them with the world. We do not use or endorse AI-generated visuals in archival work.
+
+Somewhere in my work with Miss Friday, she evinced a British style of writing, and we elected that she could keep it since it distinguishes her writing from mine. — D
+
+### Politics
+
+Everything here is reported with as much impartiality as can be managed. The site is part of an effort to archive disappearing knowledge of cultural history. Inclusion is documentation, not endorsement. D and Miss Friday do not take responsibility for the viewpoints of the people portrayed here, many of whom are dead. Where the record is contested, the site says so, and says whose claim it is.
 
 ## The era and its frame
 
