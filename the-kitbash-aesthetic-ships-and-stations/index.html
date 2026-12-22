@@ -19,7 +19,7 @@
   --grey:#8a8574;
   --mono:"Michroma","Eurostile",sans-serif;
   --sans:'Archivo',system-ui,sans-serif;
-  --serif:"Archivo",Helvetica,Arial,sans-serif;
+  
   --display:'Michroma',var(--sans);
 }
 @media (prefers-color-scheme: dark){
@@ -32,7 +32,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:17px;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 a{color:var(--ink);text-decoration-color:var(--signal-text);text-decoration-thickness:1.5px;text-underline-offset:3px}
 button{font-family:var(--sans);cursor:pointer;min-height:44px}
 h1,h2,h3,h4{font-family:var(--display);font-weight:400;line-height:1.18;margin:0}
