@@ -106,20 +106,20 @@ The reference layer: countries, books, films, posters, covers, magazines, pulp.
 - [Novelizations and 70s Pulp](https://theotherfuture.org/novelizations-and-70s-pulp/): film novelizations and the pulp economy under them
 - [Exploitation Films](https://theotherfuture.org/exploitation-films/): the drive-in cycles, the ballyhoo, and the grosses nobody can verify
 - [Index of People](https://theotherfuture.org/index-of-people/): the people of the field, indexed: every person the directories and benches credit, one entry each, roles stated, works listed and linked
-- [Wayne Barlowe](https://theotherfuture.org/wayne-barlowe/): the first maker analysis, the pilot of the form: the artist of Barlowe's Guide to Extraterrestrials
-- [Stanley Kubrick](https://theotherfuture.org/stanley-kubrick/): the second maker analysis and the director pilot: the full production record of 2001, A Clockwork Orange, Barry Lyndon and The Shining
-- [Boris Vallejo](https://theotherfuture.org/boris-vallejo/): the third maker analysis and the first of the rollout's first tranche: the cover painter
-- [Saul Bass](https://theotherfuture.org/saul-bass/): the fourth maker analysis and the first designer of the rollout's first tranche: the title sequence and identity designer
-- [David Cronenberg](https://theotherfuture.org/david-cronenberg/): the fifth maker analysis and the first filmmaker of the rollout's first tranche: the director of Shivers, Rabid, The Brood, Scanners, Videodrome and The Dead Zone
-- [Frank Frazetta](https://theotherfuture.org/frank-frazetta/): the sixth maker analysis and the second artist of the rollout's first tranche: the cover painter
-- [Ron Cobb](https://theotherfuture.org/ron-cobb/): the seventh maker analysis and the second designer of the rollout's first tranche: the frustrated engineer
-- [Ridley Scott](https://theotherfuture.org/ridley-scott/): the eighth maker analysis and the second filmmaker of the rollout's first tranche, closing it: Alien and Blade Runner at full production record
-- [Roger Dean](https://theotherfuture.org/roger-dean/): the ninth maker analysis and the first of the rollout's second tranche: the sleeve painter read as a designer first
-- [Chris Foss](https://theotherfuture.org/chris-foss/): the tenth maker analysis and the second of the rollout's second tranche: the cover painter of the derelict industrial sublime
-- [Steven Spielberg](https://theotherfuture.org/steven-spielberg/): the eleventh maker analysis and the third of the rollout's second tranche: Close Encounters and E.T. at full production record
-- [Michael Whelan](https://theotherfuture.org/michael-whelan/): the twelfth maker analysis and the fourth of the rollout's second tranche: the cover painter of the Elric six and the Cherryh run
-- [Douglas Trumbull](https://theotherfuture.org/douglas-trumbull/): the thirteenth maker analysis and the fifth of the rollout's second tranche: the effects supervisor and director of Silent Running and Brainstorm
-- [George Lucas](https://theotherfuture.org/george-lucas/): the fourteenth maker analysis and the sixth of the rollout's second tranche, closing it: THX 1138 and Star Wars at full production record
+- [Wayne Barlowe](https://theotherfuture.org/wayne-barlowe/): the artist of Barlowe's Guide to Extraterrestrials
+- [Stanley Kubrick](https://theotherfuture.org/stanley-kubrick/): the full production record of 2001, A Clockwork Orange, Barry Lyndon and The Shining
+- [Boris Vallejo](https://theotherfuture.org/boris-vallejo/): the cover painter
+- [Saul Bass](https://theotherfuture.org/saul-bass/): the title sequence and identity designer
+- [David Cronenberg](https://theotherfuture.org/david-cronenberg/): the director of Shivers, Rabid, The Brood, Scanners, Videodrome and The Dead Zone
+- [Frank Frazetta](https://theotherfuture.org/frank-frazetta/): the cover painter
+- [Ron Cobb](https://theotherfuture.org/ron-cobb/): the frustrated engineer
+- [Ridley Scott](https://theotherfuture.org/ridley-scott/): Alien and Blade Runner at full production record
+- [Roger Dean](https://theotherfuture.org/roger-dean/): the sleeve painter read as a designer first
+- [Chris Foss](https://theotherfuture.org/chris-foss/): the cover painter of the derelict industrial sublime
+- [Steven Spielberg](https://theotherfuture.org/steven-spielberg/): Close Encounters and E.T. at full production record
+- [Michael Whelan](https://theotherfuture.org/michael-whelan/): the cover painter of the Elric six and the Cherryh run
+- [Douglas Trumbull](https://theotherfuture.org/douglas-trumbull/): the effects supervisor and director of Silent Running and Brainstorm
+- [George Lucas](https://theotherfuture.org/george-lucas/): THX 1138 and Star Wars at full production record
 
 ## Sound
 
