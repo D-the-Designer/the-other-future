@@ -183,7 +183,7 @@
       .spec .src { font-family:"Michroma","Eurostile",sans-serif; font-size: 0.68rem; letter-spacing: 0.05em; color: var(--muted); margin-top: 10px; text-transform: uppercase; }
 
       /* ---------- explorer ---------- */
-      .dim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+      .dim-tabs, .move-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
       .dim-tabs button, .move-tabs button {
         font-family:"Archivo", sans-serif; font-size: 0.9rem; font-weight: 600;
         letter-spacing: 0.01em;
@@ -193,7 +193,14 @@
         transition: background 0.15s ease, color 0.15s ease;
       }
       .dim-tabs button[aria-selected="true"], .move-tabs button[aria-selected="true"] {
-        background: var(--ink); color: #f7f4ec; border-color: var(--ink);
+        background: var(--ink); color: var(--bg); border-color: var(--ink);
+      }
+      /* Tab component, phone widths: even full width grid, every label visible.
+         Active state uses the scheme pair (var(--bg) on var(--ink)) so it holds in both schemes. */
+      @media (max-width: 640px) {
+        .dim-tabs, .move-tabs { display: grid; grid-template-columns: 1fr 1fr; }
+        .dim-tabs button, .move-tabs button { width: 100%; min-width: 0; text-align: center; line-height: 1.3; white-space: normal; }
+        .dim-tabs button:last-child:nth-child(odd), .move-tabs button:last-child:nth-child(odd) { grid-column: 1 / -1; }
       }
       .dim-question {
         font-size: 1.08rem; font-weight: 600; margin: 4px 0 14px; max-width: 75ch;
@@ -730,7 +737,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
           <h2 id="move-h">The five movements</h2>
           <p class="lede">Five internal movements organise the period. Each one expresses the same specificity, institutional scale plus cracked faith plus maintenance, in a different register.</p>
         </div>
-        <div class="move-tabs" role="tablist" aria-label="The five movements" id="moveTabs" style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px"></div>
+        <div class="move-tabs" role="tablist" aria-label="The five movements" id="moveTabs"></div>
         <div class="move-panel" id="movePanel" role="tabpanel" aria-labelledby="movetab-0"></div>
         <div class="label-note">
           <strong>A note on the labels themselves.</strong> &ldquo;Institutional Futurism&rdquo; is a term coined by <a href="https://d-the-designer.com">D the Designer</a>. &ldquo;Disco-Utopian&rdquo; is this project's own movement label, not an established scholarly term. The sources support the underlying phenomena (sci-fi disco, domed leisure cities, institutional design practice) but no source was found using &ldquo;Disco-Utopian&rdquo; as a period term. Treat it as curatorial vocabulary. The same caution applies, to a lesser degree, to &ldquo;New Wave Surreal&rdquo;: New Wave is an established term, &ldquo;Surreal&rdquo; is an inflection added here.

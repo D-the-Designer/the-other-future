@@ -290,7 +290,8 @@
   .secnav{display:flex;gap:8px;flex-wrap:wrap;padding-top:16px;padding-bottom:2px;font-family:"Archivo",sans-serif}
   .secnav a{color:var(--ink);text-decoration:none;font-size:.86rem;font-weight:600;padding:8px 15px;border:1px solid var(--line);border-radius:999px;background:var(--surface);min-height:2.25rem;display:inline-flex;align-items:center}
   .secnav a:hover{border-color:var(--ink)}
-  .secnav a[aria-current="page"]{background:var(--ink);color:#f7f4ec;border-color:var(--ink)}
+  .secnav a[aria-current="page"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  @media (max-width:640px){.secnav{display:grid;grid-template-columns:1fr 1fr}.secnav a{width:100%;min-width:0;justify-content:center;text-align:center;line-height:1.3;white-space:normal}.secnav a:last-child:nth-child(odd){grid-column:1 / -1}}
   h1{font-family:"Michroma",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(1.7rem,5.2vw,3.2rem);line-height:1.12;letter-spacing:.01em;color:var(--ink)}
   h1 .thin{color:inherit}
   .sec-head h2{font-family:"Michroma",sans-serif;font-weight:400;text-transform:uppercase}

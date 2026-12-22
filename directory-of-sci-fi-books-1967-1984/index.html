@@ -98,6 +98,7 @@
   /* ---------- toolbar: tabs + directory controls ---------- */
   .toolbar{position:sticky;top:0;z-index:20;background:var(--paper);padding:14px 0 12px;border-bottom:2px solid var(--ink);margin-top:14px}
   .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  @media (max-width:640px){.tabs{display:grid;grid-template-columns:1fr 1fr}.tabs .tab{width:100%;min-width:0;text-align:center;line-height:1.3;white-space:normal}}
   .tab{position:relative;flex:none;appearance:none;border:2px solid var(--ink);background:var(--paper);color:var(--ink);
     font-family:"Michroma",sans-serif;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;padding:10px 14px;cursor:pointer;min-height:2.75rem}
   .tab[aria-selected="true"]{background:var(--ink);color:var(--paper)}
