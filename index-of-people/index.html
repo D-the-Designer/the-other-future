@@ -179,6 +179,16 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   figure.fig figcaption{padding:10px 14px;font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:.8125rem;line-height:1.5;color:var(--muted)}
   figure.fig figcaption strong{color:var(--ink)}
 </style>
+<style>
+/* Anchored headings clear the sticky header: the design system's scroll offset, in the form the Books directory sample carries. */
+section[id], .site-index{scroll-margin-top:168px}
+@media (max-width:640px){section[id], .site-index{scroll-margin-top:230px}}
+
+/* Source and attribution matter: Archivo at caption size, never Michroma. Standing rule, Dee 2026-12-21. */
+.src,
+.sources,
+.sources li{font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:.8125rem;line-height:1.5;text-transform:none;letter-spacing:normal}
+</style>
 
 <style>
 .p-letter{font-family:var(--disp);font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin:34px 0 6px;padding-top:14px;border-top:3px solid var(--ink)}
@@ -197,16 +207,6 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
 .p-search input{flex:1 1 260px;min-height:44px;padding:8px 12px;font:inherit;font-size:15px;background:var(--surface);color:var(--ink);border:2px solid var(--ink)}
 .p-search input:focus{outline:3px solid var(--signal);outline-offset:1px}
 #pcount{font-family:var(--disp);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-</style>
-<style>
-/* Anchored headings clear the sticky header: the design system's scroll offset, in the form the Books directory sample carries. */
-section[id], .site-index{scroll-margin-top:168px}
-@media (max-width:640px){section[id], .site-index{scroll-margin-top:230px}}
-
-/* Source and attribution matter: Archivo at caption size, never Michroma. Standing rule, Dee 2026-12-21. */
-.src,
-.sources,
-.sources li{font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:.8125rem;line-height:1.5;text-transform:none;letter-spacing:normal}
 </style>
 </head>
 <body id="top">
@@ -231,12 +231,12 @@ section[id], .site-index{scroll-margin-top:168px}
 <header class="hero">
 <p class="kicker">The Other Future · Index</p>
 <h1>Index of People</h1>
-<p class="lede">The people of the field, findable by name: 1225 entries, one per person, each with the roles the record gives them and a list of their works as this site treats them. Directors, art directors, production designers, poster and cover artists, writers, editors, designers and futurists, drawn from the site's directories and benches.</p>
+<p class="lede">The people of the field, findable by name: 1365 entries, one per person, each with the roles the record gives them and a list of their works as this site treats them. Directors, art directors, production designers, poster and cover artists, writers, editors, designers and futurists, drawn from the site's directories and benches.</p>
 <p class="note">This page is stop 55 of 125. The index is generated from the site's own data; the method, and what the record does not carry, are stated on the page.</p>
 </header>
 <section class="block" id="method">
 <div class="shead"><span class="snum">§ 01</span><h2>How this index is made</h2></div>
-<p>This index is built from the site's own records, and from nothing else. Its sources are the directories (the Books directory's authors; the Films and TV directory's credits, including the production design credits the mining programme has added to its records and the music credits the soundtrack programme has added to them; the Posters directory's artists; the Novel Covers directory's artists and its bench of cover artists; the Album Covers directory's sleeve artists and its bench; the Magazines directory's editors and people as its records carry them), the dossier benches (the Designers bench, the Graphic Design makers, the Hidden Bench of writers, the Real Futurists entries, the Fashion makers benches), and the site's census of referenced authors.</p>
+<p>This index is built from the site's own records, and from nothing else. Its sources are the directories (the Books directory's authors; the Films and TV directory's credits, including the production design credits the mining programme has added to its records; the Posters directory's artists; the Novel Covers directory's artists and its bench of cover artists; the Album Covers directory's sleeve artists and its bench; the Magazines directory's editors and people as its records carry them), the dossier benches (the Designers bench, the Graphic Design makers, the Hidden Bench of writers, the Real Futurists entries, the Fashion makers benches), and the site's census of referenced authors.</p>
 <p>Every person resolves to one entry. Where the record itself gives a second form of a name, the forms collapse onto one entry and the variants are noted in it: a pen name the record states, a credited-as form, a fuller form of the same name. Where two people share a name, or a credit gives a surname only, the entries stand as the records give them; nothing is merged on a guess. Designers and artists are kept separate, as they are everywhere on this site.</p>
 <p>Each work in a list links to where the site treats it: the Books directory record for that title, the directory page for a film, poster, cover or magazine, or the dossier entry that profiles the person. A work the site names but does not treat is listed without a link. The same data is published as <a href="/data/people.json">people.json</a> in the site's data exports, and a regeneration of the machine layer rebuilds it from the same sources.</p>
 </section>
@@ -245,7 +245,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <div class="p-search">
 <label for="pfilter">Find a name</label>
 <input type="search" id="pfilter" placeholder="Type a name, a role, or a title" autocomplete="off">
-<span id="pcount" role="status" aria-live="polite">1364 people · 2521 works listed</span>
+<span id="pcount" role="status" aria-live="polite">1365 people · 2509 works listed</span>
 </div>
 <h3 class="p-letter" id="letter-A">A</h3>
 <article class="entry person" id="p-abrams-j-j">
@@ -268,9 +268,6 @@ section[id], .site-index{scroll-margin-top:168px}
 <h4><a href="/people/achilleos-chris/">Achilleos, Chris</a></h4>
 <p class="p-meta">Chris Achilleos &middot; b. 1947</p>
 <p class="p-roles">Cover artist</p>
-<ul class="p-works">
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Pellucidar</a></li>
-</ul>
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The cover artists bench, Novel Covers directory</a></p>
 </article>
 <article class="entry person" id="p-adams-douglas">
@@ -499,7 +496,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Tim Anderson</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Zork (1977)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Zork (1977) &middot; Co-designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-annaud-jean-jacques">
@@ -592,7 +589,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Bruce Artwick</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Microsoft Flight Simulator (1982)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Microsoft Flight Simulator (1982) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-asimov-isaac">
@@ -674,7 +671,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Ralph Baer &middot; 1922 to 2014</p>
 <p class="p-roles">Engineer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Magnavox Odyssey (1972)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Magnavox Odyssey (1972) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-baillargeon-paul">
@@ -802,36 +799,44 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">A Different Light &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Aliens from Analog &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">All Judgment Fled &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">And All the Stars a Stage &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Anywhen &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Barlowe&#x27;s Guide to Extraterrestrials &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Beyond the Blue Event Horizon &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Black Easter and The Day After Judgment &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Blackwater (six volumes and two omnibuses) &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Blackwater I: The Flood &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Blackwater III: The House &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Blackwater IV: The War &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Blackwater V: The Fortune &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Blackwater VI: Rain &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Blackwater: Volume I omnibus &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Blackwater: Volume II omnibus &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Cold Hand in Mine &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">David Starr, Space Ranger &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Doctor Mirabilis &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Earth in Twilight &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Earthwreck! &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Empire Star &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Fallen Star &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Flame Winds &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Galactic Derelict &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Han Solo at Stars&#x27; End &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Jack of Eagles &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Key Out of Time &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Lightfall &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Major Operation &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Mission to the Heart Stars &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Lucky Starr and the Moons of Jupiter &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Lucky Starr and the Oceans of Venus &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Lucky Starr and the Pirates of the Asteroids &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Lucky Starr and the Rings of Saturn &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Night&#x27;s Black Agents &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Nightwatch &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Not in Our Stars &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Operation Chaos &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Quarreling, They Met the Dragon &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Secret of the Lost Race &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Sons of the Bear-God &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Soul Catcher &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Star Rebel &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Star Wars: A Pop-Up Book &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Sword of Poyana &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Sword of the Nurlingas &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Swords Against Death &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Swords Against Wizardry &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Swords and Deviltry &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Swords and Ice Magic &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Swords in the Mist &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The 1982 Annual World&#x27;s Best SF &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Alien Debt &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Aliens Among Us &middot; Cover artist</a></li>
@@ -840,32 +845,28 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Cold Cash War &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Covenant of the Crown &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Darkness on Diamondia &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Defiant Agents &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Engines of the Night &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Entropy Effect &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Escape Orbit &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Fafhrd and the Gray Mouser books (Gregg Press set) &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Galactiad &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Last Man on Earth &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Lifeship &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Lion Game &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Lucky Starr books (Gregg Press set) &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Monitor, the Miners and the Shree &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Narrow Land &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Next Encounter &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Pillars of Eternity &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Princes of the Air &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Quincunx of Time &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Return of Retief &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Silkie &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Surrogate &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Swords of Lankhmar &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Telzey Toy and Other Stories &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Throne of Madness &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Time Traders; Galactic Derelict; The Defiant Agents; Key Out of Time (Gregg Press set) &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Time Traders &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Wizard of Linn &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Three Hearts and Three Lions &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Vault of the Ages &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Visions and Venturers &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Welcome to Mars &middot; Cover artist</a></li>
 </ul>
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The cover artists bench, Novel Covers directory</a></p>
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/wayne-barlowe/">Wayne Barlowe</a></p>
@@ -1086,7 +1087,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Ian Bell &middot; b. 1962</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Elite (1984)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Elite (1984) &middot; Co-designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-bell-maggie">
@@ -1148,7 +1149,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Joel Berez</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Zork I (1980)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Zork I (1980) &middot; Z-machine co-designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-berger-gaston">
@@ -1167,7 +1168,8 @@ section[id], .site-index{scroll-margin-top:168px}
 <ul class="p-works">
 <li>Star Trek: The Motion Picture (1979) &middot; Designer</li>
 <li>STAR Science Fiction Stories &middot; reprint covers (1972) that made his SF name, one, for STAR No. 4, shows a rocket-plane diving toward a giant mechanical planet and is the image McQuarrie may have drawn on</li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Star Science Fiction Stories (reprints) &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Star Science Fiction Stories No. 1 &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Star Science Fiction Stories No. 4 &middot; Cover artist</a></li>
 <li>Star Wars &middot; poster / painting commissions from Lucas, 1976 (Lucas had bought Berkey works as pitch reference)</li>
 <li>Starman Jones &middot; reprint (1967)</li>
 </ul>
@@ -1283,8 +1285,8 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Marc Blank</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Zork (1977)</a></li>
-<li><a href="https://theotherfuture.org/the-games-themselves/">Zork I (1980)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Zork (1977) &middot; Co-designer</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Zork I (1980) &middot; Co-designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-blish-james">
@@ -1400,7 +1402,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Jim Bowery</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Spasim (1974)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Spasim (1974) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-boyd-john">
@@ -1417,7 +1419,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">David Braben &middot; b. 1964</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Elite (1984)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Elite (1984) &middot; Co-designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-brackett-leigh">
@@ -1634,8 +1636,8 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Nolan Bushnell &middot; b. 1943</p>
 <p class="p-roles">Founder</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Computer Space (1971)</a></li>
-<li><a href="https://theotherfuture.org/the-games-themselves/">Pong (1972)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Computer Space (1971) &middot; Co-designer</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Pong (1972) &middot; Founder, Atari</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-butler-octavia-e">
@@ -2303,7 +2305,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Steve Colley</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Maze War (1974)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Maze War (1974) &middot; Co-designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-colombier-michel">
@@ -2578,8 +2580,8 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">David Crane &middot; b. 1954</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Activision (1979)</a></li>
-<li><a href="https://theotherfuture.org/the-games-themselves/">Pitfall! (1982)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Activision (1979) &middot; Co-founder</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Pitfall! (1982) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-craven-wes">
@@ -2689,7 +2691,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Will Crowther &middot; b. 1936</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Colossal Cave Adventure (1976)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Colossal Cave Adventure (1976) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-cullen-patricia">
@@ -2760,7 +2762,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">John Daleske</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Empire (1973)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Empire (1973) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-daneliya-georgiy">
@@ -2776,7 +2778,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Bruce Daniels</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Zork (1977)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Zork (1977) &middot; Co-designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-daniels-marc">
@@ -2962,7 +2964,10 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Roger Dean &middot; b. 1944</p>
 <p class="p-roles">Writer; Designer; Cover artist; Sleeve artist; Furniture designer; Logo designer; Publisher; Architectural designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-views-1975">Views (1975) &middot; Writer</a></li>
+<li>The Sea Urchin Chair (1967) &middot; , designed as a student: a spheroid foam form that compresses and conforms to the sitter. United States Patent 3,495,874, filed 12 February 1968, names Dean as inventor and the Royal College of Art as assignor; a prototype is held by the Victoria and Albert Museum</li>
+<li>Gun (1968) &middot; , his first album cover, adapted from a thesis sketchbook design; then the breakthrough year, Osibisa and Fragile, his first Yes cover (both 1971). Sleeves as the Album Covers directory holds them run through Yessongs and Tales from Topographic Oceans (1973), Relayer (1974), Drama (1980) and Asia (1982)</li>
+<li>Landscape seating for Upstairs (1968) &middot; , the disco above Ronnie Scott’s Jazz Club in Soho: sloping foam terrain to be sat in and walked through, and the club connection that led to his first sleeve</li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-views-1975">Views (1975) &middot; Writer · , his own book, with Dominy Hamilton and Carla Capalbo, and the founding of the publishing houses that became Dragon’s Dream and Paper Tiger; Magnetic Storm (1984), with Martyn Dean, at the window’s close</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">Asia &middot; Sleeve artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">Bedside Manners Are Extra &middot; Sleeve artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">Cactus Choir &middot; Sleeve artist</a></li>
@@ -2978,12 +2983,15 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">Snafu &middot; Sleeve artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">Tales from Topographic Oceans &middot; Sleeve artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">The Magician&#x27;s Birthday &middot; Sleeve artist</a></li>
+<li>The Virgin Records Twins logo &middot; , designed 1970 and in use from 1973; the Fly Records logo and hand lettering, including for Marc Bolan releases, the Bolan detail at single source, and the Osibisa logo (1971) stand in the same drawn lettering record</li>
+<li>The Yes bubble logotype &middot; , designed 1971 to 1972 and first used on Close to the Edge (1972), with hand lettering and, with his brother Martyn Dean, the Yes stage sets: one design system across sleeve, lettering and stage</li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">Woyaya &middot; Sleeve artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">Yessongs &middot; Sleeve artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">Yesterdays &middot; Sleeve artist</a></li>
 </ul>
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The cover artists bench, Novel Covers directory</a></p>
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">The sleeve artists bench, Album Covers directory</a></p>
+<p class="p-profile">Profiled at: <a href="https://theotherfuture.org/the-designers-baseline-and-bench/">The Designers: Baseline and Bench</a></p>
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/roger-dean/">Roger Dean</a></p>
 </article>
 <article class="entry person" id="p-dear-william">
@@ -3334,15 +3342,6 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-roles">Composer</p>
 <ul class="p-works">
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/">Death Watch (1980)</a></li>
-</ul>
-</article>
-<article class="entry person" id="p-duillo-john">
-<h4><a href="/people/duillo-john/">Duillo, John</a></h4>
-<p class="p-meta">John Duillo</p>
-<p class="p-roles">Cover artist</p>
-<ul class="p-works">
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Conan the Freebooter</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Conan the Wanderer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-durham-todd">
@@ -4047,18 +4046,14 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Conan the Adventurer &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Conan the Avenger &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Conan the Buccaneer &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Conan the Conqueror &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Conan the Usurper &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Conan the Warrior &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Dark Crusade &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Darkness Weaves &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Death Angel&#x27;s Shadow &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">Expect No Mercy &middot; Sleeve artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">Flirtin&#x27; with Disaster &middot; Sleeve artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">Hard Attack &middot; Sleeve artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">Molly Hatchet &middot; Sleeve artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Night Winds &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Pellucidar &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Phoenix Prime &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">The Fastest Guitar Alive (soundtrack) &middot; Sleeve artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Moon Maid &middot; Cover artist</a></li>
@@ -4077,16 +4072,13 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Cemetery World &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Code Duello &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">DAW yellow-spine editions &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Destiny Doll &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Dinosaur Beach &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Gift of the Manti &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">News of the World &middot; Sleeve artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Out of Their Minds &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Tactics of Mistake &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Extraterritorial &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Goblin Reservation &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Warriors of Dawn &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Werewolf Principle &middot; Cover artist</a></li>
 </ul>
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The cover artists bench, Novel Covers directory</a></p>
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">The sleeve artists bench, Album Covers directory</a></p>
@@ -4209,15 +4201,15 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#fuller">The Real Futurists</a></p>
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#fuller-roots">The Real Futurists, the roots entry</a></p>
 </article>
-<h3 class="p-letter" id="letter-G">G</h3>
 <article class="entry person" id="p-fulop-rob">
 <h4><a href="/people/fulop-rob/">Fulop, Rob</a></h4>
 <p class="p-meta">Rob Fulop</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Demon Attack (1982)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Demon Attack (1982) &middot; Designer</a></li>
 </ul>
 </article>
+<h3 class="p-letter" id="letter-G">G</h3>
 <article class="entry person" id="p-gabor-dennis">
 <h4><a href="/people/gabor-dennis/">Gabor, Dennis</a></h4>
 <p class="p-meta">Dennis Gabor &middot; 1900 to 1979</p>
@@ -4266,7 +4258,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Richard Garriott &middot; b. 1961</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Ultima I (1981)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Ultima I (1981) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-garson-mort">
@@ -4614,7 +4606,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Dan Gorlin</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Choplifter (1982)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Choplifter (1982) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-gould-glenn">
@@ -5110,6 +5102,14 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-roles">Writer</p>
 <ul class="p-works">
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-great-space-battles-1979">Great Space Battles (1979)</a></li>
+</ul>
+</article>
+<article class="entry person" id="p-herring-michael">
+<h4><a href="/people/herring-michael/">Herring, Michael</a></h4>
+<p class="p-meta">Michael Herring</p>
+<p class="p-roles">Cover artist</p>
+<ul class="p-works">
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Caves of Steel</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-herrmann-bernard">
@@ -5705,7 +5705,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Toru Iwatani &middot; b. 1955</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Pac-Man (1980)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Pac-Man (1980) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-izumi-taku">
@@ -5724,6 +5724,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/">Crazy Thunder Road (1980)</a></li>
 </ul>
 </article>
+<h3 class="p-letter" id="letter-İ">İ</h3>
 <article class="entry person" id="p-inanc-cetin">
 <h4><a href="/people/inanc-cetin/">İnanç, Çetin</a></h4>
 <p class="p-meta">Çetin İnanç</p>
@@ -5800,8 +5801,8 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Eugene Jarvis &middot; b. 1954</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Defender (1981)</a></li>
-<li><a href="https://theotherfuture.org/the-games-themselves/">Robotron: 2084 (1982)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Defender (1981) &middot; Designer</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Robotron: 2084 (1982) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-jefferies-matt">
@@ -5877,9 +5878,6 @@ section[id], .site-index{scroll-margin-top:168px}
 <h4><a href="/people/jones-eddie/">Jones, Eddie</a></h4>
 <p class="p-meta">Eddie Jones &middot; 1935 to 1999</p>
 <p class="p-roles">Cover artist</p>
-<ul class="p-works">
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Ringworld</a></li>
-</ul>
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The cover artists bench, Novel Covers directory</a></p>
 </article>
 <article class="entry person" id="p-jones-l-q">
@@ -6000,7 +5998,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Larry Kaplan</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Activision (1979)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Activision (1979) &middot; Co-founder</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-kaplan-michael">
@@ -6683,7 +6681,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Jerry Lawson &middot; 1940 to 2011</p>
 <p class="p-roles">Engineer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Fairchild Channel F (1976)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Fairchild Channel F (1976) &middot; Engineering lead</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-le-guin-ursula-k">
@@ -6721,7 +6719,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Dave Lebling</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Zork (1977)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Zork (1977) &middot; Co-designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-leder-herbert-j">
@@ -6851,7 +6849,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Jim Levy</p>
 <p class="p-roles">Publisher</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Activision (1979)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Activision (1979) &middot; Co-founder</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-levy-shuki">
@@ -6950,7 +6948,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Ed Logg</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Asteroids (1979)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Asteroids (1979) &middot; Co-designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-lombardo-francisco">
@@ -7015,7 +7013,8 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/">THX 1138 (1971)</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/">Star Wars (1977)</a></li>
 </ul>
-<p class="p-profile">Profiled at: <a href="https://theotherfuture.org/george-lucas/">George Lucas</a></p></article>
+<p class="p-profile">Profiled at: <a href="https://theotherfuture.org/george-lucas/">George Lucas</a></p>
+</article>
 <article class="entry person" id="p-lutyens-elisabeth">
 <h4><a href="/people/lutyens-elisabeth/">Lutyens, Elisabeth</a></h4>
 <p class="p-meta">Elisabeth Lutyens</p>
@@ -7364,7 +7363,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Rick Maurer</p>
 <p class="p-roles">Programmer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Space Invaders (1980)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Space Invaders (1980) &middot; Programmer, 2600 port</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-mavor-elinor">
@@ -7723,7 +7722,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Alan Miller</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Activision (1979)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Activision (1979) &middot; Co-founder</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-miller-george">
@@ -7793,7 +7792,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Shigeru Miyamoto &middot; b. 1952</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Donkey Kong (1981)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Donkey Kong (1981) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-miyauchi-kunio">
@@ -8247,7 +8246,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Doug Neubauer</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Star Raiders (1980)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Star Raiders (1980) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-newborn-ira">
@@ -8328,7 +8327,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Tomohiro Nishikado &middot; b. 1944</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Space Invaders (1978)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Space Invaders (1978) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-nishimura-koji">
@@ -9086,9 +9085,6 @@ section[id], .site-index{scroll-margin-top:168px}
 <h4><a href="/people/powers-richard/">Powers, Richard</a></h4>
 <p class="p-meta">Richard Powers &middot; 1921 to 1996</p>
 <p class="p-roles">Cover artist</p>
-<ul class="p-works">
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Star Science Fiction Stories (reprints)</a></li>
-</ul>
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The cover artists bench, Novel Covers directory</a></p>
 </article>
 <article class="entry person" id="p-powers-tim">
@@ -9097,6 +9093,14 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-roles">Writer</p>
 <ul class="p-works">
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-anubis-gates-1983">The Anubis Gates (1983)</a></li>
+</ul>
+</article>
+<article class="entry person" id="p-poyser-victoria">
+<h4><a href="/people/poyser-victoria/">Poyser, Victoria</a></h4>
+<p class="p-meta">Victoria Poyser</p>
+<p class="p-roles">Cover artist</p>
+<ul class="p-works">
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Chanur&#x27;s Venture</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-prescott-norm">
@@ -9179,7 +9183,6 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/">The Sword and the Sorcerer (1982)</a></li>
 </ul>
 </article>
-<h3 class="p-letter" id="letter-Q">Q</h3>
 <article class="entry person" id="p-pagowski-andrzej">
 <h4><a href="/people/pagowski-andrzej/">Pągowski, Andrzej</a></h4>
 <p class="p-meta">Andrzej Pągowski</p>
@@ -9188,6 +9191,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/">Close Encounters of the Third Kind (1979)</a></li>
 </ul>
 </article>
+<h3 class="p-letter" id="letter-Q">Q</h3>
 <article class="entry person" id="p-q-t-s-the">
 <h4><a href="/people/q-t-s-the/">Q.T.&#x27;s, The</a></h4>
 <p class="p-meta">The Q.T.&#x27;s</p>
@@ -9276,7 +9280,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Lyle Rains</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Asteroids (1979)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Asteroids (1979) &middot; Co-designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-raksin-david">
@@ -9506,7 +9510,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Warren Robinett &middot; b. 1951</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Adventure (1980)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Adventure (1980) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-robinson-kim-stanley">
@@ -10636,7 +10640,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Doug Smith</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Lode Runner (1983)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Lode Runner (1983) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-smith-ferdinand-jay">
@@ -10652,7 +10656,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Matthew Smith</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Manic Miner (1983)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Manic Miner (1983) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-smith-wayne">
@@ -10753,7 +10757,8 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/">Close Encounters of the Third Kind (1977)</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/">E.T. the Extra-Terrestrial (1982)</a></li>
 </ul>
-<p class="p-profile">Profiled at: <a href="https://theotherfuture.org/steven-spielberg/">Steven Spielberg</a></p></article>
+<p class="p-profile">Profiled at: <a href="https://theotherfuture.org/steven-spielberg/">Steven Spielberg</a></p>
+</article>
 <article class="entry person" id="p-spinrad-norman">
 <h4><a href="/people/spinrad-norman/">Spinrad, Norman</a></h4>
 <p class="p-meta">Norman Spinrad</p>
@@ -11145,7 +11150,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Dave Theurer</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Tempest (1981)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Tempest (1981) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-thomas-bill">
@@ -11340,7 +11345,8 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/">Brainstorm (1983) &middot; Director</a></li>
 </ul>
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/the-designers-baseline-and-bench/">The Designers: Baseline and Bench</a></p>
-<p class="p-profile">Profiled at: <a href="https://theotherfuture.org/douglas-trumbull/">Douglas Trumbull</a></p></article>
+<p class="p-profile">Profiled at: <a href="https://theotherfuture.org/douglas-trumbull/">Douglas Trumbull</a></p>
+</article>
 <article class="entry person" id="p-tsukerman-slava">
 <h4><a href="/people/tsukerman-slava/">Tsukerman, Slava</a></h4>
 <p class="p-meta">Slava Tsukerman</p>
@@ -11474,7 +11480,6 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/">Knightriders (1981) &middot; Poster artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/">Q: The Winged Serpent (1982) &middot; Poster artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/">National Lampoon&#x27;s Vacation (1983) &middot; Poster artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Assassin of Gor &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Berserker &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Berserker Man &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Berserker&#x27;s Planet &middot; Cover artist</a></li>
@@ -11487,10 +11492,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">I Am a Barbarian &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Nomads of Gor &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Of Men and Monsters &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Outlaw of Gor &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/">Penetrator &middot; Sleeve artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Priest-Kings of Gor &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Raiders of Gor &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Red Sonja: Against the Prince of Hell &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Red Sonja: Demon Night &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Red Sonja: Endithor&#x27;s Daughter &middot; Cover artist</a></li>
@@ -11500,8 +11502,6 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Star Trek II: The Wrath of Khan &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Tarnsman of Gor &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Angry Ghost &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Boss of Terror &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Broken Sword &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Dragon and the George &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Fantastic Art of Boris Vallejo &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Final Reflection &middot; Cover artist</a></li>
@@ -11513,7 +11513,6 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Red Terrors &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Roar Devil &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Spotted Men &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Tarzan Books: the Ballantine republication &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Vulcan Academy Murders &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Wounded Sky &middot; Cover artist</a></li>
 </ul>
@@ -11752,7 +11751,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Silas Warner</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Castle Wolfenstein (1981)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Castle Wolfenstein (1981) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-warren-norman-j">
@@ -11769,8 +11768,8 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Howard Scott Warshaw &middot; b. 1957</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">E.T. the Extra-Terrestrial (1982)</a></li>
-<li><a href="https://theotherfuture.org/the-games-themselves/">Yars&#x27; Revenge (1982)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">E.T. the Extra-Terrestrial (1982) &middot; Designer</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Yars&#x27; Revenge (1982) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-watanabe-takeo">
@@ -11847,16 +11846,16 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Michael Whelan &middot; b. 1950</p>
 <p class="p-roles">Cover artist; Sleeve artist</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Chanur&#x27;s Venture &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Dragonflight &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Dying for Tomorrow &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Elric of Melniboné &middot; Cover artist</a></li>
-<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Foundation and Robots reissues &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Foundation&#x27;s Edge &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Kutath &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Stormbringer &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Sunfall &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Bane of the Black Sword &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Integral Trees &middot; Cover artist</a></li>
+<li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Robots of Dawn &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Sailor on the Seas of Fate &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Snow Queen &middot; Cover artist</a></li>
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The Vanishing Tower &middot; Cover artist</a></li>
@@ -11866,7 +11865,8 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">Well of Shiuan &middot; Cover artist</a></li>
 </ul>
 <p class="p-profile">Profiled at: <a href="https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/">The cover artists bench, Novel Covers directory</a></p>
-<p class="p-profile">Profiled at: <a href="https://theotherfuture.org/michael-whelan/">Michael Whelan</a></p></article>
+<p class="p-profile">Profiled at: <a href="https://theotherfuture.org/michael-whelan/">Michael Whelan</a></p>
+</article>
 <article class="entry person" id="p-whibley-burnell">
 <h4><a href="/people/whibley-burnell/">Whibley, Burnell</a></h4>
 <p class="p-meta">Burnell Whibley</p>
@@ -11880,7 +11880,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Gary Whisenhunt</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">dnd (1975)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">dnd (1975) &middot; Co-designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-whitaker-david">
@@ -11914,7 +11914,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Bob Whitehead</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Activision (1979)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Activision (1979) &middot; Co-founder</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-whitsett-carson">
@@ -12026,7 +12026,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Ken Williams &middot; b. 1954</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Mystery House (1980)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Mystery House (1980) &middot; Co-designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-williams-patrick">
@@ -12044,7 +12044,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Roberta Williams &middot; b. 1953</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Mystery House (1980)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Mystery House (1980) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-williamson-malcolm">
@@ -12134,7 +12134,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Ray Wood</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">dnd (1975)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">dnd (1975) &middot; Co-designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-woodroffe-patrick">
@@ -12151,7 +12151,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Don Woods &middot; b. 1954</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Colossal Cave Adventure (1977)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Colossal Cave Adventure (1977) &middot; Expansion</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-worth-david">
@@ -12308,7 +12308,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="p-meta">Gregory Yob</p>
 <p class="p-roles">Game designer</p>
 <ul class="p-works">
-<li><a href="https://theotherfuture.org/the-games-themselves/">Hunt the Wumpus (1973)</a></li>
+<li><a href="https://theotherfuture.org/the-games-themselves/">Hunt the Wumpus (1973) &middot; Designer</a></li>
 </ul>
 </article>
 <article class="entry person" id="p-yokoyama-seiji">
@@ -12472,7 +12472,9 @@ section[id], .site-index{scroll-margin-top:168px}
 <ul class="p-works">
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/">Special Bulletin (1983)</a></li>
 </ul>
-</article><article class="entry person" id="p-zuawski-andrzej">
+</article>
+<h3 class="p-letter" id="letter-Ż">Ż</h3>
+<article class="entry person" id="p-zuawski-andrzej">
 <h4><a href="/people/zuawski-andrzej/">Żuławski, Andrzej</a></h4>
 <p class="p-meta">Andrzej Żuławski</p>
 <p class="p-roles">Director</p>
@@ -12480,12 +12482,11 @@ section[id], .site-index{scroll-margin-top:168px}
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/">On the Silver Globe (1988)</a></li>
 </ul>
 </article>
-
 </section>
 <section class="block" id="gaps">
 <div class="shead"><span class="snum">§ 03</span><h2>What the record does not carry</h2></div>
 <p>The Films and TV directory holds 53 records that credit no director or creator at all, and most of its records credit only the director; the production design credits exist only where the mining programme has reached, 32 records so far, so cinematographers, editors of films, and most below-the-line crafts are largely absent here because the site's records do not carry them yet. Where a directory credit gives a surname only, as with the poster credit "Struzan" or the DAW house-look line naming "Gaughan" and "Whelan", the entry stands under that form, beside the same person's fuller entry where another record gives one; the site does not merge them on a guess.</p>
-<p>10 entries (Jim Burns, Richard Corben, Paul Ehrlich, Irving Fisher, Clare Winger Harris, Rowena Morrill, Paula Scher, Darrell K. Sweet, Lisa Tuttle, Pierre Wack) carry a profile but no work the site's directories record: cover artists on the Novel Covers bench whose covers are not among the directory's records, writers the Hidden Bench describes in prose rather than work lists, and futurists whose entries state no titled work in the window. They are indexed because the site profiles them; their works lists will fill as the directories grow.</p>
+<p>13 entries (Chris Achilleos, Jim Burns, Richard Corben, Paul Ehrlich, Irving Fisher, Clare Winger Harris, Eddie Jones, Rowena Morrill, Richard Powers, Paula Scher, Darrell K. Sweet, Lisa Tuttle, Pierre Wack) carry a profile but no work the site's directories record: cover artists on the Novel Covers bench whose covers are not among the directory's records, writers the Hidden Bench describes in prose rather than work lists, and futurists whose entries state no titled work in the window. They are indexed because the site profiles them; their works lists will fill as the directories grow.</p>
 <p>One credit the extraction could not take: the Films and TV directory's Space Academy record credits "Filmation, with Jack Chertok Productions" as a single string, a company credit, so Jack Chertok has no entry here until a record names him in his own right.</p>
 </section>
 <script>
@@ -12511,7 +12512,7 @@ section[id], .site-index{scroll-margin-top:168px}
       }
       h.style.display = any ? '' : 'none';
     });
-    count.textContent = q ? (shown + ' of ' + total + ' people') : (total + ' people · 1391 works listed');
+    count.textContent = q ? (shown + ' of ' + total + ' people') : (total + ' people · 2509 works listed');
   }
   input.addEventListener('input', apply);
 })();

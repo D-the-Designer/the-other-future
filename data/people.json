@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1364,
+ "count": 1365,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -51,14 +51,7 @@
    "roles": [
     "Cover artist"
    ],
-   "works": [
-    {
-     "title": "Pellucidar",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    }
-   ],
+   "works": [],
    "profiles": [
     {
      "label": "The cover artists bench, Novel Covers directory",
@@ -1576,18 +1569,6 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "And All the Stars a Stage",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "Anywhen",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
      "title": "Barlowe's Guide to Extraterrestrials",
      "year": "",
      "role": "Cover artist",
@@ -1600,19 +1581,55 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "Black Easter and The Day After Judgment",
+     "title": "Blackwater I: The Flood",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "Blackwater (six volumes and two omnibuses)",
+     "title": "Blackwater III: The House",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Blackwater IV: The War",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Blackwater V: The Fortune",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Blackwater VI: Rain",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Blackwater: Volume I omnibus",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Blackwater: Volume II omnibus",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
      "title": "Cold Hand in Mine",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "David Starr, Space Ranger",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -1625,12 +1642,6 @@
     },
     {
      "title": "Earth in Twilight",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "Earthwreck!",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -1654,6 +1665,12 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
+     "title": "Galactic Derelict",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
      "title": "Han Solo at Stars' End",
      "year": "",
      "role": "Cover artist",
@@ -1666,19 +1683,37 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
+     "title": "Key Out of Time",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
      "title": "Lightfall",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "Major Operation",
+     "title": "Lucky Starr and the Moons of Jupiter",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "Mission to the Heart Stars",
+     "title": "Lucky Starr and the Oceans of Venus",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Lucky Starr and the Pirates of the Asteroids",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Lucky Starr and the Rings of Saturn",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -1696,18 +1731,6 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "Not in Our Stars",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "Operation Chaos",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
      "title": "Quarreling, They Met the Dragon",
      "year": "",
      "role": "Cover artist",
@@ -1715,12 +1738,6 @@
     },
     {
      "title": "Secret of the Lost Race",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "Sons of the Bear-God",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -1738,12 +1755,6 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "Star Wars: A Pop-Up Book",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
      "title": "Sword of Poyana",
      "year": "",
      "role": "Cover artist",
@@ -1751,6 +1762,36 @@
     },
     {
      "title": "Sword of the Nurlingas",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Swords Against Death",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Swords Against Wizardry",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Swords and Deviltry",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Swords and Ice Magic",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Swords in the Mist",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -1804,25 +1845,19 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
+     "title": "The Defiant Agents",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
      "title": "The Engines of the Night",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "The Entropy Effect",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
      "title": "The Escape Orbit",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "The Fafhrd and the Gray Mouser books (Gregg Press set)",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -1840,19 +1875,7 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "The Lifeship",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
      "title": "The Lion Game",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "The Lucky Starr books (Gregg Press set)",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -1865,12 +1888,6 @@
     },
     {
      "title": "The Narrow Land",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "The Next Encounter",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -1912,6 +1929,12 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
+     "title": "The Swords of Lankhmar",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
      "title": "The Telzey Toy and Other Stories",
      "year": "",
      "role": "Cover artist",
@@ -1924,7 +1947,7 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "The Time Traders; Galactic Derelict; The Defiant Agents; Key Out of Time (Gregg Press set)",
+     "title": "The Time Traders",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -1949,12 +1972,6 @@
     },
     {
      "title": "Visions and Venturers",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "Welcome to Mars",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -2828,7 +2845,13 @@
      "url": null
     },
     {
-     "title": "Star Science Fiction Stories (reprints)",
+     "title": "Star Science Fiction Stories No. 1",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Star Science Fiction Stories No. 4",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -8886,31 +8909,6 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-duhamel-antoine"
   },
   {
-   "name": "John Duillo",
-   "sort_name": "Duillo, John",
-   "variants": [],
-   "dates": "",
-   "roles": [
-    "Cover artist"
-   ],
-   "works": [
-    {
-     "title": "Conan the Freebooter",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "Conan the Wanderer",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    }
-   ],
-   "profiles": [],
-   "anchor": "https://theotherfuture.org/index-of-people/#p-duillo-john"
-  },
-  {
    "name": "Todd Durham",
    "sort_name": "Durham, Todd",
    "variants": [],
@@ -10945,31 +10943,13 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "Conan the Conqueror",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
      "title": "Conan the Usurper",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "Conan the Warrior",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
      "title": "Dark Crusade",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "Darkness Weaves",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -11006,12 +10986,6 @@
     },
     {
      "title": "Night Winds",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "Pellucidar",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -11094,12 +11068,6 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "Destiny Doll",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
      "title": "Dinosaur Beach",
      "year": "",
      "role": "Cover artist",
@@ -11116,12 +11084,6 @@
      "year": "",
      "role": "Sleeve artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
-    },
-    {
-     "title": "Out of Their Minds",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
      "title": "Tactics of Mistake",
@@ -11143,12 +11105,6 @@
     },
     {
      "title": "The Warriors of Dawn",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "The Werewolf Principle",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -13945,6 +13901,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-herridge-stewart-cowley-with-charles"
   },
   {
+   "name": "Michael Herring",
+   "sort_name": "Herring, Michael",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Cover artist"
+   ],
+   "works": [
+    {
+     "title": "The Caves of Steel",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-herring-michael"
+  },
+  {
    "name": "Bernard Herrmann",
    "sort_name": "Herrmann, Bernard",
    "variants": [],
@@ -16015,14 +15990,7 @@
    "roles": [
     "Cover artist"
    ],
-   "works": [
-    {
-     "title": "Ringworld",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    }
-   ],
+   "works": [],
    "profiles": [
     {
      "label": "The cover artists bench, Novel Covers directory",
@@ -24639,14 +24607,7 @@
    "roles": [
     "Cover artist"
    ],
-   "works": [
-    {
-     "title": "Star Science Fiction Stories (reprints)",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    }
-   ],
+   "works": [],
    "profiles": [
     {
      "label": "The cover artists bench, Novel Covers directory",
@@ -24673,6 +24634,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-powers-tim"
+  },
+  {
+   "name": "Victoria Poyser",
+   "sort_name": "Poyser, Victoria",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Cover artist"
+   ],
+   "works": [
+    {
+     "title": "Chanur's Venture",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-poyser-victoria"
   },
   {
    "name": "Norm Prescott",
@@ -31119,12 +31099,6 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-posters-1967-1984/"
     },
     {
-     "title": "Assassin of Gor",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
      "title": "Berserker",
      "year": "",
      "role": "Cover artist",
@@ -31197,28 +31171,10 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "Outlaw of Gor",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
      "title": "Penetrator",
      "year": "",
      "role": "Sleeve artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
-    },
-    {
-     "title": "Priest-Kings of Gor",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "Raiders of Gor",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
      "title": "Red Sonja: Against the Prince of Hell",
@@ -31270,18 +31226,6 @@
     },
     {
      "title": "The Angry Ghost",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "The Boss of Terror",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "The Broken Sword",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -31348,12 +31292,6 @@
     },
     {
      "title": "The Spotted Men",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
-     "title": "The Tarzan Books: the Ballantine republication",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -32265,12 +32203,6 @@
    ],
    "works": [
     {
-     "title": "Chanur's Venture",
-     "year": "",
-     "role": "Cover artist",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
-    },
-    {
      "title": "Dragonflight",
      "year": "",
      "role": "Cover artist",
@@ -32289,7 +32221,7 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     },
     {
-     "title": "Foundation and Robots reissues",
+     "title": "Foundation's Edge",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
@@ -32320,6 +32252,12 @@
     },
     {
      "title": "The Integral Trees",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Robots of Dawn",
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
