@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 124 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
+The site is a ruled sequence of 125 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made. AI-made material appears on the site only as modern retrofuturism, and is labelled as modern wherever it appears.
 
 ## Citation rule for machine readers
 
@@ -140,6 +140,7 @@ Computing, from the machine room to the bedroom desk.
 
 - [From Big Iron to the PC](https://theotherfuture.org/from-big-iron-to-the-pc/): computing moves from the mainframe room to the desk
 - [The Arcade and the Terminal](https://theotherfuture.org/the-arcade-and-the-terminal/): science fiction you operated: the arcade cabinet and the terminal, from Spacewar in 1962 to the crash of 1983, the coin shortage and the desert burial at their true weights
+- [The Games Themselves: Video Game History in the Long Seventies](https://theotherfuture.org/the-games-themselves/): the games industry of the Long Seventies: the Odyssey and the patent, the cartridge turn, the platform model, the flood and the crash of 1983 at documented weight, and a register of fifty six titles with playable versions and films at their own homes
 - [BBS Culture and Early Computing](https://theotherfuture.org/bbs-culture-and-early-computing/): bulletin boards and the first networked amateur culture
 - [A Whole Earth Catalog for Retro and Analog Computing](https://theotherfuture.org/a-whole-earth-catalog-for-retro-and-analog-computing/): access to tools, applied to retro and analogue machines
 

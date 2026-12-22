@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1225,
+ "count": 1272,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -259,6 +259,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-akehi-masayuki"
+  },
+  {
+   "name": "Allan Alcorn",
+   "sort_name": "Alcorn, Allan",
+   "variants": [],
+   "dates": "b. 1948",
+   "roles": [
+    "Engineer"
+   ],
+   "works": [
+    {
+     "title": "Pong",
+     "year": "1972",
+     "role": "Engineer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-alcorn-allan"
   },
   {
    "name": "Brian W. Aldiss",
@@ -674,6 +693,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-anderson-sylvia"
   },
   {
+   "name": "Tim Anderson",
+   "sort_name": "Anderson, Tim",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Zork",
+     "year": "1977",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-anderson-tim"
+  },
+  {
    "name": "Piers Anthony",
    "sort_name": "Anthony, Piers",
    "variants": [],
@@ -887,6 +925,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-artransa"
   },
   {
+   "name": "Bruce Artwick",
+   "sort_name": "Artwick, Bruce",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Microsoft Flight Simulator",
+     "year": "1982",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-artwick-bruce"
+  },
+  {
    "name": "Isaac Asimov",
    "sort_name": "Asimov, Isaac",
    "variants": [
@@ -1091,6 +1148,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-baen-james"
+  },
+  {
+   "name": "Ralph Baer",
+   "sort_name": "Baer, Ralph",
+   "variants": [],
+   "dates": "1922 to 2014",
+   "roles": [
+    "Engineer"
+   ],
+   "works": [
+    {
+     "title": "Magnavox Odyssey",
+     "year": "1972",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-baer-ralph"
   },
   {
    "name": "Paul Baillargeon",
@@ -2454,6 +2530,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-bell-daniel"
   },
   {
+   "name": "Ian Bell",
+   "sort_name": "Bell, Ian",
+   "variants": [],
+   "dates": "b. 1962",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Elite",
+     "year": "1984",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-bell-ian"
+  },
+  {
    "name": "Pedro Bell",
    "sort_name": "Bell, Pedro",
    "variants": [],
@@ -2610,6 +2705,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-benford-gregory"
+  },
+  {
+   "name": "Joel Berez",
+   "sort_name": "Berez, Joel",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Zork I",
+     "year": "1980",
+     "role": "Z-machine co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-berez-joel"
   },
   {
    "name": "Gaston Berger",
@@ -2964,6 +3078,31 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-blake-peter"
   },
   {
+   "name": "Marc Blank",
+   "sort_name": "Blank, Marc",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Zork",
+     "year": "1977",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    },
+    {
+     "title": "Zork I",
+     "year": "1980",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-blank-marc"
+  },
+  {
    "name": "James Blish",
    "sort_name": "Blish, James",
    "variants": [],
@@ -3210,6 +3349,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-bova-ben"
   },
   {
+   "name": "Jim Bowery",
+   "sort_name": "Bowery, Jim",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Spasim",
+     "year": "1974",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-bowery-jim"
+  },
+  {
    "name": "John Boyd",
    "sort_name": "Boyd, John",
    "variants": [],
@@ -3233,6 +3391,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-boyd-john"
+  },
+  {
+   "name": "David Braben",
+   "sort_name": "Braben, David",
+   "variants": [],
+   "dates": "b. 1964",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Elite",
+     "year": "1984",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-braben-david"
   },
   {
    "name": "Leigh Brackett",
@@ -3773,6 +3950,31 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-burrill-robert-l"
+  },
+  {
+   "name": "Nolan Bushnell",
+   "sort_name": "Bushnell, Nolan",
+   "variants": [],
+   "dates": "b. 1943",
+   "roles": [
+    "Founder"
+   ],
+   "works": [
+    {
+     "title": "Computer Space",
+     "year": "1971",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    },
+    {
+     "title": "Pong",
+     "year": "1972",
+     "role": "Founder, Atari",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-bushnell-nolan"
   },
   {
    "name": "Octavia E. Butler",
@@ -5454,6 +5656,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-colla-richard-a"
   },
   {
+   "name": "Steve Colley",
+   "sort_name": "Colley, Steve",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Maze War",
+     "year": "1974",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-colley-steve"
+  },
+  {
    "name": "Michel Colombier",
    "sort_name": "Colombier, Michel",
    "variants": [],
@@ -6133,6 +6354,31 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-craft-image-harold-d-jr"
   },
   {
+   "name": "David Crane",
+   "sort_name": "Crane, David",
+   "variants": [],
+   "dates": "b. 1954",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Activision",
+     "year": "1979",
+     "role": "Co-founder",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    },
+    {
+     "title": "Pitfall!",
+     "year": "1982",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-crane-david"
+  },
+  {
    "name": "Wes Craven",
    "sort_name": "Craven, Wes",
    "variants": [],
@@ -6407,6 +6653,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-crowley-john"
   },
   {
+   "name": "Will Crowther",
+   "sort_name": "Crowther, Will",
+   "variants": [],
+   "dates": "b. 1936",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Colossal Cave Adventure",
+     "year": "1976",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-crowther-will"
+  },
+  {
    "name": "Patricia Cullen",
    "sort_name": "Cullen, Patricia",
    "variants": [],
@@ -6548,6 +6813,63 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-d-auvergne-comte-pierre"
+  },
+  {
+   "name": "Ted Dabney",
+   "sort_name": "Dabney, Ted",
+   "variants": [],
+   "dates": "1937 to 2018",
+   "roles": [
+    "Engineer"
+   ],
+   "works": [
+    {
+     "title": "Computer Space",
+     "year": "1971",
+     "role": "Engineer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-dabney-ted"
+  },
+  {
+   "name": "John Daleske",
+   "sort_name": "Daleske, John",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Empire",
+     "year": "1973",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-daleske-john"
+  },
+  {
+   "name": "Bruce Daniels",
+   "sort_name": "Daniels, Bruce",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Zork",
+     "year": "1977",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-daniels-bruce"
   },
   {
    "name": "Marc Daniels",
@@ -10657,6 +10979,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-fuller-r-buckminster"
   },
   {
+   "name": "Rob Fulop",
+   "sort_name": "Fulop, Rob",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Demon Attack",
+     "year": "1982",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-fulop-rob"
+  },
+  {
    "name": "Dennis Gabor",
    "sort_name": "Gabor, Dennis",
    "variants": [],
@@ -10767,6 +11108,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-garlington-rick"
+  },
+  {
+   "name": "Richard Garriott",
+   "sort_name": "Garriott, Richard",
+   "variants": [],
+   "dates": "b. 1961",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Ultima I",
+     "year": "1981",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-garriott-richard"
   },
   {
    "name": "Mort Garson",
@@ -11615,6 +11975,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-gordon-stuart"
+  },
+  {
+   "name": "Dan Gorlin",
+   "sort_name": "Gorlin, Dan",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Choplifter",
+     "year": "1982",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-gorlin-dan"
   },
   {
    "name": "Glenn Gould",
@@ -14396,6 +14775,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-ivers-peter"
   },
   {
+   "name": "Toru Iwatani",
+   "sort_name": "Iwatani, Toru",
+   "variants": [],
+   "dates": "b. 1955",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Pac-Man",
+     "year": "1980",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-iwatani-toru"
+  },
+  {
    "name": "Taku Izumi",
    "sort_name": "Izumi, Taku",
    "variants": [],
@@ -14581,6 +14979,31 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-jarre-maurice"
+  },
+  {
+   "name": "Eugene Jarvis",
+   "sort_name": "Jarvis, Eugene",
+   "variants": [],
+   "dates": "b. 1954",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Defender",
+     "year": "1981",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    },
+    {
+     "title": "Robotron: 2084",
+     "year": "1982",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-jarvis-eugene"
   },
   {
    "name": "Matt Jefferies",
@@ -15015,6 +15438,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-kaplan-elliot"
+  },
+  {
+   "name": "Larry Kaplan",
+   "sort_name": "Kaplan, Larry",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Activision",
+     "year": "1979",
+     "role": "Co-founder",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-kaplan-larry"
   },
   {
    "name": "Michael Kaplan",
@@ -16636,6 +17078,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-laws-maury"
   },
   {
+   "name": "Jerry Lawson",
+   "sort_name": "Lawson, Jerry",
+   "variants": [],
+   "dates": "1940 to 2011",
+   "roles": [
+    "Engineer"
+   ],
+   "works": [
+    {
+     "title": "Fairchild Channel F",
+     "year": "1976",
+     "role": "Engineering lead",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-lawson-jerry"
+  },
+  {
    "name": "Ursula K. Le Guin",
    "sort_name": "Le Guin, Ursula K.",
    "variants": [],
@@ -16726,6 +17187,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-leander-mike"
+  },
+  {
+   "name": "Dave Lebling",
+   "sort_name": "Lebling, Dave",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Zork",
+     "year": "1977",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-lebling-dave"
   },
   {
    "name": "Herbert J. Leder",
@@ -17010,6 +17490,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-levin-vasiliy"
   },
   {
+   "name": "Jim Levy",
+   "sort_name": "Levy, Jim",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Publisher"
+   ],
+   "works": [
+    {
+     "title": "Activision",
+     "year": "1979",
+     "role": "Co-founder",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-levy-jim"
+  },
+  {
    "name": "Shuki Levy",
    "sort_name": "Levy, Shuki",
    "variants": [],
@@ -17209,6 +17708,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-loewe-frederick"
+  },
+  {
+   "name": "Ed Logg",
+   "sort_name": "Logg, Ed",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Asteroids",
+     "year": "1979",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-logg-ed"
   },
   {
    "name": "Francisco Lombardo",
@@ -18262,6 +18780,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-matthews-rodney"
   },
   {
+   "name": "Rick Maurer",
+   "sort_name": "Maurer, Rick",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Programmer"
+   ],
+   "works": [
+    {
+     "title": "Space Invaders",
+     "year": "1980",
+     "role": "Programmer, 2600 port",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-maurer-rick"
+  },
+  {
    "name": "Elinor Mavor",
    "sort_name": "Mavor, Elinor",
    "variants": [],
@@ -18392,6 +18929,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-mayer-gabriele"
+  },
+  {
+   "name": "Mike Mayfield",
+   "sort_name": "Mayfield, Mike",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Programmer"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1971",
+     "role": "Programmer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-mayfield-mike"
   },
   {
    "name": "Russ Mayne",
@@ -19156,6 +19712,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-millard-r"
   },
   {
+   "name": "Alan Miller",
+   "sort_name": "Miller, Alan",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Activision",
+     "year": "1979",
+     "role": "Co-founder",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-miller-alan"
+  },
+  {
    "name": "George Miller",
    "sort_name": "Miller, George",
    "variants": [],
@@ -19322,6 +19897,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-miyamae-mitsuharu"
+  },
+  {
+   "name": "Shigeru Miyamoto",
+   "sort_name": "Miyamoto, Shigeru",
+   "variants": [],
+   "dates": "b. 1952",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Donkey Kong",
+     "year": "1981",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-miyamoto-shigeru"
   },
   {
    "name": "Kunio Miyauchi",
@@ -20422,6 +21016,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-nesmith-michael"
   },
   {
+   "name": "Doug Neubauer",
+   "sort_name": "Neubauer, Doug",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Star Raiders",
+     "year": "1980",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-neubauer-doug"
+  },
+  {
    "name": "Ira Newborn",
    "sort_name": "Newborn, Ira",
    "variants": [],
@@ -20597,6 +21210,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-nimoy-leonard"
+  },
+  {
+   "name": "Tomohiro Nishikado",
+   "sort_name": "Nishikado, Tomohiro",
+   "variants": [],
+   "dates": "b. 1944",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Space Invaders",
+     "year": "1978",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-nishikado-tomohiro"
   },
   {
    "name": "Koji Nishimura",
@@ -22999,6 +23631,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-ragland-robert-o"
   },
   {
+   "name": "Lyle Rains",
+   "sort_name": "Rains, Lyle",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Asteroids",
+     "year": "1979",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-rains-lyle"
+  },
+  {
    "name": "David Raksin",
    "sort_name": "Raksin, David",
    "variants": [],
@@ -23550,6 +24201,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-robertson-harry"
   },
   {
+   "name": "Warren Robinett",
+   "sort_name": "Robinett, Warren",
+   "variants": [],
+   "dates": "b. 1951",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Adventure",
+     "year": "1980",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-robinett-warren"
+  },
+  {
    "name": "Kim Stanley Robinson",
    "sort_name": "Robinson, Kim Stanley",
    "variants": [],
@@ -24036,6 +24706,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-russell-ken"
+  },
+  {
+   "name": "Steve Russell",
+   "sort_name": "Russell, Steve",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Programmer"
+   ],
+   "works": [
+    {
+     "title": "Spacewar!",
+     "year": "1962",
+     "role": "Programmer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-russell-steve"
   },
   {
    "name": "Thomas J. Ryan",
@@ -26436,6 +27125,44 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-smith-clive-a"
   },
   {
+   "name": "Doug Smith",
+   "sort_name": "Smith, Doug",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Lode Runner",
+     "year": "1983",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-smith-doug"
+  },
+  {
+   "name": "Matthew Smith",
+   "sort_name": "Smith, Matthew",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Manic Miner",
+     "year": "1983",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-smith-matthew"
+  },
+  {
    "name": "Wayne Smith",
    "sort_name": "Smith, Wayne",
    "variants": [],
@@ -27660,6 +28387,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-theodorakis-mikis"
+  },
+  {
+   "name": "Dave Theurer",
+   "sort_name": "Theurer, Dave",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Tempest",
+     "year": "1981",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-theurer-dave"
   },
   {
    "name": "Bill Thomas",
@@ -29288,6 +30034,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-warhola-james"
   },
   {
+   "name": "Silas Warner",
+   "sort_name": "Warner, Silas",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Castle Wolfenstein",
+     "year": "1981",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-warner-silas"
+  },
+  {
    "name": "Norman J. Warren",
    "sort_name": "Warren, Norman J.",
    "variants": [],
@@ -29311,6 +30076,31 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-warren-norman-j"
+  },
+  {
+   "name": "Howard Scott Warshaw",
+   "sort_name": "Warshaw, Howard Scott",
+   "variants": [],
+   "dates": "b. 1957",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "E.T. the Extra-Terrestrial",
+     "year": "1982",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    },
+    {
+     "title": "Yars' Revenge",
+     "year": "1982",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-warshaw-howard-scott"
   },
   {
    "name": "Takeo Watanabe",
@@ -29639,6 +30429,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-whibley-burnell"
   },
   {
+   "name": "Gary Whisenhunt",
+   "sort_name": "Whisenhunt, Gary",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "dnd",
+     "year": "1975",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-whisenhunt-gary"
+  },
+  {
    "name": "David Whitaker",
    "sort_name": "Whitaker, David",
    "variants": [],
@@ -29706,6 +30515,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-white-ted"
+  },
+  {
+   "name": "Bob Whitehead",
+   "sort_name": "Whitehead, Bob",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Activision",
+     "year": "1979",
+     "role": "Co-founder",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-whitehead-bob"
   },
   {
    "name": "Ian Whittaker",
@@ -29993,6 +30821,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-williams-john"
   },
   {
+   "name": "Ken Williams",
+   "sort_name": "Williams, Ken",
+   "variants": [],
+   "dates": "b. 1954",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Mystery House",
+     "year": "1980",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-williams-ken"
+  },
+  {
    "name": "Patrick Williams",
    "sort_name": "Williams, Patrick",
    "variants": [],
@@ -30022,6 +30869,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-williams-patrick"
+  },
+  {
+   "name": "Roberta Williams",
+   "sort_name": "Williams, Roberta",
+   "variants": [],
+   "dates": "b. 1953",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Mystery House",
+     "year": "1980",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-williams-roberta"
   },
   {
    "name": "Malcolm Williamson",
@@ -30253,6 +31119,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-wollheim-donald-a"
   },
   {
+   "name": "Ray Wood",
+   "sort_name": "Wood, Ray",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "dnd",
+     "year": "1975",
+     "role": "Co-designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-wood-ray"
+  },
+  {
    "name": "Patrick Woodroffe",
    "sort_name": "Woodroffe, Patrick",
    "variants": [],
@@ -30275,6 +31160,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-woodroffe-patrick"
+  },
+  {
+   "name": "Don Woods",
+   "sort_name": "Woods, Don",
+   "variants": [],
+   "dates": "b. 1954",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Colossal Cave Adventure",
+     "year": "1977",
+     "role": "Expansion",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-woods-don"
   },
   {
    "name": "David Worth",
@@ -30582,6 +31486,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-yermash-andrey"
+  },
+  {
+   "name": "Gregory Yob",
+   "sort_name": "Yob, Gregory",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Game designer"
+   ],
+   "works": [
+    {
+     "title": "Hunt the Wumpus",
+     "year": "1973",
+     "role": "Designer",
+     "url": "https://theotherfuture.org/the-games-themselves/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-yob-gregory"
   },
   {
    "name": "Noriaki Yuasa",
