@@ -30,6 +30,9 @@
         --shadow: 0 1px 2px rgba(16, 21, 27, 0.08);
         color-scheme: light;
       }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#10151b; --surface:#171e26; --surface-2:#1d2630; --ink:#ece7da; --muted:#9a9587; --faint:#9a9587; --line:#2c3640; --line-strong:#4a5866; --accent:#c7502b; --accent-ink:#f0926e; --track:#2c3640; --shadow:0 1px 2px rgba(0,0,0,.45); }
+  }
       * { box-sizing: border-box; }
       html { -webkit-text-size-adjust: 100%; scroll-padding-top: 24px; }
       body {
@@ -708,7 +711,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
             <h3>People and cultures</h3>
             <p class="idx-note">Stops 21 to 42. The communities inside the future, named one by one.</p>
             <ul class="idx-list">
-              <li><span class="no">21</span><a href="/afrofuturism-and-black-sf-in-the-long-seventies/" data-space-slug="afrofuturism-and-black-sf-in-the-long-seventies">Afrofuturism and Black SF in the Long Seventies</a> <span class="d">: the label, the music, the fiction</span></li>
+              <li><span class="no">21</span><a href="/black-writers-and-black-sf-in-the-long-seventies/" data-space-slug="black-writers-and-black-sf-in-the-long-seventies">Black Writers and Black SF in the Long Seventies</a> <span class="d">: the writers, the music, the fiction, and the label that followed</span></li>
               <li><span class="no">22</span><a href="/gender-in-the-70s-through-the-media/" data-space-slug="gender-in-the-70s-through-the-media">Gender in the 70s, Through the Media</a> <span class="d">: the decade's women, and the men beside them, as its media made them</span></li>
               <li><span class="no">23</span><a href="/masculinity-in-the-long-seventies/" data-space-slug="masculinity-in-the-long-seventies">Masculinity in the Long Seventies</a> <span class="d">: the Playboy movement, the Company Man, and the underground</span></li>
               <li><span class="no">24</span><a href="/sci-fi-music-and-a-new-queer-dialectic/" data-space-slug="sci-fi-music-and-a-new-queer-dialectic">Sci-Fi, Music, and a New Queer Dialectic</a> <span class="d">: science fiction and music find a new register after Stonewall</span></li>
@@ -1317,6 +1320,21 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
         },
 
         /* ---------------- Comics magazines ---------------- */
+        {
+          t: "Métal Hurlant", cat: "comics", start: 1975, end: 1987,
+          run: "Jan 1975 to Jul 1987 (133 issues); revived 2002 to 2004 and again from 2021, outside the window",
+          freq: "Quarterly at launch, bimonthly from issue 7, monthly from issue 9 (Sep 1976)",
+          pub: "Les Humanoïdes Associés, Paris (Hachette bought the title in 1985)",
+          ed: "Jean-Pierre Dionnet, founding editor, replaced in 1985 by C. Fromental; a new team from issue 123 (Sep 1986), C. Generot editor in chief for the final phase",
+          body: "Created in December 1974 by Jean Giraud (Moebius) and Philippe Druillet, together with journalist and writer Jean-Pierre Dionnet and financial director Bernard Farkas, who founded Les Humanoïdes Associés to publish it; the first issue appeared in January 1975. Conceived as a high quality showcase for French science fiction artists, it mixed comics with articles on science fiction books and films, and carried work by Druillet, Moebius, Enki Bilal, Caza, Richard Corben and Jacques Tardi. In 1977 its material was licensed in English as Heavy Metal in the United States. It ceased publication in 1987 with issue 133.",
+          flags: [
+            { tag: "Dating note", text: "The SFE gives the last issue as August 1987; Wikipedia and the Comics Journal notices it cites give July 1987. July is used here pending a physical copy of issue 133." }
+          ],
+          links: [
+            ["Science Fiction Encyclopedia entry", "https://sf-encyclopedia.com/entry/metal_hurlant"],
+            ["Métal Hurlant, Wikipedia", "https://en.wikipedia.org/wiki/M%C3%A9tal_Hurlant"]
+          ]
+        },
         {
           t: "Heavy Metal", cat: "comics", start: 1977, end: 2023,
           run: "Apr 1977 to 2023 (original series)", freq: "Monthly 1977–1985, quarterly from 1986; glossy full-colour magazine format",
