@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1272,
+ "count": 1364,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -666,6 +666,12 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
     {
+     "title": "Joe 90",
+     "year": "1968",
+     "role": "Creator",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "UFO",
      "year": "1970",
      "role": "Creator",
@@ -710,6 +716,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-anderson-tim"
+  },
+  {
+   "name": "Jean-Jacques Annaud",
+   "sort_name": "Annaud, Jean-Jacques",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Quest for Fire",
+     "year": "1981",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-annaud-jean-jacques"
   },
   {
    "name": "Piers Anthony",
@@ -1294,6 +1319,12 @@
      "year": "1978",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Fire and Ice",
+     "year": "1983",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
    "profiles": [],
@@ -1415,6 +1446,12 @@
     {
      "title": "Metalstorm: The Destruction of Jared-Syn",
      "year": "1983",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Mutant",
+     "year": "1984",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
@@ -2549,6 +2586,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-bell-ian"
   },
   {
+   "name": "Maggie Bell",
+   "sort_name": "Bell, Maggie",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "She",
+     "year": "1984",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-bell-maggie"
+  },
+  {
    "name": "Pedro Bell",
    "sort_name": "Bell, Pedro",
    "variants": [],
@@ -3147,6 +3203,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-bloods-the"
   },
   {
+   "name": "Don Bluth",
+   "sort_name": "Bluth, Don",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Secret of NIMH",
+     "year": "1982",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-bluth-don"
+  },
+  {
    "name": "Michael Boddicker",
    "sort_name": "Boddicker, Michael",
    "variants": [],
@@ -3221,6 +3296,12 @@
     {
      "title": "Zardoz",
      "year": "1974",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Excalibur",
+     "year": "1981",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
@@ -3513,6 +3594,24 @@
      "year": "1977",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Battle of the Stars",
+     "year": "1978",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "War of the Robots",
+     "year": "1978",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Star Odyssey",
+     "year": "1979",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
    "profiles": [],
@@ -3599,6 +3698,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-broderick-damien"
+  },
+  {
+   "name": "John C. Broderick",
+   "sort_name": "Broderick, John C.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Warrior and the Sorceress",
+     "year": "1984",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-broderick-john-c"
   },
   {
    "name": "Martin Brody",
@@ -3717,6 +3835,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-brunner-robert-f"
+  },
+  {
+   "name": "Bruce Bryant",
+   "sort_name": "Bryant, Bruce",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Lifepod",
+     "year": "1981",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-bryant-bruce"
   },
   {
    "name": "Zbigniew Brzezinski",
@@ -4155,6 +4292,50 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-cadigan-pat"
   },
   {
+   "name": "Juan José García Caffi",
+   "sort_name": "Caffi, Juan José García",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Journey to the Centre of the Earth",
+     "year": "1977",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Supersonic Man",
+     "year": "1979",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-caffi-juan-jose-garcia"
+  },
+  {
+   "name": "Juan Carlos Calderón",
+   "sort_name": "Calderón, Juan Carlos",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Journey to the Centre of the Earth",
+     "year": "1977",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-calderon-juan-carlos"
+  },
+  {
    "name": "Italo Calvino",
    "sort_name": "Calvino, Italo",
    "variants": [],
@@ -4385,6 +4566,12 @@
     {
      "title": "The Day Time Ended",
      "year": "1979",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Mutant",
+     "year": "1984",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
@@ -4708,6 +4895,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-cazan-mircea-toia-calin"
   },
   {
+   "name": "Luigi Ceccarelli",
+   "sort_name": "Ceccarelli, Luigi",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Rats: Night of Terror",
+     "year": "1984",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-ceccarelli-luigi"
+  },
+  {
    "name": "Jack L. Chalker",
    "sort_name": "Chalker, Jack L.",
    "variants": [],
@@ -4750,6 +4956,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-chalopin-jean"
+  },
+  {
+   "name": "Frankie Chan",
+   "sort_name": "Chan, Frankie",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "The Super Inframan",
+     "year": "1975",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-chan-frankie"
   },
   {
    "name": "Chantrell",
@@ -4843,6 +5068,31 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-chase-thomas"
+  },
+  {
+   "name": "Vladimir Chernyshev",
+   "sort_name": "Chernyshev, Vladimir",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Moscow-Cassiopeia",
+     "year": "1974",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Teens in the Universe",
+     "year": "1975",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-chernyshev-vladimir"
   },
   {
    "name": "Vladimir Chernyshyov",
@@ -5109,6 +5359,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-ciani-suzanne"
+  },
+  {
+   "name": "Matt Cimber",
+   "sort_name": "Cimber, Matt",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Hundra",
+     "year": "1983",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-cimber-matt"
   },
   {
    "name": "Stelvio Cipriani",
@@ -5569,6 +5838,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-cohen-larry"
   },
   {
+   "name": "Robert Cohen-Solal",
+   "sort_name": "Cohen-Solal, Robert",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Les Shadoks",
+     "year": "1968",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-cohen-solal-robert"
+  },
+  {
    "name": "Harley Cokeliss",
    "sort_name": "Cokeliss, Harley",
    "variants": [],
@@ -5642,6 +5930,12 @@
     {
      "title": "The Questor Tapes",
      "year": "1974",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "The UFO Incident",
+     "year": "1975",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
@@ -5814,6 +6108,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-compton-richard"
+  },
+  {
+   "name": "Antonio Díaz Conde",
+   "sort_name": "Conde, Antonio Díaz",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Santo vs. the Martian Invasion",
+     "year": "1967",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-conde-antonio-diaz"
   },
   {
    "name": "John Coney",
@@ -6062,6 +6375,12 @@
    ],
    "works": [
     {
+     "title": "Ator, the Fighting Eagle",
+     "year": "1982",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "Texas Gladiators",
      "year": "1982",
      "role": "Composer",
@@ -6165,6 +6484,12 @@
     {
      "title": "Phantasm",
      "year": "1979",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "The Beastmaster",
+     "year": "1982",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
@@ -6415,6 +6740,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-crayola-the-red"
+  },
+  {
+   "name": "Alfredo B. Crevenna",
+   "sort_name": "Crevenna, Alfredo B.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Santo vs. the Martian Invasion",
+     "year": "1967",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-crevenna-alfredo-b"
   },
   {
    "name": "Bob Crewe",
@@ -6780,6 +7124,12 @@
    ],
    "works": [
     {
+     "title": "Ator, the Fighting Eagle",
+     "year": "1982",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "Texas Gladiators",
      "year": "1982",
      "role": "Director",
@@ -6851,6 +7201,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-daleske-john"
+  },
+  {
+   "name": "Georgiy Daneliya",
+   "sort_name": "Daneliya, Georgiy",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Kin-dza-dza!",
+     "year": "1986",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-daneliya-georgiy"
   },
   {
    "name": "Bruce Daniels",
@@ -7217,6 +7586,12 @@
    ],
    "works": [
     {
+     "title": "Ironmaster",
+     "year": "1983",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "Yor, the Hunter from the Future",
      "year": "1983",
      "role": "Composer",
@@ -7369,9 +7744,27 @@
    ],
    "works": [
     {
+     "title": "The Sea Urchin Chair",
+     "year": "1967",
+     "role": ", designed as a student: a spheroid foam form that compresses and conforms to the sitter. United States Patent 3,495,874, filed 12 February 1968, names Dean as inventor and the Royal College of Art as assignor; a prototype is held by the Victoria and Albert Museum",
+     "url": null
+    },
+    {
+     "title": "Gun",
+     "year": "1968",
+     "role": ", his first album cover, adapted from a thesis sketchbook design; then the breakthrough year, Osibisa and Fragile, his first Yes cover (both 1971). Sleeves as the Album Covers directory holds them run through Yessongs and Tales from Topographic Oceans (1973), Relayer (1974), Drama (1980) and Asia (1982)",
+     "url": null
+    },
+    {
+     "title": "Landscape seating for Upstairs",
+     "year": "1968",
+     "role": ", the disco above Ronnie Scott’s Jazz Club in Soho: sloping foam terrain to be sat in and walked through, and the club connection that led to his first sleeve",
+     "url": null
+    },
+    {
      "title": "Views",
      "year": "1975",
-     "role": "Writer",
+     "role": "Writer · , his own book, with Dominy Hamilton and Carla Capalbo, and the founding of the publishing houses that became Dragon’s Dream and Paper Tiger; Magnetic Storm (1984), with Martyn Dean, at the window’s close",
      "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-views-1975"
     },
     {
@@ -7465,6 +7858,18 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
     },
     {
+     "title": "The Virgin Records Twins logo",
+     "year": "",
+     "role": ", designed 1970 and in use from 1973; the Fly Records logo and hand lettering, including for Marc Bolan releases, the Bolan detail at single source, and the Osibisa logo (1971) stand in the same drawn lettering record",
+     "url": null
+    },
+    {
+     "title": "The Yes bubble logotype",
+     "year": "",
+     "role": ", designed 1971 to 1972 and first used on Close to the Edge (1972), with hand lettering and, with his brother Martyn Dean, the Yes stage sets: one design system across sleeve, lettering and stage",
+     "url": null
+    },
+    {
      "title": "Woyaya",
      "year": "",
      "role": "Sleeve artist",
@@ -7491,6 +7896,10 @@
     {
      "label": "The sleeve artists bench, Album Covers directory",
      "url": "https://theotherfuture.org/directory-of-sci-fi-album-covers-1967-1984/"
+    },
+    {
+     "label": "The Designers: Baseline and Bench",
+     "url": "https://theotherfuture.org/the-designers-baseline-and-bench/"
     },
     {
      "label": "Roger Dean",
@@ -7691,6 +8100,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-demicheli-hugo-fregonese-tulio"
   },
   {
+   "name": "Tulio Demicheli",
+   "sort_name": "Demicheli, Tulio",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Assignment Terror",
+     "year": "1970",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-demicheli-tulio"
+  },
+  {
    "name": "Ruggero Deodato",
    "sort_name": "Deodato, Ruggero",
    "variants": [],
@@ -7784,6 +8212,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-design-paula-scher-illustration-roger-huyssen-lettering-gerard-huerta"
+  },
+  {
+   "name": "Bernard Deyriès",
+   "sort_name": "Deyriès, Bernard",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Creator"
+   ],
+   "works": [
+    {
+     "title": "The Mysterious Cities of Gold",
+     "year": "1982",
+     "role": "Creator",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-deyries-bernard"
   },
   {
    "name": "Osamu Dezaki",
@@ -8080,6 +8527,12 @@
     {
      "title": "The Alien Factor",
      "year": "1978",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Fiend",
+     "year": "1980",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
@@ -8924,6 +9377,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-elson-peter"
+  },
+  {
+   "name": "Robert Emenegger",
+   "sort_name": "Emenegger, Robert",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Lifepod",
+     "year": "1981",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-emenegger-robert"
   },
   {
    "name": "Roland Emmerich",
@@ -9780,6 +10252,12 @@
     "Composer"
    ],
    "works": [
+    {
+     "title": "Assignment Terror",
+     "year": "1970",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
     {
      "title": "Assignment: Terror",
      "year": "1970",
@@ -10864,6 +11342,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-fuest-robert"
   },
   {
+   "name": "Jun Fukamachi",
+   "sort_name": "Fukamachi, Jun",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "The Phoenix",
+     "year": "1978",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-fukamachi-jun"
+  },
+  {
    "name": "Kinji Fukasaku",
    "sort_name": "Fukasaku, Kinji",
    "variants": [],
@@ -10926,6 +11423,12 @@
      "year": "1974",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "The War in Space",
+     "year": "1977",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
    "profiles": [],
@@ -10940,6 +11443,12 @@
     "Director"
    ],
    "works": [
+    {
+     "title": "Conquest",
+     "year": "1983",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
     {
      "title": "The New Gladiators",
      "year": "1984",
@@ -11167,6 +11676,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-gascoigne-brian"
   },
   {
+   "name": "Ed Gatchalian",
+   "sort_name": "Gatchalian, Ed",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Stryker",
+     "year": "1983",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-gatchalian-ed"
+  },
+  {
    "name": "Gaughan",
    "sort_name": "Gaughan",
    "variants": [],
@@ -11320,6 +11848,12 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
     {
+     "title": "Joe 90",
+     "year": "1968",
+     "role": "Creator",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "UFO",
      "year": "1970",
      "role": "Creator",
@@ -11465,6 +11999,24 @@
      "year": "1977",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Battle of the Stars",
+     "year": "1978",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "War of the Robots",
+     "year": "1978",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Star Odyssey",
+     "year": "1979",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
    "profiles": [],
@@ -11570,6 +12122,44 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-girault-jean"
+  },
+  {
+   "name": "William Girdler",
+   "sort_name": "Girdler, William",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Manitou",
+     "year": "1978",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-girdler-william"
+  },
+  {
+   "name": "Richard Girvin",
+   "sort_name": "Girvin, Richard",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "The Alpha Incident",
+     "year": "1978",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-girvin-richard"
   },
   {
    "name": "Claudio Gizzi",
@@ -11714,6 +12304,12 @@
    ],
    "works": [
     {
+     "title": "The UFO Incident",
+     "year": "1975",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "Prototype",
      "year": "1983",
      "role": "Composer",
@@ -11817,7 +12413,19 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
     {
+     "title": "The Secret of NIMH",
+     "year": "1982",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "Runaway",
+     "year": "1984",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Supergirl",
      "year": "1984",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
@@ -12105,6 +12713,12 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
     {
+     "title": "Joe 90",
+     "year": "1968",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "Thunderbird 6",
      "year": "1968",
      "role": "Composer",
@@ -12275,6 +12889,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-griffin-rick"
+  },
+  {
+   "name": "Charles B. Griffith",
+   "sort_name": "Griffith, Charles B.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Up from the Depths",
+     "year": "1979",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-griffith-charles-b"
   },
   {
    "name": "Sutton E. Griggs",
@@ -13057,6 +13690,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-hayes-john"
   },
   {
+   "name": "Justin Hayward",
+   "sort_name": "Hayward, Justin",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "She",
+     "year": "1984",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-hayward-justin"
+  },
+  {
    "name": "Richard T. Heffron",
    "sort_name": "Heffron, Richard T.",
    "variants": [],
@@ -13216,6 +13868,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-henry-buck"
+  },
+  {
+   "name": "Jim Henson",
+   "sort_name": "Henson, Jim",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Dark Crystal",
+     "year": "1982",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-henson-jim"
   },
   {
    "name": "Frank Herbert",
@@ -13455,6 +14126,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-hill-george-roy"
+  },
+  {
+   "name": "Jack Hill",
+   "sort_name": "Hill, Jack",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Sorceress",
+     "year": "1982",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-hill-jack"
   },
   {
    "name": "James Hill",
@@ -13865,6 +14555,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-holcomb-rod"
   },
   {
+   "name": "Lee Holdridge",
+   "sort_name": "Holdridge, Lee",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "The Beastmaster",
+     "year": "1982",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-holdridge-lee"
+  },
+  {
    "name": "Robert Holdstock",
    "sort_name": "Holdstock, Robert",
    "variants": [],
@@ -13957,6 +14666,12 @@
     {
      "title": "Space Amoeba",
      "year": "1970",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Terror of Mechagodzilla",
+     "year": "1975",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
@@ -14090,7 +14805,19 @@
    ],
    "works": [
     {
+     "title": "Up from the Depths",
+     "year": "1979",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "Battle Beyond the Stars",
+     "year": "1980",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Humanoids from the Deep",
      "year": "1980",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
@@ -14120,6 +14847,12 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
     {
+     "title": "Testament",
+     "year": "1983",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "Star Trek III: The Search for Spock",
      "year": "1984",
      "role": "Composer",
@@ -14127,6 +14860,12 @@
     },
     {
      "title": "Cocoon",
+     "year": "1985",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Wizards of the Lost Kingdom",
      "year": "1985",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
@@ -14545,6 +15284,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-hungsberg-gottfried"
   },
   {
+   "name": "Kon Ichikawa",
+   "sort_name": "Ichikawa, Kon",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Phoenix",
+     "year": "1978",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-ichikawa-kon"
+  },
+  {
    "name": "Akira Ifukube",
    "sort_name": "Ifukube, Akira",
    "variants": [],
@@ -14580,6 +15338,12 @@
     {
      "title": "Godzilla vs. Gigan",
      "year": "1972",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Terror of Mechagodzilla",
+     "year": "1975",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
@@ -14685,6 +15449,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-ippoliti-silvano"
+  },
+  {
+   "name": "Ciro Ippolito",
+   "sort_name": "Ippolito, Ciro",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Alien 2: On Earth",
+     "year": "1980",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-ippolito-ciro"
   },
   {
    "name": "Richard Irving",
@@ -14832,6 +15615,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-izumiya-shigeru"
   },
   {
+   "name": "Çetin İnanç",
+   "sort_name": "İnanç, Çetin",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Man Who Saved the World",
+     "year": "1982",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-inanc-cetin"
+  },
+  {
    "name": "Barry E. Jackson",
    "sort_name": "Jackson, Barry E.",
    "variants": [],
@@ -14849,6 +15651,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-jackson-barry-e"
+  },
+  {
+   "name": "Mick Jackson",
+   "sort_name": "Jackson, Mick",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Threads",
+     "year": "1984",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-jackson-mick"
   },
   {
    "name": "Ejler Jakobsson",
@@ -15028,6 +15849,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-jefferies-matt"
+  },
+  {
+   "name": "Jeon Jeong-keun",
+   "sort_name": "Jeong-keun, Jeon",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Yongary, Monster from the Deep",
+     "year": "1967",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-jeong-keun-jeon"
   },
   {
    "name": "Norman Jewison",
@@ -15235,6 +16075,31 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-jones-peter-andrew"
   },
   {
+   "name": "Trevor Jones",
+   "sort_name": "Jones, Trevor",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Excalibur",
+     "year": "1981",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "The Dark Crystal",
+     "year": "1982",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-jones-trevor"
+  },
+  {
    "name": "Franz Joseph",
    "sort_name": "Joseph, Franz",
    "variants": [],
@@ -15413,6 +16278,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-kamler-piotr"
+  },
+  {
+   "name": "Gia Kancheli",
+   "sort_name": "Kancheli, Gia",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Kin-dza-dza!",
+     "year": "1986",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-kancheli-gia"
   },
   {
    "name": "Elliot Kaplan",
@@ -15871,6 +16755,44 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-keynes-john-maynard"
   },
   {
+   "name": "Usha Khanna",
+   "sort_name": "Khanna, Usha",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Chand Par Chadayee",
+     "year": "1967",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-khanna-usha"
+  },
+  {
+   "name": "Kim Ki-duk",
+   "sort_name": "Ki-duk, Kim",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Yongary, Monster from the Deep",
+     "year": "1967",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-ki-duk-kim"
+  },
+  {
    "name": "Shunsuke Kikuchi",
    "sort_name": "Kikuchi, Shunsuke",
    "variants": [],
@@ -15900,6 +16822,24 @@
     {
      "title": "Gamera vs. Zigra",
      "year": "1971",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "UFO Robot Grendizer",
+     "year": "1975",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "San Ku Kai",
+     "year": "1978",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Gamera: Super Monster",
+     "year": "1980",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
@@ -16304,6 +17244,12 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
     {
+     "title": "In the Dust of Stars",
+     "year": "1976",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "In the Dust of the Stars",
      "year": "1976",
      "role": "Director",
@@ -16428,6 +17374,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-korty-john"
   },
   {
+   "name": "Andrzej Korzyński",
+   "sort_name": "Korzyński, Andrzej",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "On the Silver Globe",
+     "year": "1988",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-korzynski-andrzej"
+  },
+  {
    "name": "Alex Grasshoff / Tsugunobu Kotani",
    "sort_name": "Kotani, Alex Grasshoff / Tsugunobu",
    "variants": [],
@@ -16447,6 +17412,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-kotani-alex-grasshoff-tsugunobu"
   },
   {
+   "name": "Tsugunob Kotani",
+   "sort_name": "Kotani, Tsugunob",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Bermuda Depths",
+     "year": "1978",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-kotani-tsugunob"
+  },
+  {
    "name": "Bernard L. Kowalski",
    "sort_name": "Kowalski, Bernard L.",
    "variants": [],
@@ -16464,6 +17448,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-kowalski-bernard-l"
+  },
+  {
+   "name": "William Kraft",
+   "sort_name": "Kraft, William",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Fire and Ice",
+     "year": "1983",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-kraft-william"
   },
   {
    "name": "Bernard Krause",
@@ -16595,6 +17598,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-kubrick-stanley"
+  },
+  {
+   "name": "Junji Kurata",
+   "sort_name": "Kurata, Junji",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Legend of Dinosaurs and Monster Birds",
+     "year": "1977",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-kurata-junji"
   },
   {
    "name": "Henryk Kuźniak",
@@ -16861,6 +17883,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-lanza-anthony"
   },
   {
+   "name": "Yakov Lapinsky",
+   "sort_name": "Lapinsky, Yakov",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "The Andromeda Nebula",
+     "year": "1967",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-lapinsky-yakov"
+  },
+  {
    "name": "Tito Larriva",
    "sort_name": "Larriva, Tito",
    "variants": [],
@@ -17072,6 +18113,12 @@
      "year": "1977",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "The Bermuda Depths",
+     "year": "1978",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
    "profiles": [],
@@ -17227,6 +18274,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-leder-herbert-j"
   },
   {
+   "name": "Paul Leder",
+   "sort_name": "Leder, Paul",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "A*P*E",
+     "year": "1976",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-leder-paul"
+  },
+  {
    "name": "Tanith Lee",
    "sort_name": "Lee, Tanith",
    "variants": [],
@@ -17277,6 +18343,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-lefevre-raymond"
   },
   {
+   "name": "Michel Legrand",
+   "sort_name": "Legrand, Michel",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "The Phoenix",
+     "year": "1978",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-legrand-michel"
+  },
+  {
    "name": "Stanisław Lem",
    "sort_name": "Lem, Stanisław",
    "variants": [],
@@ -17319,6 +18404,12 @@
     {
      "title": "Nightmare City",
      "year": "1980",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Ironmaster",
+     "year": "1983",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
@@ -17511,7 +18602,9 @@
   {
    "name": "Shuki Levy",
    "sort_name": "Levy, Shuki",
-   "variants": [],
+   "variants": [
+    "Western version"
+   ],
    "dates": "",
    "roles": [
     "Composer"
@@ -17520,6 +18613,12 @@
     {
      "title": "Ulysses 31",
      "year": "1981",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "The Mysterious Cities of Gold",
+     "year": "1982",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
@@ -17670,6 +18769,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-lisberger-steven"
+  },
+  {
+   "name": "Lynne Littman",
+   "sort_name": "Littman, Lynne",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Testament",
+     "year": "1983",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-littman-lynne"
   },
   {
    "name": "Vasiliy Livanov",
@@ -18356,6 +19474,12 @@
    ],
    "works": [
     {
+     "title": "Hawk the Slayer",
+     "year": "1980",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "Prisoners of the Lost Universe",
      "year": "1983",
      "role": "Director",
@@ -18502,6 +19626,12 @@
     "Director"
    ],
    "works": [
+    {
+     "title": "Island of the Fishmen",
+     "year": "1979",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
     {
      "title": "2019, After the Fall of New York",
      "year": "1983",
@@ -18754,6 +19884,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-matsuyama-yushi"
+  },
+  {
+   "name": "Bruno Mattei",
+   "sort_name": "Mattei, Bruno",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Rats: Night of Terror",
+     "year": "1984",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-mattei-bruno"
   },
   {
    "name": "Rodney Matthews",
@@ -19561,6 +20710,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-melle-gil"
   },
   {
+   "name": "Ho Meng-hua",
+   "sort_name": "Meng-hua, Ho",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Mighty Peking Man",
+     "year": "1977",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-meng-hua-ho"
+  },
+  {
    "name": "Judith Merril",
    "sort_name": "Merril, Judith",
    "variants": [
@@ -19691,6 +20859,44 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-michael-edouard"
+  },
+  {
+   "name": "Luciano Michelini",
+   "sort_name": "Michelini, Luciano",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Island of the Fishmen",
+     "year": "1979",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-michelini-luciano"
+  },
+  {
+   "name": "John Milius",
+   "sort_name": "Milius, John",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Conan the Barbarian",
+     "year": "1982",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-milius-john"
   },
   {
    "name": "R. Millard",
@@ -20224,6 +21430,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-morgan-john-w"
   },
   {
+   "name": "Hiroshi Morioka",
+   "sort_name": "Morioka, Hiroshi",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "San Ku Kai",
+     "year": "1978",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-morioka-hiroshi"
+  },
+  {
    "name": "Kenichiro Morioka",
    "sort_name": "Morioka, Kenichiro",
    "variants": [],
@@ -20341,6 +21566,12 @@
     {
      "title": "The Thing",
      "year": "1982",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Hundra",
+     "year": "1983",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
@@ -20685,6 +21916,31 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-nadel-arthur-h"
   },
   {
+   "name": "Go Nagai",
+   "sort_name": "Nagai, Go",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Creator"
+   ],
+   "works": [
+    {
+     "title": "UFO Robot Grendizer",
+     "year": "1975",
+     "role": "Creator",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Star Fleet",
+     "year": "1980",
+     "role": "Creator",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-nagai-go"
+  },
+  {
    "name": "Shusei Nagaoka",
    "sort_name": "Nagaoka, Shusei",
    "variants": [],
@@ -20995,6 +22251,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-nelson-ray-faraday"
+  },
+  {
+   "name": "Avi Nesher",
+   "sort_name": "Nesher, Avi",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "She",
+     "year": "1984",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-nesher-avi"
   },
   {
    "name": "Michael Nesmith",
@@ -21494,6 +22769,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-norman-john"
   },
   {
+   "name": "Alex North",
+   "sort_name": "North, Alex",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Dragonslayer",
+     "year": "1981",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-north-alex"
+  },
+  {
    "name": "Andre Norton",
    "sort_name": "Norton, Andre",
    "variants": [
@@ -21831,6 +23125,44 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-o-connolly-jim"
   },
   {
+   "name": "Russell O'Malley",
+   "sort_name": "O'Malley, Russell",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Up from the Depths",
+     "year": "1979",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-o-malley-russell"
+  },
+  {
+   "name": "Robert Vincent O'Neil",
+   "sort_name": "O'Neil, Robert Vincent",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Wonder Women",
+     "year": "1973",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-o-neil-robert-vincent"
+  },
+  {
    "name": "Gerard K. O'Neill",
    "sort_name": "O'Neill, Gerard K.",
    "variants": [],
@@ -21906,6 +23238,12 @@
      "year": "1983",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Deathstalker",
+     "year": "1983",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
    "profiles": [],
@@ -21972,6 +23310,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-okawara-kunio"
+  },
+  {
+   "name": "Héctor Olivera",
+   "sort_name": "Olivera, Héctor",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Wizards of the Lost Kingdom",
+     "year": "1985",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-olivera-hector"
   },
   {
    "name": "Hideo Onchi",
@@ -22097,6 +23454,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-oshii-mamoru"
+  },
+  {
+   "name": "Frank Oz",
+   "sort_name": "Oz, Frank",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Dark Crystal",
+     "year": "1982",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-oz-frank"
   },
   {
    "name": "Hasan Ozbekhan",
@@ -22290,6 +23666,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-papuzza"
   },
   {
+   "name": "Zafer Par",
+   "sort_name": "Par, Zafer",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Badi",
+     "year": "1984",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-par-zafer"
+  },
+  {
    "name": "Giulio Paradisi",
    "sort_name": "Paradisi, Giulio",
    "variants": [],
@@ -22466,6 +23861,44 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-peek-kevin"
+  },
+  {
+   "name": "Barbara Peeters",
+   "sort_name": "Peeters, Barbara",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Humanoids from the Deep",
+     "year": "1980",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-peeters-barbara"
+  },
+  {
+   "name": "Gino Peguri",
+   "sort_name": "Peguri, Gino",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Supersonic Man",
+     "year": "1979",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-peguri-gino"
   },
   {
    "name": "David Pelham",
@@ -23029,6 +24462,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-polak-fred"
   },
   {
+   "name": "Basil Poledouris",
+   "sort_name": "Poledouris, Basil",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Conan the Barbarian",
+     "year": "1982",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-poledouris-basil"
+  },
+  {
    "name": "Mark Kovalyov / Vladimir Polin",
    "sort_name": "Polin, Mark Kovalyov / Vladimir",
    "variants": [],
@@ -23424,6 +24876,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-pynchon-thomas"
   },
   {
+   "name": "Albert Pyun",
+   "sort_name": "Pyun, Albert",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Sword and the Sorcerer",
+     "year": "1982",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-pyun-albert"
+  },
+  {
    "name": "Andrzej Pągowski",
    "sort_name": "Pągowski, Andrzej",
    "variants": [],
@@ -23560,6 +25031,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-radford-michael"
+  },
+  {
+   "name": "Bruce Mac Rae",
+   "sort_name": "Rae, Bruce Mac",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "A*P*E",
+     "year": "1976",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-rae-bruce-mac"
   },
   {
    "name": "Michael Rae",
@@ -23805,6 +25295,12 @@
     {
      "title": "The Giant Spider Invasion",
      "year": "1975",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "The Alpha Incident",
+     "year": "1978",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
@@ -24074,9 +25570,16 @@
    "variants": [],
    "dates": "",
    "roles": [
-    "Director"
+    "Director",
+    "Creator"
    ],
    "works": [
+    {
+     "title": "Space Pirate Captain Harlock",
+     "year": "1978",
+     "role": "Creator",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
     {
      "title": "Galaxy Express 999",
      "year": "1979",
@@ -24117,6 +25620,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-rizzati-walter"
+  },
+  {
+   "name": "Matthew Robbins",
+   "sort_name": "Robbins, Matthew",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Dragonslayer",
+     "year": "1981",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-robbins-matthew"
   },
   {
    "name": "Ruth Robbins",
@@ -24187,6 +25709,12 @@
     {
      "title": "The Glitterball",
      "year": "1977",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Hawk the Slayer",
+     "year": "1980",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
@@ -24525,6 +26053,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-rosenthal-robert-j"
+  },
+  {
+   "name": "Jacques Rouxel",
+   "sort_name": "Rouxel, Jacques",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Creator"
+   ],
+   "works": [
+    {
+     "title": "Les Shadoks",
+     "year": "1968",
+     "role": "Creator",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-rouxel-jacques"
   },
   {
    "name": "Bruce Rowland",
@@ -24934,6 +26481,12 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
     {
+     "title": "The Mysterious Cities of Gold",
+     "year": "1982",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "He-Man and the Masters of the Universe",
      "year": "1983",
      "role": "Composer",
@@ -25089,6 +26642,44 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-salina-franco"
   },
   {
+   "name": "Rafael Salina",
+   "sort_name": "Salina, Rafael",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Assignment Terror",
+     "year": "1970",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-salina-rafael"
+  },
+  {
+   "name": "Hulki Saner",
+   "sort_name": "Saner, Hulki",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Turist Ömer Uzay Yolunda",
+     "year": "1973",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-saner-hulki"
+  },
+  {
    "name": "Jimmy Sangster",
    "sort_name": "Sangster, Jimmy",
    "variants": [],
@@ -25108,6 +26699,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-sangster-jimmy"
   },
   {
+   "name": "Cirio H. Santiago",
+   "sort_name": "Santiago, Cirio H.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Stryker",
+     "year": "1983",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-santiago-cirio-h"
+  },
+  {
    "name": "Richard C. Sarafian",
    "sort_name": "Sarafian, Richard C.",
    "variants": [],
@@ -25125,6 +26735,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-sarafian-richard-c"
+  },
+  {
+   "name": "Philippe Sarde",
+   "sort_name": "Sarde, Philippe",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Quest for Fire",
+     "year": "1981",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-sarde-philippe"
   },
   {
    "name": "Joseph Sargent",
@@ -25224,6 +26853,12 @@
     {
      "title": "Signals — A Space Adventure",
      "year": "1970",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "In the Dust of Stars",
+     "year": "1976",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
@@ -25397,6 +27032,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-sayles-john"
+  },
+  {
+   "name": "James Sbardellati",
+   "sort_name": "Sbardellati, James",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Deathstalker",
+     "year": "1983",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-sbardellati-james"
   },
   {
    "name": "Will Schaefer",
@@ -25593,6 +27247,12 @@
     },
     {
      "title": "The Cat from Outer Space",
+     "year": "1978",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "The Manitou",
      "year": "1978",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
@@ -26092,6 +27752,27 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-senarens-luis"
   },
   {
+   "name": "Luis María Serra",
+   "sort_name": "Serra, Luis María",
+   "variants": [
+    "credited as Louis Saunders"
+   ],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "The Warrior and the Sorceress",
+     "year": "1984",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-serra-luis-maria"
+  },
+  {
    "name": "Éric Serra",
    "sort_name": "Serra, Éric",
    "variants": [],
@@ -26166,6 +27847,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-sgarro-nicholas"
+  },
+  {
+   "name": "Hua Shan",
+   "sort_name": "Shan, Hua",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Super Inframan",
+     "year": "1975",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-shan-hua"
   },
   {
    "name": "Ravi Shankar",
@@ -26388,6 +28088,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-sherman-gary"
+  },
+  {
+   "name": "Yevgeny Sherstobitov",
+   "sort_name": "Sherstobitov, Yevgeny",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Andromeda Nebula",
+     "year": "1967",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-sherstobitov-yevgeny"
   },
   {
    "name": "Lewis Shiner",
@@ -26735,6 +28454,12 @@
      "year": "1982",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Conquest",
+     "year": "1983",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
    "profiles": [],
@@ -26799,6 +28524,18 @@
     "Director"
    ],
    "works": [
+    {
+     "title": "Journey to the Centre of the Earth",
+     "year": "1977",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Supersonic Man",
+     "year": "1979",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
     {
      "title": "The Pod People",
      "year": "1983",
@@ -27144,6 +28881,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-smith-doug"
   },
   {
+   "name": "Ferdinand Jay Smith",
+   "sort_name": "Smith, Ferdinand Jay",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Special Bulletin",
+     "year": "1983",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-smith-ferdinand-jay"
+  },
+  {
    "name": "Matthew Smith",
    "sort_name": "Smith, Matthew",
    "variants": [],
@@ -27314,6 +29070,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-sottsass-ettore"
+  },
+  {
+   "name": "Joe Southerland",
+   "sort_name": "Southerland, Joe",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "The Day It Came to Earth",
+     "year": "1977",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-southerland-joe"
   },
   {
    "name": "Berenice Sparano",
@@ -27669,6 +29444,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-stevenson-william"
   },
   {
+   "name": "William R. Stromberg",
+   "sort_name": "Stromberg, William R.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Crater Lake Monster",
+     "year": "1977",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-stromberg-william-r"
+  },
+  {
    "name": "Boris Strugatsky",
    "sort_name": "Strugatsky, Boris",
    "variants": [],
@@ -27883,6 +29677,44 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-sumner-chuck"
   },
   {
+   "name": "T. P. Sundaram",
+   "sort_name": "Sundaram, T. P.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Chand Par Chadayee",
+     "year": "1967",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-sundaram-t-p"
+  },
+  {
+   "name": "Chung Min Sup",
+   "sort_name": "Sup, Chung Min",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "A*P*E",
+     "year": "1976",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-sup-chung-min"
+  },
+  {
    "name": "Aleksandr Surin",
    "sort_name": "Surin, Aleksandr",
    "variants": [],
@@ -28042,6 +29874,12 @@
     {
      "title": "Somewhere in Time",
      "year": "1980",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Supergirl",
+     "year": "1984",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
@@ -28446,6 +30284,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-thomas-ralph"
   },
   {
+   "name": "Harry Thomason",
+   "sort_name": "Thomason, Harry",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Day It Came to Earth",
+     "year": "1977",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-thomason-harry"
+  },
+  {
    "name": "Eugen Thomass",
    "sort_name": "Thomass, Eugen",
    "variants": [],
@@ -28715,6 +30572,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-tomita-isao"
   },
   {
+   "name": "Kōsuke Toriumi",
+   "sort_name": "Toriumi, Kōsuke",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Creator"
+   ],
+   "works": [
+    {
+     "title": "The Mysterious Cities of Gold",
+     "year": "1982",
+     "role": "Creator",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-toriumi-kosuke"
+  },
+  {
    "name": "Alex Toth",
    "sort_name": "Toth, Alex",
    "variants": [],
@@ -28934,6 +30810,12 @@
      "year": "1968",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "The War in Space",
+     "year": "1977",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
    "profiles": [],
@@ -28997,6 +30879,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-tucker-wilson"
   },
   {
+   "name": "Kunt Tulgar",
+   "sort_name": "Tulgar, Kunt",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Süpermen Dönüyor",
+     "year": "1979",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-tulgar-kunt"
+  },
+  {
    "name": "Montgomery Tully",
    "sort_name": "Tully, Montgomery",
    "variants": [],
@@ -29052,6 +30953,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-tv-20th-century-fox"
   },
   {
+   "name": "Yeni Türkü",
+   "sort_name": "Türkü, Yeni",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Badi",
+     "year": "1984",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-turku-yeni"
+  },
+  {
    "name": "Midge Ure",
    "sort_name": "Ure, Midge",
    "variants": [],
@@ -29088,6 +31008,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-usuelli-teo"
+  },
+  {
+   "name": "T. Fikret Uçak",
+   "sort_name": "Uçak, T. Fikret",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "3 Dev Adam",
+     "year": "1973",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-ucak-t-fikret"
   },
   {
    "name": "Roger Vadim",
@@ -29667,8 +31606,20 @@
    ],
    "works": [
     {
+     "title": "Moscow-Cassiopeia",
+     "year": "1974",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "Moscow–Cassiopeia",
      "year": "1974",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Teens in the Universe",
+     "year": "1975",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
@@ -29899,6 +31850,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-wadsworth-derek"
+  },
+  {
+   "name": "Rick Wakeman",
+   "sort_name": "Wakeman, Rick",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "She",
+     "year": "1984",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-wakeman-rick"
   },
   {
    "name": "Howard Waldrop",
@@ -30467,6 +32437,12 @@
      "year": "1970",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "The Sword and the Sorcerer",
+     "year": "1982",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
    "profiles": [],
@@ -30534,6 +32510,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-whitehead-bob"
+  },
+  {
+   "name": "Carson Whitsett",
+   "sort_name": "Whitsett, Carson",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Wonder Women",
+     "year": "1973",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-whitsett-carson"
   },
   {
    "name": "Ian Whittaker",
@@ -31200,6 +33195,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-worth-david"
   },
   {
+   "name": "Paul Woznicki",
+   "sort_name": "Woznicki, Paul",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Fiend",
+     "year": "1980",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-woznicki-paul"
+  },
+  {
    "name": "Gary Wright",
    "sort_name": "Wright, Gary",
    "variants": [],
@@ -31334,6 +33348,44 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-wynn-bob"
+  },
+  {
+   "name": "Masao Yagi",
+   "sort_name": "Yagi, Masao",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "The Legend of Dinosaurs and Monster Birds",
+     "year": "1977",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-yagi-masao"
+  },
+  {
+   "name": "Minoru Yamada",
+   "sort_name": "Yamada, Minoru",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Creator"
+   ],
+   "works": [
+    {
+     "title": "San Ku Kai",
+     "year": "1978",
+     "role": "Creator",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-yamada-minoru"
   },
   {
    "name": "Stomu Yamashta",
@@ -31507,6 +33559,44 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-yob-gregory"
   },
   {
+   "name": "Seiji Yokoyama",
+   "sort_name": "Yokoyama, Seiji",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Space Pirate Captain Harlock",
+     "year": "1978",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-yokoyama-seiji"
+  },
+  {
+   "name": "Christopher Young",
+   "sort_name": "Young, Christopher",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Wizards of the Lost Kingdom",
+     "year": "1985",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-young-christopher"
+  },
+  {
    "name": "Noriaki Yuasa",
    "sort_name": "Yuasa, Noriaki",
    "variants": [],
@@ -31548,6 +33638,12 @@
     {
      "title": "Gamera vs. Zigra",
      "year": "1971",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Gamera: Super Monster",
+     "year": "1980",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
@@ -31764,6 +33860,27 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-zemeckis-robert"
   },
   {
+   "name": "Will Zens",
+   "sort_name": "Zens, Will",
+   "variants": [
+    "uncredited on screen"
+   ],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "The Crater Lake Monster",
+     "year": "1977",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-zens-will"
+  },
+  {
    "name": "Hongmei Zhang",
    "sort_name": "Zhang, Hongmei",
    "variants": [],
@@ -31838,6 +33955,44 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-zuckerman-steve"
+  },
+  {
+   "name": "Edward Zwick",
+   "sort_name": "Zwick, Edward",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Special Bulletin",
+     "year": "1983",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-zwick-edward"
+  },
+  {
+   "name": "Andrzej Żuławski",
+   "sort_name": "Żuławski, Andrzej",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "On the Silver Globe",
+     "year": "1988",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-zuawski-andrzej"
   }
  ]
 }

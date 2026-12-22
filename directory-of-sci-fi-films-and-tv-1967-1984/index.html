@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light" />
+    <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
     <title>Directory of Sci-Fi Films and TV, 1967–1984</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -26,6 +26,9 @@
         --accent-ink: #ffffff;
         --ctrl-h: 168px;
       }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#10151b; --panel:#171e26; --ink:#ece7da; --ink-2:#c9c2b2; --rule:#2c3640; --line:#2c3640; --accent:#c7502b; --accent-ink:#ffffff; }
+  }
       * { box-sizing: border-box; }
       html { scroll-behavior: smooth; scroll-padding-top: 24px; }
       @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -355,7 +358,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
           <h3>People and cultures</h3>
           <p class="idx-note">Stops 17 to 26. The communities who made, read and lived inside this future.</p>
           <ul class="idx-list">
-            <li><span class="idx-num">21</span><a href="/afrofuturism-and-black-sf-in-the-long-seventies/">Afrofuturism and Black SF in the Long Seventies</a> <span class="idx-desc">: an explainer and guide to the culture, aesthetics, history and tropes of Afrofuturism</span></li>
+            <li><span class="idx-num">21</span><a href="/black-writers-and-black-sf-in-the-long-seventies/">Black Writers and Black SF in the Long Seventies</a> <span class="idx-desc">: an explainer and guide to the culture, aesthetics, history and tropes of Afrofuturism</span></li>
             <li><span class="idx-num">22</span><a href="/gender-in-the-70s-through-the-media/">Gender in the 70s, Through the Media</a> <span class="idx-desc">: the decade's women, and the men beside them, as its media made them</span></li>
             <li><span class="idx-num">23</span><a href="/masculinity-in-the-long-seventies/">Masculinity in the Long Seventies</a> <span class="idx-desc">: the Playboy movement, the Company Man, and the underground</span></li>
             <li><span class="idx-num">24</span><a href="/sci-fi-music-and-a-new-queer-dialectic/">Sci-Fi, Music, and a New Queer Dialectic</a> <span class="idx-desc">: science fiction and music find a new register after Stonewall</span></li>
@@ -1166,7 +1169,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
         {t:"Land of the Giants", y:1968, r:"1968–1970", c:"USA", d:"Irwin Allen", n:"A sub-orbital crew stranded on a giant's world.", mu:"[Single source] Theme music by John Williams; music by Richard LaSalle."},
         {t:"Fantastic Voyage", y:1968, r:"1968–1969 · 17 episodes", c:"USA", d:"Filmation, with 20th Century Fox TV", n:"The 1966 feature’s shrinking premise as a standing force: the Combined Miniature Defense Force and its craft Voyager, on ABC.", mu:"[Single source] Music by Leonard Rosenman."},
         /* 1970 */
-                {t:"Joe 90", y:1968, r:"1968–69", c:"UK", d:"Gerry and Sylvia Anderson", n:"A nine year old agent is programmed with the skills each mission needs; the last of the Andersons' Supermarionation line proper.", mu:"Music by Barry Gray."},
+                {t:"Joe 90", y:1968, r:"1968–69", c:"UK", d:"Gerry & Sylvia Anderson", n:"A nine year old agent is programmed with the skills each mission needs; the last of the Andersons' Supermarionation line proper.", mu:"Music by Barry Gray."},
 {t:"UFO", y:1970, r:"1970–1971 (UK) · 1972–73 (US)", c:"UK", d:"Gerry & Sylvia Anderson", n:"SHADO defends Earth in a then-future 1980.", f:"x", dn:"A standard TV dating dispute: UK run 1970–71 (in production order, broadcast spread to 1973 in some regions); US syndication 1972–73. Regional UK transmission dates differ, a general ITV problem also true of The Prisoner.", mu:"Music by Barry Gray."},
         {t:"Doomwatch", y:1970, r:"1970–1972", c:"UK", d:"Kit Pedler & Gerry Davis", n:"A government department investigates scientific threats.", f:"x", dn:"Archive survival: many episodes are wiped, so the entry rests partly on paperwork and listings magazines.", mu:"Music by Max Harris."},
         {t:"Timeslip", y:1970, r:"1970–1971", c:"UK", d:"Ruth Boswell (ATV)", n:"Children's series; children slip through a time barrier.", mu:"[Single source] Theme music by Edouard Michael."},
@@ -1339,7 +1342,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
         {t:"Prototype", y:1983, c:"USA", d:"David Greene", n:"An android soldier questions his purpose.", mu:"[Single source] Music by Billy Goldenberg."},
         {t:"Overdrawn at the Memory Bank", y:1983, c:"Canada/USA", d:"Douglas Williams", n:"A man trapped in a simulated world; PBS American Playhouse.", mu:"[Single source] Music by John Tucker."},
         {t:"Starflight: The Plane That Couldn't Land", y:1983, c:"USA", d:"Jerry Jameson", n:"A hypersonic airliner stuck in orbit.", mu:"Music by Lalo Schifrin."},
-                {t:"Special Bulletin", y:1983, c:"USA", d:"Edward Zwick", n:"Charleston held hostage by terrorists with a nuclear device, told entirely as network news coverage of itself; the broadcast form is the subject.", mu:"Music by Ferdinand Jay Smith (promo and news music).", f:"b"},
+                {t:"Special Bulletin", y:1983, c:"USA", d:"Edward Zwick", n:"Charleston held hostage by terrorists with a nuclear device, told entirely as network news coverage of itself; the broadcast form is the subject. Its only music is the composer's promo and news themes.", mu:"Music by Ferdinand Jay Smith.", f:"b"},
 {t:"984: Prisoner of the Future", y:1984, c:"Canada", d:"Tibor Takács", n:"Dystopian prison film; also circulated as a feature.", f:"bu", mu:"[Single source] Music by The Q.T.'s."},
         {t:"Caravan of Courage: An Ewok Adventure", y:1984, c:"USA", d:"John Korty", n:"US TV film, released theatrically in Europe as The Ewok Adventure; the decade list files it among 1984 features. Listed once, here in TV, with this theatrical-release note.", f:"u", mu:"Music by Peter Bernstein."},
         {t:"Threads", y:1984, c:"UK", d:"Mick Jackson", n:"Sheffield before, during and after a nuclear attack, in documentary form, and the film keeps going for thirteen years; Barry Hines wrote it. No composer is credited; its sound is library music, effects and silence.", f:"b"},

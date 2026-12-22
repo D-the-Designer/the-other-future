@@ -258,13 +258,13 @@
       .cover-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }
       @media (min-width: 760px) { .cover-strip { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
       .cover-strip figure, figure.plate { margin: 0; }
-      .cover-strip img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border: 1px solid var(--line-strong); background: var(--surface-2); }
+      .cover-strip img { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; display: block; border: 1px solid var(--line-strong); background: var(--surface-2); }
       .cover-strip figcaption, figure.plate figcaption, .entry-cover figcaption {
         font-family:"Archivo", sans-serif; font-size: 13px; line-height: 1.45; color: var(--muted); margin-top: 5px;
       }
       .entry-main { display: flex; gap: 14px; align-items: flex-start; margin-top: 4px; }
       .entry-cover { flex: 0 0 118px; margin: 10px 0 0; }
-      .entry-cover img { width: 118px; aspect-ratio: 3 / 4; object-fit: cover; display: block; border: 1px solid var(--line-strong); background: var(--surface-2); }
+      .entry-cover img { width: 118px; aspect-ratio: 3 / 4; object-fit: contain; display: block; border: 1px solid var(--line-strong); background: var(--surface-2); }
       .entry-text { flex: 1 1 auto; min-width: 0; }
       @media (max-width: 560px) {
         .entry-main { flex-direction: column; }
