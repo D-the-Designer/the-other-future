@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1406,
+ "count": 1409,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -9180,6 +9180,72 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-durham-todd"
   },
   {
+   "name": "John Dykstra",
+   "sort_name": "Dykstra, John",
+   "variants": [],
+   "dates": "b. 1947",
+   "roles": [
+    "Effects supervisor"
+   ],
+   "works": [
+    {
+     "title": "The Andromeda Strain",
+     "year": "1971",
+     "role": "Effects crew, Trumbull unit",
+     "url": "https://theotherfuture.org/john-dykstra/"
+    },
+    {
+     "title": "Silent Running",
+     "year": "1972",
+     "role": "Special photographic effects",
+     "url": "https://theotherfuture.org/douglas-trumbull/"
+    },
+    {
+     "title": "Voyage to the Outer Planets",
+     "year": "1973",
+     "role": "Effects",
+     "url": "https://theotherfuture.org/john-dykstra/"
+    },
+    {
+     "title": "Star Wars",
+     "year": "1977",
+     "role": "Special photographic effects supervisor",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Battlestar Galactica",
+     "year": "1978",
+     "role": "Producer; special effects, Apogee",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Avalanche Express",
+     "year": "1979",
+     "role": "Effects, Apogee",
+     "url": "https://theotherfuture.org/john-dykstra/"
+    },
+    {
+     "title": "Star Trek: The Motion Picture",
+     "year": "1979",
+     "role": "Special photographic effects supervised by, Apogee",
+     "url": "https://theotherfuture.org/douglas-trumbull/"
+    },
+    {
+     "title": "Firefox",
+     "year": "1982",
+     "role": "Effects, Apogee",
+     "url": "https://theotherfuture.org/john-dykstra/"
+    }
+   ],
+   "profiles": [
+    {
+     "label": "John Dykstra",
+     "url": "https://theotherfuture.org/john-dykstra/"
+    }
+   ],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-dykstra-john"
+  },
+  {
    "name": "Freeman Dyson",
    "sort_name": "Dyson, Freeman",
    "variants": [],
@@ -13855,6 +13921,66 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-harrison-m-john"
   },
   {
+   "name": "Ray Harryhausen",
+   "sort_name": "Harryhausen, Ray",
+   "variants": [],
+   "dates": "1920 to 2013",
+   "roles": [
+    "Animator"
+   ],
+   "works": [
+    {
+     "title": "The 7th Voyage of Sinbad",
+     "year": "1958",
+     "role": "Special visual effects; Dynamation",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    },
+    {
+     "title": "Jason and the Argonauts",
+     "year": "1963",
+     "role": "Special visual effects; associate producer",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    },
+    {
+     "title": "One Million Years B.C.",
+     "year": "1966",
+     "role": "Special visual effects",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    },
+    {
+     "title": "The Valley of Gwangi",
+     "year": "1969",
+     "role": "Special visual effects",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "The Golden Voyage of Sinbad",
+     "year": "1973",
+     "role": "Special visual effects; producer",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    },
+    {
+     "title": "Sinbad and the Eye of the Tiger",
+     "year": "1977",
+     "role": "Special visual effects; producer",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    },
+    {
+     "title": "Clash of the Titans",
+     "year": "1981",
+     "role": "Special visual effects; producer",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    }
+   ],
+   "profiles": [
+    {
+     "label": "Ray Harryhausen",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    }
+   ],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-harryhausen-ray"
+  },
+  {
    "name": "Richard Harvey",
    "sort_name": "Harvey, Richard",
    "variants": [],
@@ -14288,6 +14414,18 @@
     "Composer"
    ],
    "works": [
+    {
+     "title": "The 7th Voyage of Sinbad",
+     "year": "1958",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    },
+    {
+     "title": "Jason and the Argonauts",
+     "year": "1963",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    },
     {
      "title": "Fahrenheit 451",
      "year": "1966",
@@ -21207,7 +21345,12 @@
      "url": "https://theotherfuture.org/films/krull/"
     }
    ],
-   "profiles": [],
+   "profiles": [
+    {
+     "label": "Derek Meddings",
+     "url": "https://theotherfuture.org/derek-meddings/"
+    }
+   ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-meddings-derek"
   },
   {
@@ -21840,6 +21983,12 @@
    ],
    "works": [
     {
+     "title": "Arzach",
+     "year": "1975",
+     "role": "Artist and writer",
+     "url": "https://theotherfuture.org/comics/"
+    },
+    {
      "title": "The Long Tomorrow",
      "year": "1976",
      "role": ", scripted by Dan O'Bannon — the crowded, vertical, flying-traffic city Scott's team used as a Blade Runner reference. Giraud himself did not work on Blade Runner",
@@ -21850,6 +21999,12 @@
      "year": "1979",
      "role": "spacesuit concepts, a brief engagement (some accounts say c.3 days); finished suits were realised under costume designer John Mollo",
      "url": null
+    },
+    {
+     "title": "The Incal",
+     "year": "1980",
+     "role": "Artist, with Alejandro Jodorowsky",
+     "url": "https://theotherfuture.org/comics/"
     },
     {
      "title": "Tron",
@@ -21868,6 +22023,10 @@
     {
      "label": "The Designers: Baseline and Bench",
      "url": "https://theotherfuture.org/the-designers-baseline-and-bench/"
+    },
+    {
+     "label": "Moebius",
+     "url": "https://theotherfuture.org/moebius/"
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-moebius-jean-giraud"
@@ -23698,6 +23857,7 @@
    "variants": [],
    "dates": "",
    "roles": [
+    "Writer",
     "Production designer"
    ],
    "works": [
@@ -23706,9 +23866,56 @@
      "year": "1974",
      "role": "Production designer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Jodorowsky's Dune",
+     "year": "1975",
+     "role": "Special effects supervisor",
+     "url": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/"
+    },
+    {
+     "title": "The Long Tomorrow",
+     "year": "1976",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/moebius/"
+    },
+    {
+     "title": "Star Wars",
+     "year": "1977",
+     "role": "Computer animation and graphic displays",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Alien",
+     "year": "1979",
+     "role": "Screenplay; story; visual design consultant",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Dead and Buried",
+     "year": "1981",
+     "role": "Screenplay",
+     "url": "https://theotherfuture.org/dan-obannon/"
+    },
+    {
+     "title": "Heavy Metal",
+     "year": "1981",
+     "role": "Writer, segments Soft Landing and B-17",
+     "url": "https://theotherfuture.org/dan-obannon/"
+    },
+    {
+     "title": "Blue Thunder",
+     "year": "1983",
+     "role": "Screenplay",
+     "url": "https://theotherfuture.org/dan-obannon/"
     }
    ],
-   "profiles": [],
+   "profiles": [
+    {
+     "label": "Dan O'Bannon",
+     "url": "https://theotherfuture.org/dan-obannon/"
+    }
+   ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-o-bannon-dan"
   },
   {
@@ -27095,6 +27302,12 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     },
     {
+     "title": "The Golden Voyage of Sinbad",
+     "year": "1973",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    },
+    {
      "title": "Time After Time",
      "year": "1979",
      "role": "Composer",
@@ -28028,6 +28241,49 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-schnaubelt-franz-joseph"
+  },
+  {
+   "name": "Charles H. Schneer",
+   "sort_name": "Schneer, Charles H.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Producer"
+   ],
+   "works": [
+    {
+     "title": "The 7th Voyage of Sinbad",
+     "year": "1958",
+     "role": "Producer",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    },
+    {
+     "title": "Jason and the Argonauts",
+     "year": "1963",
+     "role": "Producer",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    },
+    {
+     "title": "The Golden Voyage of Sinbad",
+     "year": "1973",
+     "role": "Producer",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    },
+    {
+     "title": "Sinbad and the Eye of the Tiger",
+     "year": "1977",
+     "role": "Producer",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    },
+    {
+     "title": "Clash of the Titans",
+     "year": "1981",
+     "role": "Producer",
+     "url": "https://theotherfuture.org/ray-harryhausen/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-schneer-charles-h"
   },
   {
    "name": "John Schoenherr",

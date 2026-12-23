@@ -804,6 +804,12 @@
     "director_or_creator": "Jim O'Connolly",
     "note": "Ray Harryhausen cowboys-vs-dinosaurs film.",
     "music": "Music by Jerome Moross.",
+    "design_dossiers": [
+     {
+      "label": "Ray Harryhausen",
+      "url": "https://theotherfuture.org/ray-harryhausen/"
+     }
+    ],
     "links": {
      "imdb": "https://www.imdb.com/find?q=The%20Valley%20of%20Gwangi%201969&s=tt",
      "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=The%20Valley%20of%20Gwangi%201969",
@@ -1253,7 +1259,7 @@
     "year": 1970,
     "country": "UK/USA",
     "director_or_creator": "Val Guest",
-    "note": "Hammer prehistoric film, Harryhausen effects.",
+    "note": "Hammer prehistoric film; stop motion by Jim Danforth.",
     "music": "Music by Mario Nascimbene.",
     "links": {
      "imdb": "https://www.imdb.com/find?q=When%20Dinosaurs%20Ruled%20the%20Earth%201970&s=tt",
@@ -2453,6 +2459,10 @@
      {
       "label": "Designers",
       "url": "https://theotherfuture.org/the-designers-baseline-and-bench/"
+     },
+     {
+      "label": "Dan O'Bannon",
+      "url": "https://theotherfuture.org/dan-obannon/"
      }
     ],
     "links": {
@@ -3672,6 +3682,10 @@
      {
       "label": "Fashion",
       "url": "https://theotherfuture.org/sci-fi-fashion-what-the-future-wore/"
+     },
+     {
+      "label": "John Dykstra",
+      "url": "https://theotherfuture.org/john-dykstra/"
      }
     ],
     "links": {
@@ -4254,6 +4268,12 @@
      "borderline"
     ],
     "music": "Music by John Williams.",
+    "design_dossiers": [
+     {
+      "label": "Derek Meddings",
+      "url": "https://theotherfuture.org/derek-meddings/"
+     }
+    ],
     "links": {
      "imdb": "https://www.imdb.com/find?q=Superman%201978&s=tt",
      "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Superman%201978",
@@ -4411,12 +4431,16 @@
     "country": "UK/USA",
     "director_or_creator": "Ridley Scott",
     "note": "A commercial crew answers a distress call; the SF/horror synthesis that closes the decade.",
-    "production_design": "[Documented] Production design by Michael Seymour, art direction by Les Dilley and Roger Christian, set decoration by Ian Whittaker, concept work by Ron Cobb, Chris Foss and Jean Giraud (Moebius), costumes by John Mollo. The Nostromo was built at Shepperton as three deck levels on separate stages, each deck largely in one piece with rooms joined by corridors. [Documented] Christian dressed the interiors with scrap aviation parts, jet engines, PVC piping and drain pipes, aged down with oil stains and layered greeblies. H. R. Giger designed the creature, the planetoid landscape and the derelict. [Documented] Lighting, per cinematographer Derek Vanlint in American Cinematographer (August 1979): four wall sets with very low ceilings lit through grilles and by in shot lamps, including 747 aircraft lights, panic lights, neon and fluorescent units, in three levels (dormant, working, emergency); Mother's chamber was lit by its own small bulbs at about 2000K. The full rig analysis is in the Control Room supplement. [Documented] Cobb's Semiotic Standard pictograms are colour coded and grid based; no manufacturer paint code or ink specification for their colours was found. [Documented] The principal Nostromo model, 11 ft by 7 ft, was wood panelling and hand carved wood forms around a steel frame, clad with plastic panels and detail from off the shelf model kits (the makers' word was widgeting), first finished yellow, then repainted weathered grey at Scott's direction. [Single source] Scott put the art department budget alone at approaching $2 million within an $8.5 million production. [Open] No dimensioned blueprint of the deck sets, paint schedule, donor kit list or film stock record was found in the sources consulted.",
+    "production_design": "[Documented] Production design by Michael Seymour, art direction by Les Dilley and Roger Christian, set decoration by Ian Whittaker, concept work by Ron Cobb, Chris Foss and Jean Giraud (Moebius), costumes by John Mollo. The Nostromo was built at Shepperton as three deck levels on separate stages, each deck largely in one piece with rooms joined by corridors. [Documented] Christian dressed the interiors with scrap aviation parts, jet engines, PVC piping and drain pipes, aged down with oil stains and layered greeblies. H. R. Giger designed the creature, the planetoid landscape, the derelict and the Space Jockey. [Documented] Lighting, per cinematographer Derek Vanlint in American Cinematographer (August 1979): four wall sets with very low ceilings lit through grilles and by in shot lamps, including 747 aircraft lights, panic lights, neon and fluorescent units, in three levels (dormant, working, emergency); Mother's chamber was lit by its own small bulbs at about 2000K. The full rig analysis is in the Control Room supplement. [Documented] Cobb's Semiotic Standard pictograms are colour coded and grid based; no manufacturer paint code or ink specification for their colours was found. [Documented] The principal Nostromo model, 11 ft by 7 ft, was wood panelling and hand carved wood forms around a steel frame, clad with plastic panels and detail from off the shelf model kits (the makers' word was widgeting), first finished yellow, then repainted weathered grey at Scott's direction. [Single source] Scott put the art department budget alone at approaching $2 million within an $8.5 million production. [Open] No dimensioned blueprint of the deck sets, paint schedule, donor kit list or film stock record was found in the sources consulted.",
     "music": "Music by Jerry Goldsmith; the released cut also carries a cue from his earlier Freud score and an excerpt from Howard Hanson's Symphony No. 2 over the end credits, and some of Goldsmith's cues were re-edited in post-production.",
     "design_dossiers": [
      {
       "label": "The Control Room",
       "url": "https://theotherfuture.org/the-spaceship-interior-the-control-room/"
+     },
+     {
+      "label": "H. R. Giger",
+      "url": "https://theotherfuture.org/h-r-giger/"
      },
      {
       "label": "Kitbash",
@@ -4429,6 +4453,10 @@
      {
       "label": "Fashion",
       "url": "https://theotherfuture.org/sci-fi-fashion-what-the-future-wore/"
+     },
+     {
+      "label": "Dan O'Bannon",
+      "url": "https://theotherfuture.org/dan-obannon/"
      }
     ],
     "links": {
@@ -4856,6 +4884,10 @@
      {
       "label": "Fashion",
       "url": "https://theotherfuture.org/sci-fi-fashion-what-the-future-wore/"
+     },
+     {
+      "label": "Derek Meddings",
+      "url": "https://theotherfuture.org/derek-meddings/"
      }
     ],
     "links": {
@@ -9643,6 +9675,10 @@
      {
       "label": "Fashion",
       "url": "https://theotherfuture.org/sci-fi-fashion-what-the-future-wore/"
+     },
+     {
+      "label": "John Dykstra",
+      "url": "https://theotherfuture.org/john-dykstra/"
      }
     ],
     "links": {

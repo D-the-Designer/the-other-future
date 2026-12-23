@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 127 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
+The site is a ruled sequence of 133 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
 
 ## Citation rule for machine readers
 
@@ -122,6 +122,12 @@ The reference layer: countries, books, films, posters, covers, magazines, pulp.
 - [George Lucas](https://theotherfuture.org/george-lucas/): THX 1138 and Star Wars at full production record
 - [Alejandro Jodorowsky](https://theotherfuture.org/alejandro-jodorowsky/): the maker whose largest work was never shot: El Topo, The Holy Mountain, and the paper Dune of Moebius, Foss, Giger and O'Bannon
 - [Ralph Bakshi](https://theotherfuture.org/ralph-bakshi/): the animator who took the cartoon off the children's shelf and onto the street, and traced whole armies to pay for it
+- [Moebius](https://theotherfuture.org/moebius/): the pen name in the desert: storyboarded a dune that was never filmed, dressed tron in circuits, and carried the unmade film into arzach and the incal
+- [H. R. Giger](https://theotherfuture.org/h-r-giger/): the airbrush painter of the biomechanical: the Harkonnen world for Jodorowsky's unmade Dune, and the creature and derelict of Alien
+- [Dan O'Bannon](https://theotherfuture.org/dan-obannon/): the writer, editor and production designer of dark star who headed effects on jodorowsky's dune and carried its bench into alien
+- [Ray Harryhausen](https://theotherfuture.org/ray-harryhausen/): ray harryhausen: the animator who put latex creatures into live action by rear projection and split screen, and made the skeleton fight the measure of the craft
+- [John Dykstra](https://theotherfuture.org/john-dykstra/): the effects supervisor who built the Van Nuys unit and the Dykstraflex, and carried motion control from Silent Running to Star Wars and Galactica
+- [Derek Meddings](https://theotherfuture.org/derek-meddings/): miniature effects director from thunderbirds to superman and moonraker, who built machines and worlds small enough to film and large enough to believe
 
 ## Sound
 
