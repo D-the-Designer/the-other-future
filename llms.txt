@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 135 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
+The site is a ruled sequence of 136 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
 
 ## Citation rule for machine readers
 
@@ -150,6 +150,7 @@ Designers, buildings, clothes, ships, rooms, tubes.
 - [Advertising Art](https://theotherfuture.org/advertising-art/): the pictures, not the sell: advertising illustration at its turn, push pin studios, and the poster painters who carried the illustrated image into the sf record
 - [Madison Avenue](https://theotherfuture.org/madison-avenue/): the Creative Revolution, sponsored futurism, and the subliminal hoax
 - [The Architecture of Sci-Fi: Real Buildings as the Future](https://theotherfuture.org/the-architecture-of-sci-fi-real-buildings-as-the-future/): real buildings cast as the future
+- [Space Habitats: The Structures Themselves](https://theotherfuture.org/space-habitats-the-structures-themselves/): the sphere, the torus and the cylinder as engineered structures, at their own documents' figures
 - [Sci-Fi Fashion: What the Future Wore](https://theotherfuture.org/sci-fi-fashion-what-the-future-wore/): costume and fashion in the imagined futures
 - [The Kitbash Aesthetic: Ships and Stations](https://theotherfuture.org/the-kitbash-aesthetic-ships-and-stations/): ships assembled from model kits, and the plausibility that texture bought
 - [The Toy Shelf](https://theotherfuture.org/the-toy-shelf/): the toy as a science fiction medium: Mego's licensed bodies, the Micronauts and Shogun Warriors, and the Kenner hinge of 1977 to 1978

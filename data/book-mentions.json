@@ -3841,6 +3841,20 @@
   },
   {
    "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
+   "passage": "The O'Neill colony: colonization imagined as a place to live, not a flag to plan",
+   "markup": "i",
+   "title_as_printed": "Ringworld",
+   "directory_title": "Ringworld",
+   "author": "Larry Niven",
+   "directory_year": 1970,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
    "passage": "Spaceflight as a job: crews, shares and salvage",
    "markup": "i",
    "title_as_printed": "Downbelow Station",
@@ -15335,7 +15349,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-architecture-of-sci-fi-real-buildings-as-the-future/",
-   "passage": "The synthesis: four readings of the found future",
+   "passage": "The synthesis: five readings of the found future",
    "markup": "i",
    "title_as_printed": "A Clockwork Orange",
    "directory_title": "A Clockwork Orange",
@@ -15349,7 +15363,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-architecture-of-sci-fi-real-buildings-as-the-future/",
-   "passage": "The synthesis: four readings of the found future",
+   "passage": "The synthesis: five readings of the found future",
    "markup": "i",
    "title_as_printed": "A Clockwork Orange",
    "directory_title": "A Clockwork Orange",
@@ -15363,7 +15377,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-architecture-of-sci-fi-real-buildings-as-the-future/",
-   "passage": "The synthesis: four readings of the found future",
+   "passage": "The synthesis: five readings of the found future",
    "markup": "i",
    "title_as_printed": "A Clockwork Orange",
    "directory_title": "A Clockwork Orange",
@@ -15377,7 +15391,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-architecture-of-sci-fi-real-buildings-as-the-future/",
-   "passage": "The synthesis: four readings of the found future",
+   "passage": "The synthesis: five readings of the found future",
    "markup": "i",
    "title_as_printed": "Logan's Run",
    "directory_title": "Logan's Run",
@@ -15391,7 +15405,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-architecture-of-sci-fi-real-buildings-as-the-future/",
-   "passage": "The synthesis: four readings of the found future",
+   "passage": "The synthesis: five readings of the found future",
    "markup": "i",
    "title_as_printed": "A Clockwork Orange",
    "directory_title": "A Clockwork Orange",
@@ -15405,7 +15419,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-architecture-of-sci-fi-real-buildings-as-the-future/",
-   "passage": "The synthesis: four readings of the found future",
+   "passage": "The synthesis: five readings of the found future",
    "markup": "i",
    "title_as_printed": "Logan's Run",
    "directory_title": "Logan's Run",
@@ -15419,7 +15433,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-architecture-of-sci-fi-real-buildings-as-the-future/",
-   "passage": "The synthesis: four readings of the found future",
+   "passage": "The synthesis: five readings of the found future",
    "markup": "i",
    "title_as_printed": "Demon Seed",
    "directory_title": "Demon Seed",
@@ -15429,6 +15443,20 @@
    "first_in_passage": true,
    "disposition": "unlinked",
    "reason": "film reference (a production designer credit in the page’s record table: \"Edward C. Carfagno, production designer of Demon Seed (AFI Catalog)\")",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-architecture-of-sci-fi-real-buildings-as-the-future/",
+   "passage": "The future as a way of living now",
+   "markup": "i",
+   "title_as_printed": "Demon Seed",
+   "directory_title": "Demon Seed",
+   "author": "Dean R. Koontz",
+   "directory_year": 1973,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -15470,7 +15498,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the DFW Airport claim as a Logan’s Run location in informal lists, found unsupported)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -15512,7 +15540,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (a list of predominantly studio films: The Stepford Wives (1975), Capricorn One, Alien, Star Trek: The Motion Picture, 2010)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
