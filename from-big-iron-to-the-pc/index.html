@@ -320,7 +320,8 @@
 .sq-strip{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;margin:18px 0}
 .sq-strip a,.sq-strip .sq-off{display:block;background:transparent;border:none;padding:9px 14px;text-decoration:none;color:inherit}
 
-.sq-strip .dir{font-family:"Michroma","Eurostile",sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}span.arr{font-family:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1}.dir span.arr{font-size:1.3em;vertical-align:-.14em}.tof-index-btn span.arr{font-size:1.25em;vertical-align:-.1em}
+.sq-strip .dir{font-family:"Michroma","Eurostile",sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#c7502b);display:block}
+.sq-strip .scnt{white-space:nowrap}span.arr{font-family:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1}.dir span.arr{font-size:1.3em;vertical-align:-.14em}.tof-index-btn span.arr{font-size:1.25em;vertical-align:-.1em}
 .sq-strip .ttl{font-weight:700;font-size:1.02rem;display:block;margin-top:4px;line-height:1.35}
 .sq-strip .mid{text-align:center}
 .sq-strip .next{text-align:right}
@@ -367,7 +368,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
 .sq-strip .sq-off{opacity:1}
 .sq-off,.sq-off .dir,.sq-off .ttl{color:var(--muted)!important}
 @media (max-width:900px){.sq-strip{grid-template-columns:1fr}.sq-card + .sq-card{border-left:none;border-top:2px solid var(--ink,#101010)}.sq-card.next{text-align:left}}
-.tag,.flag b.lab{font-family:"Michroma","Eurostile",sans-serif;font-size:.72em;letter-spacing:.12em;text-transform:uppercase;line-height:1.4;color:var(--signal-text)!important;background:none!important;border:none!important;padding:0!important;display:inline;white-space:normal}.tag::before,.flag b.lab::before{content:"";display:inline-block;width:.58em;height:.58em;background:var(--signal);margin-right:.5em;vertical-align:baseline}
+.tag,.flag b.lab{font-family:"Michroma","Eurostile",sans-serif;font-size:.72em;letter-spacing:.12em;text-transform:uppercase;line-height:1.4;color:var(--signal-text)!important;background:none!important;border:none!important;padding:0!important;display:inline;white-space:nowrap}.tag::before,.flag b.lab::before{content:"";display:inline-block;width:.58em;height:.58em;background:var(--signal);margin-right:.5em;vertical-align:baseline}
 .here-tag{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink,#101010);border:2px solid var(--ink,#101010);border-left:4px solid var(--signal);background:none;padding:3px 7px;line-height:1.4}
 [role="tab"]{min-height:44px}
 .flag{border-left:4px solid var(--signal)}
@@ -380,7 +381,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
 .entry .src,
 .tri .credit,
 figcaption .credit,
-p.src{font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:.8125rem;line-height:1.5;text-transform:none;letter-spacing:normal}
+p.src{font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:.8125rem;line-height:1.5;text-transform:none;letter-spacing:normal;overflow-wrap:anywhere}
 </style>
 <style>
 /* tof-share-css: share furniture, standard chrome (2026-12-22). */
@@ -412,7 +413,7 @@ p.src{font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:.8125rem;line-h
 </div></div>
 
     <div class="wrap">
-      <nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/the-goo-tube-and-cryo-a-history/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; Stop 94 of 135</span><span class="ttl">The Goo Tube and Cryo: A History</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 95 of 135</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/the-arcade-and-the-terminal/"><span class="dir">Next &middot; Stop 96 of 135 <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">The Arcade and the Terminal</span></a></nav>
+      <nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/the-goo-tube-and-cryo-a-history/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; <span class="scnt">Stop 94 of 135</span></span><span class="ttl">The Goo Tube and Cryo: A History</span></a><a class="sq-card mid" href="#site-index"><span class="dir"><span class="scnt">Stop 95 of 135</span></span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/the-arcade-and-the-terminal/"><span class="dir">Next &middot; <span class="scnt">Stop 96 of 135</span> <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">The Arcade and the Terminal</span></a></nav>
 <main id="main">
     
       <header class="hero" id="top">
@@ -1579,7 +1580,7 @@ p.src{font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:.8125rem;line-h
   <span class="tof-share-ok" role="status" aria-live="polite"></span>
 </div>
 <!-- /tof-share-row -->
-<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/the-goo-tube-and-cryo-a-history/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; Stop 94 of 135</span><span class="ttl">The Goo Tube and Cryo: A History</span></a><a class="sq-card mid" href="#site-index"><span class="dir">Stop 95 of 135</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/the-arcade-and-the-terminal/"><span class="dir">Next &middot; Stop 96 of 135 <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">The Arcade and the Terminal</span></a></nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/the-goo-tube-and-cryo-a-history/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; <span class="scnt">Stop 94 of 135</span></span><span class="ttl">The Goo Tube and Cryo: A History</span></a><a class="sq-card mid" href="#site-index"><span class="dir"><span class="scnt">Stop 95 of 135</span></span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/the-arcade-and-the-terminal/"><span class="dir">Next &middot; <span class="scnt">Stop 96 of 135</span> <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">The Arcade and the Terminal</span></a></nav>
 
       <footer class="colophon">
         <p><b>From Big Iron to the PC</b> is a section of <i>The Other Future</i>, a reference guide to the Long Seventies. Owned by <a href="https://d-the-designer.com">D the Designer</a>. Maintained by D and Miss Friday (bot).</p>
