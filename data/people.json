@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1411,
+ "count": 1423,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -1055,6 +1055,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-artwick-bruce"
+  },
+  {
+   "name": "Jennifer Ashley",
+   "sort_name": "Ashley, Jennifer",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Inseminoid",
+     "year": "1981",
+     "role": "Actor: Holly",
+     "url": "https://theotherfuture.org/films/inseminoid/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-ashley-jennifer"
   },
   {
    "name": "Isaac Asimov",
@@ -2635,6 +2654,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-bbc-from-peter-dickinson"
   },
   {
+   "name": "Stephanie Beacham",
+   "sort_name": "Beacham, Stephanie",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Inseminoid",
+     "year": "1981",
+     "role": "Actor: Kate",
+     "url": "https://theotherfuture.org/films/inseminoid/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-beacham-stephanie"
+  },
+  {
    "name": "Tom Beauvais",
    "sort_name": "Beauvais, Tom",
    "variants": [],
@@ -3668,6 +3706,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-boyd-john"
+  },
+  {
+   "name": "Peter Boyle",
+   "sort_name": "Boyle, Peter",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Film editor"
+   ],
+   "works": [
+    {
+     "title": "Inseminoid",
+     "year": "1981",
+     "role": "Editor",
+     "url": "https://theotherfuture.org/films/inseminoid/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-boyle-peter"
   },
   {
    "name": "David Braben",
@@ -5800,6 +5857,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-clarke-arthur-c"
+  },
+  {
+   "name": "Robin Clarke",
+   "sort_name": "Clarke, Robin",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Inseminoid",
+     "year": "1981",
+     "role": "Actor: Mark",
+     "url": "https://theotherfuture.org/films/inseminoid/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-clarke-robin"
   },
   {
    "name": "William F. Claxton",
@@ -12087,6 +12163,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-gaughan"
   },
   {
+   "name": "Judy Geeson",
+   "sort_name": "Geeson, Judy",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Inseminoid",
+     "year": "1981",
+     "role": "Actor: Sandy",
+     "url": "https://theotherfuture.org/films/inseminoid/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-geeson-judy"
+  },
+  {
    "name": "Claes af Geijerstam",
    "sort_name": "Geijerstam, Claes af",
    "variants": [],
@@ -12937,6 +13032,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-gordon-bert-i"
+  },
+  {
+   "name": "Richard Gordon",
+   "sort_name": "Gordon, Richard",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Producer"
+   ],
+   "works": [
+    {
+     "title": "Inseminoid",
+     "year": "1981",
+     "role": "Producer",
+     "url": "https://theotherfuture.org/films/inseminoid/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-gordon-richard"
   },
   {
    "name": "Stuart Gordon",
@@ -19990,6 +20104,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-malamud-bernard"
   },
   {
+   "name": "Gloria Maley",
+   "sort_name": "Maley, Gloria",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Inseminoid",
+     "year": "1981",
+     "role": "Screenplay, with Nick Maley",
+     "url": "https://theotherfuture.org/films/inseminoid/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-maley-gloria"
+  },
+  {
    "name": "Nick Maley",
    "sort_name": "Maley, Nick",
    "variants": [],
@@ -19998,6 +20131,12 @@
     "Makeup artist"
    ],
    "works": [
+    {
+     "title": "Inseminoid",
+     "year": "1981",
+     "role": "Screenplay, with Gloria Maley; makeup supervisor; alien babies",
+     "url": "https://theotherfuture.org/films/inseminoid/"
+    },
     {
      "title": "Krull",
      "year": "1983",
@@ -21671,6 +21810,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-mesarovic-mihajlo"
+  },
+  {
+   "name": "John Metcalfe",
+   "sort_name": "Metcalfe, John",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Cinematographer"
+   ],
+   "works": [
+    {
+     "title": "Inseminoid",
+     "year": "1981",
+     "role": "Director of photography",
+     "url": "https://theotherfuture.org/films/inseminoid/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-metcalfe-john"
   },
   {
    "name": "Nicholas Meyer",
@@ -24801,6 +24959,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-peak-bob"
   },
   {
+   "name": "Hayden Pearce",
+   "sort_name": "Pearce, Hayden",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Production designer"
+   ],
+   "works": [
+    {
+     "title": "Inseminoid",
+     "year": "1981",
+     "role": "Production designer",
+     "url": "https://theotherfuture.org/films/inseminoid/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-pearce-hayden"
+  },
+  {
    "name": "The Peddlers",
    "sort_name": "Peddlers, The",
    "variants": [],
@@ -25519,6 +25696,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-polak-jindrich"
+  },
+  {
+   "name": "Dick Pope",
+   "sort_name": "Pope, Dick",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Camera operator"
+   ],
+   "works": [
+    {
+     "title": "Inseminoid",
+     "year": "1981",
+     "role": "Camera operator",
+     "url": "https://theotherfuture.org/films/inseminoid/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-pope-dick"
   },
   {
    "name": "Mike Post",
@@ -30194,6 +30390,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-spear-david"
   },
   {
+   "name": "David Speechley",
+   "sort_name": "Speechley, David",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Producer"
+   ],
+   "works": [
+    {
+     "title": "Inseminoid",
+     "year": "1981",
+     "role": "Producer",
+     "url": "https://theotherfuture.org/films/inseminoid/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-speechley-david"
+  },
+  {
    "name": "Johnnie Spence",
    "sort_name": "Spence, Johnnie",
    "variants": [],
@@ -31176,6 +31391,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-tenn-william"
+  },
+  {
+   "name": "Victoria Tennant",
+   "sort_name": "Tennant, Victoria",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Inseminoid",
+     "year": "1981",
+     "role": "Actor: Barbra",
+     "url": "https://theotherfuture.org/films/inseminoid/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-tennant-victoria"
   },
   {
    "name": "Dick Teresi",
