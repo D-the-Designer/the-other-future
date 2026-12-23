@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1409,
+ "count": 1410,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -20620,6 +20620,78 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-mavor-elinor"
+  },
+  {
+   "name": "Peter Max",
+   "sort_name": "Max, Peter",
+   "variants": [],
+   "dates": "1937 to 2026",
+   "roles": [
+    "Poster artist"
+   ],
+   "works": [
+    {
+     "title": "Number 12 Captain Midnight",
+     "year": "1966",
+     "role": "Offset lithograph poster",
+     "url": "https://theotherfuture.org/peter-max/"
+    },
+    {
+     "title": "Toulouse Lautrec",
+     "year": "1966",
+     "role": "Offset lithograph poster",
+     "url": "https://theotherfuture.org/peter-max/"
+    },
+    {
+     "title": "Ben Turpin Cameo",
+     "year": "1967",
+     "role": "Offset lithograph poster",
+     "url": "https://theotherfuture.org/peter-max/"
+    },
+    {
+     "title": "Love",
+     "year": "1967",
+     "role": "Poster",
+     "url": "https://theotherfuture.org/peter-max/"
+    },
+    {
+     "title": "Outer Space",
+     "year": "1967",
+     "role": "Offset lithograph poster",
+     "url": "https://theotherfuture.org/peter-max/"
+    },
+    {
+     "title": "Psychedelic Cloud",
+     "year": "1967",
+     "role": "Offset lithograph poster",
+     "url": "https://theotherfuture.org/peter-max/"
+    },
+    {
+     "title": "Untitled (Bob Dylan)",
+     "year": "1967",
+     "role": "Offset lithograph poster",
+     "url": "https://theotherfuture.org/peter-max/"
+    },
+    {
+     "title": "Expo 74 stamp, Preserve the Environment",
+     "year": "1974",
+     "role": "Stamp design",
+     "url": "https://theotherfuture.org/peter-max/"
+    },
+    {
+     "title": "Paul McCartney, Time cover art",
+     "year": "1976",
+     "role": "Acrylic on photomechanical print",
+     "url": "https://theotherfuture.org/peter-max/"
+    }
+   ],
+   "profiles": [
+    {
+     "label": "Peter Max",
+     "url": "https://theotherfuture.org/peter-max/"
+    }
+   ],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-max-peter"
   },
   {
    "name": "Brian May",
