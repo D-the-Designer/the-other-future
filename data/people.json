@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1405,
+ "count": 1406,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -1415,7 +1415,12 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
-   "profiles": [],
+   "profiles": [
+    {
+     "label": "Ralph Bakshi",
+     "url": "https://theotherfuture.org/ralph-bakshi/"
+    }
+   ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-bakshi-ralph"
   },
   {
@@ -16256,6 +16261,60 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-jewison-norman"
+  },
+  {
+   "name": "Alejandro Jodorowsky",
+   "sort_name": "Jodorowsky, Alejandro",
+   "variants": [],
+   "dates": "b. 1929",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "El Topo",
+     "year": "1970",
+     "role": "Director, writer, composer, production and costume designer, and star",
+     "url": "https://theotherfuture.org/alejandro-jodorowsky/"
+    },
+    {
+     "title": "The Holy Mountain",
+     "year": "1973",
+     "role": "Director, writer, set and costume designer, and the Alchemist",
+     "url": "https://theotherfuture.org/alejandro-jodorowsky/"
+    },
+    {
+     "title": "Dune (unmade)",
+     "year": "1975",
+     "role": "Director",
+     "url": "https://theotherfuture.org/dune-the-adaptation-and-the-original-art/"
+    },
+    {
+     "title": "The Incal",
+     "year": "1980",
+     "role": "Writer, with Moebius",
+     "url": "https://theotherfuture.org/alejandro-jodorowsky/"
+    },
+    {
+     "title": "Tusk",
+     "year": "1980",
+     "role": "Director",
+     "url": "https://theotherfuture.org/alejandro-jodorowsky/"
+    },
+    {
+     "title": "Santa Sangre",
+     "year": "1989",
+     "role": "Director",
+     "url": "https://theotherfuture.org/alejandro-jodorowsky/"
+    }
+   ],
+   "profiles": [
+    {
+     "label": "Alejandro Jodorowsky",
+     "url": "https://theotherfuture.org/alejandro-jodorowsky/"
+    }
+   ],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-jodorowsky-alejandro"
   },
   {
    "name": "George Clayton Johnson",
