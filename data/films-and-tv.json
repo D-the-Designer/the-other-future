@@ -7170,7 +7170,8 @@
     "flags": [
      "borderline"
     ],
-    "music": "Music by James Horner.",
+    "music": "Music by James Horner, performed by the London Symphony Orchestra.",
+    "page": "https://theotherfuture.org/films/krull/",
     "links": {
      "imdb": "https://www.imdb.com/find?q=Krull%201983&s=tt",
      "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Krull%201983",
@@ -7218,8 +7219,9 @@
     "year": 1983,
     "country": "USA",
     "director_or_creator": "Charles Band",
-    "note": "3-D space western.",
+    "note": "Native StereoVision 3-D space western.",
     "music": "Music by Richard Band.",
+    "page": "https://theotherfuture.org/films/metalstorm-the-destruction-of-jared-syn/",
     "links": {
      "imdb": "https://www.imdb.com/find?q=Metalstorm%3A%20The%20Destruction%20of%20Jared-Syn%201983&s=tt",
      "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Metalstorm%3A%20The%20Destruction%20of%20Jared-Syn%201983",
@@ -7355,7 +7357,8 @@
     "country": "USA",
     "director_or_creator": "Howard R. Cohen",
     "note": "Corman film reusing Battle Beyond the Stars footage.",
-    "music": "Music by James Horner.",
+    "music": "Music credited to James Horner; no new score was written: his Battle Beyond the Stars and Humanoids from the Deep cues re-edited by R. J. Kizer.",
+    "page": "https://theotherfuture.org/films/space-raiders/",
     "links": {
      "imdb": "https://www.imdb.com/find?q=Space%20Raiders%201983&s=tt",
      "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Space%20Raiders%201983",
@@ -7372,6 +7375,7 @@
     "director_or_creator": "Lamont Johnson",
     "note": "3-D space rescue.",
     "music": "Music by Elmer Bernstein.",
+    "page": "https://theotherfuture.org/films/spacehunter-adventures-in-the-forbidden-zone/",
     "links": {
      "imdb": "https://www.imdb.com/find?q=Spacehunter%3A%20Adventures%20in%20the%20Forbidden%20Zone%201983&s=tt",
      "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Spacehunter%3A%20Adventures%20in%20the%20Forbidden%20Zone%201983",
@@ -7919,8 +7923,9 @@
     "year": 1984,
     "country": "USA",
     "director_or_creator": "Stewart Raffill",
-    "note": "Water as the galaxy's scarcest commodity; comedy.",
+    "note": "Water as the galaxy's scarcest commodity; a straight adventure rewritten as comedy under a budget cap.",
     "music": "Music by Bruce Broughton.",
+    "page": "https://theotherfuture.org/films/the-ice-pirates/",
     "links": {
      "imdb": "https://www.imdb.com/find?q=The%20Ice%20Pirates%201984&s=tt",
      "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=The%20Ice%20Pirates%201984",

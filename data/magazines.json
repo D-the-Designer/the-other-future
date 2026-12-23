@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Magazines and Zines, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-magazines-and-zines-1967-1984/",
- "count": 33,
+ "count": 34,
  "records": [
   {
    "title": "Analog",
@@ -823,6 +823,33 @@
     {
      "label": "FANAC Newsletter, Dec 2023 (mailings reconstruction)",
      "url": "https://fanac.org/FANAC_Inc/fanac-newsletter-december2023.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Métal Hurlant",
+   "category": "Comics magazines",
+   "start_year": 1975,
+   "end_year": 1987,
+   "run": "Jan 1975 to Jul 1987 (133 issues); revived 2002 to 2004 and again from 2021, outside the window",
+   "frequency": "Quarterly at launch, bimonthly from issue 7, monthly from issue 9 (Sep 1976)",
+   "publisher": "Les Humanoïdes Associés, Paris (Hachette bought the title in 1985)",
+   "editors": "Jean-Pierre Dionnet, founding editor, replaced in 1985 by C. Fromental; a new team from issue 123 (Sep 1986), C. Generot editor in chief for the final phase",
+   "body": "Created in December 1974 by Jean Giraud (Moebius) and Philippe Druillet, together with journalist and writer Jean-Pierre Dionnet and financial director Bernard Farkas, who founded Les Humanoïdes Associés to publish it; the first issue appeared in January 1975. Conceived as a high quality showcase for French science fiction artists, it mixed comics with articles on science fiction books and films, and carried work by Druillet, Moebius, Enki Bilal, Caza, Richard Corben and Jacques Tardi. In 1977 its material was licensed in English as Heavy Metal in the United States. It ceased publication in 1987 with issue 133.",
+   "flags": [
+    {
+     "tag": "Dating note",
+     "text": "The SFE gives the last issue as August 1987; Wikipedia and the Comics Journal notices it cites give July 1987. July is used here pending a physical copy of issue 133."
+    }
+   ],
+   "links": [
+    {
+     "label": "Science Fiction Encyclopedia entry",
+     "url": "https://sf-encyclopedia.com/entry/metal_hurlant"
+    },
+    {
+     "label": "Métal Hurlant, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/M%C3%A9tal_Hurlant"
     }
    ]
   },

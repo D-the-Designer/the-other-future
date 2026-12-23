@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1365,
+ "count": 1398,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -186,6 +186,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-agostinucci-giovanni"
+  },
+  {
+   "name": "Mac Ahlberg",
+   "sort_name": "Ahlberg, Mac",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Cinematographer"
+   ],
+   "works": [
+    {
+     "title": "Metalstorm: The Destruction of Jared-Syn",
+     "year": "1983",
+     "role": "Director of photography",
+     "url": "https://theotherfuture.org/films/metalstorm-the-destruction-of-jared-syn/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-ahlberg-mac"
   },
   {
    "name": "Otl Aicher",
@@ -574,6 +593,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-anderson-gerry"
   },
   {
+   "name": "Max W. Anderson",
+   "sort_name": "Anderson, Max W.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Visual effects supervisor"
+   ],
+   "works": [
+    {
+     "title": "The Ice Pirates",
+     "year": "1984",
+     "role": "Special visual effects supervisor",
+     "url": "https://theotherfuture.org/films/the-ice-pirates/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-anderson-max-w"
+  },
+  {
    "name": "Michael Anderson",
    "sort_name": "Anderson, Michael",
    "variants": [],
@@ -799,6 +837,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-aoki-nozomi"
   },
   {
+   "name": "Allan A. Apone",
+   "sort_name": "Apone, Allan A.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Makeup effects artist"
+   ],
+   "works": [
+    {
+     "title": "Metalstorm: The Destruction of Jared-Syn",
+     "year": "1983",
+     "role": "Makeup effects; creature construction",
+     "url": "https://theotherfuture.org/films/metalstorm-the-destruction-of-jared-syn/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-apone-allan-a"
+  },
+  {
    "name": "Ernest Archer",
    "sort_name": "Archer, Ernest",
    "variants": [],
@@ -816,6 +873,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-archer-ernest"
+  },
+  {
+   "name": "Stephen Archer",
+   "sort_name": "Archer, Stephen",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Effects artist"
+   ],
+   "works": [
+    {
+     "title": "Krull",
+     "year": "1983",
+     "role": "Crystal spider designer and builder",
+     "url": "https://theotherfuture.org/films/krull/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-archer-stephen"
   },
   {
    "name": "Tito Arevalo",
@@ -885,6 +961,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-arkush-allan"
+  },
+  {
+   "name": "Vic Armstrong",
+   "sort_name": "Armstrong, Vic",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Stunt coordinator"
+   ],
+   "works": [
+    {
+     "title": "Krull",
+     "year": "1983",
+     "role": "Stunt coordinator; second unit director",
+     "url": "https://theotherfuture.org/films/krull/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-armstrong-vic"
   },
   {
    "name": "Eduard Artemyev",
@@ -1371,6 +1466,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-ballard-j-g"
+  },
+  {
+   "name": "Albert Band",
+   "sort_name": "Band, Albert",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Producer"
+   ],
+   "works": [
+    {
+     "title": "Metalstorm: The Destruction of Jared-Syn",
+     "year": "1983",
+     "role": "Executive producer",
+     "url": "https://theotherfuture.org/films/metalstorm-the-destruction-of-jared-syn/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-band-albert"
   },
   {
    "name": "Charles Band",
@@ -4057,6 +4171,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-burke-martyn"
   },
   {
+   "name": "Thomas R. Burman",
+   "sort_name": "Burman, Thomas R.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Makeup effects artist"
+   ],
+   "works": [
+    {
+     "title": "Spacehunter: Adventures in the Forbidden Zone",
+     "year": "1983",
+     "role": "Overdog makeup, with Bari Dreiband-Burman",
+     "url": "https://theotherfuture.org/films/spacehunter-adventures-in-the-forbidden-zone/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-burman-thomas-r"
+  },
+  {
    "name": "Dorsey Burnette",
    "sort_name": "Burnette, Dorsey",
    "variants": [],
@@ -4473,6 +4606,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-campbell-john-w-jr"
   },
   {
+   "name": "Tom Campbell",
+   "sort_name": "Campbell, Tom",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Visual effects supervisor"
+   ],
+   "works": [
+    {
+     "title": "Space Raiders",
+     "year": "1983",
+     "role": "Visual effects supervisor",
+     "url": "https://theotherfuture.org/films/space-raiders/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-campbell-tom"
+  },
+  {
    "name": "Michael Campus",
    "sort_name": "Campus, Michael",
    "variants": [],
@@ -4664,6 +4816,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-carmineo-giuliano"
+  },
+  {
+   "name": "Don Carmody",
+   "sort_name": "Carmody, Don",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Producer"
+   ],
+   "works": [
+    {
+     "title": "Spacehunter: Adventures in the Forbidden Zone",
+     "year": "1983",
+     "role": "Producer",
+     "url": "https://theotherfuture.org/films/spacehunter-adventures-in-the-forbidden-zone/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-carmody-don"
   },
   {
    "name": "Héctor López Carmona",
@@ -6150,6 +6321,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-conde-antonio-diaz"
+  },
+  {
+   "name": "Chris J. Condon",
+   "sort_name": "Condon, Chris J.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Stereographer"
+   ],
+   "works": [
+    {
+     "title": "Metalstorm: The Destruction of Jared-Syn",
+     "year": "1983",
+     "role": "StereoVision lens design and photography",
+     "url": "https://theotherfuture.org/films/metalstorm-the-destruction-of-jared-syn/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-condon-chris-j"
   },
   {
    "name": "John Coney",
@@ -7992,6 +8182,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-deford-miriam-allen"
+  },
+  {
+   "name": "Jackson DeGovia",
+   "sort_name": "DeGovia, Jackson",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Production designer"
+   ],
+   "works": [
+    {
+     "title": "Spacehunter: Adventures in the Forbidden Zone",
+     "year": "1983",
+     "role": "Production designer",
+     "url": "https://theotherfuture.org/films/spacehunter-adventures-in-the-forbidden-zone/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-degovia-jackson"
   },
   {
    "name": "Samuel R. Delany",
@@ -10433,6 +10642,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-forbes-bryan"
+  },
+  {
+   "name": "John Foreman",
+   "sort_name": "Foreman, John",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Producer"
+   ],
+   "works": [
+    {
+     "title": "The Ice Pirates",
+     "year": "1984",
+     "role": "Producer",
+     "url": "https://theotherfuture.org/films/the-ice-pirates/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-foreman-john"
   },
   {
    "name": "Miloš Forman",
@@ -12890,6 +13118,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-griggs-sutton-e"
   },
   {
+   "name": "Stephen B. Grimes",
+   "sort_name": "Grimes, Stephen B.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Production designer"
+   ],
+   "works": [
+    {
+     "title": "Krull",
+     "year": "1983",
+     "role": "Production designer",
+     "url": "https://theotherfuture.org/films/krull/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-grimes-stephen-b"
+  },
+  {
    "name": "Sven Grünberg",
    "sort_name": "Grünberg, Sven",
    "variants": [],
@@ -14366,6 +14613,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-hirose-kenjiro"
   },
   {
+   "name": "Alec Hirschfeld",
+   "sort_name": "Hirschfeld, Alec",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Cinematographer"
+   ],
+   "works": [
+    {
+     "title": "Space Raiders",
+     "year": "1983",
+     "role": "Director of photography",
+     "url": "https://theotherfuture.org/films/space-raiders/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-hirschfeld-alec"
+  },
+  {
    "name": "Joe Hisaishi",
    "sort_name": "Hisaishi, Joe",
    "variants": [],
@@ -14811,12 +15077,6 @@
     },
     {
      "title": "Krull",
-     "year": "1983",
-     "role": "Composer",
-     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
-    },
-    {
-     "title": "Space Raiders",
      "year": "1983",
      "role": "Composer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
@@ -16999,6 +17259,26 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-kitaro"
   },
   {
+   "name": "R. J. Kizer",
+   "sort_name": "Kizer, R. J.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer",
+    "Film editor"
+   ],
+   "works": [
+    {
+     "title": "Space Raiders",
+     "year": "1983",
+     "role": "Composer · Co-editor; score editor, re-edited the Horner cues",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-kizer-r-j"
+  },
+  {
    "name": "Mati Klarwein",
    "sort_name": "Klarwein, Mati",
    "variants": [],
@@ -17027,6 +17307,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-klarwein-mati"
+  },
+  {
+   "name": "Peter Kleinow",
+   "sort_name": "Kleinow, Peter",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Visual effects artist"
+   ],
+   "works": [
+    {
+     "title": "Spacehunter: Adventures in the Forbidden Zone",
+     "year": "1983",
+     "role": "Stop motion animation, Fantasy II Film Effects",
+     "url": "https://theotherfuture.org/films/spacehunter-adventures-in-the-forbidden-zone/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-kleinow-peter"
   },
   {
    "name": "Jan Klusák",
@@ -17691,6 +17990,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-lafferty-r-a"
+  },
+  {
+   "name": "Jean LaFleur",
+   "sort_name": "LaFleur, Jean",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Producer"
+   ],
+   "works": [
+    {
+     "title": "Spacehunter: Adventures in the Forbidden Zone",
+     "year": "1983",
+     "role": "Producer; story",
+     "url": "https://theotherfuture.org/films/spacehunter-adventures-in-the-forbidden-zone/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-lafleur-jean"
   },
   {
    "name": "René Laloux",
@@ -18384,6 +18702,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-lenzi-umberto"
+  },
+  {
+   "name": "Matthew F. Leonetti",
+   "sort_name": "Leonetti, Matthew F.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Cinematographer"
+   ],
+   "works": [
+    {
+     "title": "The Ice Pirates",
+     "year": "1984",
+     "role": "Director of photography",
+     "url": "https://theotherfuture.org/films/the-ice-pirates/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-leonetti-matthew-f"
   },
   {
    "name": "Alan Jay Lerner",
@@ -19266,6 +19603,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-malamud-bernard"
+  },
+  {
+   "name": "Nick Maley",
+   "sort_name": "Maley, Nick",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Makeup artist"
+   ],
+   "works": [
+    {
+     "title": "Krull",
+     "year": "1983",
+     "role": "Special makeup and creature effects",
+     "url": "https://theotherfuture.org/films/krull/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-maley-nick"
   },
   {
    "name": "Louis Malle",
@@ -20235,6 +20591,44 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-mccowan-george"
   },
   {
+   "name": "Michael John McCracken",
+   "sort_name": "McCracken, Michael John",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Robot designer"
+   ],
+   "works": [
+    {
+     "title": "The Ice Pirates",
+     "year": "1984",
+     "role": "Robot designer and builder",
+     "url": "https://theotherfuture.org/films/the-ice-pirates/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-mccracken-michael-john"
+  },
+  {
+   "name": "Michael Shawn McCracken",
+   "sort_name": "McCracken, Michael Shawn",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Robot designer"
+   ],
+   "works": [
+    {
+     "title": "The Ice Pirates",
+     "year": "1984",
+     "role": "Robot designer and builder",
+     "url": "https://theotherfuture.org/films/the-ice-pirates/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-mccracken-michael-shawn"
+  },
+  {
    "name": "Vincent McEveety",
    "sort_name": "McEveety, Vincent",
    "variants": [],
@@ -20508,6 +20902,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-mclaglen-andrew-v"
   },
   {
+   "name": "Ernest McNabb",
+   "sort_name": "McNabb, Ernest",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Stereographer"
+   ],
+   "works": [
+    {
+     "title": "Spacehunter: Adventures in the Forbidden Zone",
+     "year": "1983",
+     "role": "SpaceVision camera designer and operator",
+     "url": "https://theotherfuture.org/films/spacehunter-adventures-in-the-forbidden-zone/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-mcnabb-ernest"
+  },
+  {
    "name": "Ralph McQuarrie",
    "sort_name": "McQuarrie, Ralph",
    "variants": [],
@@ -20584,6 +20997,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-mead-syd"
+  },
+  {
+   "name": "Derek Meddings",
+   "sort_name": "Meddings, Derek",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Visual effects supervisor"
+   ],
+   "works": [
+    {
+     "title": "Krull",
+     "year": "1983",
+     "role": "Visual effects supervisor; model unit supervisor",
+     "url": "https://theotherfuture.org/films/krull/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-meddings-derek"
   },
   {
    "name": "Don Medford",
@@ -20676,6 +21108,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-melle-gil"
+  },
+  {
+   "name": "Anthony Mendleson",
+   "sort_name": "Mendleson, Anthony",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Costume designer"
+   ],
+   "works": [
+    {
+     "title": "Krull",
+     "year": "1983",
+     "role": "Costume designer",
+     "url": "https://theotherfuture.org/films/krull/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-mendleson-anthony"
   },
   {
    "name": "Ho Meng-hua",
@@ -20972,6 +21423,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-milligan-andy"
+  },
+  {
+   "name": "Michael Minor",
+   "sort_name": "Minor, Michael",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Graphic designer"
+   ],
+   "works": [
+    {
+     "title": "Spacehunter: Adventures in the Forbidden Zone",
+     "year": "1983",
+     "role": "Computer display graphics",
+     "url": "https://theotherfuture.org/films/spacehunter-adventures-in-the-forbidden-zone/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-minor-michael"
   },
   {
    "name": "Paul Misraki",
@@ -23670,6 +24140,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-paradisi-giulio"
+  },
+  {
+   "name": "Daniel Paredes",
+   "sort_name": "Paredes, Daniel",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Costume designer"
+   ],
+   "works": [
+    {
+     "title": "The Ice Pirates",
+     "year": "1984",
+     "role": "Costume design",
+     "url": "https://theotherfuture.org/films/the-ice-pirates/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-paredes-daniel"
   },
   {
    "name": "Robert Parrish",
@@ -29228,6 +29717,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-spinrad-norman"
   },
   {
+   "name": "Wayne Springfield",
+   "sort_name": "Springfield, Wayne",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Art director"
+   ],
+   "works": [
+    {
+     "title": "Space Raiders",
+     "year": "1983",
+     "role": "Art direction",
+     "url": "https://theotherfuture.org/films/space-raiders/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-springfield-wayne"
+  },
+  {
    "name": "Robert Stallman",
    "sort_name": "Stallman, Robert",
    "variants": [],
@@ -29712,6 +30220,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-surin-aleksandr"
+  },
+  {
+   "name": "Peter Suschitzky",
+   "sort_name": "Suschitzky, Peter",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Cinematographer"
+   ],
+   "works": [
+    {
+     "title": "Krull",
+     "year": "1983",
+     "role": "Director of photography",
+     "url": "https://theotherfuture.org/films/krull/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-suschitzky-peter"
   },
   {
    "name": "Karel Svoboda",
@@ -30381,6 +30908,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-thorne-mike"
+  },
+  {
+   "name": "Frank Tidy",
+   "sort_name": "Tidy, Frank",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Cinematographer"
+   ],
+   "works": [
+    {
+     "title": "Spacehunter: Adventures in the Forbidden Zone",
+     "year": "1983",
+     "role": "Director of photography",
+     "url": "https://theotherfuture.org/films/spacehunter-adventures-in-the-forbidden-zone/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-tidy-frank"
   },
   {
    "name": "Murray Tinkelman",
@@ -31866,6 +32412,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-walker-kenneth"
   },
   {
+   "name": "Shirley Walker",
+   "sort_name": "Walker, Shirley",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Conductor"
+   ],
+   "works": [
+    {
+     "title": "Metalstorm: The Destruction of Jared-Syn",
+     "year": "1983",
+     "role": "Conductor of the score",
+     "url": "https://theotherfuture.org/films/metalstorm-the-destruction-of-jared-syn/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-walker-shirley"
+  },
+  {
    "name": "Tommy Lee Wallace",
    "sort_name": "Wallace, Tommy Lee",
    "variants": [],
@@ -31942,6 +32507,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-warhola-james"
   },
   {
+   "name": "Pamela B. Warner",
+   "sort_name": "Warner, Pamela B.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Production designer"
+   ],
+   "works": [
+    {
+     "title": "Metalstorm: The Destruction of Jared-Syn",
+     "year": "1983",
+     "role": "Production design and costume design",
+     "url": "https://theotherfuture.org/films/metalstorm-the-destruction-of-jared-syn/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-warner-pamela-b"
+  },
+  {
    "name": "Silas Warner",
    "sort_name": "Warner, Silas",
    "variants": [],
@@ -31959,6 +32543,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-warner-silas"
+  },
+  {
+   "name": "Gene Warren Jr.",
+   "sort_name": "Warren, Gene, Jr.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Visual effects artist"
+   ],
+   "works": [
+    {
+     "title": "Spacehunter: Adventures in the Forbidden Zone",
+     "year": "1983",
+     "role": "Stop motion, Fantasy II Film Effects",
+     "url": "https://theotherfuture.org/films/spacehunter-adventures-in-the-forbidden-zone/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-warren-gene-jr"
   },
   {
    "name": "Norman J. Warren",
@@ -32134,6 +32737,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-weir-peter"
+  },
+  {
+   "name": "Julie Weiss",
+   "sort_name": "Weiss, Julie",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Costume designer"
+   ],
+   "works": [
+    {
+     "title": "Spacehunter: Adventures in the Forbidden Zone",
+     "year": "1983",
+     "role": "Costume designer",
+     "url": "https://theotherfuture.org/films/spacehunter-adventures-in-the-forbidden-zone/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-weiss-julie"
   },
   {
    "name": "Eric Wetherell",

@@ -201,104 +201,6 @@
   },
   {
    "page": "https://theotherfuture.org/",
-   "passage": "Mormons and sci-fi: the researched dossier",
-   "markup": "i",
-   "title_as_printed": "Life, the Universe and Everything",
-   "directory_title": "Life, the Universe and Everything",
-   "author": "Douglas Adams",
-   "directory_year": 1982,
-   "treatment": "directory record",
-   "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-life-the-universe-and-everything-1982"
-  },
-  {
-   "page": "https://theotherfuture.org/",
-   "passage": "Mormons and sci-fi: the researched dossier",
-   "markup": "i",
-   "title_as_printed": "Stranger in a Strange Land",
-   "directory_title": "Stranger in a Strange Land",
-   "author": null,
-   "directory_year": null,
-   "treatment": "no site record",
-   "first_in_passage": true,
-   "disposition": "unlinked",
-   "reason": "no directory record (1961, before the window); no fuller treatment elsewhere on the site",
-   "target": null
-  },
-  {
-   "page": "https://theotherfuture.org/",
-   "passage": "Mormons and sci-fi: the researched dossier",
-   "markup": "i",
-   "title_as_printed": "The Embedding",
-   "directory_title": "The Embedding",
-   "author": "Ian Watson",
-   "directory_year": 1973,
-   "treatment": "directory record",
-   "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-embedding-1973"
-  },
-  {
-   "page": "https://theotherfuture.org/",
-   "passage": "Mormons and sci-fi: the researched dossier",
-   "markup": "i",
-   "title_as_printed": "Wizard",
-   "directory_title": "Wizard",
-   "author": "John Varley",
-   "directory_year": 1980,
-   "treatment": "directory record",
-   "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-wizard-1980"
-  },
-  {
-   "page": "https://theotherfuture.org/",
-   "passage": "Mormons and sci-fi: the researched dossier",
-   "markup": "i",
-   "title_as_printed": "Stranger in a Strange Land",
-   "directory_title": "Stranger in a Strange Land",
-   "author": null,
-   "directory_year": null,
-   "treatment": "no site record",
-   "first_in_passage": false,
-   "disposition": "repeat",
-   "reason": "repeat mention in the same passage, left plain",
-   "target": null
-  },
-  {
-   "page": "https://theotherfuture.org/",
-   "passage": "Mormons and sci-fi: the researched dossier",
-   "markup": "i",
-   "title_as_printed": "Lucifer's Hammer",
-   "directory_title": "Lucifer's Hammer",
-   "author": "Larry Niven &amp; Jerry Pournelle",
-   "directory_year": 1977,
-   "treatment": "directory record",
-   "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-lucifer-s-hammer-1977"
-  },
-  {
-   "page": "https://theotherfuture.org/",
-   "passage": "Mormons and sci-fi: the researched dossier",
-   "markup": "i",
-   "title_as_printed": "The Stand",
-   "directory_title": "The Stand",
-   "author": "Stephen King",
-   "directory_year": 1978,
-   "treatment": "directory record",
-   "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-stand-1978"
-  },
-  {
-   "page": "https://theotherfuture.org/",
    "passage": "Typeset in the Future",
    "markup": "i",
    "title_as_printed": "2001: A Space Odyssey",
@@ -322,7 +224,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the Fort Worth Water Gardens as a location in the 1976 film)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -2931,6 +2833,48 @@
   },
   {
    "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
+   "passage": "Generation ships",
+   "markup": "i",
+   "title_as_printed": "Rite of Passage",
+   "directory_title": "Rite of Passage",
+   "author": "Alexei Panshin",
+   "directory_year": 1968,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
+   "passage": "Cryosleep",
+   "markup": "i",
+   "title_as_printed": "2001: A Space Odyssey",
+   "directory_title": "2001: A Space Odyssey",
+   "author": "Arthur C. Clarke",
+   "directory_year": 1968,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
+   "passage": "Cryosleep",
+   "markup": "i",
+   "title_as_printed": "The Prospect of Immortality",
+   "directory_title": "The Prospect of Immortality",
+   "author": null,
+   "directory_year": null,
+   "treatment": "fuller treatment elsewhere",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
    "passage": "The living ship",
    "markup": "i",
    "title_as_printed": "The Ship Who Sang",
@@ -2968,7 +2912,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (a wall-screen film list: Rollerball, Logan’s Run, Network, Videodrome)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -3066,7 +3010,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (\"Logan’s Run nursery\" among screen cryo neighbours: Embryo, Coma, Parts: The Clonus Horror, Alien)",
+   "reason": "film reference (Logan’s Run Carousel, 1976, in a list of televised death games)",
    "target": null
   },
   {
@@ -3080,7 +3024,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the same screen list of cryo neighbours)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -3122,7 +3066,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (Logan’s Run Carousel, 1976, in a list of televised death games)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -3304,7 +3248,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (\"a visual trope... it peaks with Logan’s Run (1976)\": the domed city on screen)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -3346,7 +3290,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the title sits in a film still caption: \"Film still, A Clockwork Orange (1971). Source: Warner Bros.\")",
+   "reason": "no directory record (1962, before the window); the mentions are to the book and the 1971 film together, and neither has a fuller treatment elsewhere on the site",
    "target": null
   },
   {
@@ -3360,7 +3304,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the title sits in a poster art caption: \"Poster art, Logan’s Run (1976). Source: MGM\")",
+   "reason": "film reference (the title sits in a film still caption: \"Film still, Logan’s Run (1976). Source: MGM, via the American Society of Cinematographers\")",
    "target": null
   },
   {
@@ -3528,7 +3472,7 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the card names it outright: \"Dune (film)\", 1984, among screen works)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -3570,7 +3514,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the title sits in a film still caption: \"Film still, Logan’s Run (1976). Source: MGM, via the American Society of Cinematographers\")",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -3754,6 +3698,90 @@
    "disposition": "unlinked",
    "reason": "no directory record (1949, before the window); mentioned in passing only, no fuller treatment elsewhere on the site",
    "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
+   "passage": "Loss of knowledge",
+   "markup": "i",
+   "title_as_printed": "The Chrysalids",
+   "directory_title": "The Chrysalids",
+   "author": null,
+   "directory_year": null,
+   "treatment": "no site record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "no directory record (1955, before the window); no fuller treatment elsewhere on the site",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
+   "passage": "Loss of knowledge",
+   "markup": "i",
+   "title_as_printed": "A Canticle for Leibowitz",
+   "directory_title": "A Canticle for Leibowitz",
+   "author": null,
+   "directory_year": null,
+   "treatment": "no site record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "no directory record (1960, before the window); no fuller treatment elsewhere on the site",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
+   "passage": "Loss of knowledge",
+   "markup": "i",
+   "title_as_printed": "The Mote in God's Eye",
+   "directory_title": "The Mote in God's Eye",
+   "author": "Larry Niven &amp; Jerry Pournelle",
+   "directory_year": 1974,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-mote-in-god-s-eye-1974"
+  },
+  {
+   "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
+   "passage": "Loss of knowledge",
+   "markup": "i",
+   "title_as_printed": "Mockingbird",
+   "directory_title": "Mockingbird",
+   "author": "Walter Tevis",
+   "directory_year": 1980,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
+   "passage": "Loss of knowledge",
+   "markup": "i",
+   "title_as_printed": "Riddley Walker",
+   "directory_title": "Riddley Walker",
+   "author": "Russell Hoban",
+   "directory_year": 1980,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
+   "passage": "Loss of knowledge",
+   "markup": "i",
+   "title_as_printed": "The Shadow of the Torturer",
+   "directory_title": "The Shadow of the Torturer",
+   "author": "Gene Wolfe",
+   "directory_year": 1980,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-shadow-of-the-torturer-1980"
   },
   {
    "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
@@ -4221,6 +4249,20 @@
    "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
    "passage": "Sources",
    "markup": "i",
+   "title_as_printed": "Riddley Walker",
+   "directory_title": "Riddley Walker",
+   "author": "Russell Hoban",
+   "directory_year": 1980,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
+   "passage": "Sources",
+   "markup": "i",
    "title_as_printed": "The Shadow of the Torturer",
    "directory_title": "The Shadow of the Torturer",
    "author": "Gene Wolfe",
@@ -4229,6 +4271,20 @@
    "first_in_passage": true,
    "disposition": "unlinked",
    "reason": "named as a source record (a Reactormag reread) in the page’s Sources list",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
+   "passage": "Sources",
+   "markup": "i",
+   "title_as_printed": "2001: A Space Odyssey",
+   "directory_title": "2001: A Space Odyssey",
+   "author": "Arthur C. Clarke",
+   "directory_year": 1968,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -5322,6 +5378,132 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dhalgren-1975"
+  },
+  {
+   "page": "https://theotherfuture.org/gender-in-the-70s-through-the-media/",
+   "passage": "The debate, in print: Khatru, Le Guin, Russ",
+   "markup": "em",
+   "title_as_printed": "The Left Hand of Darkness",
+   "directory_title": "The Left Hand of Darkness",
+   "author": "Ursula K. Le Guin",
+   "directory_year": 1969,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-left-hand-of-darkness-1969"
+  },
+  {
+   "page": "https://theotherfuture.org/gender-in-the-70s-through-the-media/",
+   "passage": "The debate, in print: Khatru, Le Guin, Russ",
+   "markup": "em",
+   "title_as_printed": "The Dispossessed",
+   "directory_title": "The Dispossessed",
+   "author": "Ursula K. Le Guin",
+   "directory_year": 1974,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-dispossessed-1974"
+  },
+  {
+   "page": "https://theotherfuture.org/gender-in-the-70s-through-the-media/",
+   "passage": "The debate, in print: Khatru, Le Guin, Russ",
+   "markup": "em",
+   "title_as_printed": "The Female Man",
+   "directory_title": "The Female Man",
+   "author": "Joanna Russ",
+   "directory_year": 1975,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-female-man-1975"
+  },
+  {
+   "page": "https://theotherfuture.org/gender-in-the-70s-through-the-media/",
+   "passage": "The debate, in print: Khatru, Le Guin, Russ",
+   "markup": "em",
+   "title_as_printed": "Where Late the Sweet Birds Sang",
+   "directory_title": "Where Late the Sweet Birds Sang",
+   "author": "Kate Wilhelm",
+   "directory_year": 1976,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-where-late-the-sweet-birds-sang-1976"
+  },
+  {
+   "page": "https://theotherfuture.org/gender-in-the-70s-through-the-media/",
+   "passage": "The debate, in print: Khatru, Le Guin, Russ",
+   "markup": "em",
+   "title_as_printed": "Walk to the End of the World",
+   "directory_title": "Walk to the End of the World",
+   "author": "Suzy McKee Charnas",
+   "directory_year": 1974,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-walk-to-the-end-of-the-world-1974"
+  },
+  {
+   "page": "https://theotherfuture.org/gender-in-the-70s-through-the-media/",
+   "passage": "The debate, in print: Khatru, Le Guin, Russ",
+   "markup": "em",
+   "title_as_printed": "Motherlines",
+   "directory_title": "Motherlines",
+   "author": "Suzy McKee Charnas",
+   "directory_year": 1978,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-motherlines-1978"
+  },
+  {
+   "page": "https://theotherfuture.org/gender-in-the-70s-through-the-media/",
+   "passage": "The debate, in print: Khatru, Le Guin, Russ",
+   "markup": "em",
+   "title_as_printed": "Woman on the Edge of Time",
+   "directory_title": "Woman on the Edge of Time",
+   "author": "Marge Piercy",
+   "directory_year": 1976,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-woman-on-the-edge-of-time-1976"
+  },
+  {
+   "page": "https://theotherfuture.org/gender-in-the-70s-through-the-media/",
+   "passage": "The debate, in print: Khatru, Le Guin, Russ",
+   "markup": "em",
+   "title_as_printed": "Dreamsnake",
+   "directory_title": "Dreamsnake",
+   "author": "Vonda N. McIntyre",
+   "directory_year": 1978,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dreamsnake-1978"
+  },
+  {
+   "page": "https://theotherfuture.org/gender-in-the-70s-through-the-media/",
+   "passage": "The debate, in print: Khatru, Le Guin, Russ",
+   "markup": "em",
+   "title_as_printed": "Kindred",
+   "directory_title": "Kindred",
+   "author": "Octavia E. Butler",
+   "directory_year": 1979,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-kindred-1979"
   },
   {
    "page": "https://theotherfuture.org/masculinity-in-the-long-seventies/",
@@ -11695,7 +11877,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
-   "passage": "TechnocracyRoots",
+   "passage": "Technocracy",
    "markup": "i",
    "title_as_printed": "The Limits to Growth",
    "directory_title": "The Limits to Growth",
@@ -11709,7 +11891,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
-   "passage": "The Managed StateRoots",
+   "passage": "The Managed State",
    "markup": "i",
    "title_as_printed": "The Limits to Growth",
    "directory_title": "The Limits to Growth",
@@ -11723,7 +11905,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
-   "passage": "B. F. SkinnerRoots",
+   "passage": "B. F. Skinner",
    "markup": "i",
    "title_as_printed": "Walden Two",
    "directory_title": "Walden Two",
@@ -11737,7 +11919,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
-   "passage": "B. F. SkinnerRoots",
+   "passage": "B. F. Skinner",
    "markup": "i",
    "title_as_printed": "Walden Two",
    "directory_title": "Walden Two",
@@ -11751,7 +11933,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
-   "passage": "B. F. SkinnerRoots",
+   "passage": "B. F. Skinner",
    "markup": "i",
    "title_as_printed": "Walden Two",
    "directory_title": "Walden Two",
@@ -11765,7 +11947,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
-   "passage": "Advertising: The Commercial WingRoots",
+   "passage": "Advertising: The Commercial Wing",
    "markup": "i",
    "title_as_printed": "The Hidden Persuaders",
    "directory_title": "The Hidden Persuaders",
@@ -11779,7 +11961,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
-   "passage": "Advertising: The Commercial WingRoots",
+   "passage": "Advertising: The Commercial Wing",
    "markup": "i",
    "title_as_printed": "The Hidden Persuaders",
    "directory_title": "The Hidden Persuaders",
@@ -11793,7 +11975,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
-   "passage": "Packard: The People ShapersRoots",
+   "passage": "Packard: The People Shapers",
    "markup": "i",
    "title_as_printed": "The People Shapers",
    "directory_title": "The People Shapers",
@@ -11807,7 +11989,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
-   "passage": "Packard: The People ShapersRoots",
+   "passage": "Packard: The People Shapers",
    "markup": "i",
    "title_as_printed": "The Hidden Persuaders",
    "directory_title": "The Hidden Persuaders",
@@ -11821,7 +12003,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
-   "passage": "Packard: The People ShapersRoots",
+   "passage": "Packard: The People Shapers",
    "markup": "i",
    "title_as_printed": "The People Shapers",
    "directory_title": "The People Shapers",
@@ -11835,7 +12017,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
-   "passage": "Packard: The People ShapersRoots",
+   "passage": "Packard: The People Shapers",
    "markup": "i",
    "title_as_printed": "The People Shapers",
    "directory_title": "The People Shapers",
@@ -11849,7 +12031,7 @@
   },
   {
    "page": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/",
-   "passage": "Packard: The People ShapersRoots",
+   "passage": "Packard: The People Shapers",
    "markup": "i",
    "title_as_printed": "The People Shapers",
    "directory_title": "The People Shapers",
@@ -14313,34 +14495,6 @@
   },
   {
    "page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
-   "passage": "Cover data entry: Foundation and Robots reissues",
-   "markup": "i",
-   "title_as_printed": "Foundation's Edge",
-   "directory_title": "Foundation's Edge",
-   "author": "Isaac Asimov",
-   "directory_year": 1982,
-   "treatment": "directory record",
-   "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-foundation-s-edge-1982"
-  },
-  {
-   "page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
-   "passage": "Cover data entry: Foundation and Robots reissues",
-   "markup": "i",
-   "title_as_printed": "The Robots of Dawn",
-   "directory_title": "The Robots of Dawn",
-   "author": "Isaac Asimov",
-   "directory_year": 1983,
-   "treatment": "directory record",
-   "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-robots-of-dawn-1983"
-  },
-  {
-   "page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
    "passage": "Cover data entry: Dragonflight",
    "markup": "i",
    "title_as_printed": "Dragonquest",
@@ -14422,20 +14576,6 @@
    "disposition": "unlinked",
    "reason": "no directory record (1962, before the window); no fuller treatment elsewhere on the site",
    "target": null
-  },
-  {
-   "page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
-   "passage": "Cover data entry: Protector",
-   "markup": "i",
-   "title_as_printed": "The Fabulous Riverboat",
-   "directory_title": "The Fabulous Riverboat",
-   "author": "Philip José Farmer",
-   "directory_year": 1971,
-   "treatment": "directory record",
-   "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-fabulous-riverboat-1971"
   },
   {
    "page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
@@ -14644,7 +14784,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (Castle produced, and did not direct, the 1968 film; the entry corrects a frequent credit error)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
