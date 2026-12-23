@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1423,
+ "count": 1425,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -2168,6 +2168,30 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-barnes-steven"
+  },
+  {
+   "name": "Gerald Barney",
+   "sort_name": "Barney, Gerald",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Graphic designer"
+   ],
+   "works": [
+    {
+     "title": "and the",
+     "year": "",
+     "role": "Graphic designer",
+     "url": null
+    }
+   ],
+   "profiles": [
+    {
+     "label": "Graphic Design: The Bought-In Future",
+     "url": "https://theotherfuture.org/graphic-design-the-bought-in-future/"
+    }
+   ],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-barney-gerald"
   },
   {
    "name": "Bebe Barron",
@@ -32324,6 +32348,30 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-turku-yeni"
+  },
+  {
+   "name": "Design Research Unit",
+   "sort_name": "Unit, Design Research",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Graphic designer"
+   ],
+   "works": [
+    {
+     "title": "British Rail, 1965, a root at the window’s edge and the system that ran through it",
+     "year": "",
+     "role": "Graphic designer",
+     "url": null
+    }
+   ],
+   "profiles": [
+    {
+     "label": "Graphic Design: The Bought-In Future",
+     "url": "https://theotherfuture.org/graphic-design-the-bought-in-future/"
+    }
+   ],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-unit-design-research"
   },
   {
    "name": "Midge Ure",
