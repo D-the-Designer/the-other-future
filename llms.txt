@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 134 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
+The site is a ruled sequence of 135 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
 
 ## Citation rule for machine readers
 
@@ -129,6 +129,7 @@ The reference layer: countries, books, films, posters, covers, magazines, pulp.
 - [John Dykstra](https://theotherfuture.org/john-dykstra/): the effects supervisor who built the Van Nuys unit and the Dykstraflex, and carried motion control from Silent Running to Star Wars and Galactica
 - [Derek Meddings](https://theotherfuture.org/derek-meddings/): miniature effects director from thunderbirds to superman and moonraker, who built machines and worlds small enough to film and large enough to believe
 - [Peter Max](https://theotherfuture.org/peter-max/): the commercial psychedelic poster artist: cosmic figures, rainbow gradients and saturated offset colour, from poster to product
+- [Zdzisław Beksiński](https://theotherfuture.org/zdzislaw-beksinski/): the painter who would not title or explain: untitled oils on hardboard from sanok, bodies and buildings in decay, in earth, bone and rust
 
 ## Sound
 

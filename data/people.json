@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1410,
+ "count": 1411,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -2671,6 +2671,60 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-beaver-paul"
+  },
+  {
+   "name": "Zdzisław Beksiński",
+   "sort_name": "Beksiński, Zdzisław",
+   "variants": [],
+   "dates": "1929 to 2005",
+   "roles": [
+    "Painter"
+   ],
+   "works": [
+    {
+     "title": "Photography",
+     "year": "1950s",
+     "role": "Photographer (context)",
+     "url": "https://theotherfuture.org/zdzislaw-beksinski/"
+    },
+    {
+     "title": "Untitled paintings, fantastic period",
+     "year": "1968 to 1985",
+     "role": "Painter",
+     "url": "https://theotherfuture.org/zdzislaw-beksinski/"
+    },
+    {
+     "title": "AA78",
+     "year": "1978",
+     "role": "Painter",
+     "url": "https://theotherfuture.org/zdzislaw-beksinski/"
+    },
+    {
+     "title": "Untitled (acrylic on hardboard)",
+     "year": "1984",
+     "role": "Painter",
+     "url": "https://theotherfuture.org/zdzislaw-beksinski/"
+    },
+    {
+     "title": "Computer photomontages",
+     "year": "about 2000 to 2005",
+     "role": "Digital artist (Afterlife)",
+     "url": "https://theotherfuture.org/zdzislaw-beksinski/"
+    },
+    {
+     "title": "Sculpture and reliefs",
+     "year": "late 1950s to 1966",
+     "role": "Sculptor (context)",
+     "url": "https://theotherfuture.org/zdzislaw-beksinski/"
+    }
+   ],
+   "profiles": [
+    {
+     "label": "Zdzisław Beksiński",
+     "url": "https://theotherfuture.org/zdzislaw-beksinski/"
+    }
+   ],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-beksinski-zdzisaw"
   },
   {
    "name": "Daniel Bell",
