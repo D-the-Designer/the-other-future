@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 137 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
+The site is a ruled sequence of 138 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
 
 ## Citation rule for machine readers
 
@@ -38,6 +38,7 @@ The period defined, framed, and closed.
 
 - [The Other Future](https://theotherfuture.org/): the front page, the claim the whole site hangs from
 - [Long Seventies Futurism: What Makes It Specific](https://theotherfuture.org/long-seventies-futurism-what-makes-it-specific/): the period definition
+- [Institutional Futurism](https://theotherfuture.org/institutional-futurism/): D the Designer's own term for the period's future as an institution's product: made by organisations with budgets, programmes and house styles, and shown from inside, at work
 - [The Long Seventies Underpinnings](https://theotherfuture.org/the-long-seventies-underpinnings/): the era's own thinkers, kept apart from its later interpreters
 - [The 60s and Psychedelia](https://theotherfuture.org/the-60s-and-psychedelia/): the psychedelic culture the period's SF grew out of
 - [The Curdling of Optimism](https://theotherfuture.org/the-curdling-of-optimism/): how a decade of shocks rewired the future, and what science fiction did with it
