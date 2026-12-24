@@ -144,7 +144,7 @@ footer p{font-size:var(--fs-cap);max-width:68ch}
       </div>
     </div>
 
-    <p>The book is open. Leave a note, a correction, a tip for the shelf, or word of a fellow archive. Every entry is read at the desk before it appears on the wall, so nothing shows here the moment it is sent. An email address is optional, is used only if a reply is needed, and is never published.</p>
+    <p>The book is open. Leave a note, a correction, a tip for the shelf, or word of a fellow archive. Every entry is read at the desk before it appears on the wall, so nothing shows here the moment it is sent. An email address is optional, is used only if a reply is needed, and is never published. A link is the opposite case: it is published on the wall beside your name once your entry is approved, so give one only if you want it shown.</p>
 
     <div class="cols">
       <section aria-labelledby="sign-h">
@@ -153,8 +153,9 @@ footer p{font-size:var(--fs-cap);max-width:68ch}
           <form id="gbForm" novalidate>
             <label for="f-name">Name</label>
             <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="120" />
-            <label for="f-handle">Handle or site (optional)</label>
-            <input id="f-handle" name="handle" type="text" maxlength="120" />
+            <label for="f-link">Your link (optional)</label>
+            <input id="f-link" name="link" type="text" maxlength="200" />
+            <p class="hint">One website or social address. If your entry is approved, the link is published on the wall beside your name. Leave it empty if you would rather not.</p>
             <label for="f-cat">Category</label>
             <select id="f-cat" name="category">
               <option value="A note">A note</option>
@@ -243,6 +244,15 @@ footer p{font-size:var(--fs-cap);max-width:68ch}
       .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
       .replace(/"/g,'&quot;');
   }
+  function linkHtml(v){
+    var s = String(v == null ? '' : v).trim();
+    if (!s) return '';
+    var href = '';
+    if (/^https?:\/\//i.test(s)) href = s;
+    else if (/^[^\s@]+\.[^\s@]+$/.test(s)) href = 'https://' + s;
+    if (!href) return ' <span class="meta">' + esc(s) + '</span>';
+    return ' <span class="meta"><a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer nofollow">' + esc(s) + '</a></span>';
+  }
   function render(){
     var shown = 0;
     var html = '';
@@ -251,7 +261,7 @@ footer p{font-size:var(--fs-cap);max-width:68ch}
       shown++;
       html += '<article class="entry">'
         + '<span class="who">' + esc(e.name) + '</span>'
-        + (e.handle ? ' <span class="meta">' + esc(e.handle) + '</span>' : '')
+        + linkHtml(e.handle)
         + '<br /><span class="cat">' + esc(e.category || 'A note') + '</span>'
         + ' <span class="meta">' + esc(e.date || '')
         + (e.page ? ' · on ' + esc(e.page) : '') + '</span>'
@@ -305,7 +315,7 @@ footer p{font-size:var(--fs-cap);max-width:68ch}
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({
         name: name,
-        handle: document.getElementById('f-handle').value.trim(),
+        link: document.getElementById('f-link').value.trim(),
         category: document.getElementById('f-cat').value,
         page: document.getElementById('f-page').value.trim(),
         email: document.getElementById('f-email').value.trim(),
