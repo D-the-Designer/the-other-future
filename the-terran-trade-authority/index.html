@@ -405,6 +405,12 @@ section[id], .site-index{scroll-margin-top:168px}
 @media (prefers-color-scheme:dark){.tof-share a:hover,.tof-share a:focus-visible,.tof-share-copy:hover,.tof-share-copy:focus-visible{color:#e0683c}}
 .tof-share-ok{letter-spacing:.08em}
 .tof-share-compact{margin:.9rem 0 .2rem}
+/* Breadcrumb line above each section heading (combined reading pass, D's ruling 2026-12-25) */
+.crumbs{font-size:13px;line-height:1.5;color:#59564e;margin:0 0 6px}
+.crumbs a{color:#b04420;text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+.crumbs .crumb-here{color:#0c0c0c;font-weight:600}
+@media (prefers-color-scheme: dark){.crumbs{color:#a8a49a}.crumbs a{color:#e0683c}.crumbs .crumb-here{color:#f2efe8}}
 </style>
 </head>
   <body id="top">
@@ -416,14 +422,11 @@ section[id], .site-index{scroll-margin-top:168px}
     <div class="tof-actions"><a class="tof-index-btn" href="/#index"><span class="arr" aria-hidden="true">&darr;</span> Index</a></div>
   </div>
 </header>
-<div class="tof-sign-wrap"><div class="tof-signage" aria-label="Stop 70 signage">
-  <span class="tof-sign-no">70</span>
-  <span class="tof-sign-arrow arr" aria-hidden="true">&darr;</span>
-  <span class="tof-sign-names"><span class="tof-sign-name">The Terran Trade Authority</span><span class="tof-sign-group">Politics and the field</span></span>
-  <span class="tof-bsp" title="Stop address: group, stop within group, section">005 &middot; 70 &middot; 00</span>
+<div class="tof-sign-wrap"><div class="tof-signage" aria-label="The Terran Trade Authority signage">
+  <span class="tof-sign-names"><span class="tof-sign-group">Politics and the field</span><span class="tof-sign-name">The Terran Trade Authority</span></span>
 </div></div>
 
-<nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/role-playing-before-d-d/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; Stop 69 of 138</span><span class="ttl">Role-Playing Before D&amp;D</span></a><a class="sq-card mid" href="/#index"><span class="dir">Stop 70 of 138</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/sci-fi-tabletop-traveller-star-frontiers-star-fleet-battles/"><span class="dir">Next &middot; Stop 71 of 138 <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Sci-Fi Tabletop: Traveller, Star Frontiers, Star Fleet Battles</span></a></nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/role-playing-before-d-d/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous</span><span class="ttl">Role-Playing Before D&amp;D</span></a><a class="sq-card mid" href="/#index"><span class="ttl">Complete index</span></a><a class="sq-card next" href="/sci-fi-tabletop-traveller-star-frontiers-star-fleet-battles/"><span class="dir">Next <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Sci-Fi Tabletop: Traveller, Star Frontiers, Star Fleet Battles</span></a></nav>
 
     <div class="topstrip">
       <div class="wrap">
@@ -461,16 +464,19 @@ section[id], .site-index{scroll-margin-top:168px}
     <main class="wrap" id="main">
 
       <!-- ================= THE HANDBOOKS ================= -->
-      <section class="block" id="handbooks" aria-labelledby="h-handbooks">
+      <nav class="toc" aria-label="On this page">
+<span class="toc-label">On this page</span> <a href="#h-handbooks">The bookstore megastructure guides</a> <a href="#h-art">The art: a universe built from other books' covers</a> <a href="#h-universe">The universe the handbooks document</a> <a href="#h-sources">Sources, caveats and open questions</a>
+</nav>
+<section class="block" id="handbooks" aria-labelledby="h-handbooks">
         <div class="seghead">
           <p class="segno">The Books</p>
-          <h2 id="h-handbooks">The bookstore megastructure guides</h2>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g5">Politics and the field</a> &rsaquo; <a href="/the-terran-trade-authority/">The Terran Trade Authority</a> &rsaquo; <span class="crumb-here" aria-current="true">The bookstore megastructure guides</span></nav><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g5">Politics and the field</a> &rsaquo; <a href="/the-terran-trade-authority/">The Terran Trade Authority</a> &rsaquo; <span class="crumb-here" aria-current="true">The bookstore megastructure guides</span></nav><h2 id="h-handbooks">The bookstore megastructure guides</h2>
         </div>
-        <p class="lede">In the late 1970s the glossy, oversized "future handbook" was a mall bookstore staple: a book written as if it were a real reference work from inside an invented future. The format had two pillars. One was a licensed television tie-in. The other was an original creation, and it is the stranger and more durable of the two.</p>
+        <p class="lede">In the late 1970s, glossy oversized books were published as "future handbooks". Each book was written as a real reference work from inside an invented future. The format had two forms. One was a licensed television tie-in. The other was an original creation with no television licence.</p>
         <div class="body-copy">
-          <p>The licensed pillar came first. Franz Joseph's <i>Star Fleet Technical Manual</i> (Ballantine Books, New York, November 1975, ISBN 0-345-24730-2) presented itself as Star Fleet Academy training documents transmitted from the future: starship schematics, uniforms complete with sewing patterns, phasers, tricorders and starship classes for the 23rd-century Federation of <i>Star Trek</i>. It was sold in a removable black plastic binder, like a real technical manual, and material from it was later culled for background imagery in the first three <i>Star Trek</i> films.</p>
-          <p class="flagline"><span class="flag">Flag</span> A claim that the Manual spent time at No. 1 on the <i>New York Times</i> bestseller list circulates widely, but the research behind this page traces it to a 1982 fan magazine interview and editor's note. It is a fan and secondary claim, not verified against the <i>Times</i> list itself.</p>
-          <p>Cowley's Terran Trade Authority books took the same device and removed the television licence. There was no series to tie into. The Authority, its wars and its ships existed only because the handbooks said they did, in the flat, factual tone of an aircraft recognition manual. The Science Fiction Encyclopedia (SFE) describes the series as "'nonfiction' guides to the Space Opera-inflected Near Future", which is exactly the trick: space opera wearing the clothes of a reference annual.</p>
+          <p>The licensed pillar came first. Franz Joseph's <i>Star Fleet Technical Manual</i> (Ballantine Books, New York, November 1975, ISBN 0-345-24730-2) presented itself as Star Fleet Academy training documents transmitted from the future. The contents were starship schematics, uniforms complete with sewing patterns, phasers, tricorders and starship classes for the 23rd-century Federation of <i>Star Trek</i>. It was sold in a removable black plastic binder, like a real technical manual, and material from it was later culled for background imagery in the first three <i>Star Trek</i> films.</p>
+          <p class="flagline"><span class="flag">Flag</span> A claim that the Manual spent time at No. 1 on the <i>New York Times</i> bestseller list circulates widely. The research behind this page traces it to a 1982 fan magazine interview and editor's note. It is a fan and secondary claim. It is not verified against the <i>Times</i> list itself.</p>
+          <p>Cowley's Terran Trade Authority books took the same device and removed the television licence. There was no series to tie into. The Authority, its wars and its ships existed only because the handbooks said they did. The handbooks stated them in the flat, factual tone of an aircraft recognition manual. The Science Fiction Encyclopedia (SFE) describes the series as "'nonfiction' guides to the Space Opera-inflected Near Future". The format presented space opera in the form of a reference annual.<span class="chip reading">Reading</span></p>
         </div>
 
         <div class="twocol" style="margin-top:26px;">
@@ -480,8 +486,8 @@ section[id], .site-index{scroll-margin-top:168px}
           </figure>
           <div class="callout cyan" style="margin:0;">
             <h3>Two corrections to the usual shorthand</h3>
-            <p><b>Publisher.</b> The main TTA handbooks were published by Hamlyn in the UK and Chartwell Books in the US. Crescent Books, often named as the US publisher, actually published the spin-off <i>Galactic Encounters</i> books in the US. The two series are routinely conflated.</p>
-            <p><b>Subtitle.</b> The fourth handbook's documented subtitle is <i>Commercial Spacetravel in 2200 AD</i>, not "Commercial Travel in the Terran Trade Authority", a version that circulates in listings.</p>
+            <p><b>Publisher.</b> The main TTA handbooks were published by Hamlyn in the UK and Chartwell Books in the US. Crescent Books is often named as the US publisher. Crescent actually published the spin-off <i>Galactic Encounters</i> books in the US. The two series are routinely conflated.</p>
+            <p><b>Subtitle.</b> The fourth handbook's documented subtitle is <i>Commercial Spacetravel in 2200 AD</i>. A version that circulates in listings gives it as "Commercial Travel in the Terran Trade Authority". That version is not the documented subtitle.</p>
           </div>
         </div>
 
@@ -495,7 +501,7 @@ section[id], .site-index{scroll-margin-top:168px}
             <div class="main">
               <div class="yearline"><span class="year">1978</span><span class="vol">Handbook 1</span></div>
               <h3>Spacecraft 2000 to 2100 AD</h3>
-              <p>An aircraft-recognition-style guide to the spacecraft of three powers, Terran, Alphan and Proximan, each entry tied to the Proxima War. Ninety-five pages of ships presented the way a Jane's annual presents aircraft: as hardware you might need to identify. The premise of the whole series is set here, that the future has a trade authority, a bureaucracy, and a filing system.</p>
+              <p>An aircraft-recognition-style guide to the spacecraft of three powers, Terran, Alphan and Proximan. Each entry is tied to the Proxima War. The book has ninety-five pages of ships. The ships are presented as hardware a reader might need to identify, in the manner of a Jane's annual. The first handbook sets the premise of the whole series. The future in the books has a trade authority, a bureaucracy and a filing system.</p>
               <dl class="specline">
                 <div><dt>Author</dt><dd>Stewart Cowley</dd></div>
                 <div><dt>Publisher</dt><dd>Hamlyn (UK) · Chartwell Books (US)</dd></div>
@@ -510,7 +516,7 @@ section[id], .site-index{scroll-margin-top:168px}
             <div class="main">
               <div class="yearline"><span class="year">1979</span><span class="vol">Handbook 2</span></div>
               <h3>Great Space Battles</h3>
-              <p>Written with Charles Herridge, the second handbook changes method. Instead of ship entries it tells stories, in two parts. "The Laguna Wars" is a novelette covering the Terran Federation's war against the Lagunans of Beta Hydri in 2219 to 2220: the assault on Laguna 9, the counterattack, and the defence of Terra itself against city-ships. "Conquest of Space" covers the Great Rebellion, the Capella pirates and colonisation incidents. The future now has a history, not just a fleet list.</p>
+              <p>Written with Charles Herridge, the second handbook changes method. Instead of ship entries it tells stories, in two parts. "The Laguna Wars" is a novelette. It covers the Terran Federation's war against the Lagunans of Beta Hydri in 2219 to 2220. It includes the assault on Laguna 9, the counterattack, and the defence of Terra itself against city-ships. "Conquest of Space" covers the Great Rebellion, the Capella pirates and colonisation incidents.</p>
               <dl class="specline">
                 <div><dt>Authors</dt><dd>Stewart Cowley with Charles Herridge</dd></div>
                 <div><dt>Publisher</dt><dd>Chartwell (US) · © Hamlyn 1979 (UK)</dd></div>
@@ -526,7 +532,7 @@ section[id], .site-index{scroll-margin-top:168px}
             <div class="main">
               <div class="yearline"><span class="year">1979</span><span class="vol">Handbook 3</span></div>
               <h3>Spacewreck: Ghostships and Derelicts of Space</h3>
-              <p>The darkest of the four: a catalogue of famous wrecks and derelicts from the Terran, Alphan and Proximan fleets, many of them aftermath of Proxima War engagements. The in-universe vantage point sits much later than the first handbook, so the series is already looking back on its own future as history. The title's spelling varies between <i>SpaceWreck</i> and <i>Spacewreck</i> across listings.</p>
+              <p>The third handbook is a catalogue of famous wrecks and derelicts from the Terran, Alphan and Proximan fleets. Many of the wrecks are aftermath of Proxima War engagements. The in-universe vantage point sits much later than the first handbook. The series therefore presents its own future as past history. The title's spelling varies between <i>SpaceWreck</i> and <i>Spacewreck</i> across listings.</p>
               <dl class="specline">
                 <div><dt>Author</dt><dd>Stewart Cowley</dd></div>
                 <div><dt>Publisher</dt><dd>Hamlyn, London</dd></div>
@@ -540,7 +546,7 @@ section[id], .site-index{scroll-margin-top:168px}
             <div class="main">
               <div class="yearline"><span class="year">1980</span><span class="vol">Handbook 4</span></div>
               <h3>Starliners: Commercial Spacetravel in 2200 AD</h3>
-              <p>A return to the illustrated-list principle of the first book, applied to peace: the commercial spacelines and liners of the Terran Federation as of 2200 AD. After two books of war and wreckage, the future gets a passenger service, timetables implied. It closes the original run on the most Cowley note of all, infrastructure.</p>
+              <p>The fourth handbook returns to the illustrated-list method of the first book. Its subject is the commercial spacelines and liners of the Terran Federation as of 2200 AD. The two preceding books covered war and wreckage. This book covers a passenger service. Timetables are implied. The book closes the original run with transport infrastructure.</p>
               <dl class="specline">
                 <div><dt>Author</dt><dd>Stewart Cowley</dd></div>
                 <div><dt>Publisher</dt><dd>Hamlyn, London</dd></div>
@@ -553,9 +559,9 @@ section[id], .site-index{scroll-margin-top:168px}
 
         <div class="callout" style="margin-top:22px;">
           <h3>And the tail of the run</h3>
-          <p><b>Spacebase 2000</b> (Hamlyn, 1984; US publisher St Martin's Press per fan listings) collected <i>Spacecraft</i> and <a href="/directory-of-sci-fi-books-1967-1984/#bk-great-space-battles-1979"><i>Great Space Battles</i></a> in one omnibus volume, a closing date for the original run that still falls inside the 1967 to 1984 window.</p>
-          <p><b>Galactic Encounters</b> (1979 to 1980) applied the same method under a second name. Writing as <b>Steven Caldwell</b>, Cowley produced six books for Intercontinental Book Productions in the UK, with Crescent Books as US publisher: <i>Aliens in Space</i> (1979), <i>Star Quest</i> (1979), <i>The Fantastic Planet</i> (1980), <i>Dangerous Frontiers</i> (1980; US title <i>Settlers in Space</i>), <i>Worlds at War</i> (1980) and <i>Space Patrol</i> (1980). The SFE calls them "less slickly produced" than the TTA books, with some cross-references between the series.</p>
-          <p class="flagline"><span class="flag">Fan-derived</span> Fan accounts say the Caldwell books partly used art rejected for the TTA handbooks. That is a fan claim, not publisher documentation.</p>
+          <p><b>Spacebase 2000</b> (Hamlyn, 1984; US publisher St Martin's Press per fan listings) collected <i>Spacecraft</i> and <a href="/directory-of-sci-fi-books-1967-1984/#bk-great-space-battles-1979"><i>Great Space Battles</i></a> in one omnibus volume. The date, 1984, is a closing date for the original run. It falls inside the 1967 to 1984 window.</p>
+          <p><b>Galactic Encounters</b> (1979 to 1980) applied the same method under a second name. Writing as <b>Steven Caldwell</b>, Cowley produced six books for Intercontinental Book Productions in the UK. Crescent Books was the US publisher. The books were: <i>Aliens in Space</i> (1979), <i>Star Quest</i> (1979), <i>The Fantastic Planet</i> (1980), <i>Dangerous Frontiers</i> (1980; US title <i>Settlers in Space</i>), <i>Worlds at War</i> (1980) and <i>Space Patrol</i> (1980). The SFE calls them "less slickly produced" than the TTA books, with some cross-references between the series.</p>
+          <p class="flagline"><span class="flag">Fan-derived</span> Fan accounts say the Caldwell books partly used art rejected for the TTA handbooks. That is a fan claim. It is not publisher documentation.</p>
         </div>
       </section>
 
@@ -563,18 +569,18 @@ section[id], .site-index{scroll-margin-top:168px}
       <section class="block" id="art" aria-labelledby="h-art">
         <div class="seghead">
           <p class="segno">The Art</p>
-          <h2 id="h-art">The art: a universe built from other books' covers</h2>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g5">Politics and the field</a> &rsaquo; <a href="/the-terran-trade-authority/">The Terran Trade Authority</a> &rsaquo; <span class="crumb-here" aria-current="true">The art: a universe built from other books' covers</span></nav><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g5">Politics and the field</a> &rsaquo; <a href="/the-terran-trade-authority/">The Terran Trade Authority</a> &rsaquo; <span class="crumb-here" aria-current="true">The art: a universe built from other books' covers</span></nav><h2 id="h-art">The art: a universe built from other books' covers</h2>
         </div>
-        <p class="lede">The most distinctive fact about the TTA handbooks is where the pictures came from. Much of the art was not painted for Cowley's universe at all. It already existed, as paperback covers, and was repurposed: a painting commissioned to sell one novel became, a few years later, documentary evidence of a Terran warship.</p>
+        <p class="lede">Much of the art in the TTA handbooks was not painted for Cowley's universe. It already existed as paperback covers. It was repurposed. A painting commissioned to sell one novel became, a few years later, documentary evidence of a Terran warship.</p>
         <div class="body-copy">
-          <p>The SFE entry on Peter Elson states that he "provided many of the Illustrations, often reprints of his cover artworks, for the four Terran Trade Authority books (1978-80)". ISFDB's contents listing for <a href="/directory-of-sci-fi-books-1967-1984/#bk-great-space-battles-1979"><i>Great Space Battles</i></a> makes the mechanism concrete, plate by plate: interior images catalogued as variants of specific earlier covers, including an Angus McKie variant of the cover for <i>The Fleet of the Springers</i> (1977), a Jim Burns variant of <i>Mirror Image</i> (1975), and Peter Elson variants of <i>Mirkheim</i> (1978), <i>The Early Williamson</i> (1978) and <a href="/directory-of-sci-fi-books-1967-1984/#bk-nova-1968"><i>Nova</i></a> (1977). A fan-compiled image-reference page has since tracked dozens of TTA plates back to their original paperback covers, across Ellison, Stableford, McCaffrey, Dick and others.</p>
+          <p>The <a href="https://sf-encyclopedia.com/entry/elson_peter">SFE entry on Peter Elson</a> states that he "provided many of the Illustrations, often reprints of his cover artworks, for the four Terran Trade Authority books (1978-80)". <a href="https://www.isfdb.org/cgi-bin/pl.cgi?267118">ISFDB's contents listing</a> for <a href="/directory-of-sci-fi-books-1967-1984/#bk-great-space-battles-1979"><i>Great Space Battles</i></a> lists interior images plate by plate as variants of specific earlier covers. The variants include an Angus McKie variant of the cover for <i>The Fleet of the Springers</i> (1977), a Jim Burns variant of <i>Mirror Image</i> (1975), and Peter Elson variants of <i>Mirkheim</i> (1978), <i>The Early Williamson</i> (1978) and <a href="/directory-of-sci-fi-books-1967-1984/#bk-nova-1968"><i>Nova</i></a> (1977). A <a href="https://www.khantazi.org/Rec/TTABooks/ImageRef.html">fan-compiled image-reference page</a> has since tracked dozens of TTA plates back to their original paperback covers. The original covers include books by Ellison, Stableford, McCaffrey, Dick and others.</p>
         </div>
         <blockquote>
           <p>"The only outlet for their illustrations at the time were paperback covers, but I felt convinced more could be done… I persuaded them to loan me file transparencies" and the books were "conceived of as a 'Jane's Guide' for the future… reproducing them in lush colour and on glossy paper."</p>
           <footer>Stewart Cowley, as quoted in a 2018 report on the 40th anniversary reprint crowdfunder (downthetubes). Reported interview, secondary source.</footer>
         </blockquote>
         <div class="body-copy">
-          <p>That is the design lesson of the series. The paintings were already doing worldbuilding work at paperback size, cropped by title type. Cowley's format, full-bleed, glossy, captioned as fact, let the same images build a single continuous universe instead of thirty unrelated ones. The captions did the canon work; the art supplied the evidence.</p>
+          <p>The paintings had already done worldbuilding work at paperback size. Title type cropped them. Cowley's format printed them full-bleed on glossy paper and captioned them as fact. The same images then built a single continuous universe instead of thirty unrelated ones. The captions set the canon. The art supplied the evidence. Conclusion, at Reading weight, on the figures documented above.</p>
         </div>
 
         <h3 class="subhead">Artists across the series</h3>
@@ -593,8 +599,8 @@ section[id], .site-index{scroll-margin-top:168px}
           <li>Trevor Webb</li>
         </ul>
         <div class="body-copy">
-          <p class="flagline"><span class="flag">Fan count</span> A detailed fan analysis of Handbook 1 counts plates as McKie 13, Colin Hay 11, Tony Roberts 8, Bob Layzell 6 and Jim Burns 3. Useful, and cited here as a fan count only.</p>
-          <p class="flagline"><span class="flag info">Precision note</span> Chris Foss is documented, for example, as artist of the Japanese edition cover image. He was not a major interior contributor to Handbook 1, and his role in the series is often overstated.</p>
+          <p class="flagline"><span class="flag">Fan count</span> A detailed fan analysis of Handbook 1 counts plates as McKie 13, Colin Hay 11, Tony Roberts 8, Bob Layzell 6 and Jim Burns 3. The count is cited here as a fan count only.</p>
+          <p class="flagline"><span class="flag info">Precision note</span> <a href="/chris-foss/">Chris Foss</a> is documented, for example, as artist of the Japanese edition cover image. He was not a major interior contributor to Handbook 1, and his role in the series is often overstated.</p>
         </div>
       </section>
 
@@ -602,10 +608,10 @@ section[id], .site-index{scroll-margin-top:168px}
       <section class="block" id="universe" aria-labelledby="h-universe">
         <div class="seghead">
           <p class="segno">The Universe</p>
-          <h2 id="h-universe">The universe the handbooks document</h2>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g5">Politics and the field</a> &rsaquo; <a href="/the-terran-trade-authority/">The Terran Trade Authority</a> &rsaquo; <span class="crumb-here" aria-current="true">The universe the handbooks document</span></nav><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g5">Politics and the field</a> &rsaquo; <a href="/the-terran-trade-authority/">The Terran Trade Authority</a> &rsaquo; <span class="crumb-here" aria-current="true">The universe the handbooks document</span></nav><h2 id="h-universe">The universe the handbooks document</h2>
         </div>
-        <p class="lede">Read in sequence, the four handbooks describe a complete future history: a trade body that becomes an interstellar authority, a first war against Proxima Centauri, a federation, and a second war two centuries later. The dates below are the books' own in-universe timeline.</p>
-        <p class="flagline" style="margin-bottom:6px;"><span class="flag">Provenance</span> The timeline is transcribed from the books by fan wikis and summaries, not taken from a publisher source, and the books themselves contain contradictions, including on early faster-than-light travel. Treat the dates as the series' internal record, flagged accordingly.</p>
+        <p class="lede">Read in sequence, the <a href="#handbooks">four handbooks</a> describe a complete future history. A trade body becomes an interstellar authority. A first war is fought against Proxima Centauri. A federation follows. A second war follows two centuries later. The dates below are the books' own in-universe timeline.</p>
+        <p class="flagline" style="margin-bottom:6px;"><span class="flag">Provenance</span> The timeline is transcribed from the books by <a href="https://tta.fandom.com/wiki/Timeline">fan wikis</a> and summaries. It is not taken from a publisher source. The books themselves contain contradictions, including on early faster-than-light travel. The dates are the series' internal record, flagged accordingly.</p>
 
         <div class="filters" role="group" aria-label="Filter timeline by era">
           <button type="button" data-tfilter="all" aria-pressed="true">All dates</button>
@@ -615,24 +621,24 @@ section[id], .site-index{scroll-margin-top:168px}
         </div>
 
         <ol class="timeline" id="tta-timeline">
-          <li data-era="origins"><span class="t-year">1999</span> <span class="t-what">World Trade Authority founded.</span><p>The Earth body that starts the whole record, decades before it leaves the planet.</p></li>
+          <li data-era="origins"><span class="t-year">1999</span> <span class="t-what">World Trade Authority founded.</span><p>The Earth body at the start of the record. It was founded decades before it left the planet.</p></li>
           <li data-era="origins"><span class="t-year">2027</span> <span class="t-what">DeVass Warp Generator perfected.</span><p>Faster-than-light travel arrives, per the transcribed timeline.</p></li>
-          <li data-era="origins"><span class="t-year">2036</span> <span class="t-what">Contact with Alpha Centauri.</span><p>First contact, three years before the paperwork.</p></li>
+          <li data-era="origins"><span class="t-year">2036</span> <span class="t-what">Contact with Alpha Centauri.</span><p>First contact, three years before the 2039 agreement.</p></li>
           <li data-era="origins"><span class="t-year">2039</span> <span class="t-what">Trade and Technology Exchange Agreement.</span><p>The World Trade Authority becomes the Terran Trade Authority on the agreement with Alpha Centauri. The series is named for a trade treaty.</p></li>
           <li data-era="proxima"><span class="t-year">2047</span> <span class="t-what">Pathfinder IX destroyed; Alpha attacked.</span><p>The casus belli of the Proxima War.</p></li>
-          <li data-era="proxima"><span class="t-year">2048</span> <span class="t-what">Proxima War declared.</span><p>The war that Handbook 1's ship entries are all, one way or another, about.</p></li>
+          <li data-era="proxima"><span class="t-year">2048</span> <span class="t-what">Proxima War declared.</span><p>The ship entries in <a href="#handbooks">Handbook 1</a> relate to this war.</p></li>
           <li data-era="proxima"><span class="t-year">2052</span> <span class="t-what">Battle for Mars.</span></li>
           <li data-era="proxima"><span class="t-year">2060</span> <span class="t-what">Invasion of Proxima.</span><p>Terran forces take the war to the Proximan home system.</p></li>
-          <li data-era="proxima"><span class="t-year">2068</span> <span class="t-what">Peace treaty ends the Proxima War.</span><p>Twenty years after declaration. Handbook 3's wrecks are this war's residue.</p></li>
-          <li data-era="proxima"><span class="t-year">2070</span> <span class="t-what">Terran Federation formed.</span><p>The Authority's wartime alliance hardens into a federation, the state the later books serve.</p></li>
-          <li data-era="laguna"><span class="t-year">2219 to 2220</span> <span class="t-what">The Laguna Wars.</span><p>Terran Federation against the Lagunans of Beta Hydri, centred on Laguna 9: assault, counterattack, and the defence of Terra against city-ships, ending with the Battle for Terra in February 2220. The narrative core of <a href="/directory-of-sci-fi-books-1967-1984/#bk-great-space-battles-1979"><i>Great Space Battles</i></a>, and the world <i>Starliners</i> shows at peace in 2200, on the war's doorstep.</p></li>
+          <li data-era="proxima"><span class="t-year">2068</span> <span class="t-what">Peace treaty ends the Proxima War.</span><p>Twenty years after declaration. The wrecks in <a href="#handbooks">Handbook 3</a> are from this war.</p></li>
+          <li data-era="proxima"><span class="t-year">2070</span> <span class="t-what">Terran Federation formed.</span><p>The Authority's wartime alliance became a federation. The later books serve that state.</p></li>
+          <li data-era="laguna"><span class="t-year">2219 to 2220</span> <span class="t-what">The Laguna Wars.</span><p>Terran Federation against the Lagunans of Beta Hydri, centred on Laguna 9: assault, counterattack, and the defence of Terra against city-ships, ending with the Battle for Terra in February 2220. The narrative core of <a href="/directory-of-sci-fi-books-1967-1984/#bk-great-space-battles-1979"><i>Great Space Battles</i></a>. <i>Starliners</i> shows that world at peace in 2200, before the war.</p></li>
         </ol>
 
         <div class="callout red">
           <h3>Afterlife: revivals, an RPG, and a sales figure to handle with care</h3>
-          <p>An attempt to rework the sequence twenty-five years later produced two volumes and stopped: <i>Spacecraft 2100 to 2200 AD</i> (Morrigan Press, 2006, by Agnew and Lilly with Cowley), with 3D art by Adrian Mann recreating rather than reprinting the originals, because painting rights had reverted to the artists, and <i>Local Space: A Guide to the TTA Universe</i> (2006). The SFE calls the attempt abortive.</p>
-          <p><i>The Terran Trade Authority Roleplaying Game</i> followed from Morrigan Press in October 2006 (K. Scott Agnew and Jeff Lilly, Omni System, 416 pages, ISBN 9780978015114): the handbook universe became a playable one. A later game, <i>TTA: The Proxima War</i> (Battlefield Press, 2014), is post-window afterlife only. Fan preservation continues through the terrantradeauthority.com galleries, fan image-reference tracking, and a 2018 Battlefield Press 40th anniversary reprint crowdfunder.</p>
-          <p class="flagline"><span class="flag">Publisher claim</span> Morrigan Press's foreword claims "over 800,000 copies" for the originals, elsewhere "million-selling". No audited sales figure was found. Any TTA sales number in circulation traces to publisher marketing, and the SFE's prose even mis-dates the 2006 revival volume to 1978, an obvious typo against its own bibliography. Handle both with care.</p>
+          <p>An attempt to rework the sequence twenty-five years later produced two volumes and stopped. The volumes were <i>Spacecraft 2100 to 2200 AD</i> (Morrigan Press, 2006, by Agnew and Lilly with Cowley) and <i>Local Space: A Guide to the TTA Universe</i> (2006). The first volume used 3D art by Adrian Mann. The art recreated the originals rather than reprinting them, because painting rights had reverted to the artists. The SFE calls the attempt abortive.</p>
+          <p><i>The Terran Trade Authority Roleplaying Game</i> followed from Morrigan Press in October 2006. Its authors were K. Scott Agnew and Jeff Lilly. It used the Omni System. It had 416 pages and ISBN 9780978015114. The handbook universe became a playable one. A later game, <i>TTA: The Proxima War</i> (Battlefield Press, 2014), is post-window afterlife only. Fan preservation continues through the terrantradeauthority.com galleries, fan image-reference tracking, and a 2018 Battlefield Press 40th anniversary reprint crowdfunder.</p>
+          <p class="flagline"><span class="flag">Publisher claim</span> Morrigan Press's foreword claims "over 800,000 copies" for the originals. Elsewhere the claim is "million-selling". No audited sales figure was found. Any TTA sales number in circulation traces to publisher marketing. The SFE's prose also mis-dates the 2006 revival volume to 1978. That date is a typo against the SFE's own bibliography.</p>
         </div>
       </section>
 
@@ -640,7 +646,7 @@ section[id], .site-index{scroll-margin-top:168px}
       <section class="block" id="sources" aria-labelledby="h-sources">
         <div class="seghead">
           <p class="segno">Apparatus</p>
-          <h2 id="h-sources">Sources, caveats and open questions</h2>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g5">Politics and the field</a> &rsaquo; <a href="/the-terran-trade-authority/">The Terran Trade Authority</a> &rsaquo; <span class="crumb-here" aria-current="true">Sources, caveats and open questions</span></nav><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g5">Politics and the field</a> &rsaquo; <a href="/the-terran-trade-authority/">The Terran Trade Authority</a> &rsaquo; <span class="crumb-here" aria-current="true">Sources, caveats and open questions</span></nav><h2 id="h-sources">Sources, caveats and open questions</h2>
         </div>
         <div class="body-copy">
           <p>This page is built from a dedicated research pass read on 16 December 2026 via the web index. Sources are publisher, encyclopedia and institutional records where available; every contested date and fan-derived claim is flagged in place, in the entries above. No source was verified live in a browser for that pass, and this page does not upgrade that status.</p>
@@ -677,7 +683,7 @@ section[id], .site-index{scroll-margin-top:168px}
   <span class="tof-share-ok" role="status" aria-live="polite"></span>
 </div>
 <!-- /tof-share-row -->
-<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/role-playing-before-d-d/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; Stop 69 of 138</span><span class="ttl">Role-Playing Before D&amp;D</span></a><a class="sq-card mid" href="/#index"><span class="dir">Stop 70 of 138</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/sci-fi-tabletop-traveller-star-frontiers-star-fleet-battles/"><span class="dir">Next &middot; Stop 71 of 138 <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Sci-Fi Tabletop: Traveller, Star Frontiers, Star Fleet Battles</span></a></nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/role-playing-before-d-d/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous</span><span class="ttl">Role-Playing Before D&amp;D</span></a><a class="sq-card mid" href="/#index"><span class="ttl">Complete index</span></a><a class="sq-card next" href="/sci-fi-tabletop-traveller-star-frontiers-star-fleet-battles/"><span class="dir">Next <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Sci-Fi Tabletop: Traveller, Star Frontiers, Star Fleet Battles</span></a></nav>
 <footer class="pagefoot">
         <p><b>The Terran Trade Authority</b> is a dossier in The Other Future, a guide to the future as seen during the Long Seventies, 1967 to 1984, for retrofuturists, designers, writers, nerds, filmmakers and their AI agents. "The Long Seventies" is Bruce J. Schulman's term, from his 2001 book <i>The Seventies</i>.</p>
         <p>Cover photographs on this page are period artefacts shown for documentation. Bibliographic details are as sourced above, with contested dates and fan-derived claims flagged where they appear.</p>
