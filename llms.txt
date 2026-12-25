@@ -65,7 +65,7 @@ The surrounding record the science fiction grew out of, gathered as it is resear
 
 ## Real World Basis
 
-The real systems behind the period's futures: the standards and identity programmes, the letterforms and sign systems, the space programme's paperwork, and the planned world they were set in; the Epilogue closes the sequence.
+The real systems behind the period's futures: the standards and identity programmes, the letterforms and sign systems, the space programme's paperwork, and the planned world they were set in; the Epilogue closes the group.
 
 - [Real World Basis](https://theotherfuture.org/real-world-basis/): the Real World Basis section landing: the period's futures built out of real systems, standards and manuals, IBM and Bell and NASA, the safety codes and the symbol sets, the space program's paperwork and the planned world, gathered so a reader, a builder or an agent can work from the same documents
 - [Standards and Systems](https://theotherfuture.org/standards-and-systems/): the design systems and standards regimes behind the period's futures: IBM's commissioned program under Noyes and Rand, the Bell System's human factors and nine digit Practices, NASA's NHB 1430.2 and the worm, and the safety codes at their true dates, with the Z535 dating trap printed plainly and the standards wing of the Resource Shelf

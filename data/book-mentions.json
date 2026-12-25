@@ -509,6 +509,20 @@
   },
   {
    "page": "https://theotherfuture.org/the-long-seventies-underpinnings/",
+   "passage": "Frankfurt School: the culture industry",
+   "markup": "em",
+   "title_as_printed": "The Atrocity Exhibition",
+   "directory_title": "The Atrocity Exhibition",
+   "author": "J. G. Ballard",
+   "directory_year": 1970,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "linked",
+   "reason": null,
+   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-atrocity-exhibition-1970"
+  },
+  {
+   "page": "https://theotherfuture.org/the-long-seventies-underpinnings/",
    "passage": "Alvin Toffler",
    "markup": "em",
    "title_as_printed": "Stand on Zanzibar",
@@ -761,6 +775,20 @@
   },
   {
    "page": "https://theotherfuture.org/the-60s-and-psychedelia/",
+   "passage": null,
+   "markup": "em",
+   "title_as_printed": "2001: A Space Odyssey",
+   "directory_title": "2001: A Space Odyssey",
+   "author": "Arthur C. Clarke",
+   "directory_year": 1968,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "mention already inside a link (#the-hinge-2001-a-space-odyssey-and-the-stargate); left as it stands",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-60s-and-psychedelia/",
    "passage": "Ken Kesey and the bus Further",
    "markup": "em",
    "title_as_printed": "One Flew Over the Cuckoo's Nest",
@@ -938,7 +966,35 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "mention in a heading, left unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-60s-and-psychedelia/",
+   "passage": null,
+   "markup": "em",
+   "title_as_printed": "2001: A Space Odyssey",
+   "directory_title": "2001: A Space Odyssey",
+   "author": "Arthur C. Clarke",
+   "directory_year": 1968,
+   "treatment": "directory record",
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-60s-and-psychedelia/",
+   "passage": null,
+   "markup": "em",
+   "title_as_printed": "2001: A Space Odyssey",
+   "directory_title": "2001: A Space Odyssey",
+   "author": "Arthur C. Clarke",
+   "directory_year": 1968,
+   "treatment": "directory record",
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
    "target": null
   },
   {
@@ -967,6 +1023,20 @@
    "first_in_passage": true,
    "disposition": "unlinked",
    "reason": "mention in a heading, left unlinked",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-60s-and-psychedelia/",
+   "passage": "Cinema practice: two documented channels, one flagged",
+   "markup": "em",
+   "title_as_printed": "2001: A Space Odyssey",
+   "directory_title": "2001: A Space Odyssey",
+   "author": "Arthur C. Clarke",
+   "directory_year": 1968,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "mention already inside a link (#hinge); left as it stands",
    "target": null
   },
   {
@@ -1441,9 +1511,9 @@
    "directory_year": 1976,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-woman-on-the-edge-of-time-1976"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
@@ -1609,9 +1679,9 @@
    "directory_year": 1983,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-startide-rising-1983"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
@@ -1673,7 +1743,7 @@
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
    "passage": "Computers are huge, central, and in charge",
    "markup": "em",
-   "title_as_printed": "Logan’s Run",
+   "title_as_printed": "Logan's Run",
    "directory_title": "Logan's Run",
    "author": "William F. Nolan &amp; George Clayton Johnson",
    "directory_year": 1967,
@@ -1707,9 +1777,9 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#ehrlich"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
@@ -1721,23 +1791,23 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#club-of-rome"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
    "passage": "Overpopulation and ecological strain are the default Earth",
    "markup": "em",
-   "title_as_printed": "Logan’s Run",
+   "title_as_printed": "Logan's Run",
    "directory_title": "Logan's Run",
    "author": "William F. Nolan &amp; George Clayton Johnson",
    "directory_year": 1967,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-logan-s-run-1967"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
@@ -1749,15 +1819,15 @@
    "directory_year": 1972,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-sheep-look-up-1972"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
    "passage": "Violent spectacle pacifies the masses",
    "markup": "em",
-   "title_as_printed": "Logan’s Run",
+   "title_as_printed": "Logan's Run",
    "directory_title": "Logan's Run",
    "author": "William F. Nolan &amp; George Clayton Johnson",
    "directory_year": 1967,
@@ -1847,23 +1917,23 @@
    "directory_year": 1968,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-stand-on-zanzibar-1968"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
    "passage": null,
    "markup": "em",
-   "title_as_printed": "Logan’s Run",
+   "title_as_printed": "Logan's Run",
    "directory_title": "Logan's Run",
    "author": "William F. Nolan &amp; George Clayton Johnson",
    "directory_year": 1967,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-logan-s-run-1967"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
@@ -1903,9 +1973,9 @@
    "directory_year": 1971,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-lathe-of-heaven-1971"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
@@ -1917,15 +1987,15 @@
    "directory_year": null,
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/#club-of-rome"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
    "passage": null,
    "markup": "em",
-   "title_as_printed": "Logan’s Run",
+   "title_as_printed": "Logan's Run",
    "directory_title": "Logan's Run",
    "author": "William F. Nolan &amp; George Clayton Johnson",
    "directory_year": 1967,
@@ -2001,9 +2071,9 @@
    "directory_year": 1981,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-downbelow-station-1981"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
@@ -2015,9 +2085,9 @@
    "directory_year": 1968,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-stand-on-zanzibar-1968"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
@@ -2029,9 +2099,9 @@
    "directory_year": 1971,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-lathe-of-heaven-1971"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/",
@@ -2325,6 +2395,20 @@
    "first_in_passage": true,
    "disposition": "unlinked",
    "reason": "film reference (\"the sterile lab in THX 1138 (1971) and Coma (1978)\")",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/",
+   "passage": "Typography, signage and graphic systems: everything is labelled",
+   "markup": "i",
+   "title_as_printed": "The Andromeda Strain",
+   "directory_title": "The Andromeda Strain",
+   "author": "Michael Crichton",
+   "directory_year": 1969,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -5781,9 +5865,9 @@
    "directory_year": 1974,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-334-1974"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/sci-fi-music-and-a-new-queer-dialectic/",
@@ -5795,9 +5879,9 @@
    "directory_year": 1979,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-on-wings-of-song-1979"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/sci-fi-music-and-a-new-queer-dialectic/",
@@ -5837,9 +5921,9 @@
    "directory_year": 1977,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-ophiuchi-hotline-1977"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/sci-fi-music-and-a-new-queer-dialectic/",
@@ -5851,9 +5935,9 @@
    "directory_year": 1979,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-titan-1979"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/sci-fi-music-and-a-new-queer-dialectic/",
@@ -5865,9 +5949,9 @@
    "directory_year": 1980,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-wizard-1980"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/sci-fi-music-and-a-new-queer-dialectic/",
@@ -5879,9 +5963,9 @@
    "directory_year": 1979,
    "treatment": "directory record",
    "first_in_passage": true,
-   "disposition": "linked",
-   "reason": null,
-   "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-watchtower-1979"
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
   },
   {
    "page": "https://theotherfuture.org/sci-fi-music-and-a-new-queer-dialectic/",
@@ -8472,34 +8556,6 @@
    "disposition": "linked",
    "reason": null,
    "target": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-worlds-1981"
-  },
-  {
-   "page": "https://theotherfuture.org/the-future-lifespan/",
-   "passage": "In the fiction: the group contract",
-   "markup": "em",
-   "title_as_printed": "Proposition 31",
-   "directory_title": "Proposition 31",
-   "author": "Robert Rimmer",
-   "directory_year": 1968,
-   "treatment": "directory record",
-   "first_in_passage": false,
-   "disposition": "repeat",
-   "reason": "repeat mention in the same passage, left plain",
-   "target": null
-  },
-  {
-   "page": "https://theotherfuture.org/the-future-lifespan/",
-   "passage": "In the fiction: the group contract",
-   "markup": "em",
-   "title_as_printed": "Worlds",
-   "directory_title": "Worlds",
-   "author": "Joe Haldeman",
-   "directory_year": 1981,
-   "treatment": "directory record",
-   "first_in_passage": false,
-   "disposition": "repeat",
-   "reason": "repeat mention in the same passage, left plain",
-   "target": null
   },
   {
    "page": "https://theotherfuture.org/the-future-lifespan/",
@@ -11806,6 +11862,20 @@
    "target": null
   },
   {
+   "page": "https://theotherfuture.org/the-psychic-space-program/",
+   "passage": "The programmes most famous volunteer, at his own stop",
+   "markup": "em",
+   "title_as_printed": "One Flew Over the Cuckoo's Nest",
+   "directory_title": "One Flew Over the Cuckoo's Nest",
+   "author": "Ken Kesey",
+   "directory_year": 1962,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
+   "target": null
+  },
+  {
    "page": "https://theotherfuture.org/the-psychology-experiments/",
    "passage": null,
    "markup": "em",
@@ -11816,7 +11886,49 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "mention in a heading, left unlinked",
+   "reason": "mention already inside a link (#the-alarm-in-print-packard-s-the-people-shapers-1977); left as it stands",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-psychology-experiments/",
+   "passage": null,
+   "markup": "em",
+   "title_as_printed": "The People Shapers",
+   "directory_title": "The People Shapers",
+   "author": null,
+   "directory_year": null,
+   "treatment": "fuller treatment elsewhere",
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-psychology-experiments/",
+   "passage": null,
+   "markup": "em",
+   "title_as_printed": "The People Shapers",
+   "directory_title": "The People Shapers",
+   "author": null,
+   "directory_year": null,
+   "treatment": "fuller treatment elsewhere",
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-psychology-experiments/",
+   "passage": null,
+   "markup": "em",
+   "title_as_printed": "The People Shapers",
+   "directory_title": "The People Shapers",
+   "author": null,
+   "directory_year": null,
+   "treatment": "fuller treatment elsewhere",
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
    "target": null
   },
   {
@@ -16002,7 +16114,21 @@
    "treatment": "no site record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "mention in a heading, left unlinked",
+   "reason": "no directory record (1932, before the window); mentioned in passing only, no fuller treatment elsewhere on the site",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/the-goo-tube-and-cryo-a-history/",
+   "passage": "Pulp and Print Roots, 1910–1939",
+   "markup": "em",
+   "title_as_printed": "Brave New World",
+   "directory_title": "Brave New World",
+   "author": null,
+   "directory_year": null,
+   "treatment": "no site record",
+   "first_in_passage": false,
+   "disposition": "repeat",
+   "reason": "repeat mention in the same passage, left plain",
    "target": null
   },
   {
@@ -16077,21 +16203,21 @@
   },
   {
    "page": "https://theotherfuture.org/the-goo-tube-and-cryo-a-history/",
-   "passage": "The Prose Tank Matures, 1969–1984",
+   "passage": "Kamino: Attack of the Clones 2002",
    "markup": "em",
-   "title_as_printed": "Dune",
-   "directory_title": "Dune",
+   "title_as_printed": "Brave New World",
+   "directory_title": "Brave New World",
    "author": null,
    "directory_year": null,
-   "treatment": "fuller treatment elsewhere",
-   "first_in_passage": false,
-   "disposition": "repeat",
-   "reason": "repeat mention in the same passage, left plain",
+   "treatment": "no site record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "no directory record (1932, before the window); mentioned in passing only, no fuller treatment elsewhere on the site",
    "target": null
   },
   {
    "page": "https://theotherfuture.org/the-goo-tube-and-cryo-a-history/",
-   "passage": "Kamino: Attack of the Clones 2002",
+   "passage": "The Liquid Returns, 1989–2009",
    "markup": "em",
    "title_as_printed": "Brave New World",
    "directory_title": "Brave New World",
