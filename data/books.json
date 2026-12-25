@@ -3,8 +3,17 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 418,
+ "count": 420,
  "records": [
+  {
+   "title": "The Martian Way",
+   "author": "Isaac Asimov",
+   "year": 1955,
+   "country": "US",
+   "publisher": "Doubleday",
+   "form": "Collection",
+   "note": "Root weight: a story of 1952, before the window opens, carried as an anchor record and filed by its first book publication. First published in Galaxy, November 1952; first book publication as the title story of The Martian Way and Other Stories (Doubleday, 1955). Mars-born Scavengers, who make their living recycling spent rocket stages, are put out of work by Earth's water politics and answer by towing an ice fragment from Saturn's rings, breaking Earth's hold on their water supply. The mining root of the labour record treated at Blue Collar Space."
+  },
   {
    "title": "A Clockwork Orange",
    "author": "Anthony Burgess",
@@ -3993,6 +4002,16 @@
    "publisher": "Dutton",
    "form": "Novel",
    "note": "A board game that is real, and the aliens at the table are playing for Earth."
+  },
+  {
+   "title": "Planetes",
+   "author": "Makoto Yukimura",
+   "year": 1999,
+   "country": "Japan",
+   "publisher": "Kodansha",
+   "form": "Manga",
+   "note": "Afterlife weight: published 1999 to 2004, after the window closes, and carried as an afterlife record. Serialised in Kodansha's Weekly Morning from January 1999 to January 2004 and collected in four volumes; the date is the serialisation's first year, the book collection following. In 2075 the crew of the debris collection ship Toy Box work for the Technora Corporation, gathering the orbital debris that endangers every spacecraft: salaried, low status, and under threat of their section's abolition. Seiun Award for Best Comic, 2002. Tokyopop published it in English in North America. Treated at Blue Collar Space.",
+   "disputed": true
   }
  ]
 }
