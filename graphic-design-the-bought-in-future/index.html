@@ -295,6 +295,11 @@ footer .own{font-family:"Lazenby Computer",monospace;font-weight:700;font-size:2
 }
 
 .sq-strip .scnt{white-space:nowrap}
+.tof-sign-wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.tof-signage{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border:3px solid var(--ink,#101010);padding:10px 16px;margin-top:12px}
+.tof-sign-names{display:flex;flex-direction:column;gap:2px}
+.tof-sign-name{font-family:"Michroma","Eurostile",sans-serif;font-size:17px;letter-spacing:.1em;text-transform:uppercase;line-height:1.2}
+.tof-sign-group{font-family:"Michroma","Eurostile",sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.35}
 </style>
 <style>
 /* Anchored headings clear the sticky header: the design system's scroll offset, in the form the Books directory sample carries. */
@@ -312,6 +317,12 @@ section[id], .site-index{scroll-margin-top:168px}
 @media (prefers-color-scheme:dark){.tof-share a:hover,.tof-share a:focus-visible,.tof-share-copy:hover,.tof-share-copy:focus-visible{color:#e0683c}}
 .tof-share-ok{letter-spacing:.08em}
 .tof-share-compact{margin:.9rem 0 .2rem}
+/* Breadcrumb line above each section heading (combined reading pass, D's ruling 2026-12-25) */
+.crumbs{font-size:13px;line-height:1.5;color:#59564e;margin:0 0 6px}
+.crumbs a{color:#b04420;text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+.crumbs .crumb-here{color:#0c0c0c;font-weight:600}
+@media (prefers-color-scheme: dark){.crumbs{color:#a8a49a}.crumbs a{color:#e0683c}.crumbs .crumb-here{color:#f2efe8}}
 </style>
 </head>
 <body>
@@ -358,51 +369,40 @@ section[id], .site-index{scroll-margin-top:168px}
 </header>
 <div class="wrap">
 <main id="main" aria-labelledby="page-title">
-<div class="signage" id="top" aria-label="Stop 111 signage">
-  <span class="sign-no">111</span>
-  <span class="sign-arrow arr" aria-hidden="true">&darr;</span>
-  <span class="sign-names"><h1 class="sign-name" id="page-title">Graphic Design: The Bought-In Future</h1><span class="sign-group">Design and the built future</span></span>
-  <span class="bsp" title="Stop address: group, stop within group, section">007 &middot; 111 &middot; 00</span>
-</div>
-<nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/the-designers-baseline-and-bench/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; Stop 110 of 138</span><span class="ttl">The Designers: Baseline and Bench</span></a><a class="sq-card mid" href="/#index"><span class="dir">Stop 111 of 138</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/advertising-art/"><span class="dir">Next &middot; Stop 112 of 138 <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Advertising Art</span></a></nav>
+<div class="tof-sign-wrap"><div class="tof-signage" aria-label="Graphic Design: The Bought-In Future signage">
+  <span class="tof-sign-names"><span class="tof-sign-group">Design and the built future</span><span class="tof-sign-name">Graphic Design: The Bought-In Future</span></span>
+</div></div>
+<nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/the-designers-baseline-and-bench/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous</span><span class="ttl">The Designers: Baseline and Bench</span></a><a class="sq-card mid" href="/#index"><span class="ttl">Complete index</span></a><a class="sq-card next" href="/advertising-art/"><span class="dir">Next <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Advertising Art</span></a></nav>
   <div class="hero">
-    <p class="lede">The future on screen was lettered with other people&rsquo;s type. The faces, sign systems and identity programmes that made the period&rsquo;s spacecraft, stations and cities look real were commercial products, standards documents and corporate systems: bought in, rented, transferred by hand and pasted up, very rarely invented by the productions that used them.</p>
+    <p class="lede">The future on screen was lettered in other people&rsquo;s type. The faces, sign systems and identity programmes that made the period&rsquo;s spacecraft, stations and cities look real were commercial products, standards documents and corporate systems. They were bought in, rented, transferred by hand and pasted up. They were very rarely invented by the productions that used them.</p>
     <p class="meta">A dossier of the Long Seventies, 1967 to 1984 &middot; Graphic design as a section of this site, anchored here &middot; Sources named throughout; claim labels carried at the claim</p>
     <div class="rule-note">
-      <p><strong>How this page is organised.</strong> Four readings of the same record: <a href="#readings">Categories</a>, <a href="#readings">Eras</a>, <a href="#readings">Materials and Methods</a>, and <a href="#readings">The Makers</a>. Then the <a href="#shelf">Resource Shelf</a>, the downloadable standards manuals and brand guides with the rights stated beside each one. Corrections to the famous versions are printed where they belong, in <a href="#corrections">Corrections</a>, not smoothed over. The deeper history of the letterforms and the sign systems themselves is carried by the <a href="/typography-and-wayfinding/">Typography and Wayfinding</a> dossier, a sibling page under this site&rsquo;s <a href="/real-world-basis/">Real World Basis</a> frame; this page is the section anchor, the map of the field.</p>
+      <p><strong>How this page is organised.</strong> Four readings of the same record: <a href="#readings">Categories</a>, <a href="#readings">Eras</a>, <a href="#readings">Materials and Methods</a>, and <a href="#readings">The Makers</a>. Then the <a href="#shelf">Resource Shelf</a>, the downloadable standards manuals and brand guides with the rights stated beside each one. Corrections to the famous versions are printed in <a href="#corrections">Corrections</a>. The deeper history of the letterforms and the sign systems themselves is carried by the <a href="/typography-and-wayfinding/">Typography and Wayfinding</a> dossier, a sibling page under this site&rsquo;s <a href="/real-world-basis/">Real World Basis</a> frame. This page is the section anchor for the field.</p>
     </div>
     <nav class="toc" aria-label="On this page">
-      <ul class="idx-list">
-        <li><a href="#bought-in"><span class="no">01</span>The bought-in discipline</a></li>
-        <li><a href="#readings"><span class="no">02</span>The four readings</a></li>
-        <li><a href="#shelf"><span class="no">03</span>The Resource Shelf: first wing</a></li>
-        <li><a href="#corrections"><span class="no">04</span>Corrections: where the famous version fails</a></li>
-        <li><a href="#gaps"><span class="no">05</span>Open questions and gaps</a></li>
-        <li><a href="#elsewhere"><span class="no">06</span>Elsewhere on this site</a></li>
-        <li><a href="#sources"><span class="no">07</span>Sources</a></li>
-      </ul>
-    </nav>
+<span class="toc-label">On this page</span> <a href="#bought-in-h">The bought-in discipline</a> <a href="#readings-h">The four readings</a> <a href="#shelf-h">The Resource Shelf: first wing</a> <a href="#corrections-h">Corrections: where the famous version fails</a> <a href="#gaps-h">Open questions and gaps</a> <a href="#elsewhere-h">Elsewhere on this site</a> <a href="#sources-h">Sources</a>
+</nav>
   </div>
 
   <section id="bought-in" aria-labelledby="bought-in-h">
-    <div class="sec-head"><span class="no">01</span><h2 id="bought-in-h">The bought-in discipline</h2></div>
-        <p class="sec-lede">Why the period&rsquo;s futures look designed by committee: because, in the best sense, they were.</p>
-    <p>The strongest single fact in this dossier is also the simplest. <span class="lab">Documented</span> The typefaces that read as &ldquo;the future&rdquo; across the period&rsquo;s screens, Microgramma and Eurostile, OCR-A and OCR-B, Data 70, Futura, the grotesques behind a thousand corridor signs, were not drawn for films. They were commercial foundry products and standards-body letterforms, made for industry, banking, computing and signage, and the productions rented their authority along with their letterforms. Dave Addey&rsquo;s census in <em>Typeset in the Future</em> (site 2014 onward; Abrams book, 2018) is the standing record of that renting, production by production.</p>
+    <div class="sec-head"><span class="no">01</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">The bought-in discipline</span></nav><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">The bought-in discipline</span></nav><h2 id="bought-in-h">The bought-in discipline</h2></div>
+        <p class="sec-lede">The period&rsquo;s futures were designed in large part by people and firms outside the productions that used them. Conclusion, at Reading weight, on the figures documented above.</p>
+    <p><span class="lab">Documented</span> The typefaces that read as &ldquo;the future&rdquo; across the period&rsquo;s screens were not drawn for films. They are Microgramma and Eurostile, OCR-A and OCR-B, Data 70, Futura, and the grotesques behind corridor signs. They were commercial foundry products and standards-body letterforms. They were made for industry, banking, computing and signage. The productions used them, and took their authority from those real uses. Dave Addey&rsquo;s census in <em>Typeset in the Future</em> (site 2014 onward; Abrams book, 2018) records that use, production by production.</p>
     <figure class="small">
       <img src="assets/fig-1.jpg" alt="Two copies of Dave Addey's Typeset in the Future (Abrams, 2018): one showing its cover in front, another open behind it">
       <figcaption>Dave Addey, <em>Typeset in the Future: Typography and Design in Science Fiction Movies</em> (Abrams, 2018): the book itself, one copy showing its cover, another open behind it. Photograph: review product photograph via Leonardo/Osnova (leonardo.osnova.io). Rights: the book and its cover are &copy; Dave Addey and Abrams; reference reproduction only, not public domain.</figcaption>
     </figure>
-    <p>The same holds one scale up. Inside the window, wayfinding became a named, systematised discipline in the real world: Olympic pictogram programmes at Tokyo in 1964 and Mexico City in 1968, a designed airport at Schiphol in 1967, a transit constitution in New York in 1970, Munich&rsquo;s one-grid system in 1972, a copyright-free American symbol set in 1974 and 1979, and NASA&rsquo;s graphics standards manual in January 1976. The films&rsquo; signed spacecraft and colour-coded stations were drawn inside a decade that had just standardised this grammar in public space. Graphic design, on this site&rsquo;s reading, is where the fiction&rsquo;s credibility was procured.</p>
+    <p>The same pattern holds at a larger scale. Inside the window, wayfinding became a named, systematised discipline in the real world: Olympic pictogram programmes at Tokyo in 1964 and Mexico City in 1968, a designed airport at Schiphol in 1967, a transit graphics standards manual in New York in 1970, Munich&rsquo;s one-grid system in 1972, a copyright-free American symbol set in 1974 and 1979, and NASA&rsquo;s graphics standards manual in January 1976. The films&rsquo; signed spacecraft and colour-coded stations were made in the decade that standardised this grammar in public space. On this site&rsquo;s reading, graphic design supplied the credibility of the fiction. Conclusion, at Reading weight, on the figures documented above.</p>
     <figure>
       <img src="assets/fig-2.jpg" alt="A flight controller console at NASA Mission Control, Houston, during Apollo 13, its panels covered with labelled switches, placards and mission patches">
       <figcaption>The real thing the fiction rented: a Mission Control console during Apollo 13, 1970, every control placarded, labelled and colour coded by working graphics practice. Photograph: NASA Johnson Space Center (S70-35096), via Wikimedia Commons. Rights: NASA produced photograph, not copyrighted, public domain; the mission insignia visible in frame are protected identifiers, shown here in factual context.</figcaption>
     </figure>
-    <p>Two cautions govern everything below. First, identification is harder than it looks: in capitals, Microgramma and Eurostile are near identical, and even Addey&rsquo;s identifications sometimes rest at family level; this page says so where it matters. Second, the hands are mostly uncredited. Film credits name production designers, art directors and sometimes title designers; the people who lettered the corridor signs and pasted up the prop manuals are almost never named, and no production archive itemises them. That gap is printed as a gap in <a href="#gaps">Open questions</a>, not filled with plausible names.</p>
+    <p>Two cautions govern everything below. First, identification is difficult. In capitals, Microgramma and Eurostile are near identical. Addey&rsquo;s identifications sometimes rest at family level. This page says so where it matters. Second, the hands are mostly uncredited. Film credits name production designers, art directors and sometimes title designers. The people who lettered the corridor signs and pasted up the prop manuals are almost never named, and no production archive itemises them. That gap is printed as a gap in <a href="#gaps">Open questions</a>, not filled with plausible names.</p>
   </section>
 
   <section id="readings" aria-labelledby="readings-h">
-    <div class="sec-head"><span class="no">02</span><h2 id="readings-h">The four readings</h2></div>
-        <p class="sec-lede">The record sorted four ways: by the job the graphics did, by the period that produced them, by what they were made with, and by the people on both sides of the borrowing.</p>
+    <div class="sec-head"><span class="no">02</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">The four readings</span></nav><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">The four readings</span></nav><h2 id="readings-h">The four readings</h2></div>
+        <p class="sec-lede">The record sorted four ways: by the job the graphics did, by the period that produced them, by what they were made with, and by the people who made the graphics and the people who used them.</p>
     <div class="readings-frame">
     <nav class="gdnav" role="tablist" aria-label="The four readings">
       <button type="button" role="tab" id="gdtab-categories" data-tab="categories" aria-selected="true" aria-controls="gdpanel-categories" tabindex="0">Categories</button>
@@ -420,32 +420,32 @@ section[id], .site-index{scroll-margin-top:168px}
         <article class="card">
           <p class="meta">Category 01 &middot; Titles</p>
           <h3>Title sequences</h3>
-          <p>The title sequence was the one place a production routinely hired a graphic designer by name, and it shows. The inheritance is Saul Bass&rsquo;s 1950s and 1960s work: the film&rsquo;s argument compressed into a designed minute. Inside the window the craft&rsquo;s best documented single object is not a title card but a logotype and a crawl: Dan Perri&rsquo;s opening crawl for <em>Star Wars</em> (1977), its perspective modelled on the credits of DeMille&rsquo;s <em>Union Pacific</em> (1939), on Perri&rsquo;s own account in interviews. <span class="lab">Documented</span></p>
+          <p>The title sequence was the one place a production routinely hired a graphic designer by name. The inheritance is Saul Bass&rsquo;s work in the 1950s and 1960s. Inside the window, the craft&rsquo;s documented single object is not a title card but a logotype and a crawl: Dan Perri&rsquo;s opening crawl for <em>Star Wars</em> (1977), its perspective modelled on the credits of DeMille&rsquo;s <em>Union Pacific</em> (1939), on Perri&rsquo;s own account in interviews. <span class="lab">Documented</span></p>
         </article>
         <article class="card">
           <p class="meta">Category 02 &middot; In-fiction signage</p>
           <h3>Signage and wayfinding inside the fiction</h3>
-          <p>The signed spacecraft is the period&rsquo;s signature graphic environment: one sign family across a whole vessel, pictogram plus colour, readable at distance by a crew of mixed languages. Its summit is Ron Cobb&rsquo;s Semiotic Standard for <em>Alien</em> (drawn 1978, filmed 1979), treated in full on the <a href="/a-grammar-of-70s-futurism/">Grammar</a> page and in the Makers tab below. The real discipline it answers to is the subject of the <a href="/typography-and-wayfinding/">Typography and Wayfinding</a> dossier, this page&rsquo;s sibling under the Real World Basis frame.</p>
+          <p>The signed spacecraft recurs across the period: one sign family across a whole vessel, pictogram plus colour, readable at distance by a crew of mixed languages. Its fullest documented case is Ron Cobb&rsquo;s Semiotic Standard for <em>Alien</em> (drawn 1978, filmed 1979), treated in full on the <a href="/a-grammar-of-70s-futurism/">Grammar</a> page and in the <a href="#gdpanel-makers">Makers tab</a> below. The real discipline it answers to is the subject of the <a href="/typography-and-wayfinding/">Typography and Wayfinding</a> dossier, this page&rsquo;s sibling under the <a href="/real-world-basis/">Real World Basis</a> frame.</p>
         </article>
         <article class="card">
           <p class="meta">Category 03 &middot; Props</p>
           <h3>Packaging, paperwork and prop manuals</h3>
-          <p>The period&rsquo;s frames are full of invented technical manuals, checklists and paperwork whose graphic language came straight from contractor documentation. The neatest documented loop: Franz Joseph&rsquo;s <em>Star Fleet Technical Manual</em> (Ballantine, 1975), a licensed publication drawn with real drafting-room method, was then culled by the film productions themselves for on-screen graphics, ship listings in <em>Star Trek: The Motion Picture</em> (1979) and schematics in <em>The Wrath of Khan</em> (1982) and <em>The Search for Spock</em> (1984). <span class="lab">Documented</span> Which specific real manuals sat on which specific set is mostly beyond the record, and this page does not pretend otherwise.</p>
+          <p>The period&rsquo;s frames are full of invented technical manuals, checklists and paperwork whose graphic language came from contractor documentation. One documented loop: Franz Joseph&rsquo;s <em>Star Fleet Technical Manual</em> (Ballantine, 1975), a licensed publication drawn with real drafting-room method, was then culled by the film productions themselves for on-screen graphics, ship listings in <em>Star Trek: The Motion Picture</em> (1979) and schematics in <em>The Wrath of Khan</em> (1982) and <em>The Search for Spock</em> (1984). <span class="lab">Documented</span> Which specific real manuals sat on which specific set is mostly beyond the record, and this page does not pretend otherwise.</p>
         </article>
         <article class="card">
           <p class="meta">Category 04 &middot; Print</p>
           <h3>Posters and covers as graphic systems</h3>
-          <p>The printed surface was where most of the audience met the future first: the poster, the paperback cover, the magazine. This site carries that evidence as directories in their own right, the <a href="/directory-of-sci-fi-posters-1967-1984/">posters</a>, the <a href="/directory-of-sci-fi-novel-covers-1967-1984/">novel covers</a> and the <a href="/directory-of-sci-fi-magazines-and-zines-1967-1984/">magazines</a>, and this dossier treats them as the same discipline at a different counter: commissioned lettering, house styles, series identities that had to survive a rack.</p>
+          <p>The printed surface was where most of the audience met the future first: the poster, the paperback cover, the magazine. This site carries that evidence as directories in their own right, the <a href="/directory-of-sci-fi-posters-1967-1984/">posters</a>, the <a href="/directory-of-sci-fi-novel-covers-1967-1984/">novel covers</a> and the <a href="/directory-of-sci-fi-magazines-and-zines-1967-1984/">magazines</a>, and this dossier treats them as the same discipline: commissioned lettering, house styles, and series identities made for display on a rack.</p>
         </article>
         <article class="card">
           <p class="meta">Category 05 &middot; Broadcast</p>
           <h3>Broadcast graphics</h3>
-          <p>Television brought its own graphics culture into the fiction&rsquo;s living room: station idents, news titling, sports scoring, and by the end of the window the first electronic character generators, setting type straight to videotape. The period&rsquo;s television futures were dressed by art departments who watched that culture daily, and its letterforms, keyed colour and boxed captions are part of the era&rsquo;s visual grammar whether the fiction was set in space or in a studio.</p>
+          <p>Television brought its own graphics culture: station idents, news titling, sports scoring, and by the end of the window the first electronic character generators, setting type straight to videotape. The period&rsquo;s television futures were made by art departments working inside that culture. Its letterforms, keyed colour and boxed captions are part of the era&rsquo;s visual grammar, whether the fiction was set in space or in a studio.</p>
         </article>
         <article class="card">
           <p class="meta">Category 06 &middot; Screens</p>
           <h3>Computer displays</h3>
-          <p>The computer screen on film was a graphic design problem before it was a technology: almost nothing on a period set actually computed. <em>2001: A Space Odyssey</em> (1968) set the template, and its lesson is procurement, not prophecy: screen labels in the Eurostile and Microgramma family, hardware placards in Futura Bold tracked wide, alerts probably Univers, telemetry run off on an IBM Selectric typeball. <span class="lab">Documented</span> via Addey&rsquo;s census and the type literature summarising it. A real spacecraft&rsquo;s lettering is a mix like this; the film convinces because its art department reproduced the mix.</p>
+          <p>The computer screen on film was a graphic design problem before it was a technology: almost nothing on a period set actually computed. <em>2001: A Space Odyssey</em> (1968) set the template. Its record is one of procurement: screen labels in the Eurostile and Microgramma family, hardware placards in Futura Bold tracked wide, alerts probably Univers, telemetry run off on an IBM Selectric typeball. <span class="lab">Documented</span> via Addey&rsquo;s census and the type literature summarising it. A real spacecraft&rsquo;s lettering is a mix of this kind. The film&rsquo;s art department reproduced that mix. Conclusion, at Reading weight, on the figures documented above.</p>
         </article>
       </div>
     </div>
@@ -453,7 +453,7 @@ section[id], .site-index{scroll-margin-top:168px}
     <div class="gdpanel" id="gdpanel-eras" role="tabpanel" aria-labelledby="gdtab-eras">
       <div class="phead">
         <h3>Eras: how the look was assembled, 1960 to 1984</h3>
-        <p>Read as a chronology, the period&rsquo;s screen graphics are the shadow of a real professional history: the systems arrive in the world first, and on screen a step behind, which is exactly why they convince.</p>
+        <p>Read as a chronology, the period&rsquo;s screen graphics follow a real professional history. The systems arrive in the world first. They appear on screen a step behind. Conclusion, at Reading weight, on the figures documented above.</p>
       </div>
       <figure>
         <img src="assets/fig-3.jpg" alt="A Mexico City 1968 Olympic pictogram for gymnastics, photographed at an exhibition of the Games' graphics">
@@ -474,7 +474,7 @@ section[id], .site-index{scroll-margin-top:168px}
         </li>
         <li>
           <span class="when">1977 to 1979</span>
-          <p><strong>The fiction answers back.</strong> The <em>Star Wars</em> logotype chain runs from an advertising agency to a model shop (Makers, below). Cobb draws the Semiotic Standard in 1978, inside the decade the real systems built, and <em>Alien</em> films it in 1979. <em>Star Trek: The Motion Picture</em> rebuilds its bridge around a full screen graphics programme the same year. AIGA publishes its second symbol set, fifty symbols in total, in 1979.</p>
+          <p><strong>The fiction answers back.</strong> The <em>Star Wars</em> logotype chain runs from an advertising agency to a model shop (<a href="#gdpanel-makers">Makers</a>, below). Cobb draws the Semiotic Standard in 1978, inside the decade the real systems built, and <em>Alien</em> films it in 1979. <em>Star Trek: The Motion Picture</em> rebuilds its bridge around a full screen graphics programme the same year. AIGA publishes its second symbol set, fifty symbols in total, in 1979.</p>
         </li>
         <li>
           <span class="when">1980 to 1984</span>
@@ -535,10 +535,10 @@ section[id], .site-index{scroll-margin-top:168px}
         <img src="assets/fig-4.jpg" alt="Sheets of dry transfer lettering, the rub-down type that art departments used to letter signs and props">
         <figcaption>The material bridge between the foundry and the film set: dry transfer lettering sheets. A corridor sign in 1977 was very often a sheet of this, a burnisher and an art department assistant. Photograph: Mk2010, via Wikimedia Commons. Rights: CC BY 4.0; the lettering products shown are the commercial property of their makers, photographed as objects.</figcaption>
       </figure>
-      <p><strong>Letraset and the dry transfer economy.</strong> <span class="lab">Documented</span> Letraset&rsquo;s rub-down lettering, and its Letragraphica programme from 1970, put display faces into the hands of art departments, studios and bedroom publishers at sheet prices; <em>Eye</em> magazine&rsquo;s history counts 473 original Letraset faces. Transfers cost money per sheet and per character size, which is why production graphics mix transferred type, hand painted lettering, stencils and photographic blow-ups on the same wall. The tools are first class exhibits of this dossier; the catalogues themselves are in copyright, and the Shelf below rules them cite and link, not reproduce.</p>
+      <p><strong>Letraset and the dry transfer economy.</strong> <span class="lab">Documented</span> Letraset&rsquo;s rub-down lettering, and its Letragraphica programme from 1970, put display faces into the hands of art departments, studios and bedroom publishers at sheet prices; <em>Eye</em> magazine&rsquo;s history counts 473 original Letraset faces. Transfers cost money per sheet and per character size, which is why production graphics mix transferred type, hand painted lettering, stencils and photographic blow-ups on the same wall. The tools are central exhibits of this dossier. The catalogues themselves are in copyright, and the <a href="#shelf">Shelf</a> below rules them cite and link, not reproduce.</p>
       <p><strong>Phototypesetting and the ITC model.</strong> ITC, founded 1970, sold faces by subscription to phototypesetting users, and faces such as Avant Garde Gothic (1970) and Serif Gothic (1972) changed how title and cover lettering was commissioned across the decade. Title level claims for individual ITC faces on specific films need per title verification; Fonts in Use is the working tool for that, cited as a source, not copied.</p>
-      <p><strong>Stencil and military marking.</strong> Stencilled identification on crates, airframes and equipment descends from military marking practice and from drafting room lettering standards, the Leroy template sets of the drawing office. Period productions used stencil lettering as instant institutional credibility, and the Nostromo is the locus this site already documents. The practice is documented; a published history of stencil lettering in film production design specifically was not found, and that thinness is stated rather than papered over.</p>
-      <p><strong>Hand lettering versus typeset signage.</strong> The most famous &ldquo;font&rdquo; in science fiction is not a font. Suzy Rice, art director at Seiniger Advertising, drew the <em>Star Wars</em> logotype by hand in late 1976, built from an outlined and modified Helvetica Black, on Lucas&rsquo;s brief for an intimidating mark; Dan Perri&rsquo;s rival perspective logotype was rejected for the film and used on pre release print; Joe Johnston at ILM modified Rice&rsquo;s W and stacked the words for the screen version. Rice was not credited in the film. Every element is on the record, in Rice&rsquo;s own account, Perri&rsquo;s interviews and Art of the Title&rsquo;s record. <span class="lab">Documented</span></p>
+      <p><strong>Stencil and military marking.</strong> Stencilled identification on crates, airframes and equipment descends from military marking practice and from drafting room lettering standards, the Leroy template sets of the drawing office. Period productions used stencil lettering to give a set an institutional appearance. The Nostromo is the case this site already documents. The practice is documented; a published history of stencil lettering in film production design specifically was not found, and that thinness is stated rather than papered over.</p>
+      <p><strong>Hand lettering versus typeset signage.</strong> The most famous &ldquo;font&rdquo; in science fiction is not a font. Suzy Rice, art director at Seiniger Advertising, drew the <em>Star Wars</em> logotype by hand in late 1976. It was built from an outlined and modified Helvetica Black, on Lucas&rsquo;s brief for an intimidating mark. Dan Perri&rsquo;s rival perspective logotype was rejected for the film and used on pre release print. Joe Johnston at ILM modified Rice&rsquo;s W and stacked the words for the screen version. Rice was not credited in the film. Every element is on the record, in Rice&rsquo;s own account, Perri&rsquo;s interviews and Art of the Title&rsquo;s record. <span class="lab">Documented</span></p>
     </div>
 
     <div class="gdpanel" id="gdpanel-makers" role="tabpanel" aria-labelledby="gdtab-makers">
@@ -556,19 +556,19 @@ section[id], .site-index{scroll-margin-top:168px}
       </div>
       <div class="bench">
         <h3>Bench three: the production side</h3>
-        <p><strong>Frederick I. Ordway III and Harry Lange</strong>: Marshall Space Flight Center men, hired by Kubrick for <em>2001</em>, Ordway brokering documentation and prototypes from dozens of aerospace companies, Lange as a production designer. The film&rsquo;s graphic authority is therefore not an imitation of aerospace graphics; a measurable part of it is aerospace graphics, made by the same hands for a new client. <span class="lab">Documented</span> in the production literature and Ordway&rsquo;s own account. <strong>Ron Cobb</strong>: the Semiotic Standard, drawn 1978 for <em>Alien</em> under production designer Michael Seymour, and applied by the art department across separately built sets; the sheet is a copyrighted artwork, &copy; Ron Cobb and 20th Century Fox interests, reproduced on this site for reference only, and the Shelf below rules it accordingly. <strong>Franz Joseph Schnaubelt</strong>: a technical artist at General Dynamics, Convair Division, whose licensed Technical Manual fed the parent productions&rsquo; screens, the period&rsquo;s neatest loop between drafting practice, publishing and film graphics. <strong>Lee Cole</strong>: the name the secondary literature attaches to much of <em>Star Trek: The Motion Picture</em>&rsquo;s graphic work; the detailed attribution is <span class="lab">Single source</span> and is printed at that strength, no stronger. Mike Okuda, the name most associated with Trek graphics, belongs to the post window television era and appears here, if at all, as afterlife.</p>
+        <p><strong>Frederick I. Ordway III and Harry Lange</strong>: Marshall Space Flight Center men, hired by Kubrick for <em>2001</em>, Ordway brokering documentation and prototypes from dozens of aerospace companies, Lange as a production designer. The film&rsquo;s graphic authority is therefore not an imitation of aerospace graphics; a measurable part of it is aerospace graphics, made by the same hands for a new client. <span class="lab">Documented</span> in the production literature and Ordway&rsquo;s own account. <strong>Ron Cobb</strong>: the Semiotic Standard, drawn 1978 for <em>Alien</em> under production designer Michael Seymour, and applied by the art department across separately built sets; the sheet is a copyrighted artwork, &copy; Ron Cobb and 20th Century Fox interests, reproduced on this site for reference only, and the <a href="#shelf">Shelf</a> below rules it accordingly. <strong>Franz Joseph Schnaubelt</strong>: a technical artist at General Dynamics, Convair Division, whose licensed Technical Manual fed the parent productions&rsquo; screens, the period&rsquo;s neatest loop between drafting practice, publishing and film graphics. <strong>Lee Cole</strong>: the name the secondary literature attaches to much of <em>Star Trek: The Motion Picture</em>&rsquo;s graphic work; the detailed attribution is <span class="lab">Single source</span> and is printed at that strength, no stronger. Mike Okuda, the name most associated with Trek graphics, belongs to the post window television era and appears here, if at all, as afterlife.</p>
       </div>
       <div class="note">
-        <p><strong>The credit gap.</strong> Below these benches sits the workforce the record does not name: the assistants who transferred the lettering, pasted up the prop manuals, painted the placards and blew up the signage. Period film credits do not itemise them and no production archive consulted for this dossier does either. The honest sentence is the one this page prints: the work is everywhere on screen, and the hands are almost nowhere in the credits.</p>
+        <p><strong>The credit gap.</strong> Below these benches sits the workforce the record does not name: the assistants who transferred the lettering, pasted up the prop manuals, painted the placards and blew up the signage. Period film credits do not itemise them and no production archive consulted for this dossier does either. The work is everywhere on screen. The hands are almost nowhere in the credits.</p>
       </div>
     </div>
     </div>
   </section>
 
   <section id="shelf" aria-labelledby="shelf-h">
-    <div class="sec-head"><span class="no">03</span><h2 id="shelf-h">The Resource Shelf: first wing</h2></div>
-        <p class="sec-lede">The standards manuals and brand guides themselves, gathered in one place with the rights stated per item: take, link, or cite. This is the first wing of the shelf; the <a href="/standards-and-systems/#shelf">standards wing</a>, the <a href="/aerospace/#shelf">aerospace wing</a> and the built world wing on The Planned World have joined it under the same rules.</p>
-    <p>Dee&rsquo;s ruling for this shelf is simple: a reader or an agent should be able to go and fetch the real document, not settle for this site&rsquo;s summary of it. What governs each item is not one question but three, and the shelf scores them separately:</p>
+    <div class="sec-head"><span class="no">03</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">The Resource Shelf: first wing</span></nav><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">The Resource Shelf: first wing</span></nav><h2 id="shelf-h">The Resource Shelf: first wing</h2></div>
+        <p class="sec-lede">The standards manuals and brand guides themselves, gathered in one place with the rights stated per item: take, link, or cite. This is the first wing of the shelf; the <a href="/standards-and-systems/#shelf">standards wing</a>, the <a href="/aerospace/#shelf">aerospace wing</a> and the built world wing on <a href="/the-planned-world/">The Planned World</a> have joined it under the same rules.</p>
+    <p>D&rsquo;s ruling for this shelf: a reader or an agent should be able to go and fetch the real document, not settle for this site&rsquo;s summary of it. What governs each item is not one question but three. The shelf scores them separately:</p>
     <div class="gates">
       <article class="card">
         <p class="meta">Gate one</p>
@@ -699,11 +699,11 @@ section[id], .site-index{scroll-margin-top:168px}
   </section>
 
   <section id="corrections" aria-labelledby="corrections-h">
-    <div class="sec-head"><span class="no">04</span><h2 id="corrections-h">Corrections: where the famous version fails</h2></div>
+    <div class="sec-head"><span class="no">04</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">Corrections: where the famous version fails</span></nav><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">Corrections: where the famous version fails</span></nav><h2 id="corrections-h">Corrections: where the famous version fails</h2></div>
         <p class="sec-lede">Printed as corrections, with their labels, because these are the claims a reader is most likely to arrive carrying.</p>
     <ul class="fails">
       <li>
-        <p><strong>&ldquo;The 1970 NYCTA manual specified Helvetica.&rdquo;</strong> False as stated. The manual specified Standard Medium; Helvetica entered later, by substitution in sign fabrication. The most repeated fact in the manual&rsquo;s popular coverage is the wrong one, checkable against the manual itself. <span class="lab">Contested</span> resolved against the popular version.</p>
+        <p><strong>&ldquo;The 1970 NYCTA manual specified Helvetica.&rdquo;</strong> False as stated. The manual specified Standard Medium; Helvetica entered later, by substitution in sign fabrication. That claim is checkable against the manual itself. <span class="lab">Contested</span> resolved against the popular version.</p>
       </li>
       <li>
         <p><strong>&ldquo;The Star Wars logo is a typeface.&rdquo;</strong> False. It is hand lettering by Suzy Rice derived from Helvetica Black, modified by Joe Johnston. The rival claim in its usual form is also wrong: Dan Perri designed the rejected perspective logotype and the crawl, not the famous mark. <span class="lab">Contested</span> resolved by the documented chain.</p>
@@ -718,7 +718,7 @@ section[id], .site-index{scroll-margin-top:168px}
         <p><strong>&ldquo;Data 70 was a banking OCR typeface.&rdquo;</strong> False. Data 70 is a Letraset display face imitating the MICR E-13B banking face as a style. The function stayed with E-13B; the look is what Letraset sold. <span class="lab">Documented</span> correction.</p>
       </li>
       <li>
-        <p><strong>&ldquo;NASA imagery is all public domain.&rdquo;</strong> False as stated, in NASA&rsquo;s own two sentences: its brand guidance says its insignia, logotype, identifiers and imagery are not in the public domain, while its media guidelines say NASA material is not copyrighted unless noted. Both sentences are NASA&rsquo;s. The accurate statement is the two gate version on the Shelf above. <span class="lab">Contested</span> resolved by splitting copyright from identifier status.</p>
+        <p><strong>&ldquo;NASA imagery is all public domain.&rdquo;</strong> False as stated, in NASA&rsquo;s own two sentences: its brand guidance says its insignia, logotype, identifiers and imagery are not in the public domain, while its media guidelines say NASA material is not copyrighted unless noted. Both sentences are NASA&rsquo;s. The accurate statement is the two gate version on the <a href="#shelf">Shelf</a> above. <span class="lab">Contested</span> resolved by splitting copyright from identifier status.</p>
       </li>
       <li>
         <p><strong>&ldquo;Cobb based the Semiotic Standard on the AIGA pictograms.&rdquo;</strong> <span class="lab">Unverified</span>. The chronology allows influence and the grammar matches, but no documentary source ties Cobb&rsquo;s sheets to any specific real system, and his colour semantics diverge from the ANSI code where a copy would agree: industrial red means danger and stop, Cobb&rsquo;s red means viable, alive. This site prints the comparison, not the descent.</p>
@@ -727,19 +727,19 @@ section[id], .site-index{scroll-margin-top:168px}
   </section>
 
   <section id="gaps" aria-labelledby="gaps-h">
-    <div class="sec-head"><span class="no">05</span><h2 id="gaps-h">Open questions and gaps</h2></div>
+    <div class="sec-head"><span class="no">05</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">Open questions and gaps</span></nav><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">Open questions and gaps</span></nav><h2 id="gaps-h">Open questions and gaps</h2></div>
         <p class="sec-lede">Stated plainly, in the site&rsquo;s manner, rather than filled.</p>
     <ul class="fails">
       <li><p><strong>The uncredited hands.</strong> Who lettered the Nostromo&rsquo;s signs, pasted up the prop manuals and applied the transfer lettering, production by production, is not in the credits or in any production archive consulted for this dossier. A gap in the record, not a judgement on the work.</p></li>
       <li><p><strong>Data 70 in Space: 1999.</strong> The claim that Data 70 runs through the series&rsquo; corridors and consoles rests on a single secondary account. A frame level check is owed before it is printed at any greater strength. <span class="lab">Single source</span></p></li>
       <li><p><strong>The Lee Cole attributions.</strong> The detailed credit for <em>Star Trek: The Motion Picture</em>&rsquo;s graphic work rests on the secondary literature. Verification against the film&rsquo;s credits and Cole&rsquo;s own portfolio record is owed. <span class="lab">Single source</span></p></li>
-      <li><p><strong>Expo 67 and Expo 70 signage.</strong> Both fairs ran identity and signage programmes for mass multilingual crowds, and both belong in the wayfinding chronology; designer level detail for either was not verified in the research behind this page, so each is held to the lines printed above until the Typography and Wayfinding research takes them up properly.</p></li>
+      <li><p><strong>Expo 67 and Expo 70 signage.</strong> Both fairs ran identity and signage programmes for mass multilingual crowds, and both belong in the wayfinding chronology; designer level detail for either was not verified in the research behind this page, so each is held to the lines printed above until the <a href="/typography-and-wayfinding/">Typography and Wayfinding</a> research takes them up properly.</p></li>
       <li><p><strong>Amelia&rsquo;s screen uses.</strong> Claimed identifications in fan type spotting were not confirmed in this pass. <span class="lab">Unverified</span></p></li>
     </ul>
   </section>
 
   <section id="elsewhere" aria-labelledby="elsewhere-h">
-    <div class="sec-head"><span class="no">06</span><h2 id="elsewhere-h">Elsewhere on this site</h2></div>
+    <div class="sec-head"><span class="no">06</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">Elsewhere on this site</span></nav><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">Elsewhere on this site</span></nav><h2 id="elsewhere-h">Elsewhere on this site</h2></div>
         <p class="sec-lede">This dossier is the section anchor for the site&rsquo;s graphic design material. The deep treatments live, and will live, on its neighbours.</p>
     <ul class="xlinks">
       <li><a href="/the-designers-baseline-and-bench/">The Designers: Baseline and Bench</a>: the bench this page&rsquo;s first Makers are drawn from, Aicher and the Munich programme among them, with the designers and the artists kept apart.</li>
@@ -753,7 +753,7 @@ section[id], .site-index{scroll-margin-top:168px}
   </section>
 
   <section id="sources" aria-labelledby="sources-h">
-    <div class="sec-head"><span class="no">07</span><h2 id="sources-h">Sources</h2></div>
+    <div class="sec-head"><span class="no">07</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">Sources</span></nav><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g7">Design and the built future</a> &rsaquo; <a href="/graphic-design-the-bought-in-future/">Graphic Design: The Bought-In Future</a> &rsaquo; <span class="crumb-here" aria-current="true">Sources</span></nav><h2 id="sources-h">Sources</h2></div>
         <p class="sec-lede">Anchor sources for this dossier. Per claim records are held in the research notes behind this page.</p>
     <div class="sources">
       <ul>
@@ -784,7 +784,7 @@ section[id], .site-index{scroll-margin-top:168px}
   <span class="tof-share-ok" role="status" aria-live="polite"></span>
 </div>
 <!-- /tof-share-row -->
-<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/the-designers-baseline-and-bench/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; Stop 110 of 138</span><span class="ttl">The Designers: Baseline and Bench</span></a><a class="sq-card mid" href="/#index"><span class="dir">Stop 111 of 138</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/advertising-art/"><span class="dir">Next &middot; Stop 112 of 138 <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Advertising Art</span></a></nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/the-designers-baseline-and-bench/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous</span><span class="ttl">The Designers: Baseline and Bench</span></a><a class="sq-card mid" href="/#index"><span class="ttl">Complete index</span></a><a class="sq-card next" href="/advertising-art/"><span class="dir">Next <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Advertising Art</span></a></nav>
 </main>
 </div>
 <footer>
