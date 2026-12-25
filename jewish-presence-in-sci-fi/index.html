@@ -323,6 +323,12 @@ section[id], .site-index{scroll-margin-top:168px}
 @media (prefers-color-scheme:dark){.tof-share a:hover,.tof-share a:focus-visible,.tof-share-copy:hover,.tof-share-copy:focus-visible{color:#e0683c}}
 .tof-share-ok{letter-spacing:.08em}
 .tof-share-compact{margin:.9rem 0 .2rem}
+/* Breadcrumb line above each section heading (combined reading pass, D's ruling 2026-12-25) */
+.crumbs{font-size:13px;line-height:1.5;color:#59564e;margin:0 0 6px}
+.crumbs a{color:#b04420;text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+.crumbs .crumb-here{color:#0c0c0c;font-weight:600}
+@media (prefers-color-scheme: dark){.crumbs{color:#a8a49a}.crumbs a{color:#e0683c}.crumbs .crumb-here{color:#f2efe8}}
 </style>
 </head>
 <body>
@@ -334,14 +340,11 @@ section[id], .site-index{scroll-margin-top:168px}
     <div class="tof-actions"><a class="tof-index-btn" href="/#index"><span class="arr" aria-hidden="true">&darr;</span> Index</a></div>
   </div>
 </header>
-<div class="tof-sign-wrap"><div class="tof-signage" aria-label="Stop 50 signage">
-  <span class="tof-sign-no">50</span>
-  <span class="tof-sign-arrow arr" aria-hidden="true">&darr;</span>
-  <span class="tof-sign-names"><span class="tof-sign-name">Jewish Presence in Sci-Fi</span><span class="tof-sign-group">People and cultures</span></span>
-  <span class="tof-bsp" title="Stop address: group, stop within group, section">004 &middot; 50 &middot; 00</span>
+<div class="tof-sign-wrap"><div class="tof-signage" aria-label="Jewish Presence in Sci-Fi signage">
+  <span class="tof-sign-names"><span class="tof-sign-group">People and cultures</span><span class="tof-sign-name">Jewish Presence in Sci-Fi</span></span>
 </div></div>
 
-<nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/mutants-in-long-seventies-science-fiction/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; Stop 49 of 138</span><span class="ttl">Mutants in Long Seventies Science Fiction</span></a><a class="sq-card mid" href="/#index"><span class="dir">Stop 50 of 138</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/mormons-and-science-fiction/"><span class="dir">Next &middot; Stop 51 of 138 <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Mormons and Science Fiction</span></a></nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/mutants-in-long-seventies-science-fiction/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous</span><span class="ttl">Mutants in Long Seventies Science Fiction</span></a><a class="sq-card mid" href="/#index"><span class="ttl">Complete index</span></a><a class="sq-card next" href="/mormons-and-science-fiction/"><span class="dir">Next <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Mormons and Science Fiction</span></a></nav>
 
 
 
@@ -378,8 +381,9 @@ section[id], .site-index{scroll-margin-top:168px}
   <p class="methodnote"><strong>Method note on identity.</strong> People appear here only where a source documents Jewish identity, family or self-identification, or where the <em>work</em>, not the author, is explicitly Jewish. Where an author is not Jewish but the character is, that is stated on the entry. Do not construct a percentage from surnames: the research found no dataset from which one could be computed.</p>
 
   <!-- CLAIM AS MADE -->
-  <section id="claim">
-    <h2>1 &mdash; How the question has been put</h2>
+  <nav class="toc" aria-label="On this page"><span class="toc-label">On this page</span> <a href="#claim">1 &mdash; How the question has been put</a> <a href="#counting">2 &mdash; How to count presence</a> <a href="#baseline">3 &mdash; The baseline: what &ldquo;height&rdquo; concretely was</a> <a href="#generation">4 &mdash; The generational record: what demonstrably ended</a> <a href="#screen">5 &mdash; Screen SF of the period</a> <a href="#open">6 &mdash; Could not verify / Open questions</a> <a href="#sources">Sources</a></nav>
+<section id="claim">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/jewish-presence-in-sci-fi/">Jewish Presence in Sci-Fi</a> &rsaquo; <span class="crumb-here" aria-current="true">1 &mdash; How the question has been put</span></nav><h2>1 &mdash; How the question has been put</h2>
     <p class="section-intro">Three accounts frame everything that follows. Each counts something different: writers, characters, or the themes themselves. Keeping them separate is the whole point.</p>
 
     <div class="grid2">
@@ -424,7 +428,7 @@ section[id], .site-index{scroll-margin-top:168px}
 
   <!-- COUNTING -->
   <section id="counting">
-    <h2>2 &mdash; How to count presence</h2>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/jewish-presence-in-sci-fi/">Jewish Presence in Sci-Fi</a> &rsaquo; <span class="crumb-here" aria-current="true">2 &mdash; How to count presence</span></nav><h2>2 &mdash; How to count presence</h2>
     <p class="section-intro">Silver&rsquo;s four types are the field&rsquo;s working taxonomy. They matter because most arguments about presence quietly switch which type they are counting halfway through.</p>
     <div class="tax">
       <div><b>1</b><strong>Jewish in name only</strong><p class="small">A Jewish author, no Jewish element required in the work itself.</p></div>
@@ -441,7 +445,7 @@ section[id], .site-index{scroll-margin-top:168px}
 
   <!-- BASELINE -->
   <section id="baseline">
-    <h2>3 &mdash; The baseline: what &ldquo;height&rdquo; concretely was</h2>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/jewish-presence-in-sci-fi/">Jewish Presence in Sci-Fi</a> &rsaquo; <span class="crumb-here" aria-current="true">3 &mdash; The baseline: what &ldquo;height&rdquo; concretely was</span></nav><h2>3 &mdash; The baseline: what &ldquo;height&rdquo; concretely was</h2>
     <p class="section-intro">No source in hand gives a proportion of awards or editorial chairs for the earlier period. What can be documented is institutional founding, a named generation, and the moment the field named Jewish SF as a thing in itself.</p>
 
     <div class="figrow">
@@ -490,7 +494,7 @@ section[id], .site-index{scroll-margin-top:168px}
 
   <!-- GENERATION -->
   <section id="generation">
-    <h2>4 &mdash; The generational record: what demonstrably ended</h2>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/jewish-presence-in-sci-fi/">Jewish Presence in Sci-Fi</a> &rsaquo; <span class="crumb-here" aria-current="true">4 &mdash; The generational record: what demonstrably ended</span></nav><h2>4 &mdash; The generational record: what demonstrably ended</h2>
     <p class="section-intro">A generational fact is not, by itself, evidence about successors&rsquo; identities. These are documented dates only.</p>
     <div class="tablewrap">
       <table>
@@ -552,7 +556,7 @@ section[id], .site-index{scroll-margin-top:168px}
 
   <!-- SCREEN -->
   <section id="screen">
-    <h2>5 &mdash; Screen SF of the period</h2>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/jewish-presence-in-sci-fi/">Jewish Presence in Sci-Fi</a> &rsaquo; <span class="crumb-here" aria-current="true">5 &mdash; Screen SF of the period</span></nav><h2>5 &mdash; Screen SF of the period</h2>
     <div class="grid2">
       
       <article class="card">
@@ -574,7 +578,7 @@ section[id], .site-index{scroll-margin-top:168px}
 
   <!-- OPEN QUESTIONS -->
   <section id="open">
-    <h2>6 &mdash; Could not verify / Open questions</h2>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/jewish-presence-in-sci-fi/">Jewish Presence in Sci-Fi</a> &rsaquo; <span class="crumb-here" aria-current="true">6 &mdash; Could not verify / Open questions</span></nav><h2>6 &mdash; Could not verify / Open questions</h2>
     <p class="section-intro">Printed plainly, as the research leaves them. Nothing in this section should be quoted as a finding.</p>
     <div class="oq">
       <h3>Open on the record</h3>
@@ -595,7 +599,7 @@ section[id], .site-index{scroll-margin-top:168px}
 
   <!-- SOURCES -->
   <section id="sources">
-    <h2>Sources</h2>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/jewish-presence-in-sci-fi/">Jewish Presence in Sci-Fi</a> &rsaquo; <span class="crumb-here" aria-current="true">Sources</span></nav><h2>Sources</h2>
     <p class="section-intro">All read via web index (search and page fetch) on 16&ndash;17 December 2026 PST; none verified in a live browser window. URLs are reproduced as returned by the research.</p>
     <ul class="sources">
       <li>Tidhar, LitHub (2021) &mdash; <a href="https://lithub.com/jews-in-space-on-the-unsung-history-of-jewish-writers-and-the-birth-of-science-fiction/">lithub.com</a></li>
@@ -638,7 +642,7 @@ section[id], .site-index{scroll-margin-top:168px}
   <span class="tof-share-ok" role="status" aria-live="polite"></span>
 </div>
 <!-- /tof-share-row -->
-<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/mutants-in-long-seventies-science-fiction/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; Stop 49 of 138</span><span class="ttl">Mutants in Long Seventies Science Fiction</span></a><a class="sq-card mid" href="/#index"><span class="dir">Stop 50 of 138</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/mormons-and-science-fiction/"><span class="dir">Next &middot; Stop 51 of 138 <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Mormons and Science Fiction</span></a></nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/mutants-in-long-seventies-science-fiction/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous</span><span class="ttl">Mutants in Long Seventies Science Fiction</span></a><a class="sq-card mid" href="/#index"><span class="ttl">Complete index</span></a><a class="sq-card next" href="/mormons-and-science-fiction/"><span class="dir">Next <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Mormons and Science Fiction</span></a></nav>
 <footer>
     <p>Research snapshot: web index, 16&ndash;17 December 2026. This page reproduces the research report&rsquo;s values, hedges and source links as found; where the report flags a dispute, a second-tier source, or an unverified claim, the flag travels with the entry. No percentage for Jewish share of the field is given anywhere on this page, because none was found with a traceable source.</p>
     <p><strong>Images and video.</strong> Every image on this page is a real published artefact, reproduced for reference: the April 1926 <em>Amazing Stories</em> cover; the book cover for <em>Wandering Stars</em>; Leonard Nimoy as Spock in <em>Star Trek: The Original Series</em>; and press portraits, including Yousuf Karsh&rsquo;s 1985 portrait of Isaac Asimov, Alfred Eisenstaedt&rsquo;s portrait of Hugo Gernsback, and Kevin Nixon&rsquo;s portrait of Lavie Tidhar. No image is AI-generated. Videos are embedded from YouTube: <em>Nightcap</em> (1982) and the US National Archives&rsquo; 1975 Asimov interview.</p>

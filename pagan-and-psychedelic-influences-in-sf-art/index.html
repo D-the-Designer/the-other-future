@@ -363,6 +363,12 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
 @media (prefers-color-scheme:dark){.tof-share a:hover,.tof-share a:focus-visible,.tof-share-copy:hover,.tof-share-copy:focus-visible{color:#e0683c}}
 .tof-share-ok{letter-spacing:.08em}
 .tof-share-compact{margin:.9rem 0 .2rem}
+/* Breadcrumb line above each section heading (combined reading pass, D's ruling 2026-12-25) */
+.crumbs{font-size:13px;line-height:1.5;color:#59564e;margin:0 0 6px}
+.crumbs a{color:#b04420;text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+.crumbs .crumb-here{color:#0c0c0c;font-weight:600}
+@media (prefers-color-scheme: dark){.crumbs{color:#a8a49a}.crumbs a{color:#e0683c}.crumbs .crumb-here{color:#f2efe8}}
 </style>
 </head>
 <body>
@@ -374,16 +380,13 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
     <div class="tof-actions"><a class="tof-index-btn" href="/#index"><span class="arr" aria-hidden="true">&darr;</span> Index</a></div>
   </div>
 </header>
-<div class="tof-sign-wrap"><div class="tof-signage" id="top" aria-label="Stop 54 signage">
-  <span class="tof-sign-no">54</span>
-  <span class="tof-sign-arrow arr" aria-hidden="true">&darr;</span>
-  <span class="tof-sign-names"><span class="tof-sign-name">Pagan and Psychedelic Influences in SF Art</span><span class="tof-sign-group">People and cultures</span></span>
-  <span class="tof-bsp" title="Stop address: group, stop within group, section">004 &middot; 54 &middot; 00</span>
+<div class="tof-sign-wrap"><div class="tof-signage" aria-label="Pagan and Psychedelic Influences in SF Art signage">
+  <span class="tof-sign-names"><span class="tof-sign-group">People and cultures</span><span class="tof-sign-name">Pagan and Psychedelic Influences in SF Art</span></span>
 </div></div>
 
 <div class="wrap">
 
-  <nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/neo-paganism-and-science-fiction-in-the-long-seventies/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; Stop 53 of 138</span><span class="ttl">Neo-Paganism and Science Fiction in the Long Seventies</span></a><a class="sq-card mid" href="/#index"><span class="dir">Stop 54 of 138</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/cults-fandom-and-the-underground/"><span class="dir">Next &middot; Stop 55 of 138 <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Cults, Fandom and the Underground</span></a></nav>
+  <nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/neo-paganism-and-science-fiction-in-the-long-seventies/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous</span><span class="ttl">Neo-Paganism and Science Fiction in the Long Seventies</span></a><a class="sq-card mid" href="/#index"><span class="ttl">Complete index</span></a><a class="sq-card next" href="/cults-fandom-and-the-underground/"><span class="dir">Next <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Cults, Fandom and the Underground</span></a></nav>
 <main id="main">
 
   <header class="hero">
@@ -409,20 +412,8 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
     </div>
 
     <nav class="toc" aria-label="On this page">
-      <a href="#timeline">Timeline</a>
-      <a href="#directory">Artist directory</a>
-      <a href="#album">The album sleeve</a>
-      <a href="#tarot">The tarot boom</a>
-      <a href="#goddess">Goddess imagery</a>
-      <a href="#symbols">Symbol vocabulary</a>
-      <a href="#france">France &amp; Métal Hurlant</a>
-      <a href="#canon">Canonisation</a>
-      <a href="#claims">Claims table</a>
-      <a href="#analysis">What changed</a>
-      <a href="#open-questions">Open questions</a>
-      <a href="#sources">Sources</a>
-      <a href="/#index">Complete site index</a>
-    </nav>
+<span class="toc-label">On this page</span> <a href="#timeline-roots-window-afterlives">Timeline: roots, window, afterlives</a> <a href="#artist-directory">Artist directory</a> <a href="#the-album-sleeve-was-the-shared-canvas">The album sleeve was the shared canvas</a> <a href="#the-tarot-boom-is-a-dated-publishing-fact">The tarot boom is a dated publishing fact</a> <a href="#goddess-mythic-imagery-named-examples-only">Goddess &amp; mythic imagery: named examples only</a> <a href="#symbol-vocabulary-what-migrated-and-the-modern-invention-warning">Symbol vocabulary: what migrated, and the modern-invention warning</a> <a href="#the-meeting-point-france-the-art-book-trade">The meeting point: France &amp; the art-book trade</a> <a href="#canonisation-art-books-in-the-period-museums-after">Canonisation: art books in the period, museums after</a> <a href="#the-claims-table">The claims table</a> <a href="#what-the-two-streams-did-to-the-look-of-sf">What the two streams did to the look of SF</a> <a href="#open-questions-2">Open questions</a> <a href="#sources-2">Sources</a>
+</nav>
 
     <div class="legend" aria-label="Status key">
       <span class="st st-doc">Documented</span><span class="note">Dated commission, artist’s own statement, art director’s record, museum or publisher source.</span>
@@ -440,7 +431,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   </header>
 
   <section id="timeline">
-    <div class="sec-head"><span class="no">01</span><h2>Timeline: roots, window, afterlives</h2>
+    <div class="sec-head"><span class="no">01</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/pagan-and-psychedelic-influences-in-sf-art/">Pagan and Psychedelic Influences in SF Art</a> &rsaquo; <span class="crumb-here" aria-current="true">Timeline: roots, window, afterlives</span></nav><h2 id="timeline-roots-window-afterlives">Timeline: roots, window, afterlives</h2>
       <p>Roots before 1967 and afterlives after 1984 are flagged where they fall. Dates are publication or commission dates from the sources cited; the one disputed date on this page, Woodroffe’s <em>Pentateuch of the Cosmogony</em>, is printed with both of its dates.</p>
     </div>
     <ul class="tl">
@@ -496,7 +487,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   </section>
 
   <section id="directory">
-    <div class="sec-head"><span class="no">02</span><h2>Artist directory</h2>
+    <div class="sec-head"><span class="no">02</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/pagan-and-psychedelic-influences-in-sf-art/">Pagan and Psychedelic Influences in SF Art</a> &rsaquo; <span class="crumb-here" aria-current="true">Artist directory</span></nav><h2 id="artist-directory">Artist directory</h2>
       <p>Every entry separates what is documented from what is not. Where an artist’s spiritual commitment could not be documented, the entry says so in the entry, not in a footnote. Filter by record status, or search a name.</p>
     </div>
     <div class="controls">
@@ -748,7 +739,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   </section>
 
   <section id="album">
-    <div class="sec-head"><span class="no">03</span><h2>The album sleeve was the shared canvas</h2>
+    <div class="sec-head"><span class="no">03</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/pagan-and-psychedelic-influences-in-sf-art/">Pagan and Psychedelic Influences in SF Art</a> &rsaquo; <span class="crumb-here" aria-current="true">The album sleeve was the shared canvas</span></nav><h2 id="the-album-sleeve-was-the-shared-canvas">The album sleeve was the shared canvas</h2>
       <p>SFE’s <em>Illustration</em> essay states the thesis in so many words: “With sf motifs pervading certain strata of popular Music, sf and fantasy art made formidable appearances on record album sleeves. Notably, Roger Dean’s striking composites of machine, insect, animal and bone have convincing power. Dean and the remarkably fecund Patrick Woodroffe published collections of their own work…” The same images moved between LP gatefolds, posters, calendars and paperback covers, often through the same publisher, Dragon’s Dream / Paper Tiger, founded 1976 by Roger and Martyn Dean.</p>
     </div>
     <div class="duo">
@@ -794,7 +785,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   </section>
 
   <section id="tarot">
-    <div class="sec-head"><span class="no">04</span><h2>The tarot boom is a dated publishing fact</h2>
+    <div class="sec-head"><span class="no">04</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/pagan-and-psychedelic-influences-in-sf-art/">Pagan and Psychedelic Influences in SF Art</a> &rsaquo; <span class="crumb-here" aria-current="true">The tarot boom is a dated publishing fact</span></nav><h2 id="the-tarot-boom-is-a-dated-publishing-fact">The tarot boom is a dated publishing fact</h2>
       <p>Whatever cannot be documented about individual artists’ beliefs, this can: two named decks, two named publishers, two dates, and a working book illustrator behind the first of them.</p>
     </div>
     <div class="duo">
@@ -837,7 +828,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   </section>
 
   <section id="goddess">
-    <div class="sec-head"><span class="no">05</span><h2>Goddess &amp; mythic imagery: named examples only</h2>
+    <div class="sec-head"><span class="no">05</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/pagan-and-psychedelic-influences-in-sf-art/">Pagan and Psychedelic Influences in SF Art</a> &rsaquo; <span class="crumb-here" aria-current="true">Goddess &amp; mythic imagery: named examples only</span></nav><h2 id="goddess-mythic-imagery-named-examples-only">Goddess &amp; mythic imagery: named examples only</h2>
       <p>The honest, documentable form of this claim is bibliographic: named books whose titles, texts and credited covers centre a goddess or priestess, issued by mainstream SF and fantasy publishers in the window. No scholarly survey that quantifies or even systematically lists “goddess covers” as a 1970s publishing phenomenon was found. The general trend claim stays an impression in search of a bibliography; the named examples below are what can be printed.</p>
     </div>
     <div class="cards" style="grid-template-columns:1fr 1fr">
@@ -893,7 +884,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   </section>
 
   <section id="symbols">
-    <div class="sec-head"><span class="no">06</span><h2>Symbol vocabulary: what migrated, and the modern-invention warning</h2>
+    <div class="sec-head"><span class="no">06</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/pagan-and-psychedelic-influences-in-sf-art/">Pagan and Psychedelic Influences in SF Art</a> &rsaquo; <span class="crumb-here" aria-current="true">Symbol vocabulary: what migrated, and the modern-invention warning</span></nav><h2 id="symbol-vocabulary-what-migrated-and-the-modern-invention-warning">Symbol vocabulary: what migrated, and the modern-invention warning</h2>
       <p>Some of the vocabulary 1970s artists drew on was genuinely available to them. Much of its supposed ancient meaning is modern, and the page dates it as modern.</p>
     </div>
     <div class="duo">
@@ -934,7 +925,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   </section>
 
   <section id="france">
-    <div class="sec-head"><span class="no">07</span><h2>The meeting point: France &amp; the art-book trade</h2>
+    <div class="sec-head"><span class="no">07</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/pagan-and-psychedelic-influences-in-sf-art/">Pagan and Psychedelic Influences in SF Art</a> &rsaquo; <span class="crumb-here" aria-current="true">The meeting point: France &amp; the art-book trade</span></nav><h2 id="the-meeting-point-france-the-art-book-trade">The meeting point: France &amp; the art-book trade</h2>
       <p>The fusion is documented in France and in the art-book trade as much as in California. The mechanism was personnel and magazines, not a treatise: Opta and J’ai Lu employed the <em>Pilote / Métal Hurlant</em> generation as cover artists from 1969–71, and <em>Heavy Metal</em> (1977– ) re-exported that idiom to the US, where Morrill and others published. Full entries for Moebius, Druillet and Caza are in the <a href="#directory">directory</a>.</p>
     </div>
     <div class="counter">
@@ -968,7 +959,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   </section>
 
   <section id="canon">
-    <div class="sec-head"><span class="no">08</span><h2>Canonisation: art books in the period, museums after</h2>
+    <div class="sec-head"><span class="no">08</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/pagan-and-psychedelic-influences-in-sf-art/">Pagan and Psychedelic Influences in SF Art</a> &rsaquo; <span class="crumb-here" aria-current="true">Canonisation: art books in the period, museums after</span></nav><h2 id="canonisation-art-books-in-the-period-museums-after">Canonisation: art books in the period, museums after</h2>
       <p>An asymmetry worth printing: in the window itself, this art was canonised by art books and record shops, not museums. No in-period (1967–84) museum exhibition of SF paperback art was verified.</p>
     </div>
     <div class="duo">
@@ -1018,7 +1009,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   </section>
 
   <section id="claims">
-    <div class="sec-head"><span class="no">09</span><h2>The claims table</h2>
+    <div class="sec-head"><span class="no">09</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/pagan-and-psychedelic-influences-in-sf-art/">Pagan and Psychedelic Influences in SF Art</a> &rsaquo; <span class="crumb-here" aria-current="true">The claims table</span></nav><h2 id="the-claims-table">The claims table</h2>
       <p>Documentation discipline, printed as a table. Every famous claim this page touches, its status, and the basis for that status. Filter by status.</p>
     </div>
     <div class="chips" role="group" aria-label="Filter claims by status">
@@ -1068,7 +1059,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   </section>
 
   <section id="analysis">
-    <div class="sec-head"><span class="no">10</span><h2>What the two streams did to the look of SF</h2>
+    <div class="sec-head"><span class="no">10</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/pagan-and-psychedelic-influences-in-sf-art/">Pagan and Psychedelic Influences in SF Art</a> &rsaquo; <span class="crumb-here" aria-current="true">What the two streams did to the look of SF</span></nav><h2 id="what-the-two-streams-did-to-the-look-of-sf">What the two streams did to the look of SF</h2>
       <p>Between the pulp inheritance and the 1980s digital turn, argued by named art historians and the artists themselves where they argue it, with the countercase stated as the competing visual regime of the same years.</p>
     </div>
     <div class="analysis">
@@ -1128,7 +1119,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   </section>
 
   <section id="open-questions">
-    <div class="sec-head"><span class="no">11</span><h2>Open questions</h2>
+    <div class="sec-head"><span class="no">11</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/pagan-and-psychedelic-influences-in-sf-art/">Pagan and Psychedelic Influences in SF Art</a> &rsaquo; <span class="crumb-here" aria-current="true">Open questions</span></nav><h2 id="open-questions-2">Open questions</h2>
       <p>What could not be verified, printed as open. These are the gaps a future check would need to close, and the reason several famous claims do not appear in the main text above.</p>
     </div>
     <ol class="oq">
@@ -1151,7 +1142,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   </section>
 
   <section id="sources">
-    <div class="sec-head"><span class="no">12</span><h2>Sources</h2>
+    <div class="sec-head"><span class="no">12</span><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g4">People and cultures</a> &rsaquo; <a href="/pagan-and-psychedelic-influences-in-sf-art/">Pagan and Psychedelic Influences in SF Art</a> &rsaquo; <span class="crumb-here" aria-current="true">Sources</span></nav><h2 id="sources-2">Sources</h2>
       <p>All read 17 December 2026 for the research behind this page. Museum, publisher, art-historical and artist-estate sources preferred; the Science Fiction Encyclopedia’s art entries carry much of the dated record. Confidence is high for dated commissions, publishers and art-book publications, and low, explicitly flagged, for personal spiritual commitments and “hidden symbolism” on individual covers.</p>
     </div>
     <ul class="sources">
@@ -1292,7 +1283,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   <span class="tof-share-ok" role="status" aria-live="polite"></span>
 </div>
 <!-- /tof-share-row -->
-<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/neo-paganism-and-science-fiction-in-the-long-seventies/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; Stop 53 of 138</span><span class="ttl">Neo-Paganism and Science Fiction in the Long Seventies</span></a><a class="sq-card mid" href="/#index"><span class="dir">Stop 54 of 138</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/cults-fandom-and-the-underground/"><span class="dir">Next &middot; Stop 55 of 138 <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Cults, Fandom and the Underground</span></a></nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/neo-paganism-and-science-fiction-in-the-long-seventies/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous</span><span class="ttl">Neo-Paganism and Science Fiction in the Long Seventies</span></a><a class="sq-card mid" href="/#index"><span class="ttl">Complete index</span></a><a class="sq-card next" href="/cults-fandom-and-the-underground/"><span class="dir">Next <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Cults, Fandom and the Underground</span></a></nav>
 
   <footer>
     <p class="method-label">Method</p>
