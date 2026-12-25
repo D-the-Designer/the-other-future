@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://theotherfuture.org/historical-context/</loc></url>
+  <url><loc>https://theotherfuture.org/project-paperclip/</loc></url>
+  <url><loc>https://theotherfuture.org/cults-and-mystical-beliefs/</loc></url>
+  <url><loc>https://theotherfuture.org/the-mystery-boom/</loc></url>
+  <url><loc>https://theotherfuture.org/disney-disneyland-and-the-imagineers/</loc></url>
+  <url><loc>https://theotherfuture.org/prehistory-the-underpinnings/</loc></url>
+  <url><loc>https://theotherfuture.org/hunter-s-thompson/</loc></url>
+  <url><loc>https://theotherfuture.org/william-s-burroughs/</loc></url>
+  <url><loc>https://theotherfuture.org/ken-kesey/</loc></url>
+  <url><loc>https://theotherfuture.org/the-age-of-aquarius/</loc></url>
+  <url><loc>https://theotherfuture.org/est-erhard-seminars-training/</loc></url>
+  <url><loc>https://theotherfuture.org/amway/</loc></url>
+  <url><loc>https://theotherfuture.org/suburban-planning-and-the-engineered-environment/</loc></url>
+  <url><loc>https://theotherfuture.org/lost-technology/</loc></url>
+  <url><loc>https://theotherfuture.org/pneumatic-tubes/</loc></url>
+  <url><loc>https://theotherfuture.org/the-skeptics-pasadena/</loc></url>
+  <url><loc>https://theotherfuture.org/uri-geller/</loc></url>
+  <url><loc>https://theotherfuture.org/the-source-family-and-krishna-venta/</loc></url>
+  <url><loc>https://theotherfuture.org/everywomans-village/</loc></url>
+  <url><loc>https://theotherfuture.org/box-canyon/</loc></url>
+  <url><loc>https://theotherfuture.org/lasfs/</loc></url>
+  <url><loc>https://theotherfuture.org/peak-oil/</loc></url>
+  <url><loc>https://theotherfuture.org/real-world-basis/</loc></url>
+  <url><loc>https://theotherfuture.org/standards-and-systems/</loc></url>
+  <url><loc>https://theotherfuture.org/typography-and-wayfinding/</loc></url>
+  <url><loc>https://theotherfuture.org/aerospace/</loc></url>
+  <url><loc>https://theotherfuture.org/the-planned-world/</loc></url>
+  <url><loc>https://theotherfuture.org/epilogue-what-came-next/</loc></url>
   <url><loc>https://theotherfuture.org/</loc></url>
   <url><loc>https://theotherfuture.org/long-seventies-futurism-what-makes-it-specific/</loc></url>
   <url><loc>https://theotherfuture.org/institutional-futurism/</loc></url>
@@ -12,15 +40,6 @@
   <url><loc>https://theotherfuture.org/a-grammar-of-70s-futurism/</loc></url>
   <url><loc>https://theotherfuture.org/sci-fi-genre-collapse-1985-to-2005/</loc></url>
   <url><loc>https://theotherfuture.org/science-fiction-as-a-remix-genre/</loc></url>
-  <url><loc>https://theotherfuture.org/politics-in-science-fiction-counterculture-left-and-right-libertarians-and-anarchists/</loc></url>
-  <url><loc>https://theotherfuture.org/politics-in-sf-fandom-1968-to-the-90s/</loc></url>
-  <url><loc>https://theotherfuture.org/new-hollywood-and-the-end-of-the-campbell-room/</loc></url>
-  <url><loc>https://theotherfuture.org/playboy-science-fiction-and-the-campbell-stranglehold/</loc></url>
-  <url><loc>https://theotherfuture.org/the-hidden-bench-who-was-really-writing-science-fiction/</loc></url>
-  <url><loc>https://theotherfuture.org/history-of-sci-fi-conventions/</loc></url>
-  <url><loc>https://theotherfuture.org/role-playing-before-d-d/</loc></url>
-  <url><loc>https://theotherfuture.org/the-terran-trade-authority/</loc></url>
-  <url><loc>https://theotherfuture.org/sci-fi-tabletop-traveller-star-frontiers-star-fleet-battles/</loc></url>
   <url><loc>https://theotherfuture.org/black-writers-and-black-sf-in-the-long-seventies/</loc></url>
   <url><loc>https://theotherfuture.org/gender-in-the-70s-through-the-media/</loc></url>
   <url><loc>https://theotherfuture.org/masculinity-in-the-long-seventies/</loc></url>
@@ -44,6 +63,15 @@
   <url><loc>https://theotherfuture.org/the-state-and-the-mind/</loc></url>
   <url><loc>https://theotherfuture.org/the-real-futurists-and-the-future-of-the-end-of-the-world/</loc></url>
   <url><loc>https://theotherfuture.org/how-gen-x-encountered-it/</loc></url>
+  <url><loc>https://theotherfuture.org/politics-in-science-fiction-counterculture-left-and-right-libertarians-and-anarchists/</loc></url>
+  <url><loc>https://theotherfuture.org/politics-in-sf-fandom-1968-to-the-90s/</loc></url>
+  <url><loc>https://theotherfuture.org/new-hollywood-and-the-end-of-the-campbell-room/</loc></url>
+  <url><loc>https://theotherfuture.org/playboy-science-fiction-and-the-campbell-stranglehold/</loc></url>
+  <url><loc>https://theotherfuture.org/the-hidden-bench-who-was-really-writing-science-fiction/</loc></url>
+  <url><loc>https://theotherfuture.org/history-of-sci-fi-conventions/</loc></url>
+  <url><loc>https://theotherfuture.org/role-playing-before-d-d/</loc></url>
+  <url><loc>https://theotherfuture.org/the-terran-trade-authority/</loc></url>
+  <url><loc>https://theotherfuture.org/sci-fi-tabletop-traveller-star-frontiers-star-fleet-battles/</loc></url>
   <url><loc>https://theotherfuture.org/science-fiction-by-country-1967-1985/</loc></url>
   <url><loc>https://theotherfuture.org/dune-the-adaptation-and-the-original-art/</loc></url>
   <url><loc>https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/</loc></url>
@@ -82,11 +110,6 @@
   <url><loc>https://theotherfuture.org/peter-max/</loc></url>
   <url><loc>https://theotherfuture.org/zdzislaw-beksinski/</loc></url>
   <url><loc>https://theotherfuture.org/gregory-benford/</loc></url>
-  <url><loc>https://theotherfuture.org/sci-fi-music-of-the-era/</loc></url>
-  <url><loc>https://theotherfuture.org/glam-rock-and-disco-the-future-you-could-dance-to/</loc></url>
-  <url><loc>https://theotherfuture.org/sci-fi-in-funk/</loc></url>
-  <url><loc>https://theotherfuture.org/radio/</loc></url>
-  <url><loc>https://theotherfuture.org/hard-rock-and-heavy-metal-the-blue-collar-future/</loc></url>
   <url><loc>https://theotherfuture.org/the-designers-baseline-and-bench/</loc></url>
   <url><loc>https://theotherfuture.org/graphic-design-the-bought-in-future/</loc></url>
   <url><loc>https://theotherfuture.org/advertising-art/</loc></url>
@@ -103,40 +126,17 @@
   <url><loc>https://theotherfuture.org/the-games-themselves/</loc></url>
   <url><loc>https://theotherfuture.org/bbs-culture-and-early-computing/</loc></url>
   <url><loc>https://theotherfuture.org/a-whole-earth-catalog-for-retro-and-analog-computing/</loc></url>
-  <url><loc>https://theotherfuture.org/the-gentrification-of-modern-science-fiction/</loc></url>
-  <url><loc>https://theotherfuture.org/ai-as-a-new-medium-for-science-fiction/</loc></url>
-  <url><loc>https://theotherfuture.org/fellow-archivists-acknowledgments/</loc></url>
-  <url><loc>https://theotherfuture.org/historical-context/</loc></url>
-  <url><loc>https://theotherfuture.org/project-paperclip/</loc></url>
-  <url><loc>https://theotherfuture.org/cults-and-mystical-beliefs/</loc></url>
-  <url><loc>https://theotherfuture.org/the-mystery-boom/</loc></url>
-  <url><loc>https://theotherfuture.org/disney-disneyland-and-the-imagineers/</loc></url>
-  <url><loc>https://theotherfuture.org/prehistory-the-underpinnings/</loc></url>
-  <url><loc>https://theotherfuture.org/hunter-s-thompson/</loc></url>
-  <url><loc>https://theotherfuture.org/william-s-burroughs/</loc></url>
-  <url><loc>https://theotherfuture.org/ken-kesey/</loc></url>
-  <url><loc>https://theotherfuture.org/the-age-of-aquarius/</loc></url>
-  <url><loc>https://theotherfuture.org/est-erhard-seminars-training/</loc></url>
-  <url><loc>https://theotherfuture.org/amway/</loc></url>
-  <url><loc>https://theotherfuture.org/suburban-planning-and-the-engineered-environment/</loc></url>
-  <url><loc>https://theotherfuture.org/lost-technology/</loc></url>
-  <url><loc>https://theotherfuture.org/pneumatic-tubes/</loc></url>
-  <url><loc>https://theotherfuture.org/the-skeptics-pasadena/</loc></url>
-  <url><loc>https://theotherfuture.org/uri-geller/</loc></url>
-  <url><loc>https://theotherfuture.org/the-source-family-and-krishna-venta/</loc></url>
-  <url><loc>https://theotherfuture.org/everywomans-village/</loc></url>
-  <url><loc>https://theotherfuture.org/box-canyon/</loc></url>
-  <url><loc>https://theotherfuture.org/lasfs/</loc></url>
-  <url><loc>https://theotherfuture.org/peak-oil/</loc></url>
+  <url><loc>https://theotherfuture.org/sci-fi-music-of-the-era/</loc></url>
+  <url><loc>https://theotherfuture.org/glam-rock-and-disco-the-future-you-could-dance-to/</loc></url>
+  <url><loc>https://theotherfuture.org/sci-fi-in-funk/</loc></url>
+  <url><loc>https://theotherfuture.org/radio/</loc></url>
+  <url><loc>https://theotherfuture.org/hard-rock-and-heavy-metal-the-blue-collar-future/</loc></url>
   <url><loc>https://theotherfuture.org/retrofuture/</loc></url>
   <url><loc>https://theotherfuture.org/retrofuture-the-prediction-record/</loc></url>
   <url><loc>https://theotherfuture.org/retrofuture-the-look-by-decade/</loc></url>
   <url><loc>https://theotherfuture.org/retrofuture-the-revival/</loc></url>
   <url><loc>https://theotherfuture.org/the-forgetting-of-the-seventies/</loc></url>
-  <url><loc>https://theotherfuture.org/real-world-basis/</loc></url>
-  <url><loc>https://theotherfuture.org/standards-and-systems/</loc></url>
-  <url><loc>https://theotherfuture.org/typography-and-wayfinding/</loc></url>
-  <url><loc>https://theotherfuture.org/aerospace/</loc></url>
-  <url><loc>https://theotherfuture.org/the-planned-world/</loc></url>
-  <url><loc>https://theotherfuture.org/epilogue-what-came-next/</loc></url>
+  <url><loc>https://theotherfuture.org/the-gentrification-of-modern-science-fiction/</loc></url>
+  <url><loc>https://theotherfuture.org/ai-as-a-new-medium-for-science-fiction/</loc></url>
+  <url><loc>https://theotherfuture.org/fellow-archivists-acknowledgments/</loc></url>
 </urlset>

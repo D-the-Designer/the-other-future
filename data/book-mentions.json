@@ -210,7 +210,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the Typeset in the Future card: typography and design in science fiction film, \"2001, Alien, Star Trek: The Motion Picture, Blade Runner\")",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -229,7 +229,7 @@
   },
   {
    "page": "https://theotherfuture.org/long-seventies-futurism-what-makes-it-specific/",
-   "passage": "Seven questions, three futures",
+   "passage": "Eight questions, three futures",
    "markup": "em",
    "title_as_printed": "2001: A Space Odyssey",
    "directory_title": "2001: A Space Odyssey",
@@ -1498,7 +1498,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (listed with its year as \"The Stepford Wives (1975)\" among screen works covered elsewhere)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -1512,7 +1512,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (listed as \"The Lathe of Heaven (1980, TV)\")",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -1778,7 +1778,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (cities run by mainframes, on screen: Colossus, HAL)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -2086,7 +2086,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the entry states it outright: \"a present-tense film by design\")",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -2100,7 +2100,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (grouped with Z.P.G. and Looker in the film-dating discussion)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -2142,7 +2142,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the TV series and its imported 2274 date)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -2212,7 +2212,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "named as a source record (AFI Catalog) in the page’s Sources list",
+   "reason": "film reference (the entry states it outright: \"a present-tense film by design\")",
    "target": null
   },
   {
@@ -2226,7 +2226,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "named as a source record (American Society of Cinematographers, on the film) in the page’s Sources list",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -12544,7 +12544,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the title sits in a theatrical poster caption, \"Original theatrical poster for 2001: A Space Odyssey (1968)\")",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -12586,7 +12586,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (a film still caption in the Eastern Europe section: \"Still from Solaris (1972)\")",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -12712,7 +12712,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the page’s date disputes are film dates: \"Solaris 1971 (SFE) vs 1972\")",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -12726,7 +12726,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the page’s attribution disputes are film attributions: \"2001 and A Clockwork Orange, US vs UK\")",
+   "reason": "no directory record (1962, before the window); the mentions are to the book and the 1971 film together, and neither has a fuller treatment elsewhere on the site",
    "target": null
   },
   {
@@ -12740,7 +12740,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "named as a film still source in the page’s image credits (\"the Solaris and Stalker stills via Senses Atlas and JustWatch\")",
+   "reason": "film reference (the page’s date disputes are film dates: \"Solaris 1971 (SFE) vs 1972\")",
    "target": null
   },
   {
@@ -13804,7 +13804,7 @@
    "treatment": "no site record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "film reference (the Brave New World (1980) television film, whose director credit spelling varies between sources)",
+   "reason": "no directory record (1932, before the window); mentioned in passing only, no fuller treatment elsewhere on the site",
    "target": null
   },
   {
@@ -14028,7 +14028,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "named in the page’s image credits (\"The year of Solaris\", against the Apollo 17 record)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -14392,7 +14392,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "named in the page’s image credit lines (dragonflight-1968.jpg, the Ballantine paperback original, photographed copy)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -14406,7 +14406,7 @@
    "treatment": "fuller treatment elsewhere",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "named in the page’s image credit lines (dune-nel.jpg, Pennington’s painting for NEL’s Dune, art only)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
@@ -14448,7 +14448,7 @@
    "treatment": "directory record",
    "first_in_passage": true,
    "disposition": "unlinked",
-   "reason": "named in the page’s image credit lines (gateway.jpg, the St Martin’s hardcover, photographed via JWK Books)",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {
