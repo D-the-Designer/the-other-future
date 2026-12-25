@@ -94,6 +94,7 @@ button.go[disabled]{opacity:.55;cursor:wait}
 .entry .meta{font-size:var(--fs-cap);color:var(--muted)}
 .entry .cat{font-family:"Michroma","Eurostile",sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--signal-text)}
 .entry p{margin:6px 0 0}
+.entry .reply{border-left:2px solid var(--signal);padding-left:12px;margin-top:10px}
 .empty{border:var(--rule);padding:16px}
 footer{border-top:var(--rule-heavy);margin-top:40px;padding:22px 0 30px}
 footer .own{font-family:"Michroma","Eurostile",sans-serif;font-size:var(--fs-label);letter-spacing:.14em;text-transform:uppercase}
@@ -266,6 +267,7 @@ footer p{font-size:var(--fs-cap);max-width:68ch}
         + ' <span class="meta">' + esc(e.date || '')
         + (e.page ? ' · on ' + esc(e.page) : '') + '</span>'
         + '<p>' + esc(e.message) + '</p>'
+        + (e.reply ? '<p class="reply">' + esc(e.reply) + '</p>' : '')
         + '</article>';
     });
     wall.innerHTML = html;
