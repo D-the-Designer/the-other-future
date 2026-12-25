@@ -109,6 +109,12 @@
   footer p{ margin:0; }
   .toc{ font-family:"Archivo",Helvetica,Arial,sans-serif; font-size:14px; margin:18px 0 0; }
   .toc a{ display:inline-block; padding:8px 4px; min-height:36px; }
+/* Breadcrumb line above each section heading (combined reading pass, 2026-12-25) */
+.crumbs{font-size:13px;line-height:1.5;color:#59564e;margin:0 0 6px}
+.crumbs a{color:#b04420;text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+.crumbs .crumb-here{color:#0c0c0c;font-weight:600}
+@media (prefers-color-scheme: dark){.crumbs{color:#a8a49a}.crumbs a{color:#e0683c}.crumbs .crumb-here{color:#f2efe8}}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -260,7 +266,7 @@ section[id], .site-index{scroll-margin-top:168px}
 <p class="lede">Kazuyuki Hirokawa</p>
 </header>
 <p class="p-roles">Director</p>
-<section><h2>Works in the directories</h2>
+<section><nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/index-of-people/">Index of People</a> &rsaquo; <a href="/people/hirokawa-kazuyuki/">Kazuyuki Hirokawa</a> &rsaquo; <span class="crumb-here" aria-current="true">Works in the directories</span></nav> <h2>Works in the directories</h2>
 <ul class="p-works">
 <li><a href="https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/">Space Warrior Baldios (1981)</a></li>
 </ul>

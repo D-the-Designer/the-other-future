@@ -219,7 +219,16 @@
 
 /* No-cover rule: the fixed sequence bar never covers end content (96px + safe-area minimum) */
 
-    </style>
+    /* Breadcrumb line above each section heading (combined reading pass, D's ruling 2026-12-25) */
+.crumbs{font-size:13px;line-height:1.5;color:#59564e;margin:0 0 6px}
+.crumbs a{color:#b04420;text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+.crumbs .crumb-here{color:#0c0c0c;font-weight:600}
+@media (prefers-color-scheme: dark){.crumbs{color:#a8a49a}.crumbs a{color:#e0683c}.crumbs .crumb-here{color:#f2efe8}}
+.toc{font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:14px;margin:18px 0 0}
+.toc a{display:inline-block;padding:8px 4px;min-height:36px}
+.toc-label{font-weight:600;margin-right:8px}
+</style>
   <style data-ff>
 .ff-toggle{display:none}
 @media (max-width:720px){
@@ -312,21 +321,18 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
     <div class="tof-actions"><a class="tof-index-btn" href="/#index"><span class="arr" aria-hidden="true">&darr;</span> Index</a></div>
   </div>
 </header>
-<div class="tof-sign-wrap"><div class="tof-signage" id="top" aria-label="Stop 75 signage">
-  <span class="tof-sign-no">75</span>
-  <span class="tof-sign-arrow arr" aria-hidden="true">&darr;</span>
-  <span class="tof-sign-names"><span class="tof-sign-name">Directory of Sci-Fi Films and TV, 1967-1984</span><span class="tof-sign-group">Directories and print culture</span></span>
-  <span class="tof-bsp" title="Stop address: group, stop within group, section">006 &middot; 75 &middot; 00</span>
+<div class="tof-sign-wrap"><div class="tof-signage" aria-label="Directory of Sci-Fi Films and TV, 1967-1984 signage">
+  <span class="tof-sign-names"><span class="tof-sign-group">Directories and print culture</span><span class="tof-sign-name">Directory of Sci-Fi Films and TV, 1967-1984</span></span>
 </div></div>
 
     <div id="progress" aria-hidden="true"></div>
     <div class="wrap">
-<nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/directory-of-sci-fi-books-1967-1984/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; Stop 74 of 138</span><span class="ttl">Directory of Sci-Fi Books, 1967-1984</span></a><a class="sq-card mid" href="/#index"><span class="dir">Stop 75 of 138</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/directory-of-sci-fi-posters-1967-1984/"><span class="dir">Next &middot; Stop 76 of 138 <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Directory of Sci-Fi Posters, 1967-1984</span></a></nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order, top of page"><a class="sq-card prev" href="/directory-of-sci-fi-books-1967-1984/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous</span><span class="ttl">Directory of Sci-Fi Books, 1967-1984</span></a><a class="sq-card mid" href="/#index"><span class="ttl">Complete index</span></a><a class="sq-card next" href="/directory-of-sci-fi-posters-1967-1984/"><span class="dir">Next <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Directory of Sci-Fi Posters, 1967-1984</span></a></nav>
       <header class="masthead">
         <p class="wordmark">THE OTHER FUTURE</p>
         <p class="over">The Long Seventies &middot; Reference Directory</p>
         <h1>Science Fiction Films &amp; Television, <span class="yrs">1967&ndash;1984</span></h1>
-        <p class="lede">A year-by-year shelf of the period&rsquo;s science fiction on screen: the canonical titles and the forgotten ones, low-budget and exploitation SF, Euro and Eastern Bloc features, Japanese features, drive-in and regional productions, and the television that ran alongside them. A shelf, not a greatest-hits list.</p>
+        <p class="lede">This directory lists the period&#8217;s science fiction on screen, year by year. It lists the canonical titles and the forgotten ones. It lists low-budget and exploitation SF, Euro and Eastern Bloc features, Japanese features, drive-in and regional productions, and the television that ran alongside them. The listing is a shelf, not a greatest-hits list.</p>
         <div class="stats" aria-label="Directory counts">
           <div class="statgrid">
             <div class="stat"><b>481</b><span>theatrical features</span></div>
@@ -334,14 +340,15 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
             <div class="stat"><b>65</b><span>TV movies &amp; pilots</span></div>
             <div class="stat"><b>30</b><span>boundary annex entries</span></div>
           </div>
-          <p class="statmeta">The window is <b>1967&ndash;1984</b>; the annex reaches back to 1965&ndash;66 and forward to the 1985 tail, and carries two later exceptions (1986, 1988) for their productions&rsquo; sake. <b>683 entries</b> in all. Every title carries the same six links, and ten period posters are embedded in the gallery below and beside their entries.</p>
+          <p class="statmeta">The window is <b>1967&ndash;1984</b>. The annex reaches back to 1965&ndash;66 and forward to the 1985 tail. It carries two later exceptions (1986, 1988) for their productions&#8217; sake. <b>683 entries</b> in all. Every title carries the same six links. Ten period posters are embedded in the gallery below and beside their entries.</p>
         </div>
       </header>
 
-      <section class="posters" aria-labelledby="posters-h">
+      <nav class="toc" aria-label="On this page"><span class="toc-label">On this page</span> <a href="#posters-h">Period posters</a> <a href="#disputes">Dating &amp; medium disputes</a> <a href="#sources">Sources &amp; completeness</a></nav>
+<section class="posters" aria-labelledby="posters-h">
         <div class="block-head">
-          <h2 id="posters-h">Period posters</h2>
-          <p>Ten original theatrical posters, embedded here at the top of the page and again beside their entries in the listing below. Real period art only, reproduced at low resolution for identification; the full credit line for each is listed under Sources.</p>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g6">Directories and print culture</a> &rsaquo; <a href="/directory-of-sci-fi-films-and-tv-1967-1984/">Directory of Sci-Fi Films and TV, 1967-1984</a> &rsaquo; <span class="crumb-here" aria-current="true">Period posters</span></nav><h2 id="posters-h">Period posters</h2>
+          <p>Ten original theatrical posters are embedded here at the top of the page. They are embedded again beside their entries in the listing below. The art is real period art only. It is reproduced at low resolution for identification. The full credit line for each is listed under <a href="#sources">Sources</a>.</p>
         </div>
         <div class="postergrid" id="postergrid"></div>
       </section>
@@ -375,21 +382,21 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
       <section class="method" aria-label="Method">
         <p class="mlabel">Method</p>
 
-          <p><strong>Scope rule.</strong> A work is in scope if a standard genre filmography counts it as science fiction even when it &ldquo;can cross into other genres&rdquo;. That is the exact scope wording of the decade lists this directory rests on, and it is why borderline horror, superhero, spy-fi and children&rsquo;s titles appear, marked <span class="tag borderline">borderline</span> where the genre claim is the weak one.</p>
-          <p><strong>Dating.</strong> Films are filed by the year used in the filmographies cited; TV by first broadcast of the first episode. Where sources disagree on a date or a medium, the entry is not silently normalised: it carries a dating note, and the disputes are collected in full below. Six works in the window were both features and TV films, in different territories or at different times; they are tagged <span class="tag dual">Feature + TV</span> and listed in both places, deliberately.</p>
-          <p><strong>Links on every title.</strong> Each entry carries links out to IMDb, Wikipedia, its trailer on YouTube, YouTube generally, where to watch it (JustWatch, covering the streamers, rentals and free services for that title), and its poster and film art. The links are built as title-and-year searches on each service: for the hundreds of obscure, regional and non-English titles here, that lands on the right title page without inventing an identifier or sending you to a dead link. Where a period poster is embedded on this page, it is the real theatrical art, reproduced at low resolution for identification, with its source and rights captioned under it. Every other title links out to its poster art instead. No AI imagery is used anywhere in the directory.</p>
+          <p><strong>Scope rule.</strong> A work is in scope if a standard genre filmography counts it as science fiction even when it &ldquo;can cross into other genres&rdquo;. That is the exact scope wording of the decade lists this directory rests on. It is why borderline horror, superhero, spy-fi and children&#8217;s titles appear. They are marked <span class="tag borderline">borderline</span> where the genre claim is the weak one.</p>
+          <p><strong>Dating.</strong> Films are filed by the year used in the filmographies cited. TV is filed by first broadcast of the first episode. Where sources disagree on a date or a medium, the entry is not silently normalised. It carries a dating note. The disputes are collected in full in <a href="#disputes">Dating &amp; medium disputes</a>. Six works in the window were both features and TV films, in different territories or at different times. They are tagged <span class="tag dual">Feature + TV</span> and listed in both places, deliberately.</p>
+          <p><strong>Links on every title.</strong> Each entry carries links out to IMDb, Wikipedia, its trailer on YouTube, YouTube generally, where to watch it (JustWatch, covering the streamers, rentals and free services for that title), and its poster and film art. The links are built as title-and-year searches on each service. For the hundreds of obscure, regional and non-English titles here, that lands on the right title page. It does not invent an identifier or send you to a dead link. Where a period poster is embedded on this page, it is the real theatrical art. It is reproduced at low resolution for identification. Its source and rights are captioned under it. Every other title links out to its poster art instead. No AI imagery is used anywhere in the directory.</p>
       </section>
 
 
       <section class="ref" id="disputes">
-        <h2>Dating &amp; medium disputes</h2>
-        <p class="intro">Keep the main entry at the date used in the listing, read the note, and never silently pick the other date. These are the contested cases inside the window, as documented in the sources.</p>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g6">Directories and print culture</a> &rsaquo; <a href="/directory-of-sci-fi-films-and-tv-1967-1984/">Directory of Sci-Fi Films and TV, 1967-1984</a> &rsaquo; <span class="crumb-here" aria-current="true">Dating &amp; medium disputes</span></nav><h2>Dating &amp; medium disputes</h2>
+        <p class="intro">Keep the main entry at the date used in the listing. Read the note. Never silently pick the other date. These are the contested cases inside the window, as documented in the sources.</p>
         <div id="disputelist"></div>
       </section>
 
       <section class="ref" id="sources">
-        <h2>Sources &amp; completeness</h2>
-        <p class="intro">The listing rests on published genre filmographies whose tables were read on 17 December 2026, cross-checked where required against the Science Fiction Encyclopedia (SFE), the AFI Catalog, BFI Filmography, the Polish Film Academy and other national or primary sources. All web sources were read at index confidence; none was verified live in the research browser, and the disputed items above are the ones to verify first.</p>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Other Future</a> &rsaquo; <a href="/#idx-g6">Directories and print culture</a> &rsaquo; <a href="/directory-of-sci-fi-films-and-tv-1967-1984/">Directory of Sci-Fi Films and TV, 1967-1984</a> &rsaquo; <span class="crumb-here" aria-current="true">Sources &amp; completeness</span></nav><h2>Sources &amp; completeness</h2>
+        <p class="intro">The listing rests on published genre filmographies. Their tables were read on 17 December 2026. They were cross-checked where required against the Science Fiction Encyclopedia (SFE), the AFI Catalog, BFI Filmography, the Polish Film Academy and other national or primary sources. All web sources were read at index confidence. None was verified live in the research browser. The <a href="#disputes">disputed items</a> above are the ones to verify first.</p>
 
         <div class="src">
           <h3>Phil Hardy (ed.), <i>The Aurum Film Encyclopedia: Science Fiction</i> (1984)</h3>
@@ -459,7 +466,7 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
         </div>
         <div class="src" id="poster-credits">
           <h3>Poster credits in full</h3>
-          <p>The ten period posters embedded in this directory, each with its full credit line as it stood before the caption pass. The one-line caption under each poster, in the gallery and in the listing, is the short form of these.</p>
+          <p>This section lists the ten period posters embedded in this directory. Each carries its full credit line as it stood before the caption pass. The one-line caption under each poster, in the gallery and in the listing, is the short form of these.</p>
           <ul class="credits" id="postercredits"></ul>
         </div>
 
@@ -474,11 +481,11 @@ h1,h2,h3{font-family:"Michroma","Eurostile",sans-serif}
   <span class="tof-share-ok" role="status" aria-live="polite"></span>
 </div>
 <!-- /tof-share-row -->
-<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/directory-of-sci-fi-books-1967-1984/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous &middot; Stop 74 of 138</span><span class="ttl">Directory of Sci-Fi Books, 1967-1984</span></a><a class="sq-card mid" href="/#index"><span class="dir">Stop 75 of 138</span><span class="ttl">Complete index</span></a><a class="sq-card next" href="/directory-of-sci-fi-posters-1967-1984/"><span class="dir">Next &middot; Stop 76 of 138 <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Directory of Sci-Fi Posters, 1967-1984</span></a></nav>
+<nav class="sq-strip" aria-label="Browse the whole site in order, foot of page"><a class="sq-card prev" href="/directory-of-sci-fi-books-1967-1984/"><span class="dir"><span class="arr" aria-hidden="true">&larr;</span> Previous</span><span class="ttl">Directory of Sci-Fi Books, 1967-1984</span></a><a class="sq-card mid" href="/#index"><span class="ttl">Complete index</span></a><a class="sq-card next" href="/directory-of-sci-fi-posters-1967-1984/"><span class="dir">Next <span class="arr" aria-hidden="true">&rarr;</span></span><span class="ttl">Directory of Sci-Fi Posters, 1967-1984</span></a></nav>
 
       <footer>
-        <p>Compiled from published genre filmographies read on 17 December 2026: the decade lists of science-fiction films, the list of science-fiction television films, Phil Hardy&rsquo;s <i>Aurum Film Encyclopedia: Science Fiction</i>, the Science Fiction Encyclopedia, the AFI Catalog, BFI Filmography, Roger Fulton&rsquo;s <i>Encyclopedia of TV Science Fiction</i>, CTVA, and the national sources cited per entry. Every claim stands at index confidence unless a per-entry source is given.</p>
-        <p>Boundary cases kept visible rather than resolved: <i>The Prisoner</i> (filmed from September 1966, filed by its 1967 broadcast), <i>The Terminator</i> as the 1984 closing entry, and <i>V</i> as the 1983/84 television boundary case.</p>
+        <p>Compiled from published genre filmographies read on 17 December 2026. The sources are the decade lists of science-fiction films, the list of science-fiction television films, Phil Hardy&#8217;s <i>Aurum Film Encyclopedia: Science Fiction</i>, the Science Fiction Encyclopedia, the AFI Catalog, BFI Filmography, Roger Fulton&#8217;s <i>Encyclopedia of TV Science Fiction</i>, CTVA, and the national sources cited per entry. Every claim stands at index confidence unless a per-entry source is given.</p>
+        <p>Boundary cases are kept visible rather than resolved. <i>The Prisoner</i> was filmed from September 1966 and is filed by its 1967 broadcast. <i>The Terminator</i> is the 1984 closing entry. <i>V</i> is the 1983/84 television boundary case.</p>
       </footer>
 
     </div>
