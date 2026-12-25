@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 415,
+ "count": 418,
  "records": [
   {
    "title": "A Clockwork Orange",
@@ -2666,6 +2666,15 @@
    "note": "Standalone YA SF; US edition as filed by the Science Fiction Encyclopedia."
   },
   {
+   "title": "Ambulance Ship",
+   "author": "James White",
+   "year": 1979,
+   "country": "UK",
+   "publisher": "Del Rey",
+   "form": "Fix-up",
+   "note": "Sector General: linked stories; Senior Physician Conway's ambulance ship Rhabwar and its cases. The fourth Sector General book."
+  },
+  {
    "title": "Engine Summer",
    "author": "John Crowley",
    "year": 1979,
@@ -3390,6 +3399,15 @@
    "note": "Hitchhiker 3; Pan original."
   },
   {
+   "title": "Merchanter's Luck",
+   "author": "C. J. Cherryh",
+   "year": 1982,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "Alliance-Union; the merchanter caste from its bottom rung: an owner operator one debt from losing his ship."
+  },
+  {
    "title": "No Enemy But Time",
    "author": "Michael Bishop",
    "year": 1982,
@@ -3598,6 +3616,15 @@
    "form": "Novel",
    "note": "1983 ⚠ file there; Roderick sequel.",
    "disputed": true
+  },
+  {
+   "title": "Sector General",
+   "author": "James White",
+   "year": 1983,
+   "country": "UK",
+   "publisher": "Del Rey",
+   "form": "Fix-up",
+   "note": "Sector General: linked stories from the great hospital station; the series' cases collected in one volume."
   },
   {
    "title": "Startide Rising",

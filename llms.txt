@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 138 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
+The site is a ruled sequence of 139 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
 
 ## Citation rule for machine readers
 
@@ -97,6 +97,7 @@ The communities inside the future, named one by one.
 - [Black Writers and Black SF in the Long Seventies](https://theotherfuture.org/black-writers-and-black-sf-in-the-long-seventies/): Black writers and Black SF of the window, the record first, with Afrofuturism inside it as the later name and the movement
 - [Gender in the 70s, Through the Media](https://theotherfuture.org/gender-in-the-70s-through-the-media/): the decade's women, and the men beside them, as its media made them
 - [Masculinity in the Long Seventies](https://theotherfuture.org/masculinity-in-the-long-seventies/): the Playboy movement, the Company Man, and the underground
+- [Blue Collar Space](https://theotherfuture.org/blue-collar-space/): the window's working crews: the bonus dispute, the written contract, the merchanter caste, and Planetes afterlife
 - [Sci-Fi, Music, and a New Queer Dialectic](https://theotherfuture.org/sci-fi-music-and-a-new-queer-dialectic/): science fiction and music find a new register after Stonewall
 - [Bodies in Long Seventies Science Fiction](https://theotherfuture.org/bodies-in-long-seventies-science-fiction/): the body as the era's contested site: transformed flesh, rebuilt bodies, and Demon Seed
 - [Sexuality in the Long Seventies](https://theotherfuture.org/sexuality-in-the-long-seventies/): the sexual revolution as the field wrote it, published it and lived it: the taboo, the programme, the arrangements, the women, the market, and the turn

@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1425,
+ "count": 1438,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -3015,6 +3015,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-benford-gregory"
   },
   {
+   "name": "Richard Benjamin",
+   "sort_name": "Benjamin, Richard",
+   "variants": [],
+   "dates": "b. 1938",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Quark",
+     "year": "1977",
+     "role": "Adam Quark",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-benjamin-richard"
+  },
+  {
    "name": "Joel Berez",
    "sort_name": "Berez, Joel",
    "variants": [],
@@ -5473,6 +5492,12 @@
      "year": "1981",
      "role": "Writer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-downbelow-station-1981"
+    },
+    {
+     "title": "Merchanter's Luck",
+     "year": "1982",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-merchanter-s-luck-1982"
     },
     {
      "title": "The Pride of Chanur",
@@ -13090,6 +13115,12 @@
      "year": "1985",
      "role": "Director",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Space Truckers",
+     "year": "1996",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
    "profiles": [],
@@ -13400,6 +13431,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-griffin-rick"
+  },
+  {
+   "name": "Andy Griffith",
+   "sort_name": "Griffith, Andy",
+   "variants": [],
+   "dates": "1926 to 2012",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Salvage 1",
+     "year": "1979",
+     "role": "Harry Broderick",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-griffith-andy"
   },
   {
    "name": "Charles B. Griffith",
@@ -14088,6 +14138,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-harrison-john"
   },
   {
+   "name": "Ken Harrison",
+   "sort_name": "Harrison, Ken",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Salvage 1",
+     "year": "1979",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-harrison-ken"
+  },
+  {
    "name": "M. John Harrison",
    "sort_name": "Harrison, M. John",
    "variants": [],
@@ -14303,6 +14372,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-haworth-jann"
+  },
+  {
+   "name": "Jack Hayes",
+   "sort_name": "Hayes, Jack",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Salvage 1",
+     "year": "1979",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-hayes-jack"
   },
   {
    "name": "John Hayes",
@@ -15275,6 +15363,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-holdstock-robert"
+  },
+  {
+   "name": "Robert Holmes",
+   "sort_name": "Holmes, Robert",
+   "variants": [],
+   "dates": "1926 to 1986",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Doctor Who: The Sun Makers",
+     "year": "1977",
+     "role": "Writer, television serial",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-holmes-robert"
   },
   {
    "name": "Bo Holten",
@@ -23106,6 +23213,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-naisbitt-john"
   },
   {
+   "name": "Kōtarō Nakagawa",
+   "sort_name": "Nakagawa, Kōtarō",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Planetes",
+     "year": "2003",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-nakagawa-kotaro"
+  },
+  {
    "name": "Mitsuki Nakamura",
    "sort_name": "Nakamura, Mitsuki",
    "variants": [],
@@ -27289,6 +27415,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-rosenthal-robert-j"
   },
   {
+   "name": "Mike Lloyd Ross",
+   "sort_name": "Ross, Mike Lloyd",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Creator"
+   ],
+   "works": [
+    {
+     "title": "Salvage 1",
+     "year": "1979",
+     "role": "Creator",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-ross-mike-lloyd"
+  },
+  {
    "name": "Jacques Rouxel",
    "sort_name": "Rouxel, Jacques",
    "variants": [],
@@ -28335,6 +28480,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-schaffner-franklin-j"
+  },
+  {
+   "name": "Walter Scharf",
+   "sort_name": "Scharf, Walter",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Salvage 1",
+     "year": "1979",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-scharf-walter"
   },
   {
    "name": "Jonathan Schell",
@@ -31247,6 +31411,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-takacs-tibor"
   },
   {
+   "name": "Gorō Taniguchi",
+   "sort_name": "Taniguchi, Gorō",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Planetes",
+     "year": "2003",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-taniguchi-goro"
+  },
+  {
    "name": "Vladimir Tarasov",
    "sort_name": "Tarasov, Vladimir",
    "variants": [],
@@ -32011,6 +32194,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-toto"
+  },
+  {
+   "name": "Colin Towns",
+   "sort_name": "Towns, Colin",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Space Truckers",
+     "year": "1996",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-towns-colin"
   },
   {
    "name": "Stephen Traxler",
@@ -33904,6 +34106,31 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-white-iii"
   },
   {
+   "name": "James White",
+   "sort_name": "White, James",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Ambulance Ship",
+     "year": "1979",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-ambulance-ship-1979"
+    },
+    {
+     "title": "Sector General",
+     "year": "1983",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-sector-general-1983"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-white-james"
+  },
+  {
    "name": "Ted White",
    "sort_name": "White, Ted",
    "variants": [],
@@ -35088,6 +35315,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-yuasa-noriaki"
   },
   {
+   "name": "Makoto Yukimura",
+   "sort_name": "Yukimura, Makoto",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Planetes",
+     "year": "1999",
+     "role": "Writer and artist, manga",
+     "url": "https://theotherfuture.org/blue-collar-space/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-yukimura-makoto"
+  },
+  {
    "name": "Chatrichalerm Yukol",
    "sort_name": "Yukol, Chatrichalerm",
    "variants": [],
@@ -35410,6 +35656,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-zwick-edward"
+  },
+  {
+   "name": "Ichirō Ōkouchi",
+   "sort_name": "Ōkouchi, Ichirō",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Planetes",
+     "year": "2003",
+     "role": "Series composition, anime",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-okouchi-ichiro"
   },
   {
    "name": "Andrzej Żuławski",
