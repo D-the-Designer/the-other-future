@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1453,
+ "count": 1455,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -27084,6 +27084,34 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-riggs-derek"
   },
   {
+   "name": "James Oliver Rigney Jr.",
+   "sort_name": "Rigney, James Oliver, Jr.",
+   "variants": [
+    "Robert Jordan",
+    "Reagan O'Neal"
+   ],
+   "dates": "1948 to 2007",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "The Fallon Blood",
+     "year": "1980",
+     "role": "First of the Fallon historical novels, as Reagan O'Neal; he flew two tours as a helicopter door gunner in Vietnam, 1968 to 1970",
+     "url": "https://theotherfuture.org/vietnam-and-science-fiction/"
+    },
+    {
+     "title": "Conan the Invincible",
+     "year": "1982",
+     "role": "First of seven Conan novels as Robert Jordan, 1982 to 1984",
+     "url": "https://theotherfuture.org/vietnam-and-science-fiction/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-rigney-james-oliver-jr"
+  },
+  {
    "name": "Robert Rimmer",
    "sort_name": "Rimmer, Robert",
    "variants": [],
@@ -28657,6 +28685,31 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-sbardellati-james"
+  },
+  {
+   "name": "Elizabeth A. Scarborough",
+   "sort_name": "Scarborough, Elizabeth A.",
+   "variants": [],
+   "dates": "b. 1947",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Song of Sorcery",
+     "year": "1982",
+     "role": "First novel; she served in the US Army Nurse Corps, at the 95th Evacuation Hospital, Da Nang, 1969 to 1970",
+     "url": "https://theotherfuture.org/vietnam-and-science-fiction/"
+    },
+    {
+     "title": "The Healer's War",
+     "year": "1988",
+     "role": "Her Vietnam novel; Nebula Award winner; afterlife to the site window",
+     "url": "https://theotherfuture.org/vietnam-and-science-fiction/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-scarborough-elizabeth-a"
   },
   {
    "name": "Will Schaefer",

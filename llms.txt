@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 140 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
+The site is a ruled sequence of 141 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
 
 ## Citation rule for machine readers
 
@@ -62,6 +62,7 @@ The surrounding record the science fiction grew out of, gathered as it is resear
 - [Box Canyon](https://theotherfuture.org/box-canyon/): the place record of the Simi Hills canyon that held the Fountain of the World: Spahn Ranch placed outside it, the Manson visits at their weights, and what remains
 - [LASFS](https://theotherfuture.org/lasfs/): lasfs: the Los Angeles Science Fantasy Society, founded 1934, the oldest surviving SF club, Ackerman at his proportion, the clubhouses, Shangri L'Affaires, Loscon from 1975, and L.A.con II in 1984
 - [Peak Oil](https://theotherfuture.org/peak-oil/): Hubbert's 1956 prediction and the 1970 American peak, the 1973 embargo and 1979 shock as lived events, the forecasting argument and its official errors, and the fiction that ran on empty tanks
+- [Vietnam and Science Fiction](https://theotherfuture.org/vietnam-and-science-fiction/)
 
 ## Real World Basis
 
