@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1444,
+ "count": 1453,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -11747,6 +11747,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-freeman-ken"
   },
   {
+   "name": "William Friedkin",
+   "sort_name": "Friedkin, William",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "The Exorcist",
+     "year": "1973",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-friedkin-william"
+  },
+  {
    "name": "Edgar Froese",
    "sort_name": "Froese, Edgar",
    "variants": [],
@@ -16196,6 +16215,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-ichikawa-kon"
   },
   {
+   "name": "Eric Idle",
+   "sort_name": "Idle, Eric",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Composer"
+   ],
+   "works": [
+    {
+     "title": "Monty Python's Life of Brian",
+     "year": "1979",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-idle-eric"
+  },
+  {
    "name": "Akira Ifukube",
    "sort_name": "Ifukube, Akira",
    "variants": [],
@@ -17013,6 +17051,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-jones-peter-andrew"
+  },
+  {
+   "name": "Terry Jones",
+   "sort_name": "Jones, Terry",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Monty Python's Life of Brian",
+     "year": "1979",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-jones-terry"
   },
   {
    "name": "Trevor Jones",
@@ -17950,6 +18007,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-kirchin-basil"
+  },
+  {
+   "name": "James Kirkup",
+   "sort_name": "Kirkup, James",
+   "variants": [],
+   "dates": "1918 to 2009",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "The Love That Dares to Speak Its Name",
+     "year": "1976",
+     "role": "Poet; the poem prosecuted in Whitehouse v Lemon",
+     "url": "https://theotherfuture.org/scandals-and-controversies/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-kirkup-james"
   },
   {
    "name": "Kitaro",
@@ -19408,6 +19484,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-lem-stanisaw"
+  },
+  {
+   "name": "Denis Lemon",
+   "sort_name": "Lemon, Denis",
+   "variants": [],
+   "dates": "1945 to 1994",
+   "roles": [
+    "Editor"
+   ],
+   "works": [
+    {
+     "title": "Gay News",
+     "year": "1976",
+     "role": "Editor; defendant in Whitehouse v Lemon",
+     "url": "https://theotherfuture.org/scandals-and-controversies/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-lemon-denis"
   },
   {
    "name": "Umberto Lenzi",
@@ -23878,6 +23973,12 @@
    ],
    "works": [
     {
+     "title": "The Exorcist",
+     "year": "1973",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "One Flew Over the Cuckoo's Nest",
      "year": "1975",
      "role": "Composer",
@@ -27209,6 +27310,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-robinett-warren"
   },
   {
+   "name": "Jerry Robinson",
+   "sort_name": "Robinson, Jerry",
+   "variants": [],
+   "dates": "1922 to 2011",
+   "roles": [
+    "Artist"
+   ],
+   "works": [
+    {
+     "title": "Superman",
+     "year": "1975",
+     "role": "Co-led the campaign for Siegel and Shuster, with Neal Adams",
+     "url": "https://theotherfuture.org/scandals-and-controversies/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-robinson-jerry"
+  },
+  {
    "name": "Kim Stanley Robinson",
    "sort_name": "Robinson, Kim Stanley",
    "variants": [],
@@ -29757,6 +29877,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-shore-howard"
   },
   {
+   "name": "Joe Shuster",
+   "sort_name": "Shuster, Joe",
+   "variants": [],
+   "dates": "1914 to 1992",
+   "roles": [
+    "Artist"
+   ],
+   "works": [
+    {
+     "title": "Superman",
+     "year": "1938",
+     "role": "Co-creator, with Jerry Siegel; the 1975 campaign and the restored byline",
+     "url": "https://theotherfuture.org/scandals-and-controversies/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-shuster-joe"
+  },
+  {
    "name": "Sid",
    "sort_name": "Sid",
    "variants": [],
@@ -29799,6 +29938,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-siegel-hal"
+  },
+  {
+   "name": "Jerry Siegel",
+   "sort_name": "Siegel, Jerry",
+   "variants": [],
+   "dates": "1914 to 1996",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Superman",
+     "year": "1938",
+     "role": "Co-creator, with Joe Shuster; the 1975 campaign and the restored byline",
+     "url": "https://theotherfuture.org/scandals-and-controversies/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-siegel-jerry"
   },
   {
    "name": "Robert Silverberg",
@@ -34293,6 +34451,31 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-whitehead-bob"
+  },
+  {
+   "name": "Mary Whitehouse",
+   "sort_name": "Whitehouse, Mary",
+   "variants": [],
+   "dates": "1910 to 2001",
+   "roles": [
+    "Campaigner"
+   ],
+   "works": [
+    {
+     "title": "Whitehouse v Lemon",
+     "year": "1977",
+     "role": "Private prosecutor, blasphemous libel",
+     "url": "https://theotherfuture.org/scandals-and-controversies/"
+    },
+    {
+     "title": "Monty Python's Life of Brian",
+     "year": "1979",
+     "role": "Campaigner against the film",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-whitehouse-mary"
   },
   {
    "name": "Carson Whitsett",

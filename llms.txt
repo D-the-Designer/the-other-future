@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 139 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
+The site is a ruled sequence of 140 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
 
 ## Citation rule for machine readers
 
@@ -125,6 +125,7 @@ Arguments inside the fiction, and inside the field that made it.
 
 - [Politics in Science Fiction: Counterculture, Left and Right, Libertarians and Anarchists](https://theotherfuture.org/politics-in-science-fiction-counterculture-left-and-right-libertarians-and-anarchists/): the argument inside the fiction itself
 - [Politics in SF Fandom, 1968 to the 90s](https://theotherfuture.org/politics-in-sf-fandom-1968-to-the-90s/): the shared convention years, and how the rooms split
+- [Scandals and Controversies](https://theotherfuture.org/scandals-and-controversies/): the era arguing with itself in public: the proceedings no carrier stop holds, Breendoggle at the root, the Siegel and Shuster campaign of 1975, Whitehouse v Lemon and Life of Brian, the Clockwork Orange withdrawal, the van Vogt settlement at its record weight, The Exorcist at section weight, and a closing index of the scandals that stand elsewhere on the site
 - [New Hollywood and the End of the Campbell Room](https://theotherfuture.org/new-hollywood-and-the-end-of-the-campbell-room/): film money arrives, the editor's room loses the centre
 - [Playboy, Science Fiction, and the Campbell Stranglehold](https://theotherfuture.org/playboy-science-fiction-and-the-campbell-stranglehold/): the slick that paid science fiction like literature, and the Campbell legend taken apart
 - [The Hidden Bench: Who Was Really Writing Science Fiction](https://theotherfuture.org/the-hidden-bench-who-was-really-writing-science-fiction/): the writers the standard roster leaves out
