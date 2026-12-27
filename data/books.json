@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 421,
+ "count": 422,
  "records": [
   {
    "title": "The Martian Way",
@@ -2273,6 +2273,15 @@
    "form": "Novel",
    "note": "Norwegian feminist gender-reversal novel (1977); English translation 1985 ⚠ — outside English window, in scope as non-English original.",
    "disputed": true
+  },
+  {
+   "title": "Ender's Game",
+   "author": "Orson Scott Card",
+   "year": 1977,
+   "country": "US",
+   "publisher": "Analog",
+   "form": "Novel",
+   "note": "Novelette in Analog, August 1977; Hugo finalist 1978. Form-flag: a novelette, filed at its first publication on the directory's practice for magazine-first works. Expanded as the novel Ender's Game (Tor, 15 January 1985), which adds the monitor's fuller record and Demosthenes and Locke; the novel won the Hugo and the Nebula. Battle School is the window's most complete fictional identification machine. The full treatment stands in The Future Lifespan under Schooled; the programme reading stands at Gifted and Talented ."
   },
   {
    "title": "The Forbidden Tower",

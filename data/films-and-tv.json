@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Films and TV, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/",
- "count": 690,
+ "count": 692,
  "sections": {
   "features": [
    {
@@ -11720,6 +11720,23 @@
   ],
   "annex": [
    {
+    "title": "Village of the Damned",
+    "year": 1960,
+    "country": "UK",
+    "director_or_creator": "Wolf Rilla",
+    "note": "Root weight: the root of the Midwich pair, from John Wyndham's The Midwich Cuckoos (1957). A village falls silent for a day and its women are found pregnant; the golden eyed children who result are a single telepathic group mind, kept apart and studied, until the state answers with a bomb in a briefcase. Treated at Gifted and Talented, section 8.",
+    "music": "Music by Ron Goodwin.",
+    "annex_group": "roots",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Village%20of%20the%20Damned%201960&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Village%20of%20the%20Damned%201960",
+     "trailer": "https://www.youtube.com/results?search_query=Village%20of%20the%20Damned%201960%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Village%20of%20the%20Damned%201960",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Village%20of%20the%20Damned",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Village%20of%20the%20Damned%201960%20movie%20poster"
+    }
+   },
+   {
     "title": "The Manchurian Candidate",
     "year": 1962,
     "country": "USA",
@@ -11734,6 +11751,23 @@
      "youtube": "https://www.youtube.com/results?search_query=The%20Manchurian%20Candidate%201962",
      "where_to_watch": "https://www.justwatch.com/us/search?q=The%20Manchurian%20Candidate",
      "poster_art": "https://www.google.com/search?tbm=isch&q=The%20Manchurian%20Candidate%201962%20movie%20poster"
+    }
+   },
+   {
+    "title": "Children of the Damned",
+    "year": 1964,
+    "country": "UK",
+    "director_or_creator": "Anton M. Leader",
+    "note": "Root weight: the sequel to Village of the Damned (1960), which has its own record in this directory. Produced 1963, released January 1964. A UNESCO team investigating child development identifies six children worldwide of identical enormous intelligence; gathered in London to be studied, they are argued over by the states that own them as strategic assets, escape to a disused church, and are destroyed. The identification machinery inside the fiction is treated at Gifted and Talented, section 8.",
+    "music": "Music by Ron Goodwin.",
+    "annex_group": "roots",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Children%20of%20the%20Damned%201964&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Children%20of%20the%20Damned%201964",
+     "trailer": "https://www.youtube.com/results?search_query=Children%20of%20the%20Damned%201964%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Children%20of%20the%20Damned%201964",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Children%20of%20the%20Damned",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Children%20of%20the%20Damned%201964%20movie%20poster"
     }
    },
    {

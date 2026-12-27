@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1456,
+ "count": 1463,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -4831,6 +4831,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-canonero-milena"
+  },
+  {
+   "name": "Orson Scott Card",
+   "sort_name": "Card, Orson Scott",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Ender's Game",
+     "year": "1977",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-ender-s-game-1977"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-card-orson-scott"
   },
   {
    "name": "Jack Cardiff",
@@ -13124,6 +13143,18 @@
    ],
    "works": [
     {
+     "title": "Village of the Damned",
+     "year": "1960",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Children of the Damned",
+     "year": "1964",
+     "role": "Composer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
      "title": "Unidentified Flying Oddball",
      "year": "1979",
      "role": "Composer",
@@ -19304,6 +19335,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-le-guin-ursula-k"
   },
   {
+   "name": "Anton M. Leader",
+   "sort_name": "Leader, Anton M.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Children of the Damned",
+     "year": "1964",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-leader-anton-m"
+  },
+  {
    "name": "Bernie Leadon",
    "sort_name": "Leadon, Bernie",
    "variants": [],
@@ -20760,6 +20810,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-markowitz-richard"
+  },
+  {
+   "name": "Sidney P. Marland Jr.",
+   "sort_name": "Marland, Sidney P., Jr.",
+   "variants": [],
+   "dates": "1914 to 1992",
+   "roles": [
+    "Educator"
+   ],
+   "works": [
+    {
+     "title": "Education of the Gifted and Talented",
+     "year": "1971",
+     "role": "The report to Congress, the Marland Report, that set the federal definition of gifted and talented in six areas and found the provision for them wanting; he was US Commissioner of Education",
+     "url": "https://theotherfuture.org/gifted-and-talented/#marland"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-marland-sidney-p-jr"
   },
   {
    "name": "Richard Marquand",
@@ -26954,6 +27023,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-renzetti-joe"
   },
   {
+   "name": "Joseph Renzulli",
+   "sort_name": "Renzulli, Joseph",
+   "variants": [],
+   "dates": "born 1936",
+   "roles": [
+    "Educator"
+   ],
+   "works": [
+    {
+     "title": "The Enrichment Triad Model",
+     "year": "1977",
+     "role": "His model for gifted provision, built on the Three Ring Conception of Giftedness; the Revolving Door Identification Model followed in 1982",
+     "url": "https://theotherfuture.org/gifted-and-talented/#patchwork"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-renzulli-joseph"
+  },
+  {
    "name": "Alain Resnais",
    "sort_name": "Resnais, Alain",
    "variants": [],
@@ -27123,6 +27211,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-rigney-james-oliver-jr"
+  },
+  {
+   "name": "Wolf Rilla",
+   "sort_name": "Rilla, Wolf",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Village of the Damned",
+     "year": "1960",
+     "role": "Director",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-rilla-wolf"
   },
   {
    "name": "Robert Rimmer",
@@ -31077,6 +31184,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-stallman-robert"
   },
   {
+   "name": "Julian Stanley",
+   "sort_name": "Stanley, Julian",
+   "variants": [],
+   "dates": "1918 to 2005",
+   "roles": [
+    "Psychologist"
+   ],
+   "works": [
+    {
+     "title": "The Study of Mathematically Precocious Youth",
+     "year": "1971",
+     "role": "The talent search he founded at Johns Hopkins, giving the SAT to 12 and 13 year olds as an identification instrument; its administering body became the Center for Talented Youth in 1979",
+     "url": "https://theotherfuture.org/gifted-and-talented/#patchwork"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-stanley-julian"
+  },
+  {
    "name": "Harry Dean Stanton",
    "sort_name": "Stanton, Harry Dean",
    "variants": [],
@@ -31999,6 +32125,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-teresi-dick"
+  },
+  {
+   "name": "Lewis Terman",
+   "sort_name": "Terman, Lewis",
+   "variants": [],
+   "dates": "1877 to 1956",
+   "roles": [
+    "Psychologist"
+   ],
+   "works": [
+    {
+     "title": "Genetic Studies of Genius",
+     "year": "1921 to 1959",
+     "role": "His longitudinal study of 1,528 California children selected for high tested intelligence, the Termites; he published the Stanford-Binet intelligence scale in 1916",
+     "url": "https://theotherfuture.org/gifted-and-talented/#terman"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-terman-lewis"
   },
   {
    "name": "Walter Tevis",
