@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 420,
+ "count": 421,
  "records": [
   {
    "title": "The Martian Way",
@@ -1677,6 +1677,15 @@
     "Nebula winner",
     "Locus winner"
    ]
+  },
+  {
+   "title": "Dark Star",
+   "author": "Alan Dean Foster",
+   "year": 1974,
+   "country": "US",
+   "publisher": "Ballantine",
+   "form": "Novel",
+   "note": "Foster's novelisation of the film, from Carpenter and O'Bannon's screenplay; his first tie-in novel. Ballantine, October 1974; 183 pp; cover by Robert Grossman (ISFDB Title Record #3406). The film's dossier stands at Dark Star ."
   },
   {
    "title": "The Forever War",

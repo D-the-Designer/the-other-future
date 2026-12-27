@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1455,
+ "count": 1456,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -5202,9 +5202,16 @@
    "variants": [],
    "dates": "",
    "roles": [
-    "Director"
+    "Director",
+    "Actor"
    ],
    "works": [
+    {
+     "title": "Dark Star",
+     "year": "1974",
+     "role": "The alien, uncredited; also camera assistant (AFI credit record)",
+     "url": "https://theotherfuture.org/dark-star/#production"
+    },
     {
      "title": "The Last Starfighter",
      "year": "1984",
@@ -11174,6 +11181,12 @@
     "Writer"
    ],
    "works": [
+    {
+     "title": "Dark Star",
+     "year": "1974",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dark-star-1974"
+    },
     {
      "title": "Midworld",
      "year": "1975",
@@ -31853,6 +31866,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-tavernier-bertrand"
+  },
+  {
+   "name": "Bill Taylor",
+   "sort_name": "Taylor, Bill",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Lyricist"
+   ],
+   "works": [
+    {
+     "title": "Dark Star",
+     "year": "1974",
+     "role": "Lyrics, \"Benson, Arizona\" (music John Carpenter; lead vocal John Yager), and visual effects consultant and optical effects (AFI credit record); the town from his own account: his car broke down in Benson one Christmas in the 1960s",
+     "url": "https://theotherfuture.org/dark-star/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-taylor-bill"
   },
   {
    "name": "Don Taylor",

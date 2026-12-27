@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Sci-Fi Music of the Era",
  "source_page": "https://theotherfuture.org/sci-fi-music-of-the-era/",
- "count": 56,
+ "count": 57,
  "records": [
   {
    "section": "The Scores: Film & TV Music as a Designed Element",
@@ -112,6 +112,21 @@
     }
    ],
    "sources": "Source: en.wikipedia.org (index)"
+  },
+  {
+   "section": "The Scores: Film & TV Music as a Designed Element",
+   "strand": "s1",
+   "year": 1974,
+   "artist": "John Carpenter",
+   "work": "Benson, Arizona",
+   "note": "The theme song of Dark Star (1974): a country song sung by a man travelling at light speed about the woman ageing without him in Benson, Arizona; the lyric states the relativity plainly (‘Now the years pull us apart / I’m young and now you’re old’). Music by John Carpenter ; lyrics by Bill Taylor ; lead vocal by John Yager , a college friend of Carpenter’s, recorded in one evening, with the back up vocals recorded on a USC sound stage beside the ship interior set, and Tommy Lee Wallace on pedal steel, as Yager recalls it. Taylor’s origin for the town, in his own account: his car broke down in Benson one Christmas in the 1960s. The song plays over the film’s opening and closing credits and as the crew’s listening inside it. The soundtrack album followed in 1980 (Citadel CT 7022). The film’s full record stands at Dark Star .",
+   "links": [
+    {
+     "label": "AFI Catalog: Dark Star",
+     "url": "https://catalog.afi.com/Film/55307-DARK-STAR"
+    }
+   ],
+   "sources": "AFI Catalog (the song credit) · soundtrack album credits, via Discogs · benzedrine.ch, the song’s reference page (Yager, 2006; Taylor, 2012)"
   },
   {
    "section": "The Scores: Film & TV Music as a Designed Element",
