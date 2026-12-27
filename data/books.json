@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 422,
+ "count": 423,
  "records": [
   {
    "title": "The Martian Way",
@@ -1838,6 +1838,15 @@
    "publisher": "Cape",
    "form": "Novel",
    "note": "Filed at 1975, its first publication year."
+  },
+  {
+   "title": "The Illuminatus! Trilogy",
+   "author": "Robert Shea & Robert Anton Wilson",
+   "year": 1975,
+   "country": "US",
+   "publisher": "Dell",
+   "form": "Novel",
+   "note": "Written 1969 to 1971 out of the letters file of Playboy, where both authors worked as editors; published in three volumes, The Eye in the Pyramid, The Golden Apple and Leviathan. Conspiracy as the total furniture of the world: its composition predates Watergate, its reception does not. Treated at Watergate and the Media ."
   },
   {
    "title": "Invisible Cities (English)",

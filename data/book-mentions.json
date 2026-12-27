@@ -12171,6 +12171,34 @@
   },
   {
    "page": "https://theotherfuture.org/cults-fandom-and-the-underground/",
+   "passage": "Discordianism, the Principia, and Robert Anton Wilson",
+   "markup": "i",
+   "title_as_printed": "The Illuminatus! Trilogy",
+   "directory_title": "The Illuminatus! Trilogy",
+   "author": "Robert Shea & Robert Anton Wilson",
+   "directory_year": 1975,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "mention already inside a link (https://en.wikipedia.org/wiki/The_Illuminatus!_Trilogy); left as it stands",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/cults-fandom-and-the-underground/",
+   "passage": "Church of the SubGenius",
+   "markup": "i",
+   "title_as_printed": "The Illuminatus! Trilogy",
+   "directory_title": "The Illuminatus! Trilogy",
+   "author": "Robert Shea & Robert Anton Wilson",
+   "directory_year": 1975,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "mention inside a quotation, left unlinked",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/cults-fandom-and-the-underground/",
    "passage": "Sources",
    "markup": "i",
    "title_as_printed": "Stranger in a Strange Land",
@@ -12195,6 +12223,20 @@
    "first_in_passage": false,
    "disposition": "repeat",
    "reason": "repeat mention in the same passage, left plain",
+   "target": null
+  },
+  {
+   "page": "https://theotherfuture.org/cults-fandom-and-the-underground/",
+   "passage": "Sources",
+   "markup": "i",
+   "title_as_printed": "The Illuminatus! Trilogy",
+   "directory_title": "The Illuminatus! Trilogy",
+   "author": "Robert Shea & Robert Anton Wilson",
+   "directory_year": 1975,
+   "treatment": "directory record",
+   "first_in_passage": true,
+   "disposition": "unlinked",
+   "reason": "first mention, not linked (predates the linking pass or was missed)",
    "target": null
   },
   {

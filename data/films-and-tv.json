@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Films and TV, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/",
- "count": 692,
+ "count": 693,
  "sections": {
   "features": [
    {
@@ -11751,6 +11751,23 @@
      "youtube": "https://www.youtube.com/results?search_query=The%20Manchurian%20Candidate%201962",
      "where_to_watch": "https://www.justwatch.com/us/search?q=The%20Manchurian%20Candidate",
      "poster_art": "https://www.google.com/search?tbm=isch&q=The%20Manchurian%20Candidate%201962%20movie%20poster"
+    }
+   },
+   {
+    "title": "Seven Days in May",
+    "year": 1964,
+    "country": "USA",
+    "director_or_creator": "John Frankenheimer",
+    "note": "Root weight: the coup strand's second root, beside The Manchurian Candidate. The chairman of the Joint Chiefs plots to seize the government from a president over a disarmament treaty, and the one officer who pieces it together has a week to stop him. From Fletcher Knebel and Charles W. Bailey II's novel of 1962. The paranoid cycle's pre-Watergate root, treated at Watergate and the Media, section 8.",
+    "music": "Music by Jerry Goldsmith.",
+    "annex_group": "roots",
+    "links": {
+     "imdb": "https://www.imdb.com/find?q=Seven%20Days%20in%20May%201964&s=tt",
+     "wikipedia": "https://en.wikipedia.org/wiki/Special:Search?search=Seven%20Days%20in%20May%201964",
+     "trailer": "https://www.youtube.com/results?search_query=Seven%20Days%20in%20May%201964%20official%20trailer",
+     "youtube": "https://www.youtube.com/results?search_query=Seven%20Days%20in%20May%201964",
+     "where_to_watch": "https://www.justwatch.com/us/search?q=Seven%20Days%20in%20May",
+     "poster_art": "https://www.google.com/search?tbm=isch&q=Seven%20Days%20in%20May%201964%20movie%20poster"
     }
    },
    {
