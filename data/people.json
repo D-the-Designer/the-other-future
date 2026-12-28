@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1482,
+ "count": 1483,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -22156,6 +22156,65 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-mclaglen-andrew-v"
+  },
+  {
+   "name": "Ian McLean",
+   "sort_name": "McLean, Ian",
+   "variants": [
+    "Therin of Andor"
+   ],
+   "dates": "",
+   "roles": [
+    "Fan",
+    "Blogger",
+    "Andorian reference keeper"
+   ],
+   "works": [
+    {
+     "title": "Astrex",
+     "year": "1980",
+     "role": "Joined the Star Trek Fan Club of NSW in 1980, the year he began playing his Andorian persona, Therin; its president from December 1983 to 1992",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#beliefs"
+    },
+    {
+     "title": "Beyond Antares",
+     "year": "1982",
+     "role": "Art in no. 18/19 (February 1982); his fan fiction appeared in the zine too, including “Hoodwinked”, whose exact issue is unverified",
+     "url": null
+    },
+    {
+     "title": "Sale of the 23rd Century",
+     "year": "1985",
+     "role": "Played Therin in the award-winning Australian fan film by Harpic Productions",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#beliefs"
+    },
+    {
+     "title": "Perfect Botch",
+     "year": "1986",
+     "role": "Played Therin in the Harpic Productions fan film",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#beliefs"
+    },
+    {
+     "title": "The Andor Files",
+     "year": "1997",
+     "role": "His Andorian reference work, first uploaded to GeoCities on 23 December 1997 and kept now at andorfiles.blogspot.com, where it hosts Leslie Fish's 1976 Andorian treatise from Sehlat's Roar no. 2 by her permission, named not reproduced; later fan scholarship and a finding aid, not period fanon",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#corrections"
+    },
+    {
+     "title": "Have Phaser, Will Travel",
+     "year": "",
+     "role": "His personal blog, at therinofandor.blogspot.com, last post June 2020; the title began as his long-running column in Astrex's newsletter Data",
+     "url": null
+    },
+    {
+     "title": "Therin of Andor on Flickr",
+     "year": "2018",
+     "role": "His Andorian photo archive, at flickr.com/photos/therinofandor, active since 2018; it documents his photographic cameos as Therin in Star Trek: Picard, a framed photograph of Therin and Grol on the Ten Forward bar wall in the season 2 finale and his appearance in season 3 material",
+     "url": null
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-mclean-ian"
   },
   {
    "name": "Ernest McNabb",
