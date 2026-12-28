@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1465,
+ "count": 1482,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -1449,6 +1449,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-bakshi-ralph"
   },
   {
+   "name": "Lucille Ball",
+   "sort_name": "Ball, Lucille",
+   "variants": [],
+   "dates": "1911 to 1989",
+   "roles": [
+    "Studio executive"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1966",
+     "role": "Head of Desilu, whose February 1966 decision carried both Star Trek and Mission: Impossible into production",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#cancelled"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-ball-lucille"
+  },
+  {
    "name": "J. G. Ballard",
    "sort_name": "Ballard, J. G.",
    "variants": [],
@@ -2198,6 +2217,25 @@
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-barney-gerald"
+  },
+  {
+   "name": "Majel Barrett",
+   "sort_name": "Barrett, Majel",
+   "variants": [],
+   "dates": "1932 to 2008",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1966",
+     "role": "Nurse Christine Chapel; the ship computer voice; ran Lincoln Enterprises",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#encounter"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-barrett-majel"
   },
   {
    "name": "Bebe Barron",
@@ -6778,6 +6816,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-coolidge-martha"
   },
   {
+   "name": "Gene L. Coon",
+   "sort_name": "Coon, Gene L.",
+   "variants": [],
+   "dates": "1924 to 1973",
+   "roles": [
+    "Producer"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1966",
+     "role": "Producer and writer; the producer who shaped the series as made in its first season and a half",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-coon-gene-l"
+  },
+  {
    "name": "Carmine Coppola",
    "sort_name": "Coppola, Carmine",
    "variants": [],
@@ -9196,6 +9253,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-donner-richard"
   },
   {
+   "name": "James Doohan",
+   "sort_name": "Doohan, James",
+   "variants": [],
+   "dates": "1920 to 2005",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1966",
+     "role": "Montgomery Scott",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-doohan-james"
+  },
+  {
    "name": "Jean Pierre Dorleac",
    "sort_name": "Dorleac, Jean Pierre",
    "variants": [],
@@ -11023,6 +11099,31 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-fonda-peter"
   },
   {
+   "name": "D. C. Fontana",
+   "sort_name": "Fontana, D. C.",
+   "variants": [],
+   "dates": "1939 to 2019",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1966",
+     "role": "Story editor and writer",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    },
+    {
+     "title": "Star Trek: The Animated Series",
+     "year": "1973",
+     "role": "Associate producer and story editor; writer of Yesteryear",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-fontana-d-c"
+  },
+  {
    "name": "Jacques Fonteray",
    "sort_name": "Fonteray, Jacques",
    "variants": [],
@@ -11802,6 +11903,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-freeman-ken"
+  },
+  {
+   "name": "Fred Freiberger",
+   "sort_name": "Freiberger, Fred",
+   "variants": [],
+   "dates": "1915 to 2003",
+   "roles": [
+    "Producer"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1968",
+     "role": "Producer, third season",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-freiberger-fred"
   },
   {
    "name": "William Friedkin",
@@ -17174,12 +17294,22 @@
   {
    "name": "Franz Joseph",
    "sort_name": "Joseph, Franz",
-   "variants": [],
-   "dates": "b. 1914, Chicago (Franz Joseph Schnaubelt); death date not verified in the research",
+   "variants": [
+    "Franz Joseph Schnaubelt",
+    "Franz Anton Joseph Schnaubelt"
+   ],
+   "dates": "1914 to 1994",
    "roles": [
-    "Designer"
+    "Designer",
+    "Graphic designer"
    ],
    "works": [
+    {
+     "title": "General Dynamics, Convair Division",
+     "year": "",
+     "role": "Technical artist",
+     "url": null
+    },
     {
      "title": "Star Trek Blueprints",
      "year": "",
@@ -17191,6 +17321,14 @@
     {
      "label": "The Designers: Baseline and Bench",
      "url": "https://theotherfuture.org/the-designers-baseline-and-bench/"
+    },
+    {
+     "label": "Star Trek: The Rerun Decade",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/"
+    },
+    {
+     "label": "Graphic Design: The Bought-In Future",
+     "url": "https://theotherfuture.org/graphic-design-the-bought-in-future/"
     }
    ],
    "anchor": "https://theotherfuture.org/index-of-people/#p-joseph-franz"
@@ -17251,6 +17389,31 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-justin-susan"
+  },
+  {
+   "name": "Robert H. Justman",
+   "sort_name": "Justman, Robert H.",
+   "variants": [],
+   "dates": "1926 to 2008",
+   "roles": [
+    "Producer"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1966",
+     "role": "Co-producer",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#cancelled"
+    },
+    {
+     "title": "Inside Star Trek: The Real Story",
+     "year": "1996",
+     "role": "Co-author, with Herbert F. Solow",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#cancelled"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-justman-robert-h"
   },
   {
    "name": "Roman Kachanov",
@@ -17687,6 +17850,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-kawamori-shoji"
+  },
+  {
+   "name": "DeForest Kelley",
+   "sort_name": "Kelley, DeForest",
+   "variants": [],
+   "dates": "1920 to 1999",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1966",
+     "role": "Leonard McCoy",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-kelley-deforest"
   },
   {
    "name": "Frank Kendig",
@@ -20250,6 +20432,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-lucas-george"
   },
   {
+   "name": "John Meredyth Lucas",
+   "sort_name": "Lucas, John Meredyth",
+   "variants": [],
+   "dates": "1919 to 2002",
+   "roles": [
+    "Producer"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1967",
+     "role": "Producer, second season; writer and director",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-lucas-john-meredyth"
+  },
+  {
    "name": "Elisabeth Lutyens",
    "sort_name": "Lutyens, Elisabeth",
    "variants": [],
@@ -20442,6 +20643,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-madlee-dorothy"
+  },
+  {
+   "name": "Dan Madsen",
+   "sort_name": "Madsen, Dan",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Publisher"
+   ],
+   "works": [
+    {
+     "title": "Star Trek: The Official Fan Club",
+     "year": "1982",
+     "role": "Founder of the licensed Official Fan Club; the licence year is contested between 1982 and 1983",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#pocket"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-madsen-dan"
   },
   {
    "name": "Norio Maeda",
@@ -23957,6 +24177,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-nichols-mike"
   },
   {
+   "name": "Nichelle Nichols",
+   "sort_name": "Nichols, Nichelle",
+   "variants": [],
+   "dates": "1932 to 2022",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1966",
+     "role": "Uhura",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-nichols-nichelle"
+  },
+  {
    "name": "Ted Nichols",
    "sort_name": "Nichols, Ted",
    "variants": [],
@@ -26746,6 +26985,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-rae-michael"
   },
   {
+   "name": "Boyd Raeburn",
+   "sort_name": "Raeburn, Boyd",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Fan writer"
+   ],
+   "works": [
+    {
+     "title": "FIAWOL and FIJAGH",
+     "year": "1950s",
+     "role": "The fan writer whose coinages named the sercon and fannish poles of the 1950s fandom split",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#pocket"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-raeburn-boyd"
+  },
+  {
    "name": "Stewart Raffill",
    "sort_name": "Raffill, Stewart",
    "variants": [],
@@ -26982,6 +27240,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-rebane-bill"
+  },
+  {
+   "name": "Bill Reed",
+   "sort_name": "Reed, Bill",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Star Trek: The Animated Series",
+     "year": "1974",
+     "role": "Director, second season, Filmation",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-reed-bill"
   },
   {
    "name": "Michael Reeves",
@@ -27539,6 +27816,18 @@
      "title": "Star Trek",
      "year": "1966",
      "role": "Creator",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
+    },
+    {
+     "title": "Star Trek: Phase II",
+     "year": "1977",
+     "role": "Creator; unproduced, development only",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    },
+    {
+     "title": "Star Trek: The Motion Picture",
+     "year": "1979",
+     "role": "Producer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-films-and-tv-1967-1984/"
     }
    ],
@@ -29154,30 +29443,6 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-schmidt-stanley"
   },
   {
-   "name": "Franz Joseph Schnaubelt",
-   "sort_name": "Schnaubelt, Franz Joseph",
-   "variants": [],
-   "dates": "",
-   "roles": [
-    "Graphic designer"
-   ],
-   "works": [
-    {
-     "title": "a technical artist at General Dynamics, Convair Division, whose licensed Technical Manual fed the parent...",
-     "year": "",
-     "role": "Graphic designer",
-     "url": null
-    }
-   ],
-   "profiles": [
-    {
-     "label": "Graphic Design: The Bought-In Future",
-     "url": "https://theotherfuture.org/graphic-design-the-bought-in-future/"
-    }
-   ],
-   "anchor": "https://theotherfuture.org/index-of-people/#p-schnaubelt-franz-joseph"
-  },
-  {
    "name": "Charles H. Schneer",
    "sort_name": "Schneer, Charles H.",
    "variants": [],
@@ -29801,6 +30066,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-sharman-jim"
+  },
+  {
+   "name": "William Shatner",
+   "sort_name": "Shatner, William",
+   "variants": [],
+   "dates": "born 1931",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1966",
+     "role": "James T. Kirk",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-shatner-william"
   },
   {
    "name": "Bob Shaw",
@@ -30971,6 +31255,31 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-soleri-paolo"
   },
   {
+   "name": "Herbert F. Solow",
+   "sort_name": "Solow, Herbert F.",
+   "variants": [],
+   "dates": "1930 to 2020",
+   "roles": [
+    "Studio executive"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1966",
+     "role": "Desilu executive who carried the series into production",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#cancelled"
+    },
+    {
+     "title": "Inside Star Trek: The Real Story",
+     "year": "1996",
+     "role": "Co-author, with Robert H. Justman",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#cancelled"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-solow-herbert-f"
+  },
+  {
    "name": "Ettore Sottsass",
    "sort_name": "Sottsass, Ettore",
    "variants": [],
@@ -31764,6 +32073,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-suschitzky-peter"
   },
   {
+   "name": "Hal Sutherland",
+   "sort_name": "Sutherland, Hal",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Director"
+   ],
+   "works": [
+    {
+     "title": "Star Trek: The Animated Series",
+     "year": "1973",
+     "role": "Director, first season, Filmation",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-sutherland-hal"
+  },
+  {
    "name": "Karel Svoboda",
    "sort_name": "Svoboda, Karel",
    "variants": [],
@@ -31916,6 +32244,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-szwarc-jeannot"
+  },
+  {
+   "name": "George Takei",
+   "sort_name": "Takei, George",
+   "variants": [],
+   "dates": "born 1937",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1966",
+     "role": "Sulu",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-takei-george"
   },
   {
    "name": "Tibor Takács",
@@ -34762,6 +35109,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-whitehouse-mary"
+  },
+  {
+   "name": "Grace Lee Whitney",
+   "sort_name": "Whitney, Grace Lee",
+   "variants": [],
+   "dates": "1930 to 2015",
+   "roles": [
+    "Actor"
+   ],
+   "works": [
+    {
+     "title": "Star Trek",
+     "year": "1966",
+     "role": "Janice Rand, first season",
+     "url": "https://theotherfuture.org/star-trek-the-rerun-decade/#screen"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-whitney-grace-lee"
   },
   {
    "name": "Carson Whitsett",
