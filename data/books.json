@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 423,
+ "count": 424,
  "records": [
   {
    "title": "The Martian Way",
@@ -1429,6 +1429,15 @@
    "form": "Novel",
    "note": "SF-adjacent mainstream; include only in a broad-scope build ⚠.",
    "disputed": true
+  },
+  {
+   "title": "Chains of the Sea",
+   "author": "Robert Silverberg (ed.)",
+   "year": 1973,
+   "country": "US",
+   "publisher": "Thomas Nelson",
+   "form": "Anthology",
+   "note": "Original anthology of three novellas, all published here for the first time: \"And Us, Too, I Guess\" by George Alec Effinger (pp. 11-78), \"Chains of the Sea\" by Gardner Dozois (pp. 79-152) and \"The Shrine of Sebastian\" by Gordon Eklund (pp. 153-221), each preceded by a paragraph of Silverberg's commentary. His introduction calls the book \"a showcase for three of the most highly regarded of the newer writers\". In the title novella the visitors have come to treat with Earth's hidden non-human intelligences, not with humanity; Earth's own AIs learn this and do not pass it on, and the one human who can see the hidden beings, a small boy, is diagnosed and medicated, his warning unheard. Hugo finalist and Nebula nominee in 1974 (the Nebula went to Gene Wolfe's \"The Death of Doctor Island\"); fifth in the Locus Poll for Best Novella, and the anthology seventh in the same poll for Best Original Anthology. Editions: Science Fiction Book Club, December 1973 (cover by Dan Quest, as the trade hardcover); Dell Laurel-Leaf paperback, November 1974 (cover by Gervasio Gallardo), reissued May 1976; ReAnimus Press ebook, 2023, the first ebook of the whole anthology. The title novella was reprinted in Dozois's own collections, from The Visible Man (1977) to When the Great Days Come (2011). Its premise is the fictional companion to the indifferent-contact argument at Alien Life and First Contact . In July 2020 Luis Elizondo recommended it in a Reddit AMA as resembling reported phenomena, expressly not endorsing it as truthful or accurate; it became a cult text in the UFO disclosure community, whose record on this site stands at The Psychic Space Program . About It Films optioned it in August 2024 (trade press); no production has followed. Read at Everand, the ReAnimus ebook . Borrow at the Internet Archive, the 1973 edition ."
   },
   {
    "title": "Crash",

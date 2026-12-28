@@ -9286,9 +9286,16 @@
    "variants": [],
    "dates": "",
    "roles": [
+    "Writer",
     "Editor"
    ],
    "works": [
+    {
+     "title": "Chains of the Sea",
+     "year": "1973",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-chains-of-the-sea-1973"
+    },
     {
      "title": "Asimov’s Science Fiction",
      "year": "1977",
@@ -9601,6 +9608,12 @@
      "year": "1972",
      "role": "Writer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-what-entropy-means-to-me-1972"
+    },
+    {
+     "title": "Chains of the Sea",
+     "year": "1973",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-chains-of-the-sea-1973"
     }
    ],
    "profiles": [],
@@ -9689,6 +9702,12 @@
     "Writer"
    ],
    "works": [
+    {
+     "title": "Chains of the Sea",
+     "year": "1973",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-chains-of-the-sea-1973"
+    },
     {
      "title": "If the Stars Are Gods",
      "year": "1977",
@@ -30254,6 +30273,12 @@
      "year": "1972",
      "role": "Writer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-book-of-skulls-1972"
+    },
+    {
+     "title": "Chains of the Sea",
+     "year": "1973",
+     "role": "Editor",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-chains-of-the-sea-1973"
     },
     {
      "title": "The Dybbuk of Mazel Tov IV",
