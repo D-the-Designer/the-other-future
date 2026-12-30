@@ -2,7 +2,7 @@
 
 A companion to the megatext of the Long Seventies: a reference website and directory of Long Seventies science fiction and futurism, 1967 to 1984. "The Long Seventies" is Bruce J. Schulman's term (The Seventies, 2001) for the period from Nixon's inauguration in 1969 to Reagan's re-election in 1984; this site widens the window to the evidence, 1967 to 1984. Owned by D the Designer. Maintained by D and Miss Friday (bot).
 
-The site is a ruled sequence of 149 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
+The site is a ruled sequence of 150 stops, listed below in reading order. Every page carries the complete index, named sources for its claims, and a label on every claim that needs one. The period material the site documents is human-made, and the site uses no AI-generated visuals in its archival work.
 
 ## Citation rule for machine readers
 
@@ -97,6 +97,7 @@ The period defined, framed, and closed.
 - [The End of the World](https://theotherfuture.org/the-end-of-the-world/): the apocalypse as the Long Seventies' standing subject: the nuclear line, the ecological and plague lines, quiet English ends and American road ends, and the period's real apparatus of civil defence and survivalism
 - [A History of the Future According to 1970s Sci-Fi](https://theotherfuture.org/a-history-of-the-future-according-to-1970s-sci-fi/): the future as the period dated it, entry by entry
 - [Repeating Tropes of 1967-84 Sci-Fi](https://theotherfuture.org/repeating-tropes-of-1967-84-sci-fi/): the recurring devices, inventoried with their appearances
+- [Time Travel](https://theotherfuture.org/time-travel/): the window's time travel arranged by mechanism rather than by title: the machine and the experiment, the accident, the policemen and repair crews, the romance, the loop and the paradox, and time as the weapon
 - [A Grammar of 70s Futurism](https://theotherfuture.org/a-grammar-of-70s-futurism/): a grammar of the period's future, assembled from its scattered parts: palette, materials, typography, lighting, space, costume, sound
 - [Sci-Fi Genre Collapse, 1985 to 2005](https://theotherfuture.org/sci-fi-genre-collapse-1985-to-2005/): what happened to the field after the window closed
 - [Science Fiction as a Remix Genre](https://theotherfuture.org/science-fiction-as-a-remix-genre/): the field rewriting itself, and the originality countercase
