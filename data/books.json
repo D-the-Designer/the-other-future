@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 424,
+ "count": 426,
  "records": [
   {
    "title": "The Martian Way",
@@ -1811,6 +1811,15 @@
    "note": "Nₑ finalist; alien ritual and doubles."
   },
   {
+   "title": "Bid Time Return",
+   "author": "Richard Matheson",
+   "year": 1975,
+   "country": "US",
+   "publisher": "Viking",
+   "form": "Novel",
+   "note": "World Fantasy Award winner (1976); Richard Collier, a screenwriter dying of a brain tumour, wills himself from 1971 to 1896 and the Hotel del Coronado, drawn by a photograph of the actress Elise McKenna. Matheson adapted it himself as the film Somewhere in Time (1980), and later editions carry the film's title."
+  },
+  {
    "title": "Confessions of a Crap Artist",
    "author": "Philip K. Dick",
    "year": 1975,
@@ -2801,6 +2810,15 @@
    "publisher": "Pan",
    "form": "Novel",
    "note": "Book 1; Pan paperback original adapting the radio scripts."
+  },
+  {
+   "title": "Roadmarks",
+   "author": "Roger Zelazny",
+   "year": 1979,
+   "country": "US",
+   "publisher": "Del Rey",
+   "form": "Novel",
+   "note": "The Road runs through time, with exits to past and future eras and to histories that did not happen; Red Dorakeen has driven it longer than anyone can remember, hunting an exit that was once there and is not there now. The Road was built by the Dragons of Bel'kwinith, who are never explained."
   },
   {
    "title": "The Survivors / The Primevals",
