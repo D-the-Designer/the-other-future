@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 426,
+ "count": 427,
  "records": [
   {
    "title": "The Martian Way",
@@ -2550,6 +2550,15 @@
     "Nebula winner",
     "Locus winner"
    ]
+  },
+  {
+   "title": "The Empire of Time",
+   "author": "Crawford Kilian",
+   "year": 1978,
+   "country": "CA",
+   "publisher": "Del Rey",
+   "form": "Novel",
+   "note": "First volume of the Chronoplane Wars. Jerry Pierce, the Intertemporal Agency's most experienced operative, rides the agency's shuttle between eras: an old subway train. His assignment is to prevent Earth's destruction by a cause he must first identify, and he has been programmed to kill. The sequels, The Fall of the Republic (1987) and Rogue Emperor (1988), fall outside this directory's window."
   },
   {
    "title": "Juniper Time",

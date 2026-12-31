@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Novel Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
- "count": 188,
+ "count": 189,
  "records": [
   {
    "title": "Dune",
@@ -3478,6 +3478,22 @@
     {
      "label": "ISFDB publication record",
      "url": "https://www.isfdb.org/cgi-bin/pl.cgi?199785"
+    }
+   ]
+  },
+  {
+   "title": "The Empire of Time",
+   "author": "Crawford Kilian",
+   "edition": "Del Rey / Ballantine, Dec 1978, paperback original, 0-345-27938-7, $1.75, 183pp",
+   "cover_artist": "Carl Lundgren",
+   "attribution_grade": "VERIFIED",
+   "line": "delrey",
+   "note": "Kilian's first novel, and the first of the Chronoplane Wars: the Intertemporal Agency's shuttle between eras is an old subway train. Lundgren's painting shows the train emerging from its tiled tunnel into open space, watched from the platform by two blue furred creatures; the cover's own tagline calls Pierce “a cunning strap-hanger on a time-traveling subway”. The painting is signed, and the credit stands on the book's copyright page as well, as the ISFDB record notes.",
+   "caption": "Carl Lundgren, The Empire of Time (1978). Source: ISFDB publication record, https://www.isfdb.org/cgi-bin/pl.cgi?182397. Rights: © Del Rey.",
+   "links": [
+    {
+     "label": "ISFDB publication record",
+     "url": "https://www.isfdb.org/cgi-bin/pl.cgi?182397"
     }
    ]
   }
