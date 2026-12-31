@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Novel Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
- "count": 187,
+ "count": 188,
  "records": [
   {
    "title": "Dune",
@@ -3462,6 +3462,22 @@
     {
      "label": "Artist site: Protector",
      "url": "https://www.peterandrewjones.net/paintings_science_fiction/swa110.htm"
+    }
+   ]
+  },
+  {
+   "title": "The Godwhale",
+   "author": "T. J. Bass",
+   "edition": "Ballantine Books, Jan 1974, paperback original, 0-345-23712-9, $1.25, 281pp",
+   "cover_artist": "Paul Lehr",
+   "attribution_grade": "VERIFIED",
+   "line": "ballantine",
+   "note": "Bass's second novel, in the world of Half Past Human (1971), and a Nebula Award finalist. Lehr's wraparound painting shows the Rorqual Maru, the cyborg whale ship, surfaced with divers alongside her; the cover's own tagline calls her “part-organic whale, part-mechanized ship”. The painting carries no visible signature: the Lehr credit stands on the book's copyright page, as the ISFDB record notes.",
+   "caption": "Paul Lehr, The Godwhale (1974). Source: ISFDB publication record, https://www.isfdb.org/cgi-bin/pl.cgi?199785. Rights: © Ballantine.",
+   "links": [
+    {
+     "label": "ISFDB publication record",
+     "url": "https://www.isfdb.org/cgi-bin/pl.cgi?199785"
     }
    ]
   }
