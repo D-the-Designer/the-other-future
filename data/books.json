@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 427,
+ "count": 429,
  "records": [
   {
    "title": "The Martian Way",
@@ -2784,6 +2784,15 @@
    "note": "See 1978 note; 1979 book."
   },
   {
+   "title": "Morlock Night",
+   "author": "K. W. Jeter",
+   "year": 1979,
+   "country": "US",
+   "publisher": "DAW",
+   "form": "Novel",
+   "note": "A sequel by another hand to H. G. Wells's The Time Machine (1895): the Morlocks, defeated in their own far future, invade backwards into the sewers and fog of Victorian London, and Edwin Hocker, a guest at the Time Traveller's dinner, is drawn into the defence. The Science Fiction Encyclopedia calls it perhaps the first significant steampunk novel, eight years before Jeter himself coined the word for the form."
+  },
+  {
    "title": "On Wings of Song",
    "author": "Thomas M. Disch",
    "year": 1979,
@@ -3856,6 +3865,15 @@
    "form": "Novel",
    "note": "Specialty-press first edition lineage as with Gehenna ⚠ verify edition order.",
    "disputed": true
+  },
+  {
+   "title": "Dr. Adder",
+   "author": "K. W. Jeter",
+   "year": 1984,
+   "country": "US",
+   "publisher": "Bluejay",
+   "form": "Novel",
+   "note": "Jeter's first novel, written in 1972 and left unpublished for a decade, partly for its violence. Philip K. Dick read it in manuscript, championed it for years, and wrote the afterword to this first edition. In a near-future America broken into enclaves, Dr Adder is a surgeon who remakes his patients' bodies to the forms of their buried desires."
   },
   {
    "title": "Empire of the Sun",
