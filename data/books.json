@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 429,
+ "count": 431,
  "records": [
   {
    "title": "The Martian Way",
@@ -325,6 +325,15 @@
    "publisher": "Hart-Davis (UK)",
    "form": "Novel",
    "note": "Serialised 1967; intelligence-virus prison-camp novel."
+  },
+  {
+   "title": "Chocky",
+   "author": "John Wyndham",
+   "year": 1968,
+   "country": "UK",
+   "publisher": "Michael Joseph",
+   "form": "Novel",
+   "note": "His last novel published in his lifetime, grown from his novella of the same name (Amazing, March 1963). Matthew Gore, an adopted boy of twelve, acquires an invisible companion whose questions run far past a child's knowledge; his father comes to understand that Chocky is an alien intelligence scouting Earth through the boy's mind. The first edition is disputed in the record: Ballantine's American paperback (February 1968) preceded this London hardcover by two months and Clute and Tuck take Ballantine as first; Reginald and the book's own copyright line take Michael Joseph, the publisher carried here."
   },
   {
    "title": "Do Androids Dream of Electric Sheep?",
@@ -2879,6 +2888,15 @@
    "publisher": "Berkley",
    "form": "Novel",
    "note": "Chronicles of Tornor 1; World Fantasy Award winner (1980); the watchtower of Tornor taken, its lord's son a prisoner-guest in the south."
+  },
+  {
+   "title": "Web",
+   "author": "John Wyndham",
+   "year": 1979,
+   "country": "UK",
+   "publisher": "Michael Joseph",
+   "form": "Novel",
+   "note": "Published posthumously, ten years after his death, by his estate, from the manuscript he left unpublished. A party of settlers buys the Pacific island of Tanakuatua from the British government to found a utopian colony, and finds the island held instead by spiders that hunt, farm and cooperate as a single society. The Science Fiction Encyclopedia hears in it the quiet menace of Wells's \"Empire of the Ants\"."
   },
   {
    "title": "Explorers of Gor",
