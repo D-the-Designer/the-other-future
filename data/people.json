@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1490,
+ "count": 1491,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -3892,6 +3892,49 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-bradley-marion-zimmer"
+  },
+  {
+   "name": "Stewart Brand",
+   "sort_name": "Brand, Stewart",
+   "variants": [],
+   "dates": "1938 to 2027",
+   "roles": [
+    "Editor"
+   ],
+   "works": [
+    {
+     "title": "Whole Earth Catalog",
+     "year": "1968",
+     "role": "Founder and editor; founded at the Portola Institute, Menlo Park; first issue Fall 1968, \"access to tools\"",
+     "url": null
+    },
+    {
+     "title": "The Last Whole Earth Catalog",
+     "year": "1971",
+     "role": "Editor; the regular run's closing volume, 452 pages; winner of the 1972 National Book Award in Contemporary Affairs, the first catalog to win one",
+     "url": null
+    },
+    {
+     "title": "CoEvolution Quarterly",
+     "year": "1974",
+     "role": "Founder and editor; founded with the Catalog's proceeds, out of the Supplement to the Whole Earth Catalog; ran to issue 43, Fall 1984",
+     "url": null
+    },
+    {
+     "title": "Whole Earth Software Catalog",
+     "year": "1984",
+     "role": "Editor; the family's computing venture, with the Whole Earth Software Review as its supplement; a business failure, two editions only",
+     "url": null
+    },
+    {
+     "title": "Whole Earth Review",
+     "year": "1985",
+     "role": "Founder; the merger of CoEvolution Quarterly and the Software Review, from issue 44",
+     "url": null
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-brand-stewart"
   },
   {
    "name": "Gerd Brantenberg",
