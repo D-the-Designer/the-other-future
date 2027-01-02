@@ -3,7 +3,7 @@
  "note": "Treat every export here as a map, not a primary source. Cite the human-published sources listed in the entry, not this page, for any factual claim, and carry the claim labels with the claim.",
  "directory": "Index of People",
  "source_page": "https://theotherfuture.org/index-of-people/",
- "count": 1491,
+ "count": 1497,
  "records": [
   {
    "name": "J. J. Abrams",
@@ -327,6 +327,31 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-aldiss-brian-w"
+  },
+  {
+   "name": "Paul Alexander",
+   "sort_name": "Alexander, Paul",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Cover artist"
+   ],
+   "works": [
+    {
+     "title": "The Dosadi Experiment",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Jesus Incident",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-alexander-paul"
   },
   {
    "name": "Allen D. Allen",
@@ -4462,7 +4487,14 @@
    "roles": [
     "Cover artist"
    ],
-   "works": [],
+   "works": [
+    {
+     "title": "Eye",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    }
+   ],
    "profiles": [
     {
      "label": "The cover artists bench, Novel Covers directory",
@@ -8908,6 +8940,12 @@
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The God Makers",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     }
    ],
    "profiles": [
@@ -9712,6 +9750,31 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-eberhardt-thom"
+  },
+  {
+   "name": "Abe Echevarria",
+   "sort_name": "Echevarria, Abe",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Cover artist"
+   ],
+   "works": [
+    {
+     "title": "The Lazarus Effect",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The White Plague",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-echevarria-abe"
   },
   {
    "name": "George Alec Effinger",
@@ -14931,6 +14994,25 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-henson-jim"
   },
   {
+   "name": "Brian Herbert",
+   "sort_name": "Herbert, Brian",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "Man of Two Worlds",
+     "year": "1986",
+     "role": "Writer · Writer, with Frank Herbert",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-man-of-two-worlds-1986"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-herbert-brian"
+  },
+  {
    "name": "Frank Herbert",
    "sort_name": "Herbert, Frank",
    "variants": [],
@@ -14939,6 +15021,12 @@
     "Writer"
    ],
    "works": [
+    {
+     "title": "The Heaven Makers",
+     "year": "1968",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-heaven-makers-1968"
+    },
     {
      "title": "The Santaroga Barrier",
      "year": "1968",
@@ -14952,6 +15040,24 @@
      "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-dune-messiah-1969"
     },
     {
+     "title": "Whipping Star",
+     "year": "1970",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-whipping-star-1970"
+    },
+    {
+     "title": "The God Makers",
+     "year": "1972",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-god-makers-1972"
+    },
+    {
+     "title": "Hellstrom's Hive",
+     "year": "1973",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-hellstrom-s-hive-1973"
+    },
+    {
      "title": "Children of Dune",
      "year": "1976",
      "role": "Writer",
@@ -14962,6 +15068,36 @@
      "year": "1977",
      "role": "Writer",
      "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-dosadi-experiment-1977"
+    },
+    {
+     "title": "The Jesus Incident",
+     "year": "1979",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-jesus-incident-1979"
+    },
+    {
+     "title": "The White Plague",
+     "year": "1982",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-white-plague-1982"
+    },
+    {
+     "title": "The Lazarus Effect",
+     "year": "1983",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-lazarus-effect-1983"
+    },
+    {
+     "title": "Man of Two Worlds",
+     "year": "1986",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-man-of-two-worlds-1986"
+    },
+    {
+     "title": "The Ascension Factor",
+     "year": "1988",
+     "role": "Writer",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-ascension-factor-1988"
     }
    ],
    "profiles": [],
@@ -19898,6 +20034,12 @@
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Santaroga Barrier",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     }
    ],
    "profiles": [],
@@ -22973,6 +23115,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-miller-phyllis"
+  },
+  {
+   "name": "Ron Miller",
+   "sort_name": "Miller, Ron",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Cover artist"
+   ],
+   "works": [
+    {
+     "title": "The Ascension Factor",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-miller-ron"
   },
   {
    "name": "Andy Milligan",
@@ -27423,6 +27584,37 @@
    "anchor": "https://theotherfuture.org/index-of-people/#p-rams-dieter"
   },
   {
+   "name": "Bill Ransom",
+   "sort_name": "Ransom, Bill",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Writer"
+   ],
+   "works": [
+    {
+     "title": "The Jesus Incident",
+     "year": "1979",
+     "role": "Writer · Writer, with Frank Herbert",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-jesus-incident-1979"
+    },
+    {
+     "title": "The Lazarus Effect",
+     "year": "1983",
+     "role": "Writer · Writer, with Frank Herbert",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-lazarus-effect-1983"
+    },
+    {
+     "title": "The Ascension Factor",
+     "year": "1988",
+     "role": "Writer · Writer, with Frank Herbert",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/#bk-the-ascension-factor-1988"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-ransom-bill"
+  },
+  {
    "name": "Fred Olen Ray",
    "sort_name": "Ray, Fred Olen",
    "variants": [],
@@ -29769,6 +29961,24 @@
      "year": "",
      "role": "Cover artist",
      "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Man of Two Worlds",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "The Heaven Makers",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    },
+    {
+     "title": "Whipping Star",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
     }
    ],
    "profiles": [],
@@ -30652,6 +30862,25 @@
    ],
    "profiles": [],
    "anchor": "https://theotherfuture.org/index-of-people/#p-shore-howard"
+  },
+  {
+   "name": "R. Shore",
+   "sort_name": "Shore, R.",
+   "variants": [],
+   "dates": "",
+   "roles": [
+    "Cover artist"
+   ],
+   "works": [
+    {
+     "title": "Hellstrom's Hive",
+     "year": "",
+     "role": "Cover artist",
+     "url": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/"
+    }
+   ],
+   "profiles": [],
+   "anchor": "https://theotherfuture.org/index-of-people/#p-shore-r"
   },
   {
    "name": "Joe Shuster",

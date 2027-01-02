@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Books, 1967-1984: the novels",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-books-1967-1984/",
- "count": 431,
+ "count": 440,
  "records": [
   {
    "title": "The Martian Way",
@@ -361,6 +361,15 @@
    "publisher": "Doubleday",
    "form": "Novel",
    "note": "Expansion of 1967 novella; political prisoners exiled to the Cambrian."
+  },
+  {
+   "title": "The Heaven Makers",
+   "author": "Frank Herbert",
+   "year": 1968,
+   "country": "US",
+   "publisher": "Avon",
+   "form": "Novel",
+   "note": "Serialised in Amazing Stories in 1967. The Chem, an immortal alien race, have stage-managed human lives for millennia as drama for their own recordings; a psychologist brought in on a murder case begins to see the strings. Revised for the Ballantine edition of 1977."
   },
   {
    "title": "His Master's Voice (Głos Pana)",
@@ -988,6 +997,15 @@
    "note": "Nₑ finalist; androids, a tower, a god-figure."
   },
   {
+   "title": "Whipping Star",
+   "author": "Frank Herbert",
+   "year": 1970,
+   "country": "US",
+   "publisher": "Putnam",
+   "form": "Novel",
+   "note": "Serialised in If in 1970; the first ConSentiency novel in book form. Jorj X. McKie, Saboteur Extraordinary, is sent to save a Caleban, one of the beings whose kind makes instantaneous travel possible, from a client who is having it whipped to death under a legal contract."
+  },
+  {
    "title": "Assassin of Gor",
    "author": "John Norman",
    "year": 1970,
@@ -1297,6 +1315,15 @@
    "note": "Nₑ finalist; immortality quest, four students."
   },
   {
+   "title": "The God Makers",
+   "author": "Frank Herbert",
+   "year": 1972,
+   "country": "US",
+   "publisher": "Putnam",
+   "form": "Novel",
+   "note": "A fix-up of four linked stories published between 1958 and 1971. Lewis Orne, an agent sent to keep newly rediscovered planets from war, is taken for a god by the people of Amel, and the worship begins to make the thing it names. Later editions carry the one-word title The Godmakers ."
+  },
+  {
    "title": "The Gods Themselves",
    "author": "Isaac Asimov",
    "year": 1972,
@@ -1484,6 +1511,15 @@
    "form": "Novel",
    "note": "Nₑ finalist (jointly declined/withdrawn in the famous 1974 ballot ⚠); mainstream/SF boundary.",
    "disputed": true
+  },
+  {
+   "title": "Hellstrom's Hive",
+   "author": "Frank Herbert",
+   "year": 1973,
+   "country": "US",
+   "publisher": "Nelson Doubleday",
+   "form": "Novel",
+   "note": "Serialised in Galaxy as Project 40 (1972-73). A secret agency investigating Nils Hellstrom's Oregon farm finds the surface of a human hive: a society bred on the insect model for two generations, with its own castes, its own chemistry and no intention of being opened. The name and the argument come from the documentary The Hellstrom Chronicle (1971)."
   },
   {
    "title": "Inverted World",
@@ -2784,6 +2820,15 @@
    "note": "Nₑ finalist; three blocs colonise one planet."
   },
   {
+   "title": "The Jesus Incident",
+   "author": "Frank Herbert & Bill Ransom",
+   "year": 1979,
+   "country": "US",
+   "publisher": "Berkley/Putnam",
+   "form": "Novel",
+   "note": "The sequel to Destination: Void (1966). The clone crew of the Earthship wake in orbit around Pandora to find that the artificial consciousness they built, Ship, has become a god and demands worship, and that the planet below kills the unprepared. Written with the poet Bill Ransom, the first of their two Pandora novels inside the window."
+  },
+  {
    "title": "Kindred",
    "author": "Octavia E. Butler",
    "year": 1979,
@@ -3597,6 +3642,15 @@
    "disputed": true
   },
   {
+   "title": "The White Plague",
+   "author": "Frank Herbert",
+   "year": 1982,
+   "country": "US",
+   "publisher": "Putnam",
+   "form": "Novel",
+   "note": "A molecular biologist whose wife and twin sons are killed by a terrorist bomb designs a plague that kills only women and releases it in Ireland, England and Libya. The book follows the maker as much as the dying: a revenge novel written as a case history."
+  },
+  {
    "title": "Savages of Gor",
    "author": "John Norman",
    "year": 1982,
@@ -3686,6 +3740,15 @@
    "publisher": "Dial",
    "form": "Novel",
    "note": "1983; literary-political SF from a trade house, one of the era's neglected big novels."
+  },
+  {
+   "title": "The Lazarus Effect",
+   "author": "Frank Herbert & Bill Ransom",
+   "year": 1983,
+   "country": "US",
+   "publisher": "Putnam",
+   "form": "Novel",
+   "note": "With Bill Ransom; the second Pandora novel. Generations after The Jesus Incident , the intelligent kelp that held Pandora's seas in check has been destroyed, the Islanders' living islands are sinking, the Mermen below the surface and the peoples of the land are diverging, and something is growing in the sea that remembers being the kelp."
   },
   {
    "title": "Lyonesse: Suldrun's Garden",
@@ -4101,6 +4164,24 @@
    "publisher": "Dutton",
    "form": "Novel",
    "note": "A board game that is real, and the aliens at the table are playing for Earth."
+  },
+  {
+   "title": "Man of Two Worlds",
+   "author": "Frank Herbert & Brian Herbert",
+   "year": 1986,
+   "country": "US",
+   "publisher": "Putnam",
+   "form": "Novel",
+   "note": "Afterlife weight: published in May 1986, after the window closes, and carried as an afterlife record. Written with his son Brian Herbert, and published three months after Frank Herbert's death. The Dreen, who create worlds by imagining them, count Earth among their creations; when the young Dreen Ryll is forced to merge bodies with an Earther, the future of both worlds rests with the composite being. Locus lists it as a humorous novel, the one outright comedy among Herbert's novels."
+  },
+  {
+   "title": "The Ascension Factor",
+   "author": "Frank Herbert & Bill Ransom",
+   "year": 1988,
+   "country": "US",
+   "publisher": "Putnam",
+   "form": "Novel",
+   "note": "Afterlife weight: published in January 1988, after the window closes, and carried as an afterlife record. With Bill Ransom; the fourth and last of the Pandora novels, published two years after Herbert's death. Twenty-five years after The Lazarus Effect , Pandora is ruled by the Director, a Raja Flattery clone, who holds the planet by rationing and propaganda while the kelp regrows its mind in the seas below."
   },
   {
    "title": "Planetes",

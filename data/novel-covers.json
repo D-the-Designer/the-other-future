@@ -3,7 +3,7 @@
  "note": "Exported from the directory page named in source_page. Claims on the site carry labels (documented, single source, contested, allegation, unverified); cite the sources listed on the page, not this export. See https://theotherfuture.org/llms.txt.",
  "directory": "Directory of Sci-Fi Novel Covers, 1967-1984",
  "source_page": "https://theotherfuture.org/directory-of-sci-fi-novel-covers-1967-1984/",
- "count": 189,
+ "count": 201,
  "records": [
   {
    "title": "Dune",
@@ -3494,6 +3494,198 @@
     {
      "label": "ISFDB publication record",
      "url": "https://www.isfdb.org/cgi-bin/pl.cgi?182397"
+    }
+   ]
+  },
+  {
+   "title": "The Santaroga Barrier",
+   "author": "Frank Herbert",
+   "edition": "Berkley Medallion, Oct 1968, paperback original, S1615, $0.75, 255pp",
+   "cover_artist": "Paul Lehr",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Herbert's valley of the closed community, in the Berkley paperback original. Lehr's painting is the barrier itself made visible: a red cube of a town standing in a red desert, its life going on behind translucent walls. The credit stands in the ISFDB record for the S1615 first edition.",
+   "caption": "Paul Lehr, The Santaroga Barrier (1968). Source: Open Library. Rights: © Berkley.",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?851"
+    }
+   ]
+  },
+  {
+   "title": "The Heaven Makers",
+   "author": "Frank Herbert",
+   "edition": "Avon, Nov 1968, paperback original, S319, $0.60, 159pp",
+   "cover_artist": "John Schoenherr",
+   "attribution_grade": "VERIFIED",
+   "line": "avon",
+   "note": "The Avon paperback original, S319. Schoenherr's Chem reaches out of the machinery of the staged world toward the reader: the watchers of the book, made visible. Herbert revised the novel for its Ballantine edition of 1977.",
+   "caption": "John Schoenherr, The Heaven Makers (1968). Source: Open Library. Rights: © Avon.",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?852"
+    }
+   ]
+  },
+  {
+   "title": "Whipping Star",
+   "author": "Frank Herbert",
+   "edition": "G. P. Putnam's Sons, May 1970, hardcover, $4.95, 186pp",
+   "cover_artist": "John Schoenherr",
+   "attribution_grade": "VERIFIED",
+   "line": "putnam",
+   "note": "The Putnam first edition's jacket. Schoenherr paints the Caleban's torment as a figure wreathed in the filaments of the whipping: the being whose death would kill every traveller who ever used its doors. The Berkley paperback of the same year carries Richard Powers instead.",
+   "caption": "John Schoenherr, Whipping Star (1970). Source: Internet Archive, item whippingstarscie00herb. Rights: © Putnam.",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?2257"
+    }
+   ]
+  },
+  {
+   "title": "The God Makers",
+   "author": "Frank Herbert",
+   "edition": "G. P. Putnam's Sons, Nov 1972, hardcover, 0-399-11006-2, $5.95, 190pp",
+   "cover_artist": "Vincent Di Fate",
+   "attribution_grade": "VERIFIED",
+   "line": "putnam",
+   "note": "The Putnam first edition's jacket. Di Fate's stone god tears at its own head under a black sun: Orne's apotheosis as the book frames it, a force taking the shape worship requires. The novel is a fix-up of four stories; later editions title it The Godmakers.",
+   "caption": "Vincent Di Fate, The God Makers (1972). Source: Open Library. Rights: © Putnam.",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?853"
+    }
+   ]
+  },
+  {
+   "title": "Hellstrom's Hive",
+   "author": "Frank Herbert",
+   "edition": "Bantam Books, Mar 1974, paperback, T8276, $1.50, 312pp",
+   "cover_artist": "R. Shore",
+   "attribution_grade": "VERIFIED",
+   "line": "bantam",
+   "note": "The first trade paperback; the first edition is the Science Fiction Book Club hardcover of November 1973, with a jacket by David K. Stone. Shore paints the Hive's surface as the book presents it: an ordinary farm at dusk, two figures in the field, nothing to see, which is the point.",
+   "caption": "R. Shore, Hellstrom's Hive (1974). Source: Internet Archive, item hellstromshive0000herb. Rights: © Bantam.",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?1794"
+    }
+   ]
+  },
+  {
+   "title": "The Dosadi Experiment",
+   "author": "Frank Herbert",
+   "edition": "Berkley Books, 1978, paperback",
+   "cover_artist": "Paul Alexander",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Alexander's painting fronts the Berkley/Putnam hardcover first edition of September 1977; the copy photographed is the Berkley paperback. A creature hatches out of a red egg into flame: Dosadi itself, the poison planet whose children are bred by the hatching.",
+   "caption": "Paul Alexander, The Dosadi Experiment (1977). Source: Internet Archive, item dosadiexperiment0000herb. Rights: © Berkley/Putnam.",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?2258"
+    }
+   ]
+  },
+  {
+   "title": "The Jesus Incident",
+   "author": "Frank Herbert & Bill Ransom",
+   "edition": "Berkley Books, 1980, paperback",
+   "cover_artist": "Paul Alexander",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Alexander's painting fronts the Berkley/Putnam hardcover first edition of May 1979; the copy photographed is the Berkley paperback. Ship and a robed figure in blue shadow: the manufactured god of the Pandora sequence, drawn at the scale of a religion.",
+   "caption": "Paul Alexander, The Jesus Incident (1979). Source: Internet Archive, item jesusincident0000fran. Rights: © Berkley/Putnam.",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?2254"
+    }
+   ]
+  },
+  {
+   "title": "The White Plague",
+   "author": "Frank Herbert",
+   "edition": "G. P. Putnam's Sons, Sep 1982, hardcover, 0-399-12721-6, $14.95, 445pp",
+   "cover_artist": "Abe Echevarria",
+   "attribution_grade": "VERIFIED",
+   "line": "putnam",
+   "note": "The Putnam first edition's jacket. Echevarria lays a strand of DNA across a green Irish valley: the book's whole design in one image, the laboratory let loose in the landscape of the maker's grief.",
+   "caption": "Abe Echevarria, The White Plague (1982). Source: Open Library. Rights: © Putnam.",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?857"
+    }
+   ]
+  },
+  {
+   "title": "The Lazarus Effect",
+   "author": "Frank Herbert & Bill Ransom",
+   "edition": "G. P. Putnam's Sons, Jun 1983, hardcover, 0-399-12815-8, $15.95, 381pp",
+   "cover_artist": "Abe Echevarria",
+   "attribution_grade": "VERIFIED",
+   "line": "putnam",
+   "note": "The Putnam first edition's jacket, photographed on the book. An island fortress in a green sea under an orange sky: Pandora's sinking islands, in the second of the Herbert and Ransom novels and the last of Herbert's books inside the window.",
+   "caption": "Abe Echevarria, The Lazarus Effect (1983). Source: Open Library. Rights: © Putnam.",
+   "links": [
+    {
+     "label": "ISFDB author record",
+     "url": "https://www.isfdb.org/cgi-bin/ea.cgi?30"
+    }
+   ]
+  },
+  {
+   "title": "Eye",
+   "author": "Frank Herbert",
+   "edition": "Berkley Books, Nov 1985, trade paperback, 0-425-08398-5, $7.95, 328pp",
+   "cover_artist": "Jim Burns",
+   "attribution_grade": "VERIFIED",
+   "line": "berkley",
+   "note": "Past the window: the first edition is the Berkley trade paperback of November 1985, in Byron Preiss's Masterworks series. Burns painted the cover and illustrated the stories throughout, most with a full-page plate: the last of Herbert's collections, and the most fully illustrated of his books. A signed limited hardcover followed in December 1985.",
+   "caption": "Jim Burns, Eye (1985). Source: Open Library. Rights: © Berkley.",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?24903"
+    }
+   ]
+  },
+  {
+   "title": "Man of Two Worlds",
+   "author": "Frank Herbert & Brian Herbert",
+   "edition": "G. P. Putnam's Sons, May 1986, hardcover, 0-399-13132-9, $18.95, 429pp",
+   "cover_artist": "John Schoenherr",
+   "attribution_grade": "VERIFIED",
+   "line": "putnam",
+   "note": "Past the window: the Putnam first edition of May 1986, published three months after Frank Herbert's death; a simultaneous Gollancz edition carries a Fred Gambino jacket. Schoenherr's tower stands in still water under a burning sky: the one comedy among the novels, written with Brian Herbert.",
+   "caption": "John Schoenherr, Man of Two Worlds (1986). Source: Internet Archive, item manoftwoworlds0000herb. Rights: © Putnam.",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?854"
+    }
+   ]
+  },
+  {
+   "title": "The Ascension Factor",
+   "author": "Frank Herbert & Bill Ransom",
+   "edition": "G. P. Putnam's Sons, Jan 1988, hardcover, 0-399-13224-4, $18.95, 381pp",
+   "cover_artist": "Ron Miller",
+   "attribution_grade": "VERIFIED",
+   "line": "putnam",
+   "note": "Past the window: the Putnam first edition of January 1988. Miller paints a woman rising through Pandora's seas toward the light: Crista Galli, who walked out of the kelp, in the last of the Pandora novels and the last Herbert book of all.",
+   "caption": "Ron Miller, The Ascension Factor (1988). Source: Open Library. Rights: © Putnam.",
+   "links": [
+    {
+     "label": "ISFDB title record",
+     "url": "https://www.isfdb.org/cgi-bin/title.cgi?2256"
     }
    ]
   }
